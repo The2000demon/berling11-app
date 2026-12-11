@@ -426,7 +426,7 @@ function lineupLive(st,bn,fp){let real=0,proj=0,played=0,subs=0,adj=0;const used
     const noVote=(L&&L.sv)||(!L&&mState(p.m)==='end'&&Object.keys(live).length);
     if(noVote){const b=subs<5&&bn.find(x=>x.r===p.r&&!used.has(x.id)&&live[x.id]&&live[x.id].fv!=null);
       if(b){used.add(b.id);subs++;real+=live[b.id].fv;proj+=live[b.id].fv;adj+=live[b.id].fv-p.ev;played++;rows.push({p,L,sub:b,SL:live[b.id]})}
-      else{const nb=bn.find(x=>x.r===p.r&&!used.has(x.id)&&!live[x.id]&&mState(x.m)!=='end');if(nb){used.add(nb.id);subs++;proj+=nb.ev;rows.push({p,L,sub:nb,pend:1})}else{adj-=p.ev;rows.push({p,L})}}}
+      else{const nb=subs<5&&bn.find(x=>x.r===p.r&&!used.has(x.id)&&!live[x.id]&&mState(x.m)!=='end');if(nb){used.add(nb.id);subs++;proj+=nb.ev;rows.push({p,L,sub:nb,pend:1})}else{adj-=p.ev;rows.push({p,L})}}}
     else{proj+=p.ev;rows.push({p,L,pend:1})}}
   if(fp!=null&&played<11)proj=Math.max(real,fp+adj);return{real,proj,played,rows}}
 function lnRow(o,diff){const p=o.p,L=o.sub?o.SL:o.L;const who=o.sub?`<s>${esc(p.nome)}</s> → ${esc(o.sub.nome)}`:esc(p.nome);
@@ -480,7 +480,7 @@ const pois=(l,R)=>{if(l<=0)return 0;const L=Math.exp(-l);let k=0,p=1;do{k++;p*=R
 const gaus=R=>{let u=0,v=0;while(!u)u=R();v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
 function mMin(m){const x=(DATA.risultati||{})[m.id];const r=x&&x.match(/(\d+)'/);if(r)return Math.min(95,+r[1]);if(x&&!x.includes('·'))return 95;const e=(Date.now()-new Date(m.ko))/6e4;return Math.max(0,Math.min(95,e>45?e-15:e))}
 function pModel(p,team){const m=match(p.club);const L=p.L;let st=m?mState(m):'pre';if(st!=='pre'&&!(DATA.risultati||{})[m.id]&&!(L&&(L.fv!=null||L.sv)))st='pre';
-  let f=1;if(st==='end'||(L&&L.v!=null))f=0;else if(st==='live')f=Math.max(0,(95-mMin(m))/95);
+  let f=1;if(st==='end'||(L&&L.v!=null&&(!L.fc||L.fin)))f=0;else if(st==='live')f=Math.max(0,(95-mMin(m))/95);
   const q=p.id&&byId[p.id];let o;
   if(q)o={v:q.v,lg:q.lg,la:q.la,pcs:q.pcs,pr:q.pr};
   else{const opp=m?(m.casa===p.club?m.trasf:m.casa):null;let oi=opp?rank(opp):-1;if(oi<0)oi=9.5;let tr=rank(p.club);if(tr<0)tr=9.5;const home=m?m.casa===p.club:null;
@@ -700,10 +700,10 @@ async function fcTick(){const b=await fcBytes();const u8=Uint8Array.from(atob(b)
     if(m&&d.st>0){const prev=(DATA.risultati||{})[m.id]||'';const mn=prev.split(' · ')[1];DATA.risultati=Object.assign({},DATA.risultati,{[m.id]:`${d.gh||0}-${d.ga||0}`+(d.st===4?'':d.st===2?' · Int.':mn?' · '+mn:'')})}
     for(const [club,arr] of [[ch,d.ph],[ca,d.pa]])for(const pl of arr){if(!pl.n||pl.r==='ALL')continue;const r=(pl.r||'C')[0];const b=pl.ev.map(e=>FCEV[e]).filter(Boolean);
       if(r==='P'&&d.st===4&&pl.v&&!pl.ev.includes(4))b.push('portiereImbattuto');const sv=!(pl.v>0);
-      FC.map[fcKey(club,pl.n)]={v:sv?null:pl.v,fv:sv?null:Math.round((pl.v+b.reduce((a,k)=>a+BV(k,r),0))*10)/10,b,sv,fin:d.st===4}}}
+      FC.map[fcKey(club,pl.n)]={fc:true,v:sv?null:pl.v,fv:sv?null:Math.round((pl.v+b.reduce((a,k)=>a+BV(k,r),0))*10)/10,b,sv,fin:d.st===4}}}
   FC.t=Date.now()}
 const fcGet=(n,club)=>FC.map[fcKey(club,n)]||null;
-function applyFC(){for(const p of P){const F=fcGet(p.nome,p.club);if(!F)continue;const L=live[p.id];if(L&&!L.prov&&!L.fc)continue;live[p.id]={v:F.v,fv:F.fv,b:F.b.slice(),sv:F.sv,fc:true}}}
+function applyFC(){for(const p of P){const F=fcGet(p.nome,p.club);if(!F)continue;const L=live[p.id];if(L&&!L.prov&&!L.fc)continue;live[p.id]={v:F.v,fv:F.fv,b:F.b.slice(),sv:F.sv,fc:true,fin:F.fin}}}
 const teamClub=(t,m)=>{const s=nrm((t.displayName||'')+' '+(t.shortDisplayName||'')+' '+(t.name||''));return s.includes(m.casa)?m.casa:s.includes(m.trasf)?m.trasf:null};
 const BV=(k,r)=>{const a=((DATA.regole||{}).bonus||{})[k];const v=a?a['PDCA'.indexOf(r)]:0;return v||0};
 function fParse(m,s){const comp=s.header.competitions[0];const tid={};comp.competitors.forEach(c=>{tid[c.team.id]={club:teamClub(c.team,m),score:+c.score||0}});
