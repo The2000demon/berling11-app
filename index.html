@@ -141,7 +141,7 @@ footer a,.box a{color:inherit}
 .vsgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}.vsgrid>.cmp{grid-column:1/-1;grid-row:2}
 .vsside{margin:0}.vsside h3{margin-bottom:8px}.vsside h4{font:700 16px "Barlow Condensed",sans-serif;margin:12px 0 2px;color:light-dark(var(--grass2),var(--acc))}.vsside p{margin:4px 0;font-size:14px}
 .oddbar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:4px 0 8px}.odds{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.odds b{display:block;font:800 26px/1 "Barlow Condensed",sans-serif}.odds span{font-size:12px;color:var(--mut)}
-.keyp{margin:4px 0;padding-left:18px;font-size:14px}
+.why2{font-size:14px;line-height:1.45}.keyp{margin:4px 0;padding-left:18px;font-size:14px}
 @media(min-width:1640px){.vsgrid{grid-template-columns:300px minmax(0,1fr) 300px;width:min(calc(100vw - 40px),1900px);position:relative;left:50%;transform:translateX(-50%)}.vsgrid>.cmp{grid-column:2;grid-row:1}.vsside{position:sticky;top:64px}}
 @media(max-width:700px){.vsgrid{grid-template-columns:minmax(0,1fr)}.vsgrid>.cmp{grid-row:auto}}
 .howto{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px;font-size:14px}.howto summary{cursor:pointer;font:700 17px "Barlow Condensed",sans-serif;min-height:30px;display:flex;align-items:center}.howto ul{margin:6px 0 4px;padding-left:18px}.howto li{margin:3px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin:0 2px}
@@ -488,7 +488,7 @@ function pModel(p,team){const m=match(p.club);const L=p.L;let st=m?mState(m):'pr
     const lg=PRIOR[p.r][0]*mins/90*of*tf,la=PRIOR[p.r][1]*mins/90*of*tf;
     const pcs=Math.max(.08,Math.min(.6,.3+(oi-9.5)/9.5*.12+(9.5-tr)/9.5*.1+(home==null?0:home?.04:-.03)));
     let v=p.r==='P'?6.1+Math.log(pcs)+pcs:6+3*lg+la-.15;const K=p.fid!=null&&(DATA.lega.schede||{})[p.fid];if(K&&K.pv>=3&&K.fm)v=.5*v+.5*K.fm;o={v,lg,la,pcs,pr:p.pc!=null?p.pc/100:.75}}
-  return Object.assign(o,{r:p.r,n:p.n,st,f,L,club:p.club})}
+  return Object.assign(o,{r:p.r,n:p.n,st,f,L,club:p.club,id:p.id,fid:p.fid})}
 function pSample(o,R,off){const b=k=>BV(k,o.r);const L=o.L;
   if(o.f===0){return L&&L.fv!=null?{ok:true,x:L.fv}:{ok:false}}
   if(o.st==='live'){if(!(L&&(L.fv!=null)))return{ok:false,maybe:true};let x=L.fv+gaus(R)*.45*o.f+.15;
@@ -505,7 +505,7 @@ function teamSim(team,N,seed){const F=legaForm(team);const tit=F.tit.map(p=>pMod
       if(r.ok)s+=r.x}
     out[i]=s}
   const key=tit.filter(o=>o.f>0&&o.r!=='P').map(o=>({n:o.n,pg:o.st==='live'&&!(o.L&&o.L.fv!=null)?0:(1-Math.exp(-o.lg*o.f))*(o.st==='live'?1:o.pr)})).sort((a,b)=>b.pg-a.pg).slice(0,3);
-  return{out,real,toPlay,key,mean:out.reduce((a,x)=>a+x,0)/N}}
+  return{out,real,toPlay,key,tit,pan,team,mean:out.reduce((a,x)=>a+x,0)/N}}
 let VSC=null;
 function vsOdds(a,b){const k=a+'|'+b+'|'+JSON.stringify(live).length+'|'+JSON.stringify(DATA.risultati||{})+'|'+JSON.stringify(FEED).length+'|'+Math.floor(Date.now()/6e4);if(VSC&&VSC.k===k)return VSC.v;
   const N=4000;const A=teamSim(a,N,1234),B=teamSim(b,N,98765);let w=0,d=0;const ga=[],gb=[];const sc={};
@@ -513,6 +513,33 @@ function vsOdds(a,b){const k=a+'|'+b+'|'+JSON.stringify(live).length+'|'+JSON.st
   const mode=g=>{const c={};g.forEach(x=>c[x]=(c[x]||0)+1);return +Object.entries(c).sort((p,q)=>q[1]-p[1])[0][0]};
   const top=Object.entries(sc).sort((p,q)=>q[1]-p[1])[0];
   const v={A,B,w:w/N,d:d/N,l:1-(w+d)/N,ma:mode(ga),mb:mode(gb),top:[top[0],top[1]/N],N};VSC={k,v};return v}
+/* Il "perché" di una stima VS: un discorso breve fatto con i numeri del modello. */
+function vsWhy(T,U,team,opp,on,winAt,pAt){const q=(a,x)=>{const b=Array.from(a).sort((m,n)=>m-n);return b[Math.min(b.length-1,Math.floor(x*b.length))]};
+  const nm=o=>esc(o.n);const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+  const C=((DATA.lega||{}).classifica||[]).find(c=>c.nome===team);const avg=C&&C.g?C.tot/C.g:null;
+  const all=(DATA.lega.classifica||[]).filter(c=>c.g);const lg=all.length?all.reduce((a,c)=>a+c.tot/c.g,0)/all.length:null;
+  const play=T.tit.filter(o=>o.f>0);const out=[];
+  // 1. base: quanto fa di solito
+  if(avg!=null)out.push(`${esc(team)} in stagione fa in media ${fmt(avg)} a giornata${lg!=null?` (la lega ${fmt(lg)})`:''}, e il modello parte da lì${Math.abs(T.mean-avg)>3?(T.mean>avg?': questa volta le partite dei suoi sono più favorevoli del solito':': questa volta ha più titolari a rischio o partite più difficili del solito'):''}.`);
+  // 2. chi è in dubbio
+  const risk=play.filter(o=>o.st==='pre'&&o.pr<.65).sort((a,b)=>a.pr-b.pr);const gone=risk.filter(o=>o.pr<.15),dub=risk.filter(o=>o.pr>=.15);
+  if(gone.length)out.push(`${list(gone.map(nm))} ${gone.length>1?'sono schierati ma quasi sicuramente non giocano':'è schierato ma quasi sicuramente non gioca'}: al suo posto entra uno dalla panchina, che di solito rende meno.`);
+  if(dub.length)out.push(`Poi ci sono i titolari in dubbio: ${list(dub.slice(0,4).map(o=>`${nm(o)} (${Math.round(o.pr*100)}%)`))}. Ogni assenza toglie punti e aumenta il rischio di giocare in 10.`);
+  else if(play.length)out.push('Quasi tutti i titolari dovrebbero giocare, quindi non perde punti per le assenze.');
+  // 3. partite facili e difficili
+  const opp_=o=>{const m=match(o.club);return m?(m.casa===o.club?m.trasf:m.casa):null};
+  const hard=[],easy=[];play.filter(o=>o.r!=='P'&&o.pr>=.5).forEach(o=>{const a=opp_(o);if(!a)return;const r=rank(a);if(r>=0&&r<5)hard.push(`${nm(o)} con ${esc(CODE[a]||a)}`);else if(r>=14)easy.push(`${nm(o)} con ${esc(CODE[a]||a)}`)});
+  if(hard.length||easy.length)out.push(`${easy.length?`Partite facili per ${list(easy.slice(0,4))}`:''}${easy.length&&hard.length?'; ':''}${hard.length?`${easy.length?'difficili':'Partite difficili'} per ${list(hard.slice(0,4))}`:''}.`);
+  // 4. gol attesi e rigoristi
+  const xg=play.filter(o=>o.r!=='P').reduce((a,o)=>a+(o.lg||0)*o.pr*o.f,0);
+  const rig=play.filter(o=>{const q2=o.id&&byId[o.id];const K=o.fid!=null&&(DATA.lega.schede||{})[o.fid];return (q2&&q2.rig===1)||(K&&K.rig===1)}).map(nm);
+  out.push(`In tutto i suoi titolari valgono circa ${fmt(xg)} gol attesi${rig.length?`, con ${list(rig)} sui rigori`:', senza un primo rigorista in campo'}: ogni gol vale +3, quindi la differenza tra una giornata normale e una grande la fanno 2-3 bonus.`);
+  // 5. perché non 90
+  const hi=q(T.out,.9),lo=q(T.out,.1);out.push(`Per questo la stima è ${fmt(T.mean)}: in 1 giornata su 10 va oltre ${fmt(hi)}, in 1 su 10 resta sotto ${fmt(lo)}. Arrivare a 90 vuol dire 5-6 bonus insieme e ${pAt(90)<.01?'non succede quasi mai (meno di 1 volta su 100)':'succede nel '+pc(pAt(90))+' dei casi'}.`);
+  // 6. avversario
+  out.push(`${esc(opp)} parte da ${fmt(U.mean)}${winAt?`, per questo per vincere servono ${fmt(winAt)}`:''}.`);
+  if(on&&T.real>0)out.push(`Finora ha fatto ${fmt(T.real)}, con ${T.toPlay} giocatori ancora da giocare.`);
+  return out.join(' ')}
 function vsSide(team,opp,me,O,on){const S=(DATA.regole||{}).soglie||{primo:66,passo:6};const T=me?O.A:O.B,U=me?O.B:O.A;const gOpp=me?O.mb:O.ma;
   const pw=me?O.w:O.l,pl=me?O.l:O.w,pd=O.d;const thr=g=>g<=0?0:S.primo+S.passo*(g-1);
   const winAt=thr(gOpp+1),drawLo=thr(gOpp),drawHi=thr(gOpp+1);const pAt=x=>T.out.filter(v=>v>=x).length/O.N;const pIn=(lo,hi)=>T.out.filter(v=>v>=lo&&v<hi).length/O.N;
@@ -520,11 +547,12 @@ function vsSide(team,opp,me,O,on){const S=(DATA.regole||{}).soglie||{primo:66,pa
   const tm=me?O.top[0]:O.top[0].split('-').reverse().join('-');
   const bar=`<div class="oddbar"><span style="width:${pw*100}%;background:var(--ok)"></span><span style="width:${pd*100}%;background:var(--warn)"></span><span style="width:${pl*100}%;background:var(--bad)"></span></div>`;
   return`<aside class="vsside box"><h3>${esc(team)}</h3>${bar}<div class="odds"><div><b style="color:var(--ok)">${pc(pw)}</b><span>vince</span></div><div><b style="color:var(--warn)">${pc(pd)}</b><span>pareggia</span></div><div><b style="color:var(--bad)">${pc(pl)}</b><span>perde</span></div></div>
-  <p><b>Fantapunti attesi:</b> ${fmt(T.mean)}${on?` <small class="note">(fatti ${fmt(T.real)}, ${T.toPlay} su 11 ancora da giocare)</small>`:''}</p>
-  <p><b>Risultato più probabile:</b> ${esc(tm)} <small class="note">(${pc(O.top[1])})</small></p>
-  <h4>Per vincere</h4><p>Se ${esc(opp)} fa ${gOpp} gol (il caso più probabile), servono almeno <b>${fmt(winAt)}</b> fantapunti${on?' · '+need(winAt):''}. Probabilità di arrivarci: <b>${pc(pAt(winAt))}</b>.</p>
-  <h4>Per pareggiare</h4><p>${gOpp===0?`Restare sotto ${fmt(S.primo)} come loro`:`Tra ${fmt(drawLo)} e ${fmt(drawHi-.5)} fantapunti`}: <b>${pc(pIn(drawLo,drawHi))}</b>.</p>
-  ${T.key.length?`<h4>Chi deve fare bonus</h4><ul class="keyp">${T.key.map(k=>`<li>${esc(k.n)} <small class="note">${pc(k.pg)} di segnare</small></li>`).join('')}</ul>`:''}</aside>`}
+  <p><b>Attesi:</b> ${fmt(T.mean)}${on&&T.real>0?` <small class="note">(fatti ${fmt(T.real)})</small>`:''}</p>
+  <p><b>Risultato:</b> ${esc(tm)} <small class="note">(${pc(O.top[1])})</small></p>
+  <h4>Per vincere</h4><p>Almeno <b>${fmt(winAt)}</b>${on?' · '+need(winAt):''}: <b>${pc(pAt(winAt))}</b></p>
+  <h4>Per pareggiare</h4><p>${gOpp===0?`Sotto ${fmt(S.primo)}`:`${fmt(drawLo)}–${fmt(drawHi-.5)}`}: <b>${pc(pIn(drawLo,drawHi))}</b></p>
+  ${T.key.length?`<h4>Bonus da</h4><ul class="keyp">${T.key.map(k=>`<li>${esc(k.n)} <small class="note">${pc(k.pg)} gol</small></li>`).join('')}</ul>`:''}
+  <h4>Perché</h4><p class="why2">${vsWhy(T,U,team,opp,on,winAt,pAt)}</p></aside>`}
 /* ===== Funzioni extra: allerta, storico, proiezione, mercato lega, scambi, calendario, asta, riepilogo ===== */
 const XMODS=['3-4-3','3-5-2','4-3-3','4-4-2','4-5-1','5-3-2','5-4-1'];
 function bestXI(vals){/* vals: {P:[..],D:[..],C:[..],A:[..]} ordinati desc */let b=-1,bm='';for(const m of XMODS){const [d,c,a]=m.split('-').map(Number);const s=(vals.P[0]||0)+vals.D.slice(0,d).reduce((x,y)=>x+y,0)+vals.C.slice(0,c).reduce((x,y)=>x+y,0)+vals.A.slice(0,a).reduce((x,y)=>x+y,0);if(s>b){b=s;bm=m}}return{v:b,m:bm}}
@@ -616,7 +644,7 @@ function drawLega(){const Lg=DATA.lega;if(!Lg)return;const el=document.getElemen
   h+=`<div class="chips" role="group" aria-label="Squadra">${Lg.squadre.map(s=>`<button data-team="${esc(s.nome)}" aria-pressed="${!legaVs&&s.nome===legaSel}">${esc(s.nome)}${s.nome===Lg.mia?'<span class="vs">(tu)</span>':oppOf(Lg.mia)===s.nome?'<span class="vs">(avversario)</span>':''}</button>`).join('')}</div>`;
   const cl=`<div class="box"><h3>Classifica</h3><table class="bt"><thead><tr><th>#</th><th>Squadra</th><th class="r">G</th><th class="r">V-N-P</th><th class="r">Gol</th><th class="r">Pt</th><th class="r">Tot</th></tr></thead><tbody>${Lg.classifica.map((c,i)=>`<tr${c.nome===Lg.mia?' style="font-weight:700"':''}><td>${i+1}</td><td>${esc(c.nome)}</td><td class="r">${c.g}</td><td class="r">${c.v}-${c.n}-${c.p}</td><td class="r">${c.gf}-${c.gs}</td><td class="r"><b>${c.pt}</b></td><td class="r">${fmt(c.tot)}</td></tr>`).join('')}</tbody></table></div>`;
   if(legaVs){const [a,b]=legaVs;const anyProb=[a,b].some(t=>legaForm(t).prob);
-    el.innerHTML=h+`<div class="vsbar"><button class="act" data-vsclose>← Torna alle squadre</button><div class="vsh"><span>${esc(a)}</span><b>${on?`${gl(a)} - ${gl(b)}`:'VS'}</b><span>${esc(b)}</span></div></div>${(()=>{let O=null;try{O=vsOdds(a,b)}catch(e){console.warn(e)}return O?`<div class="vsgrid">${vsSide(a,b,true,O,on)}<div class="cmp vs">${teamBox(a,on,true)}${teamBox(b,on,true)}</div>${vsSide(b,a,false,O,on)}</div><p class="note">Stime su ${O.N.toLocaleString('it-IT')} simulazioni.</p>`:`<div class="cmp vs">${teamBox(a,on,true)}${teamBox(b,on,true)}</div>`})()}<p class="note">${on?'Il numero grande sono i fantapunti fatti finora; sotto i gol in classifica (66 punti = 1 gol, poi uno ogni 6) e la proiezione.':''}${anyProb?' Le squadre segnate "probabile" sono stimate dalle probabili di Fantacalcio.it finché Leghe non mostra quelle vere.':''}</p>`+cl;return}
+    el.innerHTML=h+`<div class="vsbar"><button class="act" data-vsclose>← Torna alle squadre</button><div class="vsh"><span>${esc(a)}</span><b>${on?`${gl(a)} - ${gl(b)}`:'VS'}</b><span>${esc(b)}</span></div></div>${(()=>{let O=null;try{O=vsOdds(a,b)}catch(e){console.warn(e)}return O?`<div class="vsgrid">${vsSide(a,b,true,O,on)}<div class="cmp vs">${teamBox(a,on,true)}${teamBox(b,on,true)}</div>${vsSide(b,a,false,O,on)}</div>`:`<div class="cmp vs">${teamBox(a,on,true)}${teamBox(b,on,true)}</div>`})()}`+cl;return}
   el.innerHTML=h+`<div class="lgcols">${teamBox(legaSel,on,false)}${cl}</div><div class="lgx">${storicoBox()}${projBox()}${waBox()}${propBox()}${scambiBox()}</div>`}
 function drawRegole(){const G=DATA.regole;if(!G)return;const B=G.bonus;const v=x=>x==null?'':(x>0?'+':'')+fmt(x).replace(',0','');
   document.getElementById('regole').innerHTML=`<div class="lgcols"><div class="box"><h3>Bonus e malus</h3><table class="bt"><thead><tr><th></th><th>Evento</th><th class="c">P</th><th class="c">D</th><th class="c">C</th><th class="c">A</th></tr></thead><tbody>${Object.entries(B).map(([k,a])=>`<tr><td>${bi([k])}</td><td>${esc(BNAME[k]||k)}</td>${a.map(x=>`<td class="c" style="color:${x>0?'var(--ok)':x<0?'var(--bad)':'inherit'}">${v(x)}</td>`).join('')}</tr>`).join('')}</tbody></table><p class="note">Come su Leghe.</p></div>
