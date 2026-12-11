@@ -174,6 +174,29 @@ header.band .wrap{position:relative}.thm{position:absolute;right:0;top:0;font:70
 @media(max-width:700px){.asg{grid-template-columns:minmax(0,1fr)}}
 .totop{position:fixed;right:16px;bottom:20px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--acc);color:#13261c;font:800 22px Barlow;box-shadow:0 6px 16px rgba(0,0,0,.35);cursor:pointer}@media(max-width:600px){.totop{bottom:calc(76px + env(safe-area-inset-bottom))}}
 .brand{font-weight:800;letter-spacing:.04em;font-size:.85rem;opacity:.75;margin:0 0 2px}
+.segoff{display:none!important}
+.segbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:4px 0 14px;padding:2px 0;position:sticky;top:0;z-index:20;background:var(--bg);}
+.segbar::-webkit-scrollbar{display:none}
+.segbar button{flex:none;font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;white-space:nowrap}
+.segbar button[aria-selected=true]{background:var(--acc);color:#13261c;border-color:var(--acc)}
+.lflt button small{opacity:.7;font-weight:600}
+.mxt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 4px;font-size:12px}.mxt .hide{margin-left:auto;font:600 12px Barlow,sans-serif;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:12px;padding:3px 10px;cursor:pointer}
+.tgm,.tgo{border-radius:10px;padding:2px 8px;font-weight:700}.tgm{background:rgba(240,200,60,.18);color:var(--acc)}.tgo{background:rgba(220,70,60,.18);color:#ff8a7a}
+.mx.oth{opacity:.85}.mx li.ov span:first-child{color:#ff9d90}.mx i.tg{font-style:normal;font-size:10px;font-weight:800;background:rgba(220,70,60,.25);border-radius:4px;padding:0 4px;margin-right:2px}
+.lview{margin:8px 0}
+#mylive .kpis.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#mylive .kpis.mk .kpi{padding:6px 8px}#mylive .kpis.mk .kpi b{font-size:22px}#mylive .kpis.mk .kpi span{font-size:11px;line-height:1.2}
+@media(max-width:600px){header.band .sub{display:none}}
+@media(max-width:600px){section.band[data-pane]:not([data-pane=formazione]) .wrap>h2:first-child{display:none}}
+@media(max-width:900px){
+ .hsx{display:flex!important;align-items:flex-start!important;overflow-x:auto;overflow-y:hidden;transition:height .2s;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none;padding-bottom:2px;grid-template-columns:none!important;width:auto!important;left:auto!important;transform:none!important}
+ .hsx::-webkit-scrollbar{display:none}
+ .hsx>*,.hsx>.cmp.vs>*{flex:0 0 calc(100% - 30px);scroll-snap-align:center;min-width:0;margin:0}
+ .hsx>.cmp.vs{display:contents}
+ .hsx .vsside{position:static}
+ .hsdots{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:4px 0 10px}
+ .hsdots button{font:600 12px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:12px;padding:3px 10px;cursor:pointer;max-width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .hsdots button[aria-current=true]{background:var(--acc);color:#13261c;border-color:var(--acc)}
+}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -205,7 +228,7 @@ window.claude={use:async function(k){return k==='desktop'?D:k==='db'?DB:null}};d
   </div>
 </div></section>
 <section class="band" data-pane="mercato"><div class="wrap"><h2>Mercato: chi prendere all'asta di riparazione</h2><details class="howto"><summary>Come leggere questa pagina</summary><ul><li><b>Top 10 per ruolo:</b> svincolati con il contributo atteso più alto a partita (gol attesi, assist attesi, media voto, quanto gioca).</li><li><b>Numero piccolo:</b> quanto guadagni rispetto al giocatore più debole che hai in quel ruolo.</li><li><b>Crediti:</b> 100 di partenza all'asta più metà del prezzo dei giocatori che svincoli, più i crediti residui.</li><li><b>Piano asta:</b> offerta massima consigliata per ogni obiettivo e chi svincolare per fare crediti.</li><li><b>xG / xA:</b> gol e assist attesi: quanto dovrebbe segnare o servire in base alle occasioni che ha avuto.</li></ul></details><p class="note">Contributo atteso a partita contro un avversario medio: gol attesi, assist attesi, media voto e quanto gioca (metà titolarità attuale, metà minuti giocati in stagione). Il numero piccolo è quanto guadagni rispetto al giocatore più debole che hai in quel ruolo.</p><div id="market"></div></div></section>
-<section class="band" data-pane="live"><div class="wrap"><h2>Live della giornata</h2><details class="howto"><summary>Come leggere questa pagina</summary><ul><li><b>Risultati:</b> squadra di casa a sinistra, trasferta a destra con sotto i tuoi giocatori; al centro l'orario, che diventa il risultato quando si gioca.</li><li><b>Riquadri:</b> fantapunti fatti finora, proiezione a fine giornata e gol in classifica (66 punti = 1 gol, poi uno ogni 6).</li><li><b>Cronaca live:</b> gol, assist, cartellini, rigori, infortuni, dal più recente. Le righe evidenziate sono dei tuoi giocatori.</li><li><b>Fantavoto provvisorio:</b> 6 + bonus e malus finché non escono i voti veri; poi viene sostituito dal voto ufficiale.</li><li><b>Icone:</b> le stesse di Leghe per i bonus e i malus (pallone gol, scarpa assist, cartellini...). 🚑 infortunio, 🎯 rigore procurato.</li><li><b>Live diretto:</b> nell'app installata si aggiorna ogni minuto durante le partite e ti manda le notifiche.</li></ul></details><p class="note" id="livenote"></p><p class="note" id="livesync"></p><div id="feedbox"></div><div class="box" id="cronaca" hidden></div><div class="box" id="mylive"></div><h3 class="t10h">Partite</h3><div class="live" id="live"></div></div></section>
+<section class="band" data-pane="live"><div class="wrap"><h2>Live della giornata</h2><details class="howto"><summary>Come leggere questa pagina</summary><ul><li><b>Risultati:</b> squadra di casa a sinistra, trasferta a destra con sotto i tuoi giocatori; al centro l'orario, che diventa il risultato quando si gioca.</li><li><b>Riquadri:</b> fantapunti fatti finora, proiezione a fine giornata e gol in classifica (66 punti = 1 gol, poi uno ogni 6).</li><li><b>Cronaca live:</b> gol, assist, cartellini, rigori, infortuni, dal più recente. Le righe evidenziate sono dei tuoi giocatori.</li><li><b>Fantavoto provvisorio:</b> 6 + bonus e malus finché non escono i voti veri; poi viene sostituito dal voto ufficiale.</li><li><b>Icone:</b> le stesse di Leghe per i bonus e i malus (pallone gol, scarpa assist, cartellini...). 🚑 infortunio, 🎯 rigore procurato.</li><li><b>Live diretto:</b> nell'app installata si aggiorna ogni minuto durante le partite e ti manda le notifiche.</li></ul></details><p class="note" id="livenote"></p><p class="note" id="livesync"></p><div id="feedbox"></div><div class="box" id="cronaca" hidden></div><div class="box" id="mylive"></div><h3 class="t10h">Partite</h3><div id="live"></div></div></section>
 <section class="band" data-pane="lega"><div class="wrap"><h2>La lega</h2><details class="howto"><summary>Come leggere questa pagina</summary><ul><li><b>Sfide:</b> le partite della giornata di lega; durante la giornata mostrano gol e fantapunti. Il bordo giallo è la tua.</li><li><b>Tocca una sfida:</b> vista VS con le due squadre affiancate e ai lati le probabilità: vince (verde), pareggia (arancio), perde (rosso), cosa serve per vincere o pareggiare e chi ha più chance di segnare.</li><li><b>Tocca una squadra:</b> titolari sul campo e panchina sotto. "schierata su Leghe" = formazione vera, "probabile" = stimata da me finché non la schierano.</li><li><b>Percentuale sulla figurina:</b> probabilità che giochi (prima delle partite); poi compare il voto o il fantavoto.</li><li><b>Classifica:</b> Pt punti, V-N-P vittorie, pareggi, sconfitte, Gol fatti-subiti, Tot somma dei fantapunti in stagione.</li></ul></details><div id="lega"></div></div></section>
 <section class="band" data-pane="notizie"><div class="wrap"><h2>Radiomercato</h2><details class="howto"><summary>Come leggere questa pagina</summary><ul><li><b>Radiomercato:</b> voci di mercato utili per l'asta, con la data e la fonte.</li><li><b>Notizie sui tuoi giocatori:</b> condizioni, ballottaggi, rigori e tutto ciò che cambia il loro fantavoto.</li><li><b>Etichette colorate:</b> <span class="dot" style="background:var(--warn)"></span> dubbio, <span class="dot" style="background:var(--bad)"></span> out o negativa, <span class="dot" style="background:var(--ok)"></span> buona notizia.</li></ul></details><p class="note" id="mdate"></p><div class="news" id="radio"></div></div></section>
 <section class="band sec" data-pane="notizie"><div class="wrap"><h2>Notizie sui tuoi giocatori</h2><div class="news" id="news"></div></div></section>
@@ -315,11 +338,23 @@ function draw(){
 }
 function drawLive(){const now=new Date();const mine=new Set(sv.st.map(p=>p.id));const LL=lineupLive(sv.st,sv.bn,sv.r.fp);const real=LL.real,proj=LL.proj,played=LL.played;
   document.getElementById('livenote').textContent=Object.keys(live).length?`Formazione salvata su Leghe: ${fmt(real)} fantapunti già fatti (${played} su 11 con voto). Proiezione finale: ${fmt(proj)}.`:'La giornata non è ancora iniziata: qui compariranno voti, bonus e la proiezione della formazione che hai salvato su Leghe, partita dopo partita.';
-  document.getElementById('live').innerHTML=DATA.partite.filter(m=>P.some(p=>p.m===m&&p.stato!=='out')).map(m=>{const ko=new Date(m.ko),end=new Date(ko.getTime()+115*6e4);
+  const ab=((DATA.lega||{}).abbinamenti||[]).find(x=>x.includes(DATA.lega.mia));const on=ab&&ab.find(x=>x!==DATA.lega.mia);let OT=[];try{OT=on?(legaForm(on)||{tit:[]}).tit:[]}catch(e){}
+  const HK='b11hide_g'+DATA.giornata;let HID=new Set();try{HID=new Set(JSON.parse(localStorage.getItem(HK)||'[]'))}catch(e){}
+  let flt='tutte';try{flt=localStorage.getItem('b11lflt')||'tutte'}catch(e){}
+  const info=DATA.partite.map(m=>{const my=P.filter(p=>p.m===m&&p.stato!=='out');const nm=my.filter(p=>mine.has(p.id)).length;const ot=OT.filter(x=>x.club===m.casa||x.club===m.trasf);return{m,my,nm,ot,hid:HID.has(m.id)}});
+  const F={tutte:x=>!x.hid,tuoi:x=>!x.hid&&x.my.length,avv:x=>!x.hid&&x.ot.length,altre:x=>!x.hid&&!x.my.length,nascoste:x=>x.hid};
+  if(!F[flt])flt='tutte';
+  const LB={tutte:'Tutte',tuoi:'Con i tuoi',avv:on?'Con '+on:'Avversario',altre:'Senza i tuoi',nascoste:'Nascoste'};
+  const bar=`<div class="chips lflt" role="group" aria-label="Filtra le partite">${Object.keys(F).filter(k=>k!=='nascoste'||HID.size).map(k=>`<button type="button" data-lflt="${k}" aria-pressed="${k===flt}">${esc(LB[k])} <small>${info.filter(F[k]).length}</small></button>`).join('')}</div>`;
+  const val=L=>L?(L.sv?'s.v.':bi(L.b)+' '+fmt(L.fv)):'—';
+  const cards=info.filter(F[flt]).map(({m,my,nm,ot,hid})=>{const ko=new Date(m.ko),end=new Date(ko.getTime()+115*6e4);
     const res=(DATA.risultati||{})[m.id];const st=now<ko?'':now<end?'<span class="st l">In corso</span>':'<span class="st f">Finita</span>';
     const mid=res?`<b class="sc">${esc(res)}</b>`:`<span class="ko">${esc(day(m.ko))}</span>`;
-    const col=club=>'<ul>'+P.filter(p=>p.m===m&&p.club===club&&p.stato!=='out').sort((a,b)=>mine.has(b.id)-mine.has(a.id)).map(p=>{const L=live[p.id];const val=L?(L.sv?'s.v.':bi(L.b)+' '+fmt(L.fv)):'—';return `<li><span>${mine.has(p.id)?'<b>'+esc(p.nome)+'</b>':esc(p.nome)}</span><span>${val}</span></li>`}).join('')+'</ul>';
-    return `<div class="mx"><div class="h"><span class="tm">${crest(m.casa)} ${esc(CODE[m.casa])}</span><span class="mid">${mid}${st}</span><span class="tm a">${esc(CODE[m.trasf])} ${crest(m.trasf)}</span></div><div class="cols">${col(m.casa)}${col(m.trasf)}</div></div>`}).join('')}
+    const col=club=>{const a=my.filter(p=>p.club===club).sort((x,y)=>mine.has(y.id)-mine.has(x.id)).map(p=>`<li><span>${mine.has(p.id)?'<b>'+esc(p.nome)+'</b>':esc(p.nome)}</span><span>${val(live[p.id])}</span></li>`);
+      const b=ot.filter(x=>x.club===club).map(x=>`<li class="ov"><span><i class="tg">avv</i> ${esc(x.n)}</span><span>${val(x.L)}</span></li>`);return '<ul>'+a.concat(b).join('')+'</ul>'};
+    const tags=(my.length?`<span class="tgm">${nm?nm+' tuoi titolari'+(my.length>nm?' · '+(my.length-nm)+' in rosa':''):my.length+' in rosa, non titolari'}</span>`:'')+(ot.length?`<span class="tgo">${ot.length} di ${esc(on)}</span>`:'');
+    return `<div class="mx${my.length?'':' oth'}"><div class="h"><span class="tm">${crest(m.casa)} ${esc(CODE[m.casa])}</span><span class="mid">${mid}${st}</span><span class="tm a">${esc(CODE[m.trasf])} ${crest(m.trasf)}</span></div><div class="mxt">${tags}<button type="button" class="hide" data-hide="${esc(m.id)}">${hid?'Mostra':'Nascondi'}</button></div>${my.length||ot.length?`<div class="cols">${col(m.casa)}${col(m.trasf)}</div>`:'<p class="note">Nessun giocatore tuo o di '+esc(on||'avversario')+'.</p>'}</div>`}).join('');
+  document.getElementById('live').innerHTML=bar+`<div class="live">${cards||'<p class="note">Nessuna partita in questo filtro.</p>'}</div>`}
 function market(){const Q=DATA.rosa_qa||{};const cands=['marusic','sulemana','kabasele','beto','bernabe'].filter(i=>Q[i]&&byId[i]);
   const rb=DATA.rimborso||.5,sp=cands.reduce((a,i)=>a+Math.floor(Q[i][0]*rb),0),cr=DATA.crediti||0;
   const tile=(b,t)=>`<div class="kpi"><b>${esc(b)}</b><span>${esc(t)}</span></div>`;
@@ -395,11 +430,13 @@ function lineupLive(st,bn,fp){let real=0,proj=0,played=0,subs=0,adj=0;const used
 function lnRow(o,diff){const p=o.p,L=o.sub?o.SL:o.L;const who=o.sub?`<s>${esc(p.nome)}</s> → ${esc(o.sub.nome)}`:esc(p.nome);
   const st=mState((o.sub||p).m);const val=L&&L.fv!=null?`<span title="voto ${fmt(L.v??L.fv)}">${fmt(L.fv)}</span>`:L&&L.sv?'s.v.':st==='pre'?`<small class="note">${esc(day((o.sub||p).m.ko))}</small>`:st==='live'?'<small class="note">in campo</small>':'—';
   return `<div class="ln${diff?' diff':''}"><span class="rl r${p.r}">${p.r}</span><span>${who}${L&&L.v!=null?` <small class="note">voto ${fmt(L.v)}</small>`:''}</span><span class="ic">${bi(L&&L.b)}</span><span class="vv">${val}</span></div>`}
+const LVIEW=()=>{try{return localStorage.getItem('b11lview')||'campo'}catch(e){return 'campo'}};
 function drawMyLive(){const s=lineupLive(sv.st,sv.bn,sv.r.fp);const on=started();const g=golsOf(s.real),gp=golsOf(s.proj);
   const opp=((DATA.lega||{}).abbinamenti||[]).find(a=>a.includes('BERLING-11'));const o=opp&&opp.find(x=>x!=='BERLING-11');
   document.getElementById('mylive').innerHTML=`<h3>La tua formazione (salvata su Leghe) <small class="note">${esc(lettaTxt())}</small> ${o?'<small class="note">contro '+esc(o)+'</small>':''}</h3>
    <div class="kpis mk">${[[on?fmt(s.real):'—','fantapunti fatti finora ('+s.played+' su 11 con voto)'],[fmt(s.proj),'proiezione a fine giornata'],[on?(g+' gol'):(gp+' gol'),on?'gol in classifica adesso (66 punti = 1 gol, poi +6)':'gol previsti con la proiezione']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${esc(k[1])}</span></div>`).join('')}</div>
-   ${s.rows.map(r=>lnRow(r)).join('')}<p class="note">Icone: bonus e malus presi in partita (passaci sopra per il nome). I cambi dalla panchina seguono le regole della lega: stesso ruolo, massimo 5.</p>`}
+   <div class="chips lview" role="group" aria-label="Vista"><button type="button" data-lview="campo" aria-pressed="${LVIEW()==='campo'}">Campo</button><button type="button" data-lview="elenco" aria-pressed="${LVIEW()==='elenco'}">Elenco</button></div>
+   ${LVIEW()==='campo'?mpitch(s.rows.map(r=>rowCard(r,false)))+`<div class="benchrow" aria-label="Panchina">${sv.bn.slice(0,12).filter(b=>!s.rows.some(r=>r.sub===b)).map(b=>mcard(rowCard({p:b,L:live[b.id]},false))).join('')}</div>`:s.rows.map(r=>lnRow(r)).join('')}<p class="note">Icone: bonus e malus presi in partita (passaci sopra per il nome). I cambi dalla panchina seguono le regole della lega: stesso ruolo, massimo 5.</p>`}
 
 const figTeam=(team,n,club)=>{const S=((DATA.lega||{}).squadre||[]).find(s=>s.nome===team);const x=S&&S.rosa.find(e=>e[1]===n&&(!club||e[2]===club));return x&&x[3]!=null?IMG2['f'+x[3]]:null};
 function mcard(o){/* o: {r,n,club,img,val,b,sv,diff,subw,note} */
@@ -667,6 +704,59 @@ async function feedStart(){const D=feedDesk;try{const st=await D.permissions.req
   if(st==='granted'){D.permissions.request(['notifications']).catch(()=>{});feedStart()}else{window._feedNeed=true;feedState='Per il live minuto per minuto l\'app deve leggere i dati dal tuo PC (accesso completo: serve solo a scaricare il live).';drawFeedBox()}}catch(e){}})();
 document.addEventListener('click',async e=>{const t=e.target;if(t.closest('[data-feedgo]')){feedStart();return}
   if(t.closest('[data-feedinstall]')){const D=await window.claude.use("desktop");const f=window._feedInstall==='installed'&&D.install.open?D.install.open():D.install.request();f.catch(()=>{})}});
+
+/* Sotto-sezioni: ogni scheda mostra una parte alla volta invece di un lungo elenco da scorrere. */
+const $q=(r,q)=>[...(r||document).querySelectorAll(q)];
+const h3t=(el,t)=>{const h=el.querySelector&&el.querySelector('h3');return h&&h.textContent.trim().startsWith(t)};
+function segGroups(pane){const G=[];const add=(n,els)=>G.push([n,els.filter(Boolean)]);const g=id=>document.getElementById(id);
+  if(pane==='formazione'){if(innerWidth>=1000)return null;add('Campo',[g('pitch')&&g('pitch').parentElement]);add('Cambi e panchina',[g('chg')&&g('chg').closest('.box'),g('bench')&&g('bench').closest('.box'),g('out')&&g('out').closest('.box')]);add('Confronto',[$q(document,'.cmpbar')[0],g('cmp')])}
+  else if(pane==='mercato'){const M=g('market');if(!M)return null;const k=[...M.children];let cur='Top 10';const by={'Top 10':[document.querySelector('[data-pane=mercato] .wrap > p.note')],'Piano asta':[],'Simulatore':[],'Liberi':[]};
+    k.forEach(el=>{if(el.matches('.box')&&h3t(el,'Simulatore'))cur='Simulatore';else if(el.matches('.kpis'))cur='Piano asta';else if(el.matches('h3.t10h'))cur='Top 10';else if(el.matches('p.note')&&el.textContent.startsWith('Tagli'))cur='Liberi';by[cur].push(el)});
+    for(const n of ['Top 10','Piano asta','Simulatore','Liberi'])if(by[n].length)add(n,by[n])}
+  else if(pane==='live'){add('La mia squadra',[g('mylive')]);add('Partite',[$q(document,'[data-pane=live] h3.t10h')[0],g('live')]);if(g('cronaca')&&!g('cronaca').hidden)add('Cronaca',[g('cronaca')])}
+  else if(pane==='lega'){const L=g('lega');if(!L||L.querySelector('.vsbar'))return null;const k=[...L.children];
+    add('Sfide',k.filter(e=>e.matches('p.note,.h2h')));add('Squadre',k.filter(e=>e.matches('.chips,.lgcols')));
+    const x=k.find(e=>e.matches('.lgx'));if(x){const b=[...x.children];const f=t=>b.filter(e=>h3t(e,t));
+      add('Classifica',b.filter(e=>/classifica/i.test((e.querySelector('h3')||{}).textContent||'')));add('Andamento',f('Il tuo andamento'));
+      add('Scambi',b.filter(e=>/scambi/i.test((e.querySelector('h3')||{}).textContent||'')));add('WhatsApp',b.filter(e=>/whatsapp/i.test((e.querySelector('h3')||{}).textContent||'')));
+      const used=new Set(G.flatMap(z=>z[1]));const rest=b.filter(e=>!used.has(e));if(rest.length)add('Altro',rest)}}
+  else if(pane==='notizie'){const S=$q(document,'section[data-pane=notizie]');add('I tuoi giocatori',[S[1]]);add('Radiomercato',[g('mdate'),g('radio')])}
+  else if(pane==='regole'){add('Regole',[g('regole')]);add('Legenda',[g('legenda')])}
+  else return null;
+  return G.filter(z=>z[1].length)}
+function segApply(){const pane=document.body.dataset.tab;$q(document,'.segoff').forEach(e=>e.classList.remove('segoff'));$q(document,'.segbar').forEach(b=>b.hidden=true);
+  const G=segGroups(pane);if(!G||G.length<2)return;
+  let cur;try{cur=localStorage.getItem('b11seg_'+pane)}catch(e){}if(!G.some(z=>z[0]===cur))cur=G[0][0];
+  const sec=document.querySelector(`section[data-pane=${pane}] .wrap`);let bar=sec.querySelector(':scope > .segbar');
+  if(!bar){bar=document.createElement('div');bar.className='segbar';bar.setAttribute('role','tablist');const ht=sec.querySelector(':scope > details.howto');ht?ht.after(bar):sec.prepend(bar)}
+  bar.hidden=false;bar.innerHTML=G.map(([n])=>`<button type="button" role="tab" data-seg="${esc(n)}" aria-selected="${n===cur}">${esc(n)}</button>`).join('');bar.dataset.pane=pane;
+  G.forEach(([n,els])=>{if(n!==cur)els.forEach(e=>e.classList.add('segoff'))});G.filter(z=>z[0]===cur).forEach(z=>z[1].forEach(e=>e.classList.remove('segoff')))}
+document.addEventListener('click',e=>{const t=e.target;const sb=t.closest('.segbar [data-seg]');if(sb){try{localStorage.setItem('b11seg_'+sb.parentElement.dataset.pane,sb.dataset.seg)}catch(x){}segApply();return}
+  const lf=t.closest('[data-lflt]');if(lf){try{localStorage.setItem('b11lflt',lf.dataset.lflt)}catch(x){}drawLive();segApply();return}
+  const hd=t.closest('[data-hide]');if(hd){e.stopPropagation();const K='b11hide_g'+DATA.giornata;let H=[];try{H=JSON.parse(localStorage.getItem(K)||'[]')}catch(x){}const id=hd.dataset.hide;H=H.includes(id)?H.filter(z=>z!==id):H.concat(id);try{localStorage.setItem(K,JSON.stringify(H))}catch(x){}drawLive();segApply();return}
+  const lv=t.closest('[data-lview]');if(lv){try{localStorage.setItem('b11lview',lv.dataset.lview)}catch(x){}drawMyLive();segApply();return}},true);
+{const _d=draw,_l=drawLega,_s=showTab;draw=function(){_d.apply(this,arguments);segApply()};drawLega=function(){_l.apply(this,arguments);segApply()};showTab=function(){_s.apply(this,arguments);const T={formazione:'Formazione consigliata',live:'Live',lega:'La lega',mercato:'Mercato',notizie:'Notizie',rosa:'Rosa',regole:'Regole'};const h=document.getElementById('ttl');if(h)h.textContent=T[document.body.dataset.tab]||T.formazione;segApply();window.scrollTo(0,0)}}
+
+/* Caroselli orizzontali su telefono: si scorre a destra e sinistra (VS: prima le squadre, ai lati le probabilità). */
+const HSPOS={};
+function hsSlides(el){return [...el.children].flatMap(c=>c.matches('.cmp.vs')?[...c.children]:[c]).filter(c=>!c.classList.contains('segoff'))}
+function hsInit(){const narrow=innerWidth<=900;
+  $q(document,'.vsgrid,.mkt,.cmp:not(.vs),.lgcols').forEach((el,ix)=>{const key=(el.closest('[data-pane]')||{}).dataset?.pane+':'+el.className.replace(/\s*hsx/,'')+':'+ix;
+    let d=el.previousElementSibling&&el.previousElementSibling.classList.contains('hsdots')?el.previousElementSibling:null;
+    if(!narrow){el.classList.remove('hsx');el.style.height='';if(d)d.remove();return}
+    el.classList.add('hsx');const S=hsSlides(el);if(S.length<2){if(d)d.remove();return}
+    const lab=c=>{const h=c.querySelector('h3,h4');const t=h?h.textContent.trim().split(/\s{2,}|\n| · /)[0].slice(0,22):'';return c.matches('.vsside')?'% '+t:t};
+    if(!d){d=document.createElement('div');d.className='hsdots';el.before(d)}
+    d.innerHTML=S.map((c,i)=>`<button type="button" data-hsi="${i}" aria-label="${esc(lab(c)||('Parte '+(i+1)))}">${esc(lab(c)||String(i+1))}</button>`).join('');
+    const cur=()=>{const x=el.scrollLeft+el.clientWidth/2;let b=0,bd=1e9;S.forEach((c,i)=>{const m=c.offsetLeft-el.offsetLeft+c.offsetWidth/2;const dd=Math.abs(m-x);if(dd<bd){bd=dd;b=i}});return b};
+    const fit=i=>{const c=S[i];if(c)el.style.height=c.offsetHeight+'px'};const mark=()=>{const i=cur();HSPOS[key]=i;fit(i);[...d.children].forEach((b,j)=>b.setAttribute('aria-current',j===i))};
+    const go=(i,beh)=>{const c=S[i];if(!c)return;fit(i);el.scrollTo({left:c.offsetLeft-el.offsetLeft-(el.clientWidth-c.offsetWidth)/2,behavior:beh||'auto'})};
+    if(!el._hs){el._hs=1;el.addEventListener('scroll',()=>{clearTimeout(el._t);el._t=setTimeout(mark,80)},{passive:true})}
+    d.onclick=e=>{const b=e.target.closest('[data-hsi]');if(b){go(+b.dataset.hsi,'smooth');const r=d.getBoundingClientRect();if(r.top<0)scrollBy({top:r.top-70,behavior:'smooth'})}};
+    const start=HSPOS[key]!=null?HSPOS[key]:(el.classList.contains('vsgrid')?1:0);requestAnimationFrame(()=>{go(start);mark()})})}
+{const _sa=segApply;segApply=function(){_sa.apply(this,arguments);hsInit()}}
+{const _c=drawCmp;drawCmp=function(){_c.apply(this,arguments);hsInit()};const _ml=drawMyLive;drawMyLive=function(){_ml.apply(this,arguments);hsInit()}}
+let segRT;addEventListener('resize',()=>{clearTimeout(segRT);segRT=setTimeout(segApply,200)});
 static_();drawRegole();showTab((location.hash||'').slice(1));draw();setInterval(()=>{if(!sel)draw()},60000);
 }
 </script>
