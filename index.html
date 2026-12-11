@@ -750,7 +750,7 @@ async function feedTick(){if(!feedDesk)return;const now=Date.now();const ms=DATA
 let FPUSH='';async function feedPush(){try{const fp={};for(const k in FEED){const F=FEED[k];fp[k]={b:F.b,played:!!F.played,fv:F.fv,r:F.r,m:F.m||null,prov:true}}
   const body={risultati:DATA.risultati||{},eventi:FEEDEV.slice(-250),fp,fc:FC.map};const h=JSON.stringify(body);if(h===FPUSH)return;
   const db=await window.claude.use("db");if(!db)return;await db.doc("live/g"+DATA.giornata).update({feed:Object.assign(body,{ts:new Date().toISOString()})});FPUSH=h}catch(e){}}
-function drawFeedBox(){const el=document.getElementById('feedbox');if(!el)return;el.innerHTML=feedState?`<p class="note">${esc(feedState)}</p>`:'';
+function drawFeedBox(){const el=document.getElementById('feedbox');if(!el)return;if(window.B11Native&&!window.B11Native.fc&&!feedState)feedState='Aggiorna l\'app per i voti live.';el.innerHTML=feedState?`<p class="note">${esc(feedState)}</p>`:'';
   if(feedDesk===false&&window._feedInstall)el.innerHTML+=`<button class="act" data-feedinstall>${window._feedInstall==='installed'?'Apri l\'app':'Installa come app'}</button>`;
   if(feedDesk&&window._feedNeed)el.innerHTML+=`<button class="act" data-feedgo>Attiva il live diretto</button>`}
 async function feedStart(){const D=feedDesk;try{const st=await D.permissions.request(['full-access','notifications']);if(st['full-access']!=='granted'){feedState='Live diretto spento.';window._feedNeed=true;drawFeedBox();return}}catch(e){feedState='Permesso non concesso ('+String(e.message||e).slice(0,60)+').';drawFeedBox();return}
