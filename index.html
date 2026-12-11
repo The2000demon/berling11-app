@@ -323,7 +323,7 @@ function draw(){
   ].map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b><span>${esc(k[2])}</span></div>`).join('');
   document.getElementById('mods').innerHTML=all.slice().sort((a,b)=>a.mod.localeCompare(b.mod)).map(f=>`<button data-m="${f.mod}" aria-pressed="${f===cur}">${f.mod}<small>${fmt(f.r.fp)}${f===best?' · top':''}</small></button>`).join('')+(cur.custom||cur!==best?'<button data-reset="1">Torna al consiglio</button>':'');
   const sb=document.getElementById('swapbar');
-  sb.innerHTML=sel?`<span>Scegli con chi scambiare <b>${esc(byId[sel].nome)}</b>: tocca un giocatore in campo o in panchina.</span><button data-cancel="1">Annulla</button>`:msg?`<span>${esc(msg)}</span><button data-cancel="1">Ok</button>`:'<span>Per cambiare un giocatore: tocca la sua figurina e poi "Scambia".</span>';
+  sb.innerHTML=sel?`<span>Scambia <b>${esc(byId[sel].nome)}</b> con…</span><button data-cancel="1">Annulla</button>`:msg?`<span>${esc(msg)}</span><button data-cancel="1">Ok</button>`:'';sb.hidden=!sel&&!msg;
   sb.className='swapbar'+(sel?' on':msg?' warn':'');
   document.getElementById('pitch').innerHTML=['A','C','D','P'].map(r=>`<div class="row">${cur.st.filter(p=>p.r===r).map(card).join('')}</div>`).join('');
   const ins=cur.st.filter(p=>!DATA.salvata.titolari.includes(p.id)),outs=DATA.salvata.titolari.map(i=>byId[i]).filter(p=>!cur.st.includes(p));
