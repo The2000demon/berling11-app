@@ -1,5 +1,9 @@
 # Robot dati FantaAI: ogni 15 minuti legge probabili, orari, risultati, classifica e highlights
-# e pubblica i dati aggiornati nella repo (l'app li scarica da sola). Si può lanciare a mano da Actions > Run workflow.
+# e pubblica i dati aggiornati nella repo (l'app li scarica da sola).
+# Catena: ogni giro lanciato a mano (o dal giro precedente) aspetta 13 minuti e lancia il successivo,
+# perché i giri programmati (cron) di GitHub possono non partire o partire con ore di ritardo.
+# Il cron resta come riserva per far ripartire la catena se si interrompe.
+# Avvio/riavvio: Actions > Aggiorna dati FantaAI > Run workflow. Stop: Actions > ... > Disable workflow.
 name: Aggiorna dati FantaAI
 on:
   schedule:
@@ -7,13 +11,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: aggiorna-dati
   cancel-in-progress: false
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +28,6 @@ jobs:
       - name: Aggiorna
         env:
           MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
-          DEBUG_YT: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python robot/aggiorna.py
       - name: Pubblica se qualcosa è cambiato
         run: |
@@ -35,3 +39,10 @@ jobs:
           git commit -qm "Robot: dati giornata $G"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1
+      - name: Prossimo giro tra 15 minuti
+        if: always() && github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 780
+          gh workflow run aggiorna-dati.yml --ref main
