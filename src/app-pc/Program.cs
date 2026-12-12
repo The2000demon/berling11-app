@@ -11,8 +11,8 @@ namespace FantaAI
     static class Program
     {
         /// <summary>Numero di versione dell'app per PC: alzarlo a ogni nuovo FantaAI.exe (vedi exe.json nella repo).</summary>
-        public const int CODE = 2;
-        public const string VERSION = "1.1";
+        public const int CODE = 3;
+        public const string VERSION = "1.2";
         public const string NAME = "FantaAI";
         public static readonly string InstallDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", NAME);
         public static string InstalledExe { get { return Path.Combine(InstallDir, NAME + ".exe"); } }
@@ -58,6 +58,8 @@ namespace FantaAI
                 return;
             }
             try { var old = Path.Combine(InstallDir, NAME + ".old.exe"); if (File.Exists(old)) File.Delete(old); } catch { }
+            // Dopo un aggiornamento (o la prima volta con questa versione) rinfresco collegamenti e icone di Windows.
+            if (Store.Read("icona_v.txt") != CODE.ToString()) { RefreshIcons(); try { Store.Write("icona_v.txt", System.Text.Encoding.ASCII.GetBytes(CODE.ToString())); } catch { } }
 
         avvia:
             CopyLoader();
@@ -110,6 +112,25 @@ namespace FantaAI
                 k.SetValue("UninstallString", "\"" + InstalledExe + "\" --uninstall");
                 k.SetValue("NoModify", 1); k.SetValue("NoRepair", 1);
             }
+        }
+
+        [System.Runtime.InteropServices.DllImport("shell32.dll", CharSet = System.Runtime.InteropServices.CharSet.Unicode)]
+        static extern void SHChangeNotify(int eventId, uint flags, string item1, IntPtr item2);
+
+        /// <summary>Windows tiene in memoria la vecchia icona: rifaccio i collegamenti esistenti e avviso Esplora risorse.</summary>
+        static void RefreshIcons()
+        {
+            try
+            {
+                var links = new[] { Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), NAME + ".lnk"), Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), NAME + ".lnk") };
+                foreach (var l in links) if (File.Exists(l)) { try { File.Delete(l); } catch { } Shortcut(l); }
+                const uint PATHW = 0x0005, FLUSH = 0x1000;
+                SHChangeNotify(0x00002000, PATHW | FLUSH, InstalledExe, IntPtr.Zero); // SHCNE_UPDATEITEM
+                foreach (var l in links) if (File.Exists(l)) SHChangeNotify(0x00002000, PATHW | FLUSH, l, IntPtr.Zero);
+                SHChangeNotify(0x08000000, FLUSH, null, IntPtr.Zero);                  // SHCNE_ASSOCCHANGED: ricarica le icone
+                try { Process.Start(new ProcessStartInfo("ie4uinit.exe", "-show") { CreateNoWindow = true, UseShellExecute = false }); } catch { }
+            }
+            catch { }
         }
 
         static void Shortcut(string lnk)
