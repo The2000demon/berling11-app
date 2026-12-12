@@ -1,0 +1,8006 @@
+{
+ "giornata": 15,
+ "lega": {
+  "nome": "Zio League 3ª edizione",
+  "mia": "BERLING-11",
+  "giornata_lega": 13,
+  "squadre": [
+   {
+    "nome": "Tottinham",
+    "allenatore": "Andrei atroje",
+    "rosa": [
+     [
+      "P",
+      "Carnesecchi",
+      "atalanta",
+      4431
+     ],
+     [
+      "P",
+      "Muric",
+      "sassuolo",
+      4236
+     ],
+     [
+      "P",
+      "Sanchez Ro.",
+      "como",
+      6344
+     ],
+     [
+      "D",
+      "Balerdi",
+      "roma",
+      4705
+     ],
+     [
+      "D",
+      "Bartesaghi",
+      "milan",
+      6496
+     ],
+     [
+      "D",
+      "Bremer",
+      "juventus",
+      2788
+     ],
+     [
+      "D",
+      "Comuzzo",
+      "torino",
+      6495
+     ],
+     [
+      "D",
+      "Mancini",
+      "roma",
+      2296
+     ],
+     [
+      "D",
+      "Mina",
+      "cagliari",
+      4210
+     ],
+     [
+      "D",
+      "Obert",
+      "cagliari",
+      5701
+     ],
+     [
+      "D",
+      "Solet",
+      "udinese",
+      6956
+     ],
+     [
+      "C",
+      "Chukwueze",
+      "milan",
+      4856
+     ],
+     [
+      "C",
+      "Cristante",
+      "roma",
+      779
+     ],
+     [
+      "C",
+      "De Bruyne",
+      "napoli",
+      2517
+     ],
+     [
+      "C",
+      "Mastantuono",
+      "fiorentina",
+      7078
+     ],
+     [
+      "C",
+      "Mora",
+      "roma",
+      7556
+     ],
+     [
+      "C",
+      "Sarr P.",
+      "juventus",
+      5680
+     ],
+     [
+      "C",
+      "Vergara",
+      "napoli",
+      7223
+     ],
+     [
+      "C",
+      "Volpato",
+      "sassuolo",
+      5735
+     ],
+     [
+      "A",
+      "Boga",
+      "juventus",
+      2832
+     ],
+     [
+      "A",
+      "Gnonto",
+      "fiorentina",
+      7623
+     ],
+     [
+      "A",
+      "Nzola",
+      "cagliari",
+      5336
+     ],
+     [
+      "A",
+      "Raimondo",
+      "frosinone",
+      5436
+     ],
+     [
+      "A",
+      "Vitinha O.",
+      "genoa",
+      6164
+     ],
+     [
+      "A",
+      "Woltemade",
+      "juventus",
+      6752
+     ]
+    ],
+    "costi": [
+     24,
+     1,
+     2,
+     1,
+     2,
+     28,
+     1,
+     10,
+     1,
+     2,
+     20,
+     8,
+     1,
+     16,
+     19,
+     21,
+     1,
+     5,
+     1,
+     1,
+     1,
+     1,
+     13,
+     1,
+     337
+    ],
+    "cred": 0
+   },
+   {
+    "nome": "AS Réal Cagata",
+    "allenatore": "Giuseppe Simone",
+    "rosa": [
+     [
+      "P",
+      "Butez",
+      "como",
+      6966
+     ],
+     [
+      "P",
+      "Maignan",
+      "milan",
+      4312
+     ],
+     [
+      "P",
+      "Terracciano",
+      "milan",
+      2815
+     ],
+     [
+      "D",
+      "Bellanova",
+      "atalanta",
+      4887
+     ],
+     [
+      "D",
+      "Bisseck",
+      "inter",
+      6217
+     ],
+     [
+      "D",
+      "Floriani Mussolini",
+      "lazio",
+      7131
+     ],
+     [
+      "D",
+      "Idzes",
+      "sassuolo",
+      6672
+     ],
+     [
+      "D",
+      "Kempf",
+      "como",
+      6893
+     ],
+     [
+      "D",
+      "Pavlovic",
+      "milan",
+      5022
+     ],
+     [
+      "D",
+      "Theate",
+      "bologna",
+      5675
+     ],
+     [
+      "D",
+      "Tiago Gabriel",
+      "lecce",
+      6989
+     ],
+     [
+      "C",
+      "Da Cunha",
+      "como",
+      5559
+     ],
+     [
+      "C",
+      "Ekkelenkamp",
+      "udinese",
+      6684
+     ],
+     [
+      "C",
+      "Modric",
+      "milan",
+      2606
+     ],
+     [
+      "C",
+      "Orsolini",
+      "bologna",
+      2167
+     ],
+     [
+      "C",
+      "Romano",
+      "cagliari",
+      7311
+     ],
+     [
+      "C",
+      "Samardzic",
+      "atalanta",
+      5119
+     ],
+     [
+      "C",
+      "Thorstvedt",
+      "sassuolo",
+      5844
+     ],
+     [
+      "C",
+      "Zielinski",
+      "inter",
+      152
+     ],
+     [
+      "A",
+      "Adams C.",
+      "torino",
+      6646
+     ],
+     [
+      "A",
+      "Davis K.",
+      "udinese",
+      5637
+     ],
+     [
+      "A",
+      "Hojlund",
+      "napoli",
+      6052
+     ],
+     [
+      "A",
+      "Kevin Carlos",
+      "cagliari",
+      7547
+     ],
+     [
+      "A",
+      "Scamacca",
+      "atalanta",
+      2137
+     ],
+     [
+      "A",
+      "Tourè E.",
+      "parma",
+      6229
+     ]
+    ],
+    "costi": [
+     25,
+     33,
+     1,
+     3,
+     21,
+     1,
+     4,
+     5,
+     11,
+     3,
+     2,
+     18,
+     9,
+     11,
+     24,
+     1,
+     9,
+     3,
+     12,
+     26,
+     44,
+     180,
+     4,
+     25,
+     6
+    ],
+    "cred": 12
+   },
+   {
+    "nome": "AC Mandas",
+    "allenatore": "Ruben Amorim",
+    "rosa": [
+     [
+      "P",
+      "Bijlow",
+      "genoa",
+      7332
+     ],
+     [
+      "P",
+      "Mandas",
+      "lazio",
+      6482
+     ],
+     [
+      "P",
+      "Motta",
+      "lazio",
+      7337
+     ],
+     [
+      "D",
+      "Akanji",
+      "inter",
+      4159
+     ],
+     [
+      "D",
+      "Delprato",
+      "parma",
+      6664
+     ],
+     [
+      "D",
+      "Gila",
+      "milan",
+      5833
+     ],
+     [
+      "D",
+      "Jimenez A.",
+      "fiorentina",
+      6531
+     ],
+     [
+      "D",
+      "Miranda J.",
+      "bologna",
+      4734
+     ],
+     [
+      "D",
+      "Ramon",
+      "como",
+      6869
+     ],
+     [
+      "D",
+      "Spence",
+      "inter",
+      5982
+     ],
+     [
+      "D",
+      "Spinazzola",
+      "napoli",
+      1852
+     ],
+     [
+      "C",
+      "Alajbegovic",
+      "juventus",
+      7436
+     ],
+     [
+      "C",
+      "Baturina",
+      "como",
+      7126
+     ],
+     [
+      "C",
+      "Calò",
+      "frosinone",
+      7472
+     ],
+     [
+      "C",
+      "Ederson D.S.",
+      "atalanta",
+      5792
+     ],
+     [
+      "C",
+      "Frattesi",
+      "lazio",
+      2848
+     ],
+     [
+      "C",
+      "Rabiot",
+      "milan",
+      2379
+     ],
+     [
+      "C",
+      "Rodriguez Je.",
+      "como",
+      7129
+     ],
+     [
+      "C",
+      "Saelemaekers",
+      "milan",
+      4892
+     ],
+     [
+      "A",
+      "Douvikas",
+      "como",
+      7017
+     ],
+     [
+      "A",
+      "Esposito Se.",
+      "sassuolo",
+      4463
+     ],
+     [
+      "A",
+      "Kolo Muani",
+      "juventus",
+      5951
+     ],
+     [
+      "A",
+      "Pinamonti",
+      "lazio",
+      2038
+     ],
+     [
+      "A",
+      "Santos A.",
+      "napoli",
+      7351
+     ],
+     [
+      "A",
+      "Simeone",
+      "torino",
+      2061
+     ]
+    ],
+    "costi": [
+     2,
+     2,
+     1,
+     21,
+     1,
+     2,
+     1,
+     1,
+     6,
+     20,
+     2,
+     7,
+     23,
+     1,
+     11,
+     19,
+     31,
+     1,
+     8,
+     147,
+     4,
+     29,
+     2,
+     25,
+     111
+    ],
+    "cred": 30
+   },
+   {
+    "nome": "SangareSquad",
+    "allenatore": "StefanoCookies",
+    "rosa": [
+     [
+      "P",
+      "Corvi",
+      "parma",
+      6662
+     ],
+     [
+      "P",
+      "Grabara",
+      "juventus",
+      7603
+     ],
+     [
+      "P",
+      "Vicario",
+      "juventus",
+      4964
+     ],
+     [
+      "D",
+      "Cambiaso",
+      "juventus",
+      5520
+     ],
+     [
+      "D",
+      "Dimarco",
+      "inter",
+      254
+     ],
+     [
+      "D",
+      "Haps",
+      "venezia",
+      5695
+     ],
+     [
+      "D",
+      "Kaiki",
+      "como",
+      7414
+     ],
+     [
+      "D",
+      "Kalulu",
+      "juventus",
+      4976
+     ],
+     [
+      "D",
+      "Koulierakis",
+      "roma",
+      7529
+     ],
+     [
+      "D",
+      "Ostigard",
+      "genoa",
+      5750
+     ],
+     [
+      "D",
+      "Valenti",
+      "parma",
+      5307
+     ],
+     [
+      "C",
+      "Atta",
+      "fiorentina",
+      6908
+     ],
+     [
+      "C",
+      "Calhanoglu",
+      "inter",
+      2194
+     ],
+     [
+      "C",
+      "Cambiaghi",
+      "bologna",
+      4436
+     ],
+     [
+      "C",
+      "Ferguson",
+      "bologna",
+      5858
+     ],
+     [
+      "C",
+      "Gonzalez N.",
+      "juventus",
+      4179
+     ],
+     [
+      "C",
+      "Gudmundsson A.",
+      "lazio",
+      5800
+     ],
+     [
+      "C",
+      "Politano",
+      "napoli",
+      536
+     ],
+     [
+      "C",
+      "Zambo Anguissa",
+      "napoli",
+      4220
+     ],
+     [
+      "A",
+      "Camarda",
+      "milan",
+      6519
+     ],
+     [
+      "A",
+      "Cutrone",
+      "monza",
+      2155
+     ],
+     [
+      "A",
+      "Dovbyk",
+      "bologna",
+      6675
+     ],
+     [
+      "A",
+      "Kean",
+      "como",
+      2097
+     ],
+     [
+      "A",
+      "Krstovic",
+      "atalanta",
+      6435
+     ],
+     [
+      "A",
+      "Ramos G.",
+      "milan",
+      6397
+     ]
+    ],
+    "costi": [
+     2,
+     1,
+     21,
+     1,
+     38,
+     1,
+     1,
+     10,
+     1,
+     24,
+     1,
+     20,
+     56,
+     1,
+     3,
+     8,
+     8,
+     9,
+     11,
+     20,
+     11,
+     2,
+     66,
+     51,
+     166
+    ],
+    "cred": 0
+   },
+   {
+    "nome": "negrito fc",
+    "allenatore": "pussyclat",
+    "rosa": [
+     [
+      "P",
+      "De Gea",
+      "fiorentina",
+      2521
+     ],
+     [
+      "P",
+      "Falcone",
+      "lecce",
+      2134
+     ],
+     [
+      "P",
+      "Milinkovic-Savic V.",
+      "napoli",
+      2170
+     ],
+     [
+      "D",
+      "Carlos Augusto",
+      "inter",
+      5877
+     ],
+     [
+      "D",
+      "Coco",
+      "torino",
+      6642
+     ],
+     [
+      "D",
+      "Kamara H.",
+      "udinese",
+      5555
+     ],
+     [
+      "D",
+      "Molina N.",
+      "roma",
+      4998
+     ],
+     [
+      "D",
+      "Rrahmani",
+      "napoli",
+      4409
+     ],
+     [
+      "D",
+      "Vasquez",
+      "genoa",
+      5514
+     ],
+     [
+      "D",
+      "Zappacosta",
+      "atalanta",
+      554
+     ],
+     [
+      "D",
+      "Zortea",
+      "bologna",
+      4433
+     ],
+     [
+      "C",
+      "Conceicao",
+      "juventus",
+      6884
+     ],
+     [
+      "C",
+      "Diouf",
+      "inter",
+      6274
+     ],
+     [
+      "C",
+      "Konè M.",
+      "roma",
+      5589
+     ],
+     [
+      "C",
+      "Lobotka",
+      "napoli",
+      4287
+     ],
+     [
+      "C",
+      "Mbangula",
+      "bologna",
+      6833
+     ],
+     [
+      "C",
+      "Moreira",
+      "milan",
+      6372
+     ],
+     [
+      "C",
+      "Paz N.",
+      "como",
+      6875
+     ],
+     [
+      "C",
+      "Vlasic",
+      "torino",
+      5687
+     ],
+     [
+      "A",
+      "Berardi",
+      "sassuolo",
+      531
+     ],
+     [
+      "A",
+      "Bonny",
+      "inter",
+      6669
+     ],
+     [
+      "A",
+      "Diao",
+      "como",
+      6967
+     ],
+     [
+      "A",
+      "Dybala",
+      "roma",
+      309
+     ],
+     [
+      "A",
+      "Soulè",
+      "roma",
+      5734
+     ],
+     [
+      "A",
+      "Thuram",
+      "inter",
+      4871
+     ]
+    ],
+    "costi": [
+     3,
+     7,
+     27,
+     1,
+     3,
+     6,
+     9,
+     15,
+     2,
+     1,
+     1,
+     4,
+     8,
+     12,
+     2,
+     8,
+     2,
+     55,
+     12,
+     73,
+     11,
+     27,
+     54,
+     46,
+     110
+    ],
+    "cred": 8
+   },
+   {
+    "nome": "BERLING-11",
+    "allenatore": "jordi negrito, Gramscih",
+    "rosa": [
+     [
+      "P",
+      "Caprile",
+      "cagliari"
+     ],
+     [
+      "P",
+      "Gollini",
+      "roma"
+     ],
+     [
+      "P",
+      "Svilar",
+      "roma"
+     ],
+     [
+      "D",
+      "Couto",
+      "como"
+     ],
+     [
+      "D",
+      "Doekhi",
+      "lazio"
+     ],
+     [
+      "D",
+      "Hermoso",
+      "roma"
+     ],
+     [
+      "D",
+      "Kabasele",
+      "udinese"
+     ],
+     [
+      "D",
+      "Lucumì",
+      "juventus"
+     ],
+     [
+      "D",
+      "Marusic",
+      "lazio"
+     ],
+     [
+      "D",
+      "Valeri",
+      "parma"
+     ],
+     [
+      "D",
+      "Vojvoda",
+      "udinese"
+     ],
+     [
+      "C",
+      "Bernabè",
+      "parma"
+     ],
+     [
+      "C",
+      "Goncalves P.",
+      "fiorentina"
+     ],
+     [
+      "C",
+      "Kessiè",
+      "atalanta"
+     ],
+     [
+      "C",
+      "McKennie",
+      "juventus"
+     ],
+     [
+      "C",
+      "Pisilli",
+      "roma"
+     ],
+     [
+      "C",
+      "Sucic P.",
+      "inter"
+     ],
+     [
+      "C",
+      "Zaccagni",
+      "lazio"
+     ],
+     [
+      "C",
+      "Zaniolo",
+      "udinese"
+     ],
+     [
+      "A",
+      "Adams A.",
+      "venezia"
+     ],
+     [
+      "A",
+      "Beto",
+      "fiorentina"
+     ],
+     [
+      "A",
+      "Kvernadze",
+      "frosinone"
+     ],
+     [
+      "A",
+      "Malen",
+      "roma"
+     ],
+     [
+      "A",
+      "Piccoli",
+      "bologna"
+     ],
+     [
+      "A",
+      "Sulemana K.",
+      "atalanta"
+     ]
+    ],
+    "costi": [
+     4,
+     1,
+     40,
+     1,
+     1,
+     3,
+     1,
+     1,
+     1,
+     2,
+     1,
+     4,
+     7,
+     8,
+     24,
+     1,
+     1,
+     5,
+     20,
+     1,
+     24,
+     1,
+     350,
+     1,
+     2
+    ],
+    "cred": 9
+   },
+   {
+    "nome": "Inter Pauli",
+    "allenatore": "Paolo Sbighelloni",
+    "rosa": [
+     [
+      "P",
+      "Martinez Jo.",
+      "inter",
+      5116
+     ],
+     [
+      "P",
+      "Perri",
+      "torino",
+      6534
+     ],
+     [
+      "P",
+      "Provedel",
+      "inter",
+      2814
+     ],
+     [
+      "D",
+      "Belghali",
+      "torino",
+      7220
+     ],
+     [
+      "D",
+      "Diego Carlos",
+      "parma",
+      4137
+     ],
+     [
+      "D",
+      "Gabbia",
+      "milan",
+      4401
+     ],
+     [
+      "D",
+      "Hien",
+      "atalanta",
+      6046
+     ],
+     [
+      "D",
+      "Ndicka",
+      "roma",
+      4317
+     ],
+     [
+      "D",
+      "Scalvini",
+      "atalanta",
+      5526
+     ],
+     [
+      "D",
+      "Stones",
+      "inter",
+      2514
+     ],
+     [
+      "D",
+      "Tavares N.",
+      "lazio",
+      5620
+     ],
+     [
+      "C",
+      "Barella",
+      "inter",
+      1870
+     ],
+     [
+      "C",
+      "Bernardeschi",
+      "bologna",
+      184
+     ],
+     [
+      "C",
+      "Colpani",
+      "monza",
+      5878
+     ],
+     [
+      "C",
+      "Locatelli",
+      "juventus",
+      827
+     ],
+     [
+      "C",
+      "McTominay",
+      "napoli",
+      4777
+     ],
+     [
+      "C",
+      "Perrone",
+      "como",
+      6151
+     ],
+     [
+      "C",
+      "Rowe",
+      "atalanta",
+      6844
+     ],
+     [
+      "C",
+      "Thuram K.",
+      "juventus",
+      5562
+     ],
+     [
+      "A",
+      "Bowie",
+      "sassuolo",
+      7347
+     ],
+     [
+      "A",
+      "Colombo",
+      "genoa",
+      4923
+     ],
+     [
+      "A",
+      "Esposito F.P.",
+      "inter",
+      7071
+     ],
+     [
+      "A",
+      "Martinez L.",
+      "inter",
+      2764
+     ],
+     [
+      "A",
+      "Neres",
+      "napoli",
+      6831
+     ],
+     [
+      "A",
+      "Yildiz",
+      "juventus",
+      6434
+     ]
+    ],
+    "costi": [
+     15,
+     1,
+     5,
+     1,
+     1,
+     1,
+     1,
+     5,
+     3,
+     4,
+     1,
+     14,
+     7,
+     1,
+     1,
+     44,
+     1,
+     15,
+     1,
+     6,
+     33,
+     90,
+     185,
+     20,
+     47
+    ],
+    "cred": 0
+   },
+   {
+    "nome": "Bette Macchinone Fc",
+    "allenatore": "minimo pericolo",
+    "rosa": [
+     [
+      "P",
+      "Meret",
+      "napoli",
+      572
+     ],
+     [
+      "P",
+      "Okoye",
+      "udinese",
+      6462
+     ],
+     [
+      "P",
+      "Skorupski",
+      "bologna",
+      133
+     ],
+     [
+      "D",
+      "Bastoni",
+      "inter",
+      2120
+     ],
+     [
+      "D",
+      "Bernasconi",
+      "atalanta",
+      7219
+     ],
+     [
+      "D",
+      "Celik",
+      "juventus",
+      4657
+     ],
+     [
+      "D",
+      "Chalobah T.",
+      "como",
+      5641
+     ],
+     [
+      "D",
+      "Di Lorenzo",
+      "napoli",
+      2816
+     ],
+     [
+      "D",
+      "Dodò",
+      "fiorentina",
+      5885
+     ],
+     [
+      "D",
+      "Rensch",
+      "roma",
+      6986
+     ],
+     [
+      "D",
+      "Wesley",
+      "roma",
+      7181
+     ],
+     [
+      "C",
+      "Baldanzi",
+      "genoa",
+      5823
+     ],
+     [
+      "C",
+      "Fagioli",
+      "fiorentina",
+      4465
+     ],
+     [
+      "C",
+      "Jones C.",
+      "inter",
+      5172
+     ],
+     [
+      "C",
+      "Pasalic",
+      "atalanta",
+      2077
+     ],
+     [
+      "C",
+      "Pellegrini Lo.",
+      "roma",
+      530
+     ],
+     [
+      "C",
+      "Pessina",
+      "monza",
+      2741
+     ],
+     [
+      "C",
+      "Pulisic",
+      "milan",
+      2423
+     ],
+     [
+      "C",
+      "Taylor K.",
+      "lazio",
+      7314
+     ],
+     [
+      "A",
+      "Castro S.",
+      "roma",
+      6572
+     ],
+     [
+      "A",
+      "De Ketelaere",
+      "atalanta",
+      5995
+     ],
+     [
+      "A",
+      "Laurientè",
+      "sassuolo",
+      6060
+     ],
+     [
+      "A",
+      "Maldini",
+      "cagliari",
+      4896
+     ],
+     [
+      "A",
+      "Pellegrino M.",
+      "fiorentina",
+      7023
+     ],
+     [
+      "A",
+      "Raspadori",
+      "atalanta",
+      4371
+     ]
+    ],
+    "costi": [
+     25,
+     4,
+     11,
+     13,
+     1,
+     2,
+     5,
+     8,
+     2,
+     1,
+     47,
+     2,
+     1,
+     11,
+     4,
+     2,
+     1,
+     46,
+     7,
+     26,
+     87,
+     31,
+     13,
+     21,
+     50
+    ],
+    "cred": 3
+   }
+  ],
+  "abbinamenti": [
+   [
+    "BERLING-11",
+    "Tottinham"
+   ],
+   [
+    "negrito fc",
+    "AS Réal Cagata"
+   ],
+   [
+    "Inter Pauli",
+    "SangareSquad"
+   ],
+   [
+    "AC Mandas",
+    "Bette Macchinone Fc"
+   ]
+  ],
+  "classifica": [
+   {
+    "nome": "AC Mandas",
+    "g": 12,
+    "v": 9,
+    "n": 2,
+    "p": 1,
+    "gf": 25,
+    "gs": 14,
+    "pt": 29,
+    "tot": 906
+   },
+   {
+    "nome": "negrito fc",
+    "g": 12,
+    "v": 7,
+    "n": 3,
+    "p": 2,
+    "gf": 28,
+    "gs": 15,
+    "pt": 24,
+    "tot": 919
+   },
+   {
+    "nome": "Tottinham",
+    "g": 12,
+    "v": 5,
+    "n": 4,
+    "p": 3,
+    "gf": 16,
+    "gs": 16,
+    "pt": 19,
+    "tot": 831.5
+   },
+   {
+    "nome": "BERLING-11",
+    "g": 12,
+    "v": 3,
+    "n": 6,
+    "p": 3,
+    "gf": 19,
+    "gs": 17,
+    "pt": 15,
+    "tot": 866.5
+   },
+   {
+    "nome": "SangareSquad",
+    "g": 12,
+    "v": 4,
+    "n": 2,
+    "p": 6,
+    "gf": 10,
+    "gs": 15,
+    "pt": 14,
+    "tot": 806.5
+   },
+   {
+    "nome": "Bette Macchinone Fc",
+    "g": 12,
+    "v": 3,
+    "n": 3,
+    "p": 6,
+    "gf": 13,
+    "gs": 20,
+    "pt": 12,
+    "tot": 838
+   },
+   {
+    "nome": "Inter Pauli",
+    "g": 12,
+    "v": 3,
+    "n": 1,
+    "p": 8,
+    "gf": 16,
+    "gs": 26,
+    "pt": 10,
+    "tot": 839
+   },
+   {
+    "nome": "AS Réal Cagata",
+    "g": 12,
+    "v": 2,
+    "n": 3,
+    "p": 7,
+    "gf": 10,
+    "gs": 14,
+    "pt": 9,
+    "tot": 822
+   }
+  ],
+  "formazioni": {
+   "Tottinham": {
+    "modulo": "3-4-3",
+    "tit": [
+     [
+      "P",
+      "Muric",
+      "sassuolo"
+     ],
+     [
+      "D",
+      "Bremer",
+      "juventus"
+     ],
+     [
+      "D",
+      "Solet",
+      "udinese"
+     ],
+     [
+      "D",
+      "Balerdi",
+      "roma"
+     ],
+     [
+      "C",
+      "De Bruyne",
+      "napoli"
+     ],
+     [
+      "C",
+      "Mora",
+      "roma"
+     ],
+     [
+      "C",
+      "Mastantuono",
+      "fiorentina"
+     ],
+     [
+      "C",
+      "Cristante",
+      "roma"
+     ],
+     [
+      "A",
+      "Woltemade",
+      "juventus"
+     ],
+     [
+      "A",
+      "Nzola",
+      "cagliari"
+     ],
+     [
+      "A",
+      "Raimondo",
+      "frosinone"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Carnesecchi",
+      "atalanta"
+     ],
+     [
+      "P",
+      "Sanchez Ro.",
+      "como"
+     ],
+     [
+      "D",
+      "Bartesaghi",
+      "milan"
+     ],
+     [
+      "D",
+      "Mina",
+      "cagliari"
+     ],
+     [
+      "D",
+      "Comuzzo",
+      "torino"
+     ],
+     [
+      "D",
+      "Obert",
+      "cagliari"
+     ],
+     [
+      "C",
+      "Sarr P.",
+      "juventus"
+     ],
+     [
+      "C",
+      "Chukwueze",
+      "milan"
+     ],
+     [
+      "C",
+      "Volpato",
+      "sassuolo"
+     ],
+     [
+      "A",
+      "Boga",
+      "juventus"
+     ],
+     [
+      "A",
+      "Gnonto",
+      "fiorentina"
+     ],
+     [
+      "A",
+      "Vitinha O.",
+      "genoa"
+     ]
+    ]
+   },
+   "negrito fc": {
+    "modulo": "3-4-3",
+    "tit": [
+     [
+      "P",
+      "Milinkovic-Savic V.",
+      "napoli"
+     ],
+     [
+      "D",
+      "Kamara H.",
+      "udinese"
+     ],
+     [
+      "D",
+      "Carlos Augusto",
+      "inter"
+     ],
+     [
+      "D",
+      "Molina N.",
+      "roma"
+     ],
+     [
+      "C",
+      "Moreira",
+      "milan"
+     ],
+     [
+      "C",
+      "Paz N.",
+      "como"
+     ],
+     [
+      "C",
+      "Diouf",
+      "inter"
+     ],
+     [
+      "C",
+      "Conceicao",
+      "juventus"
+     ],
+     [
+      "A",
+      "Diao",
+      "como"
+     ],
+     [
+      "A",
+      "Thuram",
+      "inter"
+     ],
+     [
+      "A",
+      "Soulè",
+      "roma"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Falcone",
+      "lecce"
+     ],
+     [
+      "P",
+      "De Gea",
+      "fiorentina"
+     ],
+     [
+      "D",
+      "Vasquez",
+      "genoa"
+     ],
+     [
+      "D",
+      "Rrahmani",
+      "napoli"
+     ],
+     [
+      "D",
+      "Zortea",
+      "bologna"
+     ],
+     [
+      "C",
+      "Mbangula",
+      "bologna"
+     ],
+     [
+      "C",
+      "Konè M.",
+      "roma"
+     ],
+     [
+      "C",
+      "Vlasic",
+      "torino"
+     ],
+     [
+      "C",
+      "Lobotka",
+      "napoli"
+     ],
+     [
+      "A",
+      "Dybala",
+      "roma"
+     ],
+     [
+      "A",
+      "Berardi",
+      "sassuolo"
+     ],
+     [
+      "A",
+      "Bonny",
+      "inter"
+     ]
+    ]
+   },
+   "AS Réal Cagata": {
+    "modulo": "3-4-3",
+    "tit": [
+     [
+      "P",
+      "Butez",
+      "como"
+     ],
+     [
+      "D",
+      "Bellanova",
+      "atalanta"
+     ],
+     [
+      "D",
+      "Kempf",
+      "como"
+     ],
+     [
+      "D",
+      "Floriani Mussolini",
+      "lazio"
+     ],
+     [
+      "C",
+      "Romano",
+      "cagliari"
+     ],
+     [
+      "C",
+      "Da Cunha",
+      "como"
+     ],
+     [
+      "C",
+      "Orsolini",
+      "bologna"
+     ],
+     [
+      "C",
+      "Modric",
+      "milan"
+     ],
+     [
+      "A",
+      "Hojlund",
+      "napoli"
+     ],
+     [
+      "A",
+      "Adams C.",
+      "torino"
+     ],
+     [
+      "A",
+      "Kevin Carlos",
+      "cagliari"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Maignan",
+      "milan"
+     ],
+     [
+      "P",
+      "Terracciano",
+      "milan"
+     ],
+     [
+      "D",
+      "Bisseck",
+      "inter"
+     ],
+     [
+      "D",
+      "Theate",
+      "bologna"
+     ],
+     [
+      "D",
+      "Tiago Gabriel",
+      "lecce"
+     ],
+     [
+      "D",
+      "Pavlovic",
+      "milan"
+     ],
+     [
+      "C",
+      "Ekkelenkamp",
+      "udinese"
+     ],
+     [
+      "C",
+      "Thorstvedt",
+      "sassuolo"
+     ],
+     [
+      "C",
+      "Samardzic",
+      "atalanta"
+     ],
+     [
+      "A",
+      "Tourè E.",
+      "parma"
+     ],
+     [
+      "A",
+      "Davis K.",
+      "udinese"
+     ],
+     [
+      "A",
+      "Scamacca",
+      "atalanta"
+     ]
+    ]
+   },
+   "Inter Pauli": {
+    "modulo": "3-4-3",
+    "tit": [
+     [
+      "P",
+      "Provedel",
+      "inter"
+     ],
+     [
+      "D",
+      "Scalvini",
+      "atalanta"
+     ],
+     [
+      "D",
+      "Ndicka",
+      "roma"
+     ],
+     [
+      "D",
+      "Tavares N.",
+      "lazio"
+     ],
+     [
+      "C",
+      "Rowe",
+      "atalanta"
+     ],
+     [
+      "C",
+      "Barella",
+      "inter"
+     ],
+     [
+      "C",
+      "McTominay",
+      "napoli"
+     ],
+     [
+      "C",
+      "Bernardeschi",
+      "bologna"
+     ],
+     [
+      "A",
+      "Esposito F.P.",
+      "inter"
+     ],
+     [
+      "A",
+      "Martinez L.",
+      "inter"
+     ],
+     [
+      "A",
+      "Bowie",
+      "sassuolo"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Martinez Jo.",
+      "inter"
+     ],
+     [
+      "D",
+      "Belghali",
+      "torino"
+     ],
+     [
+      "D",
+      "Stones",
+      "inter"
+     ],
+     [
+      "D",
+      "Diego Carlos",
+      "parma"
+     ],
+     [
+      "C",
+      "Perrone",
+      "como"
+     ],
+     [
+      "A",
+      "Neres",
+      "napoli"
+     ],
+     [
+      "C",
+      "Colpani",
+      "monza"
+     ],
+     [
+      "C",
+      "Thuram K.",
+      "juventus"
+     ],
+     [
+      "D",
+      "Gabbia",
+      "milan"
+     ],
+     [
+      "C",
+      "Locatelli",
+      "juventus"
+     ],
+     [
+      "A",
+      "Yildiz",
+      "juventus"
+     ],
+     [
+      "D",
+      "Hien",
+      "atalanta"
+     ]
+    ]
+   },
+   "SangareSquad": {
+    "modulo": "4-4-2",
+    "tit": [
+     [
+      "P",
+      "Corvi",
+      "parma"
+     ],
+     [
+      "D",
+      "Dimarco",
+      "inter"
+     ],
+     [
+      "D",
+      "Cambiaso",
+      "juventus"
+     ],
+     [
+      "D",
+      "Haps",
+      "venezia"
+     ],
+     [
+      "D",
+      "Kaiki",
+      "como"
+     ],
+     [
+      "C",
+      "Politano",
+      "napoli"
+     ],
+     [
+      "C",
+      "Ferguson",
+      "bologna"
+     ],
+     [
+      "C",
+      "Cambiaghi",
+      "bologna"
+     ],
+     [
+      "C",
+      "Atta",
+      "fiorentina"
+     ],
+     [
+      "A",
+      "Ramos G.",
+      "milan"
+     ],
+     [
+      "A",
+      "Krstovic",
+      "atalanta"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Vicario",
+      "juventus"
+     ],
+     [
+      "D",
+      "Ostigard",
+      "genoa"
+     ],
+     [
+      "D",
+      "Kalulu",
+      "juventus"
+     ],
+     [
+      "D",
+      "Valenti",
+      "parma"
+     ],
+     [
+      "C",
+      "Calhanoglu",
+      "inter"
+     ],
+     [
+      "C",
+      "Gonzalez N.",
+      "juventus"
+     ],
+     [
+      "C",
+      "Gudmundsson A.",
+      "lazio"
+     ],
+     [
+      "C",
+      "Zambo Anguissa",
+      "napoli"
+     ],
+     [
+      "A",
+      "Kean",
+      "como"
+     ],
+     [
+      "A",
+      "Dovbyk",
+      "bologna"
+     ],
+     [
+      "A",
+      "Cutrone",
+      "monza"
+     ],
+     [
+      "P",
+      "Grabara",
+      "juventus"
+     ]
+    ]
+   },
+   "AC Mandas": {
+    "modulo": "3-4-3",
+    "tit": [
+     [
+      "P",
+      "Mandas",
+      "lazio"
+     ],
+     [
+      "D",
+      "Spence",
+      "inter"
+     ],
+     [
+      "D",
+      "Ramon",
+      "como"
+     ],
+     [
+      "D",
+      "Jimenez A.",
+      "fiorentina"
+     ],
+     [
+      "C",
+      "Calò",
+      "frosinone"
+     ],
+     [
+      "C",
+      "Frattesi",
+      "lazio"
+     ],
+     [
+      "C",
+      "Baturina",
+      "como"
+     ],
+     [
+      "C",
+      "Alajbegovic",
+      "juventus"
+     ],
+     [
+      "A",
+      "Simeone",
+      "torino"
+     ],
+     [
+      "A",
+      "Douvikas",
+      "como"
+     ],
+     [
+      "A",
+      "Esposito Se.",
+      "sassuolo"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Motta",
+      "lazio"
+     ],
+     [
+      "D",
+      "Miranda J.",
+      "bologna"
+     ],
+     [
+      "D",
+      "Gila",
+      "milan"
+     ],
+     [
+      "D",
+      "Akanji",
+      "inter"
+     ],
+     [
+      "D",
+      "Delprato",
+      "parma"
+     ],
+     [
+      "C",
+      "Ederson D.S.",
+      "atalanta"
+     ],
+     [
+      "C",
+      "Rabiot",
+      "milan"
+     ],
+     [
+      "C",
+      "Rodriguez Je.",
+      "como"
+     ],
+     [
+      "C",
+      "Saelemaekers",
+      "milan"
+     ],
+     [
+      "A",
+      "Pinamonti",
+      "lazio"
+     ],
+     [
+      "A",
+      "Kolo Muani",
+      "juventus"
+     ],
+     [
+      "A",
+      "Santos A.",
+      "napoli"
+     ]
+    ]
+   },
+   "Bette Macchinone Fc": {
+    "modulo": "3-4-3",
+    "tit": [
+     [
+      "P",
+      "Skorupski",
+      "bologna"
+     ],
+     [
+      "D",
+      "Di Lorenzo",
+      "napoli"
+     ],
+     [
+      "D",
+      "Chalobah T.",
+      "como"
+     ],
+     [
+      "D",
+      "Celik",
+      "juventus"
+     ],
+     [
+      "C",
+      "Jones C.",
+      "inter"
+     ],
+     [
+      "C",
+      "Pessina",
+      "monza"
+     ],
+     [
+      "C",
+      "Taylor K.",
+      "lazio"
+     ],
+     [
+      "C",
+      "Pulisic",
+      "milan"
+     ],
+     [
+      "A",
+      "De Ketelaere",
+      "atalanta"
+     ],
+     [
+      "A",
+      "Maldini",
+      "cagliari"
+     ],
+     [
+      "A",
+      "Pellegrino M.",
+      "fiorentina"
+     ]
+    ],
+    "pan": [
+     [
+      "P",
+      "Meret",
+      "napoli"
+     ],
+     [
+      "P",
+      "Okoye",
+      "udinese"
+     ],
+     [
+      "D",
+      "Bernasconi",
+      "atalanta"
+     ],
+     [
+      "D",
+      "Dodò",
+      "fiorentina"
+     ],
+     [
+      "D",
+      "Bastoni",
+      "inter"
+     ],
+     [
+      "D",
+      "Wesley",
+      "roma"
+     ],
+     [
+      "C",
+      "Pasalic",
+      "atalanta"
+     ],
+     [
+      "C",
+      "Fagioli",
+      "fiorentina"
+     ],
+     [
+      "C",
+      "Baldanzi",
+      "genoa"
+     ],
+     [
+      "A",
+      "Laurientè",
+      "sassuolo"
+     ],
+     [
+      "A",
+      "Castro S.",
+      "roma"
+     ],
+     [
+      "A",
+      "Raspadori",
+      "atalanta"
+     ]
+    ]
+   }
+  },
+  "live": {},
+  "nota": "Le formazioni delle altre squadre si vedono su Leghe quando inizia la giornata: le aggiorno a ogni aggiornamento live.",
+  "probabili": {
+   "133": "s90",
+   "184": "r60",
+   "254": "s60",
+   "309": "s60",
+   "531": "s90",
+   "536": "s90",
+   "554": "s80",
+   "779": "s90",
+   "1852": "s75",
+   "1870": "s55",
+   "2038": "r60",
+   "2061": "s80",
+   "2077": "r60",
+   "2134": "s90",
+   "2137": "r40",
+   "2155": "r50",
+   "2167": "s60",
+   "2170": "s90",
+   "2423": "s90",
+   "2514": "r40",
+   "2517": "s75",
+   "2521": "s90",
+   "2606": "s90",
+   "2741": "s90",
+   "2764": "s85",
+   "2788": "s80",
+   "2814": "s70",
+   "2816": "s85",
+   "2832": "r60",
+   "2848": "s90",
+   "4137": "s80",
+   "4159": "s70",
+   "4179": "r60",
+   "4220": "s60",
+   "4236": "s90",
+   "4287": "r50",
+   "4312": "s90",
+   "4317": "s90",
+   "4409": "s90",
+   "4433": "s90",
+   "4436": "s90",
+   "4463": "s95",
+   "4465": "r55",
+   "4657": "s90",
+   "4705": "s90",
+   "4734": "s65",
+   "4777": "s90",
+   "4887": "s90",
+   "4896": "s90",
+   "4964": "s90",
+   "4976": "s80",
+   "4998": "s90",
+   "5022": "s80",
+   "5116": "r30",
+   "5119": "r30",
+   "5172": "s60",
+   "5336": "s75",
+   "5436": "r60",
+   "5514": "s90",
+   "5520": "r60",
+   "5526": "s80",
+   "5555": "s90",
+   "5559": "s75",
+   "5589": "s90",
+   "5620": "s60",
+   "5641": "s55",
+   "5675": "s90",
+   "5680": "r55",
+   "5687": "s90",
+   "5695": "s60",
+   "5701": "s90",
+   "5734": "s90",
+   "5735": "r55",
+   "5792": "s80",
+   "5800": "r55",
+   "5823": "r15",
+   "5833": "s55",
+   "5844": "s90",
+   "5858": "s90",
+   "5878": "r25",
+   "5885": "r20",
+   "5982": "s80",
+   "5995": "s90",
+   "6052": "s85",
+   "6060": "s90",
+   "6151": "s55",
+   "6164": "r60",
+   "6217": "s90",
+   "6229": "r60",
+   "6274": "r60",
+   "6344": "r30",
+   "6372": "s90",
+   "6397": "s90",
+   "6435": "s90",
+   "6462": "s90",
+   "6482": "s90",
+   "6495": "s90",
+   "6496": "s60",
+   "6519": "r40",
+   "6531": "s90",
+   "6534": "s90",
+   "6572": "r55",
+   "6642": "s90",
+   "6646": "s90",
+   "6662": "r5",
+   "6664": "s90",
+   "6669": "r60",
+   "6672": "s90",
+   "6675": "r30",
+   "6684": "s90",
+   "6752": "s90",
+   "6833": "r40",
+   "6844": "r60",
+   "6869": "s85",
+   "6875": "s75",
+   "6884": "s80",
+   "6893": "r55",
+   "6908": "r60",
+   "6956": "s90",
+   "6966": "s70",
+   "6967": "s60",
+   "6989": "s55",
+   "7017": "s90",
+   "7023": "s90",
+   "7071": "s85",
+   "7078": "s90",
+   "7126": "s90",
+   "7131": "s90",
+   "7219": "r55",
+   "7311": "s90",
+   "7314": "s85",
+   "7332": "s90",
+   "7337": "r5",
+   "7351": "r55",
+   "7414": "s75",
+   "7436": "s60",
+   "7472": "s90",
+   "7529": "r50",
+   "7547": "r55",
+   "7556": "r60",
+   "7623": "r55"
+  },
+  "probabili_fonte": "Fantacalcio.it probabili formazioni, 11/12",
+  "formazioni_letta": "2026-12-11T17:30:00+01:00",
+  "calendario": {
+   "1": [
+    [
+     "Tottinham",
+     "AS Réal Cagata",
+     72.0,
+     71.0
+    ],
+    [
+     "AC Mandas",
+     "Inter Pauli",
+     72.5,
+     71.5
+    ],
+    [
+     "SangareSquad",
+     "BERLING-11",
+     74.5,
+     70.5
+    ],
+    [
+     "Bette Macchinone Fc",
+     "negrito fc",
+     65.0,
+     80.5
+    ]
+   ],
+   "2": [
+    [
+     "AS Réal Cagata",
+     "Bette Macchinone Fc",
+     74.5,
+     62.5
+    ],
+    [
+     "negrito fc",
+     "SangareSquad",
+     78.5,
+     63.0
+    ],
+    [
+     "BERLING-11",
+     "AC Mandas",
+     75.5,
+     69.5
+    ],
+    [
+     "Inter Pauli",
+     "Tottinham",
+     68.5,
+     76.0
+    ]
+   ],
+   "3": [
+    [
+     "AC Mandas",
+     "negrito fc",
+     79.5,
+     76.5
+    ],
+    [
+     "SangareSquad",
+     "AS Réal Cagata",
+     65.5,
+     64.0
+    ],
+    [
+     "Bette Macchinone Fc",
+     "Tottinham",
+     69.5,
+     55.5
+    ],
+    [
+     "BERLING-11",
+     "Inter Pauli",
+     69.5,
+     77.0
+    ]
+   ],
+   "4": [
+    [
+     "Tottinham",
+     "SangareSquad",
+     67.5,
+     52.0
+    ],
+    [
+     "AS Réal Cagata",
+     "AC Mandas",
+     71.5,
+     74.0
+    ],
+    [
+     "negrito fc",
+     "BERLING-11",
+     67.5,
+     71.5
+    ],
+    [
+     "Inter Pauli",
+     "Bette Macchinone Fc",
+     64.0,
+     70.0
+    ]
+   ],
+   "5": [
+    [
+     "AC Mandas",
+     "Tottinham",
+     79.5,
+     68.5
+    ],
+    [
+     "SangareSquad",
+     "Bette Macchinone Fc",
+     66.0,
+     65.5
+    ],
+    [
+     "negrito fc",
+     "Inter Pauli",
+     87.0,
+     66.5
+    ],
+    [
+     "BERLING-11",
+     "AS Réal Cagata",
+     63.5,
+     62.5
+    ]
+   ],
+   "6": [
+    [
+     "Tottinham",
+     "BERLING-11",
+     60.5,
+     62.0
+    ],
+    [
+     "AS Réal Cagata",
+     "negrito fc",
+     65.5,
+     73.0
+    ],
+    [
+     "SangareSquad",
+     "Inter Pauli",
+     71.0,
+     79.5
+    ],
+    [
+     "Bette Macchinone Fc",
+     "AC Mandas",
+     82.0,
+     86.5
+    ]
+   ],
+   "7": [
+    [
+     "AC Mandas",
+     "SangareSquad",
+     76.5,
+     70.5
+    ],
+    [
+     "negrito fc",
+     "Tottinham",
+     87.0,
+     72.5
+    ],
+    [
+     "BERLING-11",
+     "Bette Macchinone Fc",
+     72.5,
+     72.5
+    ],
+    [
+     "Inter Pauli",
+     "AS Réal Cagata",
+     61.5,
+     72.0
+    ]
+   ],
+   "8": [
+    [
+     "AS Réal Cagata",
+     "Tottinham",
+     71.0,
+     72.5
+    ],
+    [
+     "Inter Pauli",
+     "AC Mandas",
+     60.0,
+     76.5
+    ],
+    [
+     "BERLING-11",
+     "SangareSquad",
+     74.0,
+     64.5
+    ],
+    [
+     "negrito fc",
+     "Bette Macchinone Fc",
+     69.5,
+     69.5
+    ]
+   ],
+   "9": [
+    [
+     "Bette Macchinone Fc",
+     "AS Réal Cagata",
+     76.0,
+     67.0
+    ],
+    [
+     "SangareSquad",
+     "negrito fc",
+     65.5,
+     71.5
+    ],
+    [
+     "AC Mandas",
+     "BERLING-11",
+     67.5,
+     68.0
+    ],
+    [
+     "Tottinham",
+     "Inter Pauli",
+     80.5,
+     72.5
+    ]
+   ],
+   "10": [
+    [
+     "negrito fc",
+     "AC Mandas",
+     69.5,
+     83.5
+    ],
+    [
+     "AS Réal Cagata",
+     "SangareSquad",
+     71.0,
+     74.0
+    ],
+    [
+     "Tottinham",
+     "Bette Macchinone Fc",
+     73.5,
+     74.5
+    ],
+    [
+     "Inter Pauli",
+     "BERLING-11",
+     78.5,
+     96.0
+    ]
+   ],
+   "11": [
+    [
+     "SangareSquad",
+     "Tottinham",
+     67.0,
+     67.0
+    ],
+    [
+     "AC Mandas",
+     "AS Réal Cagata",
+     76.5,
+     70.0
+    ],
+    [
+     "BERLING-11",
+     "negrito fc",
+     79.5,
+     92.0
+    ],
+    [
+     "Bette Macchinone Fc",
+     "Inter Pauli",
+     69.5,
+     73.5
+    ]
+   ],
+   "12": [
+    [
+     "Tottinham",
+     "AC Mandas",
+     65.5,
+     64.0
+    ],
+    [
+     "Bette Macchinone Fc",
+     "SangareSquad",
+     61.5,
+     73.0
+    ],
+    [
+     "Inter Pauli",
+     "negrito fc",
+     66.0,
+     66.5
+    ],
+    [
+     "AS Réal Cagata",
+     "BERLING-11",
+     62.0,
+     64.0
+    ]
+   ],
+   "13": [
+    [
+     "BERLING-11",
+     "Tottinham"
+    ],
+    [
+     "negrito fc",
+     "AS Réal Cagata"
+    ],
+    [
+     "Inter Pauli",
+     "SangareSquad"
+    ],
+    [
+     "AC Mandas",
+     "Bette Macchinone Fc"
+    ]
+   ],
+   "14": [
+    [
+     "SangareSquad",
+     "AC Mandas"
+    ],
+    [
+     "Tottinham",
+     "negrito fc"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "BERLING-11"
+    ],
+    [
+     "AS Réal Cagata",
+     "Inter Pauli"
+    ]
+   ],
+   "15": [
+    [
+     "Tottinham",
+     "AS Réal Cagata"
+    ],
+    [
+     "AC Mandas",
+     "Inter Pauli"
+    ],
+    [
+     "SangareSquad",
+     "BERLING-11"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "negrito fc"
+    ]
+   ],
+   "16": [
+    [
+     "AS Réal Cagata",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "negrito fc",
+     "SangareSquad"
+    ],
+    [
+     "BERLING-11",
+     "AC Mandas"
+    ],
+    [
+     "Inter Pauli",
+     "Tottinham"
+    ]
+   ],
+   "17": [
+    [
+     "AC Mandas",
+     "negrito fc"
+    ],
+    [
+     "SangareSquad",
+     "AS Réal Cagata"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "Tottinham"
+    ],
+    [
+     "BERLING-11",
+     "Inter Pauli"
+    ]
+   ],
+   "18": [
+    [
+     "Tottinham",
+     "SangareSquad"
+    ],
+    [
+     "AS Réal Cagata",
+     "AC Mandas"
+    ],
+    [
+     "negrito fc",
+     "BERLING-11"
+    ],
+    [
+     "Inter Pauli",
+     "Bette Macchinone Fc"
+    ]
+   ],
+   "19": [
+    [
+     "AC Mandas",
+     "Tottinham"
+    ],
+    [
+     "SangareSquad",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "negrito fc",
+     "Inter Pauli"
+    ],
+    [
+     "BERLING-11",
+     "AS Réal Cagata"
+    ]
+   ],
+   "20": [
+    [
+     "Tottinham",
+     "BERLING-11"
+    ],
+    [
+     "AS Réal Cagata",
+     "negrito fc"
+    ],
+    [
+     "SangareSquad",
+     "Inter Pauli"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "AC Mandas"
+    ]
+   ],
+   "21": [
+    [
+     "AC Mandas",
+     "SangareSquad"
+    ],
+    [
+     "negrito fc",
+     "Tottinham"
+    ],
+    [
+     "BERLING-11",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "Inter Pauli",
+     "AS Réal Cagata"
+    ]
+   ],
+   "22": [
+    [
+     "AS Réal Cagata",
+     "Tottinham"
+    ],
+    [
+     "Inter Pauli",
+     "AC Mandas"
+    ],
+    [
+     "BERLING-11",
+     "SangareSquad"
+    ],
+    [
+     "negrito fc",
+     "Bette Macchinone Fc"
+    ]
+   ],
+   "23": [
+    [
+     "Bette Macchinone Fc",
+     "AS Réal Cagata"
+    ],
+    [
+     "SangareSquad",
+     "negrito fc"
+    ],
+    [
+     "AC Mandas",
+     "BERLING-11"
+    ],
+    [
+     "Tottinham",
+     "Inter Pauli"
+    ]
+   ],
+   "24": [
+    [
+     "negrito fc",
+     "AC Mandas"
+    ],
+    [
+     "AS Réal Cagata",
+     "SangareSquad"
+    ],
+    [
+     "Tottinham",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "Inter Pauli",
+     "BERLING-11"
+    ]
+   ],
+   "25": [
+    [
+     "SangareSquad",
+     "Tottinham"
+    ],
+    [
+     "AC Mandas",
+     "AS Réal Cagata"
+    ],
+    [
+     "BERLING-11",
+     "negrito fc"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "Inter Pauli"
+    ]
+   ],
+   "26": [
+    [
+     "Tottinham",
+     "AC Mandas"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "SangareSquad"
+    ],
+    [
+     "Inter Pauli",
+     "negrito fc"
+    ],
+    [
+     "AS Réal Cagata",
+     "BERLING-11"
+    ]
+   ],
+   "27": [
+    [
+     "BERLING-11",
+     "Tottinham"
+    ],
+    [
+     "negrito fc",
+     "AS Réal Cagata"
+    ],
+    [
+     "Inter Pauli",
+     "SangareSquad"
+    ],
+    [
+     "AC Mandas",
+     "Bette Macchinone Fc"
+    ]
+   ],
+   "28": [
+    [
+     "SangareSquad",
+     "AC Mandas"
+    ],
+    [
+     "Tottinham",
+     "negrito fc"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "BERLING-11"
+    ],
+    [
+     "AS Réal Cagata",
+     "Inter Pauli"
+    ]
+   ],
+   "29": [
+    [
+     "Tottinham",
+     "AS Réal Cagata"
+    ],
+    [
+     "AC Mandas",
+     "Inter Pauli"
+    ],
+    [
+     "SangareSquad",
+     "BERLING-11"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "negrito fc"
+    ]
+   ],
+   "30": [
+    [
+     "AS Réal Cagata",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "negrito fc",
+     "SangareSquad"
+    ],
+    [
+     "BERLING-11",
+     "AC Mandas"
+    ],
+    [
+     "Inter Pauli",
+     "Tottinham"
+    ]
+   ],
+   "31": [
+    [
+     "AC Mandas",
+     "negrito fc"
+    ],
+    [
+     "SangareSquad",
+     "AS Réal Cagata"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "Tottinham"
+    ],
+    [
+     "BERLING-11",
+     "Inter Pauli"
+    ]
+   ],
+   "32": [
+    [
+     "Tottinham",
+     "SangareSquad"
+    ],
+    [
+     "AS Réal Cagata",
+     "AC Mandas"
+    ],
+    [
+     "negrito fc",
+     "BERLING-11"
+    ],
+    [
+     "Inter Pauli",
+     "Bette Macchinone Fc"
+    ]
+   ],
+   "33": [
+    [
+     "AC Mandas",
+     "Tottinham"
+    ],
+    [
+     "SangareSquad",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "negrito fc",
+     "Inter Pauli"
+    ],
+    [
+     "BERLING-11",
+     "AS Réal Cagata"
+    ]
+   ],
+   "34": [
+    [
+     "Tottinham",
+     "BERLING-11"
+    ],
+    [
+     "AS Réal Cagata",
+     "negrito fc"
+    ],
+    [
+     "SangareSquad",
+     "Inter Pauli"
+    ],
+    [
+     "Bette Macchinone Fc",
+     "AC Mandas"
+    ]
+   ],
+   "35": [
+    [
+     "AC Mandas",
+     "SangareSquad"
+    ],
+    [
+     "negrito fc",
+     "Tottinham"
+    ],
+    [
+     "BERLING-11",
+     "Bette Macchinone Fc"
+    ],
+    [
+     "Inter Pauli",
+     "AS Réal Cagata"
+    ]
+   ],
+   "36": [
+    [
+     "AS Réal Cagata",
+     "Tottinham"
+    ],
+    [
+     "Inter Pauli",
+     "AC Mandas"
+    ],
+    [
+     "BERLING-11",
+     "SangareSquad"
+    ],
+    [
+     "negrito fc",
+     "Bette Macchinone Fc"
+    ]
+   ]
+  },
+  "scambi": [
+   {
+    "data": "2026-09-03",
+    "mercato": "Zio mercato (settembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "Tottinham",
+    "da": [
+     "Mastantuono"
+    ],
+    "db": [
+     "Colpani"
+    ]
+   },
+   {
+    "data": "2026-09-03",
+    "mercato": "Zio mercato (settembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "Inter Pauli",
+    "da": [
+     "McTominay"
+    ],
+    "db": [
+     "Pulisic"
+    ]
+   },
+   {
+    "data": "2026-09-03",
+    "mercato": "Zio mercato (settembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "AC Mandas",
+    "da": [
+     "Akanji"
+    ],
+    "db": [
+     "Bastoni"
+    ]
+   },
+   {
+    "data": "2026-09-03",
+    "mercato": "Zio mercato (settembre)",
+    "a": "AS Réal Cagata",
+    "b": "negrito fc",
+    "da": [
+     "Mbangula"
+    ],
+    "db": [
+     "Romano"
+    ]
+   },
+   {
+    "data": "2026-09-05",
+    "mercato": "Zio mercato (settembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "BERLING-11",
+    "da": [
+     "Kalulu",
+     "Sucic P."
+    ],
+    "db": [
+     "Pasalic",
+     "Bernasconi"
+    ]
+   },
+   {
+    "data": "2026-09-16",
+    "mercato": "Zio mercato (settembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "Inter Pauli",
+    "da": [
+     "Bernardeschi",
+     "Colombo",
+     "Colpani",
+     "Esposito F.P."
+    ],
+    "db": [
+     "Raspadori",
+     "Cambiaghi",
+     "McKennie",
+     "Krstovic"
+    ]
+   },
+   {
+    "data": "2026-11-13",
+    "mercato": "Mercato solo scambi (novembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "SangareSquad",
+    "da": [
+     "Cambiaghi",
+     "Krstovic"
+    ],
+    "db": [
+     "Castro S.",
+     "Taylor K."
+    ]
+   },
+   {
+    "data": "2026-11-26",
+    "mercato": "Mercato solo scambi (novembre)",
+    "a": "BERLING-11",
+    "b": "SangareSquad",
+    "da": [
+     "Gonzalez N.",
+     "Kalulu"
+    ],
+    "db": [
+     "Hermoso",
+     "Pisilli"
+    ]
+   },
+   {
+    "data": "2026-11-27",
+    "mercato": "Mercato solo scambi (novembre)",
+    "a": "Bette Macchinone Fc",
+    "b": "BERLING-11",
+    "da": [
+     "McKennie"
+    ],
+    "db": [
+     "Baldanzi"
+    ]
+   }
+  ],
+  "scambi_nota": "Letti da Leghe (Mercato > Movimenti) l'11/12. 'a' dà i giocatori in 'da' e riceve quelli in 'db'. Il mercato di novembre era solo scambi; nessun mercato aperto ora.",
+  "schede": {
+   "133": {
+    "mv": 6.29,
+    "fm": 5.71,
+    "qa": 16,
+    "pv": 12,
+    "gs": 13,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 2,
+    "desc": "Portiere autoritario nei confronti della squadra e che mostra una buona sicurezza tra i pali. Ha nel posizionamento e nella copertura dello specchio le sue maggiori doti. Di piede destro, si mostra coraggioso nelle uscite alte e nell’attacco alla palla. In fase di prima costruzione tende a girare palla con un fraseggio non rischioso tentando passaggi lunghi diretti se ce n’è bisogno.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "7/9 6,5/5,5 6,5/5,5 7/7 7,5/10,5",
+    "pg": 12,
+    "tit": 12
+   },
+   "152": {
+    "mv": 6.25,
+    "fm": 6.92,
+    "qa": 18,
+    "pv": 12,
+    "gol": 2,
+    "ass": 2,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Interno di centrocampo di piede destro con caratteristiche offensive, abile tecnicamente e tatticamente. Si tratta di un calciatore dinamico, che abbina fisicità ed atletismo, ad una tecnica di base che gli permette di essere pericoloso soprattutto in fase di rifinitura. Ha una buona padronanza del piede debole e si smarca spesso sulla trequarti in appoggio tra le linee dove, se ne ha la possibili",
+    "ult5": "E18 T72 S4 E32 T56",
+    "voti5": "5,5/5,5 7/7 - 6/6 4,5/4,5",
+    "pg": 12,
+    "tit": 8,
+    "rig": 2
+   },
+   "184": {
+    "mv": 6.27,
+    "fm": 6.85,
+    "qa": 19,
+    "pv": 13,
+    "gol": 3,
+    "ass": 0,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Fantasista che predilige agire sulle corsie laterali, preferibilmente a destra per poi potersi accentrare e rientrare sul piede preferito, il mancino. Calciatore di 183 centimetri che garantisce anche un concreto supporto per la fase difensiva.",
+    "ult5": "T83 T90 T80 T56 E26",
+    "voti5": "6,5/9,5 6,5/6,5 6/5,5 5,5/5,5 6/6",
+    "pg": 14,
+    "tit": 11,
+    "rig": 2
+   },
+   "254": {
+    "mv": 6.15,
+    "fm": 6.38,
+    "qa": 20,
+    "pv": 13,
+    "gol": 0,
+    "ass": 3,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Esterno di piede sinistro che si è ormai consolidato nella posizione di quinto di centrocampo, ovviamente sempre sulla corsia mancina. Si presenta come un calciatore estremamente tecnico, di spiccata propensione offensiva, ma che entra sa entrare con il giusto tempismo nei contrasti. Tende a ricevere palla smarcandosi in ampiezza e rendendosi pericoloso con cross e traversoni. Quando invece l’azio",
+    "ult5": "E8 T87 T64 T82 T56",
+    "voti5": "- 6,5/6,5 6,5/7,5 6,5/6,5 6/7",
+    "pg": 14,
+    "tit": 11
+   },
+   "309": {
+    "mv": 6.56,
+    "fm": 7,
+    "qa": 18,
+    "pv": 9,
+    "gol": 0,
+    "ass": 4,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Attaccante dotato di un’elevata tecnica di base che agisce dietro la punta. Sinistro di piede, si tratta di un calciatore imprevedibile in qualsiasi zona del campo, capace di fare giocate in grado di creare occasioni per se stesso o per i compagni. Agilità e rapidità di movimento nello stretto lo rendono imprendibile quando punta l’uomo e se la sposta sul piede preferito, per poi cercare quasi sem",
+    "ult5": "S2 S2 T62 E32 T90",
+    "voti5": "- - 6/6 6/6 5,5/5,5",
+    "pg": 9,
+    "tit": 8,
+    "rig": 2
+   },
+   "530": {
+    "mv": 6,
+    "fm": 6,
+    "qa": 4,
+    "pv": 2,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrocampista dinamico con spiccate doti offensive che risulta essere pericoloso quando in possesso in zona rifinitura. Arriva spesso nella trequarti avversaria smarcandosi tra le linee nonostante sia fondamentale anche in fase difensiva, aiutando i compagni nel raddoppio e nell’intercetto delle linee di passaggio. Destro di piede, è spesso nel vivo dell’azione, abbassando o allargando la sua pos",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 2,
+    "tit": 1
+   },
+   "531": {
+    "mv": 5.83,
+    "fm": 6.25,
+    "qa": 14,
+    "pv": 12,
+    "gol": 2,
+    "ass": 1,
+    "amm": 4,
+    "esp": 0,
+    "desc": "Calciatore estremamente tecnico, occupa il ruolo di ala d’attacco di destra, ma si smarca per tutta la trequarti non offrendo punti di riferimento agli avversari. Si tratta di un giocatore agile e rapido nei movimenti, abile nel dribbling stretto verso l’interno del campo e nel tiro dalla distanza, sia di potenza che di precisione. Si libera in ampiezza e in appoggio per favorire la costruzione da",
+    "ult5": "T90 S2 T90 T90 T90",
+    "voti5": "5,5/5,5 - 5/5 5,5/5,5 6,5/7",
+    "pg": 12,
+    "tit": 10,
+    "rig": 1
+   },
+   "536": {
+    "mv": 6.04,
+    "fm": 6.69,
+    "qa": 17,
+    "pv": 13,
+    "gol": 2,
+    "ass": 3,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Ala d’attacco brevilinea di piede sinistro che predilige giocare largo a destra e ricevere palla con i piedi sulla linea per poi affrontare l’avversario nell’uno contro uno. È infatti il dribbling una sua caratteristica principale che, unita ad un’ottima agilità e rapidità nello stretto, lo rendono insidioso quando punta l’uomo. Nonostante scelga spesso di andare sul suo piede forte, riesce comunq",
+    "ult5": "T61 E16 T82 T61 E44",
+    "voti5": "5,5/5,5 6/6 6,5/6,5 5,5/5,5 5,5/5,5",
+    "pg": 14,
+    "tit": 10,
+    "rig": 3
+   },
+   "554": {
+    "mv": 5.58,
+    "fm": 5.42,
+    "qa": 4,
+    "pv": 12,
+    "gol": 0,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Esterno a tutta fascia di piede destro che può essere utilizzato indifferentemente su entrambe le corsie. È dotato di un ottimo temperamento ed una buona velocità e sa rendersi pericoloso quando arriva sul fondo per crossare. Inoltre ama puntare l’uomo, provando ad accentrarsi per scegliere poi la soluzione migliore. Cerca spesso lo smarcamento in profondità e si mostra attento in fase difensiva e",
+    "ult5": "T75 T90 T90 T90 T90",
+    "voti5": "4,5/2,5 6/6 5/4,5 6/6 5,5/5",
+    "pg": 12,
+    "tit": 10
+   },
+   "572": {
+    "mv": 6.29,
+    "fm": 4.71,
+    "qa": 8,
+    "pv": 7,
+    "gs": 11,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Portiere di piede sinistro che garantisce un certa affidabilità tra i pali. È dotato di una buonissima estensione che, insieme all’abilità nel posizionamento tra i pali, lo rendono difficilmente superabile dalla distanza. Attento nelle uscite palla alta, attacca il pallone e lo devia in zone sicure. Mostra dei buonissimi riflessi quando si tratta di parare tiri ravvicinati. Partecipa attivamente a",
+    "ult5": "T90 S4 S2 S2 S2",
+    "voti5": "6,5/4,5 - - - -",
+    "pg": 7,
+    "tit": 7
+   },
+   "779": {
+    "mv": 6.38,
+    "fm": 6.62,
+    "qa": 16,
+    "pv": 12,
+    "gol": 1,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Mediano fisico sempre nel vivo dell’azione, abile nel dettare i tempi di gioco e nel recupero palla, che può giocare sia in un centrocampo a due che in un centrocampo a tre. Si tratta di un calciatore dotato di fisicità e lunghe leve che gli permettono di entrare a contrasto diretto con l’avversario e di intercettare le linee di passaggio. Fa da filtro tra difesa e attacco cercando sia di recupera",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "7,5/11 6,5/6,5 6,5/6,5 6,5/6,5 6/6",
+    "pg": 12,
+    "tit": 12
+   },
+   "827": {
+    "mv": 6.17,
+    "fm": 6.33,
+    "qa": 6,
+    "pv": 3,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Sa occupare tutti i ruoli di un centrocampo a due o a tre. Si presenta come un mediano che abbina tecnica a dinamismo, di piede destro, dotato di una visione di gioco tale da permettergli di dettare i tempi della squadra. Si smarca in appoggio sia tra i difensori centrali, sia occupando le zone laterali basse del campo, con l’intento di non dare punti di riferimento ai diretti marcatori. Abile nel",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 3,
+    "tit": 3
+   },
+   "1852": {
+    "mv": 6,
+    "fm": 6,
+    "qa": 7,
+    "pv": 9,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Laterale di piede sinistro che, grazie ad una buona capacità nell’utilizzare il piede debole, può occupare entrambe le fasce, sia in una linea a quattro che in una linea a cinque, partecipando attivamente ad entrambe le fasi. Fa delle velocità e del cambio passo le sue doti principali, messe in mostra quando punta l’uomo e corre lungo linea o quando si inserisce internamente, rendendo imprevedibil",
+    "ult5": "S2 S2 T58 T90 S4",
+    "voti5": "- - 6/6 6,5/6,5 -",
+    "pg": 9,
+    "tit": 7
+   },
+   "1870": {
+    "mv": 6.23,
+    "fm": 6.5,
+    "qa": 18,
+    "pv": 13,
+    "gol": 1,
+    "ass": 2,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Ormai da anni ricopre stabilmente il ruolo da mezz’ala di un centrocampo a tre, pronto però a posizionarsi in una mediana a due. Destro di piede, è il classico giocatore bifase, estremamente dinamico ma anche abile tecnicamente. Si smarca sia in ampiezza che in profondità e risulta spesso pericoloso sia quando si inserisce palla al piede che quando occupa l’area di rigore. Ottimo in fase di rifini",
+    "ult5": "T82 T90 T64 T58 T76",
+    "voti5": "5/5 6,5/6,5 7/7 7,5/7 5/5",
+    "pg": 13,
+    "tit": 12
+   },
+   "2038": {
+    "mv": 5.95,
+    "fm": 6.6,
+    "qa": 16,
+    "pv": 10,
+    "gol": 2,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Punta centrale di piede destro che abbina un buon atletismo ad una fisicità importante. È abile nella protezione della palla quando si smarca in appoggio e nel smistarla verso compagni più liberi, per poi attaccare l’area di rigore con una buona velocità. Attaccante d’area di rigore, può giocare sia come centrale in un attacco a tre che in un attacco a due, sapendo partecipare attivamente all’azio",
+    "ult5": "E35 T61 T88 E20 E24",
+    "voti5": "7/9,5 5,5/5,5 6/6 5,5/5,5 6/6",
+    "pg": 12,
+    "tit": 3,
+    "rig": 3
+   },
+   "2061": {
+    "mv": 6.11,
+    "fm": 6.61,
+    "qa": 18,
+    "pv": 14,
+    "gol": 2,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Attaccante dinamico, forte nelle gambe e dotato di un eccellente fiuto del gol, si presenta come un calciatore che è in grado sia di smarcarsi in profondità che di smarcarsi in appoggio e far salire la squadra, utilizzando il corpo per proteggere la palla. Destro di piede, è abile nello scambio stretto e nell’uno-due, con l’intento di riversarsi subito verso la porta avversaria. Può giocare sia co",
+    "ult5": "T81 T90 T72 T58 T66",
+    "voti5": "5,5/5,5 6,5/6,5 6/6 6/6 6/6",
+    "pg": 14,
+    "tit": 13,
+    "rig": 2
+   },
+   "2077": {
+    "mv": 5.68,
+    "fm": 5.68,
+    "qa": 5,
+    "pv": 11,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrocampista di piede destro che può svolgere sia il ruolo di mezzala che il ruolo di trequartista. Abbina un buona tecnica di base ad buona capacità fisiche che gli permettono sia di essere d’aiuto in fase difensiva che di essere pericoloso ed efficace in fase offensiva, soprattutto grazie ad una spiccata capacità nel movimento in profondità. Dimostra freddezza sottoporta quando riceve palla si",
+    "ult5": "T90 T90 E22 T90 T90",
+    "voti5": "5/5 6/6 6/6 6,5/6,5 6/6",
+    "pg": 12,
+    "tit": 7
+   },
+   "2097": {
+    "mv": 6,
+    "fm": 6.25,
+    "qa": 13,
+    "pv": 4,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Agisce prevalentemente come centravanti in un attacco a due o a tre, ma all’occorrenza, in casi di estrema necessità, può ricoprire anche il ruolo di ala offensiva .Abbina forza fisica ad esplosività, oltre che una velocità tale da essere pericoloso quando si smarca in profondità. Destro di piede, si muove per tutto il fronte d’attacco preferendo ricevere il pallone in una posizione leggermente de",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 4,
+    "tit": 1,
+    "rig": 2
+   },
+   "2120": {
+    "mv": 6.05,
+    "fm": 6.23,
+    "qa": 10,
+    "pv": 11,
+    "gol": 1,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Predilige il ruolo di braccetto mancino, lato del suo piede preferito, ma può agire anche come centrale in una linea difensiva a tre o a quattro. Si tratta di un calciatore che, nonostante una buona struttura fisica, abbina doti atletiche a doti tecniche. In fase di possesso infatti si smarca spesso in ampiezza e cerca verticalizzazioni verso le punte o traversoni pericolosi sul secondo palo. In f",
+    "ult5": "T82 T90 T90 S2 S2",
+    "voti5": "6,5/9,5 7/7 5/5 - -",
+    "pg": 11,
+    "tit": 11
+   },
+   "2134": {
+    "mv": 6.25,
+    "fm": 4.5,
+    "qa": 8,
+    "pv": 14,
+    "gs": 27,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "rp": 1,
+    "desc": "Portiere dai grandi riflessi. Tra i pali sembra a tratti insuperabile, pronto ad esaltarsi parata dopo parata. Se dal punto di vista istintivo risulta quasi impeccabile, pecca invece per quel che riguarda le uscite palla alta. In fase di impostazione si è dimostrato particolarmente sicuro di sé, pronto a partire dal basso, ma capace anche di innescare gli attaccanti con lanci lunghi e precisi.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6/4 7/6 6/3 6/4 7,5/10,5",
+    "pg": 14,
+    "tit": 14
+   },
+   "2137": {
+    "mv": 5.93,
+    "fm": 6.36,
+    "qa": 11,
+    "pv": 7,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Prima punta di posizione, alta e forte fisicamente, dotata di una buona tecnica di base. Tende a smarcarsi in appoggio ed a giocare spalle alla porta, a proteggere palla con il corpo e ad attaccare la profondità con discreta velocità. Riempie bene l’area di rigore e sa smarcarsi dal diretto avversario con rapidità e sfruttando al massimo le lunghe leve. Alterna attacchi sul primo palo a smarcament",
+    "ult5": "S2 S4 E2 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 8,
+    "tit": 4
+   },
+   "2155": {
+    "mv": 5.6,
+    "fm": 5,
+    "qa": 3,
+    "pv": 5,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centravanti d’area di rigore che si sacrifica tanto in fase di non possesso. Piede destro, risulta molto combattivo e lo esprime sia nel gioco aereo che che quando deve recuperare la palla. Attua un pressing asfissiante, ma riesce poi ad essere sempre presente in area e a farsi sentire. Calciatore abbastanza fisico, non dotato di una tecnica di base eccellente. Non ruba l’attenzione per l’estro e ",
+    "ult5": "E19 S4 S4 S4 E1",
+    "voti5": "4,5/1,5 - - - -",
+    "pg": 8,
+    "tit": 2,
+    "rig": 1
+   },
+   "2167": {
+    "mv": 6.19,
+    "fm": 6.94,
+    "qa": 20,
+    "pv": 8,
+    "gol": 2,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Esterno di piede sinistro che ama partire sulla trequarti, prevalentemente dalla corsia di destra, ma pronto all’occorrenza ad agire anche nel tridente o addirittura a tutta fascia. Fa dell’esplosività e della velocità le sue doti principali, ricevendo palla in zona laterale e cercando sempre l’uno contro uno col diretto avversario. Molto abile nel possesso stretto, risulta pericoloso quando si sp",
+    "ult5": "S4 E44 T46 E34 T64",
+    "voti5": "- 7/10 5,5/5,5 6/6 6/6",
+    "pg": 8,
+    "tit": 4,
+    "rig": 1
+   },
+   "2170": {
+    "mv": 6.36,
+    "fm": 5.79,
+    "qa": 12,
+    "pv": 7,
+    "gs": 4,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Portiere moderno, abile nell’utilizzare entrambi i piedi, che ama partecipare alla costruzione dal basso e cerca molto spesso filtranti alti verso le punte o gli esterni. Si tratta di un numero uno estremamente tecnico, eccentrico nelle scelte e bravo nel posizionamento tra i pali. È molto alto e possiede una buonissima estensione, permettendogli di colmare la poca rapidità di movimento. Si mostra",
+    "ult5": "S2 T90 T90 T90 T90",
+    "voti5": "- 6,5/5,5 6/6 6/6 6/5",
+    "pg": 7,
+    "tit": 7
+   },
+   "2194": {
+    "mv": 6.35,
+    "fm": 7.2,
+    "qa": 25,
+    "pv": 10,
+    "gol": 3,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista diventato completo con il tempo, nato come trequartista, ma ormai impiegato stabilmente in una linea a tre, dove può agire sia da interno che, all’occorrenza, da vertice basso. Fa della tecnica la sua dote principale, riuscendo ad essere pericoloso soprattutto in fase di rifinitura e finalizzazione. Destro di piede, si smarca in appoggio e non da punti di riferimento agli avversari.",
+    "ult5": "T72 T81 T33 S2 S2",
+    "voti5": "5,5/5,5 6/6 6,5/6,5 - -",
+    "pg": 10,
+    "tit": 7,
+    "rig": 1
+   },
+   "2296": {
+    "mv": 6.05,
+    "fm": 6.1,
+    "qa": 10,
+    "pv": 10,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore centrale arcigno e aggressivo, abile nei tackle e nell’anticipo. Si tratta di un calciatore che pressa spesso l’avversario in caso di palla coperta, entrando deciso nei contrasti ed inducendolo all’errore. Si stacca spesso dalla linea di difesa per seguire l’avversario da marcare ma, all’occorrenza e soprattutto in caso di palla scoperta, sa ripiegare e temporeggiare sull’uomo, andando i",
+    "ult5": "E11 S2 T90 S4 T74",
+    "voti5": "- - 6,5/6,5 - 5,5/5",
+    "pg": 11,
+    "tit": 10
+   },
+   "2379": {
+    "mv": 6.71,
+    "fm": 8.62,
+    "qa": 31,
+    "pv": 12,
+    "gol": 6,
+    "ass": 6,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Centrocampista box to box fisico e dinamico, dotato di un’ottima progressione palla al piede e di resistenza tale da mantenere un ritmo di gioco alto per tutti i novanta minuti. Si presenta come un calciatore che va spesso a contrasto con l’avversario, indipendentemente dalla zona di campo calpestata, per trasformare l’azione da difensiva ad offensiva e verticalizzare il prima possibile. È abile, ",
+    "ult5": "T90 T90 T90 T90 T68",
+    "voti5": "7/10 6,5/7 7,5/9,5 7/10 6/6",
+    "pg": 12,
+    "tit": 10
+   },
+   "2423": {
+    "mv": 6.36,
+    "fm": 7.73,
+    "qa": 29,
+    "pv": 11,
+    "gol": 5,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Fantasista capace di svariare su tutta la trequarti, dotata di velocità e rapidità, abile nel dribbling. Si smarca spesso in appoggio o in ampiezza per poi cercare lo scambio rapido o puntare l’avversario nell’uno contro uno, risultando spesso imprevedibile con i cambi di direzione. Agile nei movimenti, conduce palla con il destro, suo piede preferito, quando effettua inserimenti palla al piede. C",
+    "ult5": "T83 T79 T81 T91 T82",
+    "voti5": "7/10 7/9,5 7,5/10,5 5,5/5,5 5/5",
+    "pg": 11,
+    "tit": 9,
+    "rig": 2
+   },
+   "2514": {
+    "mv": 5.6,
+    "fm": 5.6,
+    "qa": 6,
+    "pv": 5,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Difensore centrale di 188 cm, dotato di un’esperienza e di una lucidità nella gestione di entrambe le fasi davvero straordinarie. Ferrato nel gioco aereo, risulta sempre molto lucido e qualitativo nella gestione del possesso, bravo anche a verticalizzare. Forse a tratti troppo irruente negli 1vs1 difensivo, non sempre attentissimo in marcatura. Di piede destro, non velocissimo senza palla, abituat",
+    "ult5": "S2 S4 S4 E32 T90",
+    "voti5": "- - - 6/6 4,5/4,5",
+    "pg": 5,
+    "tit": 2
+   },
+   "2517": {
+    "mv": 6.38,
+    "fm": 7.21,
+    "qa": 22,
+    "pv": 12,
+    "gol": 4,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Estro e fantasia racchiusi in uno dei pochi classici trequartisti rimasti nel mondo del calcio. Regista offensivo a tutti gli effetti, rifinitore per eccellenza. Dotato di una visione di gioco superiore, spesso aiuta in maniera concreta la squadra in fase di costruzione, dettando tempi e movimenti. Propenso anche all'inserimento, in fase di non possesso si limita ad una copertura della propria zon",
+    "ult5": "T46 T84 E77 S2 S2",
+    "voti5": "6/6 6/6 6,5/6,5 - -",
+    "pg": 12,
+    "tit": 6,
+    "rig": 1
+   },
+   "2521": {
+    "mv": 5.89,
+    "fm": 3.71,
+    "qa": 5,
+    "pv": 14,
+    "gs": 30,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore di caratura internazionale, alto 189 centimetri e di piede destro. Risulta particolarmente reattivo tra i pali, bravissimo anche nelle conclusioni ravvicinate. Non ferratissimo in uscita, soprattutto sulle palle alte, compensa con una grande qualità e lucidità che emergono dalla gestione della palla con i piedi. Portiere di gran carisma.",
+    "ult5": "T90 T90 T90 T47 T90",
+    "voti5": "5/3 5/3 5,5/2,5 6,5/5,5 6/5",
+    "pg": 14,
+    "tit": 14
+   },
+   "2606": {
+    "mv": 6.31,
+    "fm": 6.42,
+    "qa": 13,
+    "pv": 13,
+    "gol": 0,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista totale, dalla classe pura e cristallina. Di piede destro, ma abilissimo anche con il mancino, 172 centimetri di pura qualità. Ha una visione di gioco sopra la norma, un regista capace di scandire i tempi alla perfezione. Rifinitore per eccellenza, in fase di non possesso si limita ad una copertura basica della propria zona di competenza grazie ad un ottimo senso del posizionamento.",
+    "ult5": "T90 T90 T90 S2 T90",
+    "voti5": "7/7 6,5/6,5 7/7 - 6/6",
+    "pg": 13,
+    "tit": 10,
+    "rig": 3
+   },
+   "2741": {
+    "mv": 6.5,
+    "fm": 6.83,
+    "qa": 8,
+    "pv": 3,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Interno di centrocampo con caratteristiche offensive, in grado di giocare sia una linea a tre che in una linea a due. Si presenta come un calciatore di piede sinistro dotato di un buon dinamismo ed un’ottima tecnica di base, capace sia di dettare i tempi di gioco alla propria squadra, sia di effettuare smarcamenti in profondità occupando l’area di rigore. Si smarca spesso tra le linee per ricevere",
+    "ult5": "S2 S4 T85 T90 T90",
+    "voti5": "- - 7/8 5,5/5,5 7/7",
+    "pg": 3,
+    "tit": 3
+   },
+   "2764": {
+    "mv": 6.64,
+    "fm": 8.79,
+    "qa": 33,
+    "pv": 7,
+    "gol": 5,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Attaccante di piede destro che può agire serenamente sia come centravanti di un tridente, sia in un attacco a due. Si presenta come un calciatore dotato sia di velocità che di agilità, ma che non sfigura sotto il punto di vista della fisicità. Cerca spesso lo scambio nello stretto, smarcandosi in appoggio e cercando il terzo uomo o, in alternativa, puntando il diretto avversario con degli uno cont",
+    "ult5": "S2 S2 E12 T58 T83",
+    "voti5": "- - - 7,5/10,5 6/7",
+    "pg": 8,
+    "tit": 6
+   },
+   "2788": {
+    "mv": 6.04,
+    "fm": 6.71,
+    "qa": 19,
+    "pv": 14,
+    "gol": 3,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrale o braccetto di destra in una difesa a tre, ma allo stesso tempo pronto anche per una linea a quattro. Giocatore particolarmente atletico, prestante fisicamente, veloce e con una buona tecnica di base. Destro di piede, ha un approccio aggressivo e va spesso a contrasto diretto con il suo avversario, pressandolo alto. In fase di possesso si limita ad un fraseggio semplice ed è abile nell’in",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6/6 6/8,5 6,5/6,5 5/5 7/8",
+    "pg": 14,
+    "tit": 14
+   },
+   "2814": {
+    "mv": 6.38,
+    "fm": 5.12,
+    "qa": 6,
+    "pv": 4,
+    "gs": 5,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore che ha nei riflessi e nella copertura della porta le sue migliori doti. E’ infatti un portiere rapido nei movimenti e nell’accorciare sul pallone, andandolo ad attaccare con coraggio e coprendo bene lo specchio. E’ inoltre dotato di una buona estensione che gli permette di gestire al meglio i tiri dalla distanza. Offre sicurezza ai compagni nelle uscite palla alta. Di piede destr",
+    "ult5": "S2 S4 S4 T90 T90",
+    "voti5": "- - - 7/7 6/2",
+    "pg": 4,
+    "tit": 4
+   },
+   "2815": {
+    "mv": 0,
+    "fm": 0,
+    "qa": 1,
+    "pv": 0,
+    "gs": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Portiere di piede destro dotato di una buona tecnica di base che permette alla propria squadra di creare superiorità numerica e maggiori linee di passaggio. Si presenta come un portiere dotato di buoni riflessi e buona estensione. Copre bene lo specchio nell’uno contro uno e si posiziona in modo ottimale in caso di tiro dalla distanza.",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 0,
+    "tit": 0
+   },
+   "2816": {
+    "mv": 5.91,
+    "fm": 6.05,
+    "qa": 10,
+    "pv": 11,
+    "gol": 0,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Calciatore carismatico abile nel saper gestire la palla in varie zone del campo, smarcandosi spesso per non dare punti di riferimento agli avversari. La sua posizione di partenza è quella di difensore laterale, che sa occupare sia in una linea a quattro che in una linea a cinque. Destro di piede, si mostra abile tecnicamente ma soprattutto tatticamente, grazie ad una spiccata visione di gioco e se",
+    "ult5": "T46 S2 S2 S2 T90",
+    "voti5": "5,5/5,5 - - - 5/5",
+    "pg": 11,
+    "tit": 11
+   },
+   "2832": {
+    "mv": 6.06,
+    "fm": 6.81,
+    "qa": 10,
+    "pv": 8,
+    "gol": 2,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "\"Attaccante esterno che può giocare su entrambe le fasce di un attacco a tre, prediligendo la corsia di sinistra dove ama rientrare sul suo piede preferito (il destro) e cercare la conclusione. Forza esplosiva, velocità e dribbling i suoi punti di forza, a discapito di una non sempre perfetta scelta dell’ultimo passaggio. Nonostante si faccia trovare sempre pronto in fase offensiva in caso di ripa",
+    "ult5": "E18 T57 E6 S4 E12",
+    "voti5": "7/10 5,5/5,5 - - 7/10",
+    "pg": 10,
+    "tit": 2
+   },
+   "2848": {
+    "mv": 6.39,
+    "fm": 7.25,
+    "qa": 20,
+    "pv": 14,
+    "gol": 5,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrocampista box to box capace di giocare sia in un centrocampo a due che in un centrocampo a tre, mettendo a disposizione della propria squadra dinamismo e atletismo. Rapido nei movimenti e veloce palla al piede, è molto abile nello smarcarsi in profondità e nel riempire l’area di rigore, riuscendo spesso ad arrivare alla conclusione con il suo piede preferito, il destro. Trova lo spazio alle s",
+    "ult5": "T55 T78 T90 T90 T90",
+    "voti5": "5,5/5,5 7/10 7/10 6,5/6,5 6/6",
+    "pg": 14,
+    "tit": 13
+   },
+   "4137": {
+    "mv": 5.57,
+    "fm": 5.21,
+    "qa": 4,
+    "pv": 7,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore di esperienza e di caratura internazionale. Centrale difensivo ben strutturato fisicamente, di piede destro e di 186 centimetri. Dotato di una buona tecnica di base in fase di possesso, si presenta come un calciatore però spesso molto irruente e frenetico negli 1vs1 difensivi, raramente tende a temporeggiare.",
+    "ult5": "S4 S4 S4 S4 T85",
+    "voti5": "- - - - 6,5/6,5",
+    "pg": 7,
+    "tit": 7
+   },
+   "4159": {
+    "mv": 5.85,
+    "fm": 5.92,
+    "qa": 10,
+    "pv": 13,
+    "gol": 0,
+    "ass": 2,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Difensore centrale che ovviamente spicca per struttura fisica. Sempre molto sicuro nel gioco aereo dati anche i suoi 187 cm di altezza. Può giocare praticamente in tutti i ruoli di una difesa a tre, ma preferisce agire come braccetto di destra, sul piede preferito dunque. Lucido nella gestione del possesso, risulta spesso però troppo irruente e frenetico negli 1vs1 difensivi.",
+    "ult5": "T90 T90 E26 T90 T90",
+    "voti5": "6/7 6/6 6/6 6,5/6,5 4/4",
+    "pg": 13,
+    "tit": 11
+   },
+   "4179": {
+    "mv": 6.14,
+    "fm": 6.57,
+    "qa": 11,
+    "pv": 7,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Può essere utilizzato tranquillamente su entrambe le corsie di un tridente offensivo, ma all’occorrenza anche come seconda punta in un duo offensivo. Si tratta di un calciatore estremamente dinamico che abbina forza e resistenza a velocità e agilità nei movimenti. È un’ala a cui piace giocare dentro al campo, rientrando sul suo piede preferito che è il mancino, che ama sfidare nell’uno contro uno ",
+    "ult5": "S2 S2 S2 S2 E20",
+    "voti5": "- - - - 6/6",
+    "pg": 7,
+    "tit": 5,
+    "rig": 3
+   },
+   "4210": {
+    "mv": 5.62,
+    "fm": 5.62,
+    "qa": 4,
+    "pv": 4,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrale di difesa di piede destro, arcigno e aggressivo nell’approccio alla partita, abile nel difendere sia con baricentro alto che a difesa della porta. Si tratta di un difensore forte fisicamente e dotato di una buona velocità, in grado sia di accorciare rapidamente sul portatore di palla, che di scappare con la linea se superato dal pallone. Mostra una buona elevazione ed una buona propension",
+    "ult5": "S4 S2 S2 S4 S2",
+    "voti5": "- - - - -",
+    "pg": 4,
+    "tit": 4,
+    "rig": 3
+   },
+   "4220": {
+    "mv": 5.75,
+    "fm": 6,
+    "qa": 8,
+    "pv": 10,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista fisico di interdizione che può giocare sia in una mediana a due che a tre, dando supporto sia alla fase difensiva che alla fase offensiva. Di piede destro, ha nella resistenza e nella fisicità le sue caratteristiche principali e spicca nel recupero palla, mostrando un ottimo senso del posizionamento e tempismo degli interventi, che siano sull’uomo o per intercettare le linee di pass",
+    "ult5": "T78 E21 T90 T76 T61",
+    "voti5": "5,5/5,5 5,5/5,5 6/5,5 6/6 5,5/5,5",
+    "pg": 11,
+    "tit": 9
+   },
+   "4236": {
+    "mv": 5.77,
+    "fm": 3.86,
+    "qa": 4,
+    "pv": 11,
+    "gs": 21,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore a dir poco imponente per struttura fisica. Un colosso di 198 centimetri che ovviamente spicca nelle uscite alte, ma non solo. Di piede destro, risulta anche molto abile nel coprire lo specchio. Non proprio velocissimo nei riflessi. Nella gestione del possesso con i piedi si limita a passaggi molto semplici e basici.",
+    "ult5": "S4 T90 T90 T90 T90",
+    "voti5": "- 6/3 6/4 7/7 6,5/4,5",
+    "pg": 11,
+    "tit": 11
+   },
+   "4287": {
+    "mv": 6.31,
+    "fm": 6.69,
+    "qa": 11,
+    "pv": 8,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Mediano di palleggio, destro di piede, brevilineo e abile tecnicamente. Si presenta come un vertice basso di un centrocampo a tre che ama essere nel vivo del gioco e toccare più palloni possibili. Si smarca in appoggio per dare una linea di passaggio in più ai propri compagni, attirando a sé l'avversario, per poi ricercare il terzo uomo, mostrando visione di gioco e padronanza del possesso. In cas",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 9,
+    "tit": 8
+   },
+   "4312": {
+    "mv": 6.21,
+    "fm": 5.21,
+    "qa": 14,
+    "pv": 14,
+    "gs": 14,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Portiere moderno dotato di personalità e carisma. Destro di piede, guida il gioco dei compagni dal basso e partecipa attivamente alla costruzione, tentando spesso verticalizzazioni e filtranti alti diretti verso le punte. Tra i pali ha tutte le caratteristiche che un buon portiere deve avere, essendo agile, veloce e intuitivo. Copre bene lo specchio in uscita negli uno contro uno ed è abile nel re",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "7/6 6,5/5,5 6/5 6/6 6/6",
+    "pg": 14,
+    "tit": 14
+   },
+   "4317": {
+    "mv": 6.12,
+    "fm": 6.33,
+    "qa": 12,
+    "pv": 12,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrale di difesa di piede sinistro, fisico e arcigno, capace di giocare sia in una linea quattro che in una linea tre. È dotato di una buona tecnica di base, oltre che di un’ottima capacità nella lettura delle situazioni. Resta infatti spesso alto, cercando di anticipare il diretto avversario e di intercettare il passaggio. Sa giocare sia in una difesa con baricentro alto che con baricentro bass",
+    "ult5": "T90 T90 E34 T90 E16",
+    "voti5": "6,5/9,5 6,5/6,5 6,5/6,5 6,5/6,5 6/6",
+    "pg": 12,
+    "tit": 9
+   },
+   "4371": {
+    "mv": 6,
+    "fm": 6.6,
+    "qa": 10,
+    "pv": 5,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Cacciatore brevilineo, rapido nei movimenti e abile nel leggere le situazioni di gioco, si presenta come un attaccante centrale di movimento, destro di piede, che può occupare tutti i ruoli di un attacco a due e di un attacco a tre. La sua forza nelle gambe lo rendono un calciatore esplosivo ed abile tecnicamente, soprattutto quando deve scambiare nello stretto in zona rifinitura, dove dimostra sp",
+    "ult5": "S2 S2 E16 S2 S2",
+    "voti5": "- - 6/6 - -",
+    "pg": 5,
+    "tit": 2,
+    "rig": 2
+   },
+   "4401": {
+    "mv": 5.75,
+    "fm": 5.75,
+    "qa": 3,
+    "pv": 2,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Difensore centrale di piede destro, ben strutturato fisicamente e ferrato nel gioco aereo. Intelligente nella gestione del possesso, si limita sempre a passaggi basici, osando poche volte la verticalizzazione. Non velocissimo, è dotato di un ottimo senso di posizionamento. Può agire serenamente anche in una difesa tre, ma offre il meglio in una linea a quattro. Nell'uno contro uno raramente tenta ",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 3,
+    "tit": 1
+   },
+   "4409": {
+    "mv": 6.04,
+    "fm": 6.08,
+    "qa": 11,
+    "pv": 13,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore centrale di piede destro, forte fisicamente e ordinato nelle scelte. Predilige temporeggiare sull’uomo per poi affondare il tackle al momento giusto, essendo dotato di un ottimo tempismo e buona lettura delle situazioni. Attento nella copertura della porta e nel seguire la linea sia quando gioca con un baricentro alto, sia quando bisogna ripiegare. In fase di possesso partecipa all’azion",
+    "ult5": "E44 T90 T90 T90 T90",
+    "voti5": "6/6 6/6 6,5/6,5 6/6 5,5/5,5",
+    "pg": 13,
+    "tit": 12
+   },
+   "4431": {
+    "mv": 6.41,
+    "fm": 4.95,
+    "qa": 11,
+    "pv": 11,
+    "gs": 20,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "rp": 1,
+    "desc": "Portiere dalle grandi qualità, specialmente in termini di riflessi. Tra i pali si presenta come un estremo difensore agile e sempre preparato, pronto a qualsiasi tipo di imprevisto. Non perfetto con la palla tra i piedi, si limita a passaggi semplici per i propri difensori. In uscita risulta spesso sicuro, convinto dei propri mezzi anche sulle palle alte.",
+    "ult5": "T90 T90 S4 S2 S2",
+    "voti5": "5,5/2,5 7/7 - - -",
+    "pg": 11,
+    "tit": 11
+   },
+   "4433": {
+    "mv": 5.88,
+    "fm": 6.12,
+    "qa": 9,
+    "pv": 12,
+    "gol": 1,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Esterno tutta fascia di piede destro abile nel giocare sia in una linea a quattro che in una linea a cinque, su entrambe le fasce, grazie all’abilità nell’usare il piede debole. È dotato di ottima fisicità e atletismo, tali da renderlo difficile da recuperare quando porta palla sull’esterno per poi arrivare sul fondo e crossare. Si smarca sia esternamente che internamente, riuscendo ad arrivare an",
+    "ult5": "T83 T46 T80 T90 T90",
+    "voti5": "5/4,5 6/6 6/9 5,5/5 6/6",
+    "pg": 12,
+    "tit": 11
+   },
+   "4436": {
+    "mv": 6.25,
+    "fm": 6.43,
+    "qa": 14,
+    "pv": 14,
+    "gol": 0,
+    "ass": 3,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Può giocare sia come esterno offensivo in un tridente che come seconda punta di un attacco a due. Si presenta come un calciatore prestante fisicamente, veloce e bravo nel dribbling, di piede destro. Si smarca spesso in ampiezza ed in profondità per poi puntare l’uomo e creare occasioni per sé o per la squadra. In fase di non possesso attua un pressing offensivo e aiuta spesso in fase difensiva con",
+    "ult5": "T90 T75 T85 E34 T90",
+    "voti5": "6,5/6,5 7/8 6/6 5,5/5,5 7/7",
+    "pg": 14,
+    "tit": 12
+   },
+   "4463": {
+    "mv": 6.17,
+    "fm": 7.06,
+    "qa": 19,
+    "pv": 9,
+    "gol": 2,
+    "ass": 2,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Attaccante centrale di piede destro dotato di una buona tecnica di base. Può essere utilizzato sia come punta di un attacco a tre che in un attacco a due, grazie alla sua capacità nello smarcarsi in appoggio tra le linee e fare da raccordo tra i reparti. Si muove spesso e non da punti di riferimento dimostrando buone capacità in zona rifinitura, dove cerca spesso passaggi chiave o tiri dalla dista",
+    "ult5": "T89 T68 T46 E26 E7",
+    "voti5": "6,5/7,5 5,5/5,5 5/5 5,5/5,5 -",
+    "pg": 11,
+    "tit": 8,
+    "rig": 2
+   },
+   "4465": {
+    "mv": 5.71,
+    "fm": 5.83,
+    "qa": 7,
+    "pv": 12,
+    "gol": 0,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Capace di giocare sia in un centrocampo a due, con compiti più offensivi rispetto al compagno di reparto, che come mezzala di un centrocampo a tre. Calciatore brevilineo, destro di piede, abile tecnicamente e pericoloso in fase di rifinitura. Dotato di un’ottima visione di gioco, difficilmente sbaglia la scelta di passaggio. Sa smarcarsi sia in appoggio alla linea difensiva sia in profondità nell’",
+    "ult5": "T63 E25 S4 T90 S4",
+    "voti5": "5,5/5,5 6/6 - 5/5 -",
+    "pg": 12,
+    "tit": 10
+   },
+   "4657": {
+    "mv": 5.82,
+    "fm": 5.86,
+    "qa": 6,
+    "pv": 11,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore laterale di una linea a quattro ma che, grazie ad una buon senso del posizionamento e velocità in campo aperto, può giocare anche in una linea a cinque, avanzando quindi la sua posizione e cercando di essere pericoloso in fase di rifinitura. Tende ad arrivare sul fondo per crossare, ma è dotato di una tecnica di base tale da potergli permettere di provare anche traversoni o passaggi chia",
+    "ult5": "S2 E33 T67 T89 T90",
+    "voti5": "- 6/6 6/6 5,5/5,5 6/6",
+    "pg": 11,
+    "tit": 10
+   },
+   "4705": {
+    "mv": 6.55,
+    "fm": 7,
+    "qa": 15,
+    "pv": 10,
+    "gol": 2,
+    "ass": 0,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Centrale di esperienza, sempre molto lucido e diligente in entrambe le fasi. Elegante nella gestione del possesso, di 187 cm, predilige spesso temporeggiare negli 1vs1. Di piede destro, non particolarmente agile e veloce. Risulta sempre molto attento in marcatura.",
+    "ult5": "S4 T85 T56 T90 T90",
+    "voti5": "- 6,5/6,5 5,5/5,5 6,5/6 6,5/6",
+    "pg": 10,
+    "tit": 7
+   },
+   "4734": {
+    "mv": 6.32,
+    "fm": 6.73,
+    "qa": 17,
+    "pv": 11,
+    "gol": 0,
+    "ass": 5,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Terzino di piede mancino dotato di un’ottima tecnica di base. Risulta molto preciso in fase di impostazione, particolarmente abile nella verticalizzazione. Non ama utilizzare il piede debole, non risulta neanche velocissimo. Negli uno contro uno preferisce temporeggiare, senza affondare l’intervento in maniera irruente. Sempre molto attento in marcatura, riesce comunque a staccarsi e ad accompagna",
+    "ult5": "T90 T27 S2 S2 E59",
+    "voti5": "7/8 6/6 - - 5,5/5,5",
+    "pg": 11,
+    "tit": 8
+   },
+   "4777": {
+    "mv": 5.95,
+    "fm": 6.5,
+    "qa": 19,
+    "pv": 11,
+    "gol": 3,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Mediano box to box che con il tempo ha migliorato sensibilmente il tempo di inserimento. Riesce sia ad offrire grande apporto in fase di non possesso in termini di pressing, sempre costante e lucido, ma allo stesso tempo supporta con puntualità la manovra offensiva. Di piede destro, spicca nel gioco aereo grazie anche ai 190 cm di altezza. Non si distingue per tecnica e lucidità in fase di possess",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5/5 6/6 7/10 5,5/5,5 5/2",
+    "pg": 11,
+    "tit": 10
+   },
+   "4856": {
+    "mv": 6.21,
+    "fm": 6.5,
+    "qa": 9,
+    "pv": 7,
+    "gol": 0,
+    "ass": 2,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Ala offensiva brevilinea che fa della velocità e della rapidità i suoi punti di forza, abile nel dribbling stretto. Si presenta come un calciatore di piede sinistro che predilige ricevere palla smarcandosi in ampiezza e puntando il diretto avversario, rientrando verso l’interno per poi attaccare l’area di rigore. Utilizza la sua velocità anche per effettuare contromovimenti ed attaccare la profond",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 7,
+    "tit": 6
+   },
+   "4871": {
+    "mv": 6.77,
+    "fm": 9.04,
+    "qa": 38,
+    "pv": 13,
+    "gol": 9,
+    "ass": 3,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Può giocare sia in un attacco a due che in un tridente, preferibilmente come punta centrale. Giocatore molto forte fisicamente, cerca spesso il contatto con i propri avversari: sa proteggere palla, far salire la squadra e legare il gioco, seppur in questi fondamentali può ancora crescere. Destro di piede, la sua caratteristica principale è l’attacco della profondità, creare uno contro uno e metter",
+    "ult5": "T90 T87 T90 T82 T76",
+    "voti5": "5/5 7,5/10,5 7/8 7,5/13,5 6,5/9,5",
+    "pg": 13,
+    "tit": 11
+   },
+   "4887": {
+    "mv": 5.89,
+    "fm": 6.06,
+    "qa": 7,
+    "pv": 9,
+    "gol": 0,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore laterale di piede destro capace di giocare sia in una linea a quattro che in una linea a cinque, su entrambe le fasce. Calciatore che fa della velocità, della fisicità e della resistenza le sue doti più importanti, attaccando spesso la profondità e lottando su ogni pallone. Punta spesso l’uomo nell’uno contro uno e se la porta sul fondo per mettere cross tesi in mezzo. Abile nel chiudere",
+    "ult5": "S2 S2 T88 T60 T90",
+    "voti5": "- - 5/5 6,5/6,5 6/7",
+    "pg": 10,
+    "tit": 9
+   },
+   "4892": {
+    "mv": 6.25,
+    "fm": 6.5,
+    "qa": 9,
+    "pv": 4,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Esterno di piede destro che può agire sia in un centrocampo a quattro che come ala d’attacco di un attacco a tre, su entrambe le fasce. È un calciatore che basa il suo modo di giocare maggiormente sulla velocità nel lungo e sulla rapidità nei cambi di direzione, sia con la palla che nei contro movimenti senza palla. Abile nel dribbling, tende infatti sia ad inserirsi palla al piede, che a smarcars",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 4,
+    "tit": 2
+   },
+   "4896": {
+    "mv": 6.25,
+    "fm": 7.36,
+    "qa": 19,
+    "pv": 14,
+    "gol": 5,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Trequartista centrale di piede destro rapido nello stretto e agile nei movimenti. Svaria sulla trequarti e cambia spesso la sua posizione iniziale per non dare punti di riferimento agli avversari, ricevendo così palla tra le linee e puntare la porta avversaria in seguito a controlli orientati. È capace di effettuare inserimenti palla al piede con discreta velocità e risulta pericoloso in zone di r",
+    "ult5": "T64 T65 T79 T59 T90",
+    "voti5": "6/6 6,5/6,5 6,5/6,5 6/5,5 6/7",
+    "pg": 14,
+    "tit": 13
+   },
+   "4923": {
+    "mv": 5.86,
+    "fm": 5.71,
+    "qa": 5,
+    "pv": 7,
+    "gol": 0,
+    "ass": 2,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Prima punta di posizione dotata di gran fisicità e di forza e precisione nel tiro. Di piede sinistro, si presenta come un calciatore che si smarca in appoggio ed è abile a giocare spalle alla porta, coprendo palla e cercando il compagno libero più vicino. Si smarca bene tra le linee per liberare lo spazio centrale favorendo l’attacco alla profondità dei compagni. In area dimostra particolare fredd",
+    "ult5": "E4 E16 E7 S2 S2",
+    "voti5": "- 5,5/5,5 - - -",
+    "pg": 10,
+    "tit": 4
+   },
+   "4964": {
+    "mv": 6.11,
+    "fm": 5.04,
+    "qa": 13,
+    "pv": 14,
+    "gs": 15,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore dalla struttura fisica imponente, che spicca anche grazie ai suoi 194 centimetri. Ferrato nelle uscite, sia alte che basse, ma soprattutto dotato di grandissimi riflessi tra i pali. Portiere sempre molto reattivo e ben posizionato. Di piede destro, si limita ad una gestione del possesso sempre parecchio basica.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6,5/6,5 6,5/4,5 6/6 5,5/2,5 6/6",
+    "pg": 14,
+    "tit": 14
+   },
+   "4976": {
+    "mv": 5.92,
+    "fm": 5.92,
+    "qa": 9,
+    "pv": 13,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Difensore centrale di piede destro dotato di elevate qualità fisiche ed atletiche che gli permettono di poter giocare indifferentemente sia in una linea a tre che in una linea a quattro, anche come terzino destro. Veloce sul lungo, aggressivo nei contrasti, può essere considerato un calciatore moderno a cui piace giocare con la difesa alta e aggredire l’avversario cercando spesso l’anticipo ed uti",
+    "ult5": "T90 T90 S2 T81 T90",
+    "voti5": "6/6 6/6 - 5,5/5,5 6,5/6,5",
+    "pg": 13,
+    "tit": 13
+   },
+   "4998": {
+    "mv": 6.09,
+    "fm": 6.27,
+    "qa": 14,
+    "pv": 11,
+    "gol": 0,
+    "ass": 2,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Laterale di piede destro che con il tempo ha alzato sempre di più il proprio raggio d'azione. Parecchio propositivo, predilige quasi sempre lo sovrapposizioni esterne. Attacca la porta con molta cattiveria, pronto a chiudere spesso l'azione. In fase di non possesso è molto aggressivo in pressing, ma in marcatura mostra ancora tante lacune. Spesso disattento.",
+    "ult5": "T90 T90 T84 S4 T82",
+    "voti5": "6/6 6,5/6,5 5,5/5,5 - 5,5/5,5",
+    "pg": 11,
+    "tit": 8
+   },
+   "5022": {
+    "mv": 6.14,
+    "fm": 6.09,
+    "qa": 10,
+    "pv": 11,
+    "gol": 0,
+    "ass": 1,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Centrale difensivo che si presenta come un calciatore molto forte fisicamente, imponente dall'alto dei suoi 194 centimetri. Di piede mancino, risulta anche abbastanza pulito e lucido nella gestione del possesso. Non velocissimo, non si trova particolarmente a suo agio in linee difensive che partono alte, non essendo tanto abituato a scappare all'indietro. Quando viene puntato spesso affonda l'inte",
+    "ult5": "T90 S2 E19 S2 E8",
+    "voti5": "7/7 - 6/6 - -",
+    "pg": 12,
+    "tit": 10
+   },
+   "5116": {
+    "mv": 6.1,
+    "fm": 4.5,
+    "qa": 8,
+    "pv": 10,
+    "gs": 16,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Portiere di piede destro abile nel palleggio e che partecipa attivamente alla fase di costruzione dal basso, prendendosi anche qualche rischio. Tra i pali risulta essere un portiere affidabile, dotato di una buona estensione e rapido nelle uscite uno contro uno, dove attacca la palla coprendo allo stesso tempo bene lo specchio.",
+    "ult5": "T90 T90 T90 S2 S4",
+    "voti5": "6/3 6/6 7/3 - -",
+    "pg": 10,
+    "tit": 10
+   },
+   "5119": {
+    "mv": 5.88,
+    "fm": 6.25,
+    "qa": 10,
+    "pv": 8,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Calciatore estremamente tecnico che svaria sulla trequarti, pronto per agire anche come interno, e riceve palla tra le linee per puntare immediatamente la porta avversaria. Piede sinistro naturale spesso imprevedibile e pericoloso da qualsiasi posizione, essendo ottimo nella precisione dei passaggi e nella ricerca dei passaggi chiave. Cerca sempre l’uomo libero sul lato debole ed affronta il diret",
+    "ult5": "E15 S4 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 9,
+    "tit": 4
+   },
+   "5172": {
+    "mv": 5.93,
+    "fm": 6.07,
+    "qa": 8,
+    "pv": 7,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Mezzala completa, di piede destro, ben strutturato fisicamente (185 cm). Un classico box-to-box, sempre dedito a coprire più zone del campo, pronto ad offrire una mano concreta in fase di non possesso, ma allo stesso tempo anche disponibile all'inserimento costante. Ferrato nel gioco aereo, risulta forse un po' troppo irruente nei contrasti e negli 1vs1 difensivi.",
+    "ult5": "S2 S4 E26 T90 E34",
+    "voti5": "- - 5/5 6,5/6,5 6/7",
+    "pg": 7,
+    "tit": 2
+   },
+   "5307": {
+    "mv": 6,
+    "fm": 6,
+    "qa": 1,
+    "pv": 1,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Difensore centrale di piede destro, alto 188 centimetri che spicca sicuramente per la sua fisicità. Calciatore dalla statura imponente che nasce come attaccante, ma che dopo poco viene spostato nel ruolo di centrale difensivo vista propria la sua conformazione fisica. Dotato di un’ottima tecnica di base, si distingue anche per la facilità di calcio dalla lunga distanza. Buona visione di gioco, bra",
+    "ult5": "S4 S4 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 1,
+    "tit": 0
+   },
+   "5336": {
+    "mv": 6,
+    "fm": 7,
+    "qa": 10,
+    "pv": 6,
+    "gol": 2,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Prima punta fisica di piede sinistro, veloce nell’attacco alla profondità. Abile nel giocare spalle alla porta, si smarca in appoggio attirando a sé l’uomo e, sfruttando il corpo per coprire la palla, cerca il compagno libero più vicino o controlli orientati verso la porta avversaria. Si presenta come un attaccante fulcro di gioco che è abile nel far salire la squadra e ripulire lanci diretti dall",
+    "ult5": "T46 S2 E44 E16 S4",
+    "voti5": "7/10 - 5,5/5,5 5,5/5,5 -",
+    "pg": 6,
+    "tit": 3,
+    "rig": 1
+   },
+   "5436": {
+    "mv": 6.45,
+    "fm": 8.5,
+    "qa": 17,
+    "pv": 11,
+    "gol": 8,
+    "ass": 0,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Giovane punta centrale di piede sinistro che può essere utilizzato sia in un attacco a due che a tre. Alto 185 centimetri, si presenta come un calciatore particolarmente forte dal punto di vista fisico. Abile nello smarcamento in area di rigore e che sa attaccare la profondità, non predilige giocare spalle alla porta. Si sacrifica tanto in fase di non possesso attuando un pressing spesso aggressiv",
+    "ult5": "T30 S2 S2 S4 E21",
+    "voti5": "6/6 - - - 5,5/5,5",
+    "pg": 11,
+    "tit": 10
+   },
+   "5514": {
+    "mv": 5.77,
+    "fm": 5.69,
+    "qa": 6,
+    "pv": 13,
+    "gol": 1,
+    "ass": 0,
+    "amm": 2,
+    "esp": 1,
+    "desc": "Centrale di difesa che fa dell’aggressività la sua dote più importante. È capace di giocare sia in una linea a quattro che in una linea a tre, sia in una difesa con baricentro alto che con baricentro basso. Questo perché è un difensore rapido nei movimenti che entra spesso a contrasto con l’uomo, ma che sa anche mettersi tra palla e porta a difesa della stessa. Abile anche nel colpo di testa nonos",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6,5/6,5 4,5/4,5 6,5/6,5 5/5 6,5/6,5",
+    "pg": 13,
+    "tit": 13
+   },
+   "5520": {
+    "mv": 5.78,
+    "fm": 5.83,
+    "qa": 6,
+    "pv": 9,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Duttile, capace di giocare sia a destra che a sinistra, sia in una difesa a quattro che come quinto di centrocampo. Un laterale difensivo che fa della velocità e delle sovrapposizioni i suoi punti di forza ed inoltre sa rendersi imprevedibile essendo abile nell’utilizzo di entrambi i piedi. Quando arriva nella trequarti avversaria tende a mettere traversoni tesi alle spalle della linea difensiva a",
+    "ult5": "E7 S2 E16 T70 T69",
+    "voti5": "6/7 - 6/6 6,5/6,5 6,5/6,5",
+    "pg": 10,
+    "tit": 4
+   },
+   "5526": {
+    "mv": 5.71,
+    "fm": 5.67,
+    "qa": 6,
+    "pv": 12,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Si presenta come un difensore molto alto e fisico, di piede destro, che può essere utilizzato in tutte le posizioni di una difesa a tre, ma che può agire anche come centrale in una linea a quattro e che all’occorrenza sa occupare anche la posizione di mediano. Grazie ad un’ottima tecnica di base, si presenta come un calciatore che predilige la fase di impostazione dal basso e la ricerca di passagg",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5/5 6,5/6,5 4/3,5 6,5/6,5 6/6",
+    "pg": 12,
+    "tit": 11
+   },
+   "5555": {
+    "mv": 5.93,
+    "fm": 6.36,
+    "qa": 14,
+    "pv": 14,
+    "gol": 2,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Esterno tutta fascia di piede sinistro che fa della velocità e dell’aggressività le sue doti principali. Si tratta, infatti, di un calciatore bifase, capace sia di contrastare le azioni avversarie, che di supportare le azioni offensive, arrivando spesso sul fondo per crossare. Cerca la profondità tramite scambi stretti e rapidi, mantenendo un buon ritmo per gran parte della partita. Effettua tackl",
+    "ult5": "T82 T90 T90 T90 T61",
+    "voti5": "5,5/6,5 6/6 5,5/5,5 7/7 5/4,5",
+    "pg": 14,
+    "tit": 14
+   },
+   "5559": {
+    "mv": 6.18,
+    "fm": 6.57,
+    "qa": 17,
+    "pv": 14,
+    "gol": 2,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Ala offensiva di piede mancino, che può agire su entrambe le corsie laterali e anche a tutta fascia. In fase di non possesso offre spesso il raddoppio e attua un pressing offensivo. Ama allargarsi e puntare l’uomo e poi decidere se prendere il fondo per il cross o accentrarsi, anche a seconda della fascia che presiede in quella determinata partita. Bravo nell’uno contro uno, ha un’ottimo qualità n",
+    "ult5": "T73 T73 T73 T69 T90",
+    "voti5": "7/10 5/5 7/10 6,5/6 5/5",
+    "pg": 14,
+    "tit": 13,
+    "rig": 1
+   },
+   "5562": {
+    "mv": 0,
+    "fm": 0,
+    "qa": 3,
+    "pv": 0,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Mediano particolarmente abile in fase di contenimento. Alto 191 centimetri, di piede destro, risulta abilissimo nel recuperare la sfera e renderla poi giocabile per il compagno più vicino. Bravo in rottura e in interdizione, si presenta come un calciatore non dotato di grandissima tecnica, ma con grandi mezzi fisici a disposizione. In fase di possesso si limita ad una gestione molto basica. Attua ",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 0,
+    "tit": 0
+   },
+   "5589": {
+    "mv": 6.5,
+    "fm": 7.17,
+    "qa": 15,
+    "pv": 9,
+    "gol": 2,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Calciatore molto fisico. Seppur non altissimo (185 cm) si presenta come un centrocampista difensivo abbastanza imponente. Esplosivo e molto dedito alla fase di interdizione dove applica un pressing spesso aggressivo e costante. Un instancabile recupera palloni che spesso però pecca di lucidità negli ultimi metri. In fase di possesso infatti quasi sempre si limita ad uno scarico veloce e semplice p",
+    "ult5": "S2 T65 T90 T90 S4",
+    "voti5": "- 6,5/6,5 6,5/6,5 6,5/7,5 -",
+    "pg": 9,
+    "tit": 8
+   },
+   "5620": {
+    "mv": 6.5,
+    "fm": 7.1,
+    "qa": 15,
+    "pv": 10,
+    "gol": 1,
+    "ass": 3,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Laterale difensivo di piede sinistro. Alto 183 centimetri, si presenta come un calciatore esplosivo e molto fisico. Ama sovrapporsi ed essere innescato in verticale, ma riesce anche spesso ad offrire interessanti cavalcate palla al piede, sempre puntando l’area di rigore. In fase difensiva non eccelle negli uno contro uno dove risulta ancora troppo irruente e istintivo. Anche in marcatura tende sp",
+    "ult5": "T55 T46 S2 S2 S2",
+    "voti5": "6/6 6,5/6,5 - - -",
+    "pg": 11,
+    "tit": 10
+   },
+   "5637": {
+    "mv": 5.75,
+    "fm": 5.9,
+    "qa": 11,
+    "pv": 10,
+    "gol": 0,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Punta centrale fisica e forte nelle gambe, utilizzabile sia in un attacco a due che come terminale offensivo di un attacco a tre. Sinistro di piede, bravo nello smarcarsi in appoggio e giocarla al compagno vicino, si mostra come un attaccante d’area di rigore, freddo nelle scelte e rapido nel liberarsi dal diretto marcatore. Copre bene palla con il corpo e attacca la profondità con velocità mostra",
+    "ult5": "T56 T90 S2 S2 S2",
+    "voti5": "5/5 5,5/5,5 - - -",
+    "pg": 10,
+    "tit": 9,
+    "rig": 1
+   },
+   "5641": {
+    "mv": 6,
+    "fm": 6,
+    "qa": 7,
+    "pv": 7,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Classe 1999, difensore di circa 192 cm, pronto ad agire sia come braccetto di una linea difensiva a tre che come centrale in una difesa a quattro, ma all’occorrenza anche da terzino. Preferibilmente a destra, corsia del suo piede preferito. Calciatore molto fisico, a tratti anche parecchio irruente, specialmente negli 1vs1 difensivi. Ama staccarsi e accompagnare la manovra, spesso palla al piede. ",
+    "ult5": "S2 S2 S4 T69 T90",
+    "voti5": "- - - 6/6 5/5",
+    "pg": 8,
+    "tit": 8
+   },
+   "5675": {
+    "mv": 6,
+    "fm": 6.23,
+    "qa": 11,
+    "pv": 11,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore centrale agile e veloce anche nonostante i 191 centimetri. Spicca ovviamente nel gioco aereo, sia per precisione, che per tempismo e pericolosità offensiva. Di piede mancino, risulta parecchio aggressivo nei duelli e nel pressing. Molto fisico, in costruzione a volte esagera osando troppo. Di piede mancino.",
+    "ult5": "T90 T90 T90 T90 T46",
+    "voti5": "5,5/5,5 7/10 6/6 6,5/6,5 6/6",
+    "pg": 11,
+    "tit": 11
+   },
+   "5680": {
+    "mv": 5.5,
+    "fm": 5.5,
+    "qa": 4,
+    "pv": 7,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrocampista di 184 cm e di piede destro, parecchio agile e veloce, molto aggressivo in fase di non possesso. Classico mediano di rottura e di interdizione, pronto a giocare in più posizioni nella mediana della sua squadra. Con la palla tra i piedi si limita ad una gestione del possesso molto basica e semplice, osa poco.",
+    "ult5": "S4 S4 E44 T70 E7",
+    "voti5": "- - 6/6 5/5 -",
+    "pg": 9,
+    "tit": 4
+   },
+   "5687": {
+    "mv": 5.75,
+    "fm": 5.96,
+    "qa": 9,
+    "pv": 14,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Calciatore capace di muoversi in più ruoli sulla trequarti, pronto ad agire sia centralmente che sull'esterno. Destro di piede, utilizza discretamente anche il sinistro, soprattutto in fase di finalizzazione, e si smarca tra le linee, alle spalle degli avversari. Rapido e agile nello stretto, si mostra pericoloso quando punta l’uomo ed arriva in zona di rifinitura dove spesso effettua passaggi chi",
+    "ult5": "T90 T83 E44 T58 T66",
+    "voti5": "5,5/5,5 5,5/5,5 5,5/5,5 5,5/5,5 6/6",
+    "pg": 14,
+    "tit": 12,
+    "rig": 1
+   },
+   "5695": {
+    "mv": 5.68,
+    "fm": 5.73,
+    "qa": 5,
+    "pv": 11,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore laterale di piede sinistro utilizzabile sia in una linea a quattro che in una linea a cinque. Calciatore molto veloce, forte nelle gambe, che attacca spesso la profondità ed entra in area avversaria per andare a chiudere l’azione. Attua tendenzialmente un fraseggio semplice alternato a scambi rapidi per essere lanciato in profondità. Quando trova lo spazio per crossare, utilizza anche il",
+    "ult5": "S4 E20 T90 T90 T90",
+    "voti5": "- 6/6 5/5 6,5/6,5 5,5/5,5",
+    "pg": 11,
+    "tit": 8
+   },
+   "5701": {
+    "mv": 5.5,
+    "fm": 5.5,
+    "qa": 4,
+    "pv": 13,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 1,
+    "desc": "Difensore di piede sinistro capace di giocare anche come difensore centrale date le sue spiccate caratteristiche difensive. Si presenta infatti come un calciatore dotato di buona velocità ma maggiormente attento alla fase difensiva che alla fase offensiva, coprendo le linee di passaggio e dimostrandosi attento nelle chiusure. Accetta l’uno contro uno e tende a temporeggiare per portare l’uomo sull",
+    "ult5": "T90 S4 T90 T90 T90",
+    "voti5": "5/4 - 5,5/5,5 6/6 5/5",
+    "pg": 13,
+    "tit": 13
+   },
+   "5734": {
+    "mv": 6.64,
+    "fm": 7.82,
+    "qa": 25,
+    "pv": 14,
+    "gol": 5,
+    "ass": 3,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Esterno offensivo che offre il meglio di se in un tridente offensivo, preferibilmente partendo da destra per poi rientrare sul mancino, suo piede preferito. Può agire sia sulla corsia sinistra che su quella di destra. Si tratta di un calciatore estremamente tecnico che svaria sulla trequarti e sa smarcarsi in appoggio tra le linee. L’agilità e la rapidità gli permettono di essere abile nello stret",
+    "ult5": "T79 T90 E28 T58 E44",
+    "voti5": "7,5/9,5 6,5/6,5 6,5/6,5 8/14 6/5,5",
+    "pg": 14,
+    "tit": 9
+   },
+   "5735": {
+    "mv": 6.5,
+    "fm": 7.12,
+    "qa": 7,
+    "pv": 4,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Trequartista centrale di piede sinistro capace di giocare anche come ala d’attacco destra. Giocatore agile e rapido nei movimenti, punta spesso l’avversario nell’uno contro uno e mostra ottime capacità nel dribbling, tendendo a rientrare sul piede preferito per cercare passaggi chiave o conclusioni dalla distanza. Dotato di una buona visione, partecipa alla costruzione dal basso smarcandosi in app",
+    "ult5": "S4 S2 S2 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 5,
+    "tit": 3
+   },
+   "5750": {
+    "mv": 6,
+    "fm": 5.83,
+    "qa": 7,
+    "pv": 12,
+    "gol": 0,
+    "ass": 0,
+    "amm": 4,
+    "esp": 0,
+    "desc": "Difensore centrale arcigno che fa dell’aggressività e della forza fisica le sue doti principali. Può giocare indifferentemente sia in una linea a quattro che in una linea a tre, esaltandosi soprattutto in difese che mantengono un baricentro alto. Destro di piede, è dotato di una velocità tale da permettergli di pressare alto il diretto avversario tentando spesso l’anticipo ed entrando duro nei con",
+    "ult5": "T90 T90 T90 S2 S2",
+    "voti5": "6,5/6,5 5,5/5,5 6,5/6,5 - -",
+    "pg": 12,
+    "tit": 12,
+    "rig": 3
+   },
+   "5792": {
+    "mv": 5.62,
+    "fm": 5.96,
+    "qa": 9,
+    "pv": 13,
+    "gol": 2,
+    "ass": 0,
+    "amm": 3,
+    "esp": 0,
+    "desc": "Grazie alle sue qualità ha dimostrato di poter spaziare, pronto ad agire in un centrocampo a due ma che sa anche occupare il ruolo di mezzala di un centrocampo a tre o di trequartista dietro le punte. Di piede destro, ha nella lettura delle situazioni di gioco e la capacità di smarcarsi in profondità le sue caratteristiche principali, grazie anche ad una buona forza esplosiva ed un’ottima resisten",
+    "ult5": "T62 T90 T68 E1 E22",
+    "voti5": "5/5 5,5/5 5,5/5,5 - 6/6",
+    "pg": 14,
+    "tit": 12,
+    "rig": 3
+   },
+   "5800": {
+    "mv": 5.88,
+    "fm": 6.5,
+    "qa": 9,
+    "pv": 4,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista offensivo che non offre punti di riferimento agli avversari, pronto a svariare su tutta la trequarti. Si presenta come un calciatore veloce nel lungo e rapido nello stretto, che punta spesso il diretto marcatore nell’uno contro uno e lo salta in dribbling. Sa smarcarsi sia in ampiezza, per poi puntare l’interno del campo, sia in profondità, attaccando gli spazi lasciati liberi dalle",
+    "ult5": "S2 S2 E2 E20 S4",
+    "voti5": "- - - 6/6 -",
+    "pg": 6,
+    "tit": 1
+   },
+   "5823": {
+    "mv": 6.06,
+    "fm": 6.69,
+    "qa": 12,
+    "pv": 8,
+    "gol": 1,
+    "ass": 2,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Trequartista mancino che ama agire alle spalle di una o più punte, preferibilmente in zona centrale. Calciatore brevilineo, agile e rapido nello stretto, dove risulta letale con i suoi dribbling. Si muove tra le linee senza dare punti di riferimento ed è molto abile nel controllo orientato per cercare passaggi chiave. È dotato di un buon tiro dalla distanza e riempie bene l’area grazie ad una buon",
+    "ult5": "S4 E28 T63 S2 S4",
+    "voti5": "- 6/7 6/6 - -",
+    "pg": 8,
+    "tit": 7
+   },
+   "5833": {
+    "mv": 6.45,
+    "fm": 6.64,
+    "qa": 15,
+    "pv": 11,
+    "gol": 1,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Difensore centrale di piede destro utilizzabile sia in una linea a tre sia in una linea a quattro. Calciatore tecnico che compensa una non eccelsa fisicità ad un’ottima forza nelle gambe e rapidità di movimento. Predilige infatti impostare l’azione dal basso e cercare verticalizzazioni quando possibile. Tende ad anticipare l’avversario solo in caso di palla coperta, in caso contrario opta per il t",
+    "ult5": "T90 T90 T90 T91 S2",
+    "voti5": "6,5/6,5 6,5/6 6,5/6,5 6,5/6,5 -",
+    "pg": 11,
+    "tit": 11
+   },
+   "5844": {
+    "mv": 5.67,
+    "fm": 5.75,
+    "qa": 6,
+    "pv": 12,
+    "gol": 1,
+    "ass": 0,
+    "amm": 2,
+    "esp": 1,
+    "desc": "Mezzala con caratteristiche offensive, elegante nei movimenti e dotato di una buona forza fisica. Si smarca spesso sulla trequarti, in appoggio tra le linee e utilizza sia il fisico che la qualità per effettuare controlli orientati col fine di puntare la porta. La sua visione di gioco e l’abilità nell’effettuare passaggi chiave lo rendono pericoloso in zona di rifinitura. Sinistro di piede, utiliz",
+    "ult5": "S4 T68 T90 T90 T83",
+    "voti5": "- 5/5 5,5/5 6/6 5,5/5,5",
+    "pg": 12,
+    "tit": 8
+   },
+   "5858": {
+    "mv": 6.14,
+    "fm": 6.14,
+    "qa": 10,
+    "pv": 14,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Utilizzato sia come mezzala che come trequartista, ha mostrato tutta la sua duttilità fin qui nel corso della propria carriera. Centrocampista fisico, di piede destro, con spiccate doti offensive che lo rendono spesso pericoloso in area avversaria, anche grazie ad una buona capacità di finalizzazione. Si smarca spesso in profondità e riempie bene l’area di rigore grazie ad ottime capacità di lettu",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6/6 6,5/6,5 6/6 5,5/5,5 6,5/6,5",
+    "pg": 14,
+    "tit": 14
+   },
+   "5877": {
+    "mv": 6.29,
+    "fm": 6.79,
+    "qa": 17,
+    "pv": 12,
+    "gol": 2,
+    "ass": 2,
+    "amm": 4,
+    "esp": 0,
+    "desc": "Esterno tutta fascia di piede sinistro capace di giocare sia in una linea a quattro che in una linea a cinque, garantendo solidità difensiva e soprattutto partecipazione alla manovra d’attacco. Si presenta come un calciatore veloce sul lungo e forte nelle gambe, abile sia nel recuperare il pallone entrando a contrasto con l’avversario, sia nel inserirsi palla al piede verso l’interno del campo. Si",
+    "ult5": "T90 T90 T90 T58 T90",
+    "voti5": "4,5/4 6,5/6,5 5,5/5 6,5/6 5/5",
+    "pg": 12,
+    "tit": 9
+   },
+   "5878": {
+    "mv": 5.83,
+    "fm": 6.33,
+    "qa": 8,
+    "pv": 6,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista che varia molto la sua posizione calpestando sia la trequarti che abbassandosi in linea mediana, per legare il gioco ed aiutare la squadra a costruire l’azione. Possiede una buona visione di gioco ed una buona tecnica di base che gli permettono di essere imprevedibile nelle scelte di passaggio. Sinistro di piede, affronta l’avversario nell’uno contro uno e dribbla tendenzialmente ve",
+    "ult5": "S4 E10 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 7,
+    "tit": 3
+   },
+   "5885": {
+    "mv": 5.5,
+    "fm": 5.33,
+    "qa": 3,
+    "pv": 3,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Classico laterale basso, pronto per agire sia nel ruolo di terzino in una linea a quattro, sia come quinto a centrocampo, sempre sulla corsia del piede preferito (il destro). Calciatore brevilineo, agile e veloce, con spiccata propensione offensiva. Punta spesso il diretto avversario, indipendentemente dalla zona di campo in cui si trova, sfruttando le sue ottime capacità nel dribbling e cercando ",
+    "ult5": "S4 S4 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 4,
+    "tit": 1
+   },
+   "5951": {
+    "mv": 5.54,
+    "fm": 6.04,
+    "qa": 15,
+    "pv": 13,
+    "gol": 2,
+    "ass": 2,
+    "amm": 1,
+    "esp": 1,
+    "desc": "Attaccante centrale di 187 centimetri. Di piede destro, si presenta come un calciatore molto veloce ed è anche per questo che ama cercare la profondità e lo scatto verticale in continuazione. Offre spesso pochi punti di riferimento, svariando tanto, anche sulle corsie laterali. Non particolarmente tecnico e abile spalle alla porta, lega poco il gioco in fase di possesso, ma si sacrifica molto senz",
+    "ult5": "T59 T90 T84 T90 S4",
+    "voti5": "5/5 7/7,5 7/10 4/3 -",
+    "pg": 13,
+    "tit": 13,
+    "rig": 1
+   },
+   "5982": {
+    "mv": 5.8,
+    "fm": 6,
+    "qa": 6,
+    "pv": 5,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Laterale di piede destro con una spiccata propensione per la manovra offensiva. Deve migliorare ampiamente nella fase difensiva, dove si mostra ancora troppo istintivo. Veloce e scattante, ama sovrapporsi per arrivare al cross. Nell'uno contro uno in fase di non possesso non ama temporeggiare, piuttosto tenta di recuperare subito la sfera e partire in contropiede.",
+    "ult5": "T90 T90 T90 S4 T90",
+    "voti5": "6/6 6,5/7,5 5,5/5,5 - 5/5",
+    "pg": 6,
+    "tit": 4
+   },
+   "5995": {
+    "mv": 5.96,
+    "fm": 6.71,
+    "qa": 17,
+    "pv": 14,
+    "gol": 3,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Trequartista centrale di piede sinistro che può giocare in tutti i dietro la punta (preferibilmente al centro), oltre che come seconda punta. Atipico, alto ed elegante nei movimenti, rapido nello stretto e nel dribbling all’ultimo, che tocca spesso il pallone con smarcamenti in appoggio e in ampiezza per rompere la linea difensiva avversaria. Si inserisce palla al piede quando si presenta l’opport",
+    "ult5": "T90 T90 T90 T60 T59",
+    "voti5": "5,5/5,5 5,5/5 7,5/13,5 5,5/5,5 5,5/5,5",
+    "pg": 14,
+    "tit": 13
+   },
+   "6046": {
+    "mv": 0,
+    "fm": 0,
+    "qa": 2,
+    "pv": 0,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrale di una difesa principalmente a tre, si presenta come un calciatore che abbina fisicità ad atletismo, oltre che ad un’ottima tempismo negli interventi. Cerca spesso l’anticipo sull’avversario ed è arcigno quando entra in contrasto, cercando in ogni modo di fermare l’azione offensiva. Sa ripiegare velocemente quando superato dal pallone andando a difesa della porta. In fase di possesso, foc",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 0,
+    "tit": 0
+   },
+   "6052": {
+    "mv": 6,
+    "fm": 6.69,
+    "qa": 20,
+    "pv": 13,
+    "gol": 3,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centravanti ben strutturato fisicamente, di 191 centimetri che che si distingue nel gioco aereo, ma anche e soprattutto nell'attacco della profondità. Ama danzare sulla linea del fuorigioco e attaccare gli spazi per sprigionarsi in velocità. Un finalizzatore che non spicca però per gioco spalle alla porta.",
+    "ult5": "S2 T74 T82 T82 T90",
+    "voti5": "- 5,5/5,5 6/6 5/5 5/5",
+    "pg": 13,
+    "tit": 12,
+    "rig": 2
+   },
+   "6060": {
+    "mv": 6.07,
+    "fm": 6.5,
+    "qa": 15,
+    "pv": 14,
+    "gol": 2,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Ala d’attacco che fa della velocità e del dribbling le sue armi migliori, dandogli imprevedibilità alle sue scelte e permettendogli di giocare indifferentemente su entrambe le fasce. Destro di piede, riceve palla largo o effettua contro movimenti per liberarsi dal diretto marcatore e smarcarsi in profondità. Una volta arrivato in zona di rifinitura punta spesso l’uomo e cerca cross o passaggi chia",
+    "ult5": "T90 T90 T90 T77 T71",
+    "voti5": "8/14 5/5 6/6 5,5/5,5 6/5,5",
+    "pg": 14,
+    "tit": 13,
+    "rig": 3
+   },
+   "6151": {
+    "mv": 5.89,
+    "fm": 5.89,
+    "qa": 8,
+    "pv": 14,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Classico play dal piede educato. Può giocare serenamente sia come punto di riferimento centrale in una mediana a tre che in un centrocampo a due. Alto 178 centimetri, dotato di una gran tecnica di base, si presenta come un calciatore con una spiccata visione di gioco, molto bravo anche a verticalizzare in maniera veloce e precisa. Detta bene i tempi anche in fase di non possesso, dove non attua un",
+    "ult5": "E17 T46 E33 T90 T58",
+    "voti5": "6/6 5,5/5,5 6/6 6/6 5/5",
+    "pg": 14,
+    "tit": 9
+   },
+   "6164": {
+    "mv": 5.75,
+    "fm": 5.71,
+    "qa": 5,
+    "pv": 12,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Attaccante duttile, dotato di un'ottima tecnica di base, veloce e bravo nell'uno contro uno. Dal baricentro basso, ma che deve migliorare il feeling con la porta e il lavoro spalle alla porta. Ama non dare punti di riferimento. Pecca nel gioco aereo, dove non spicca neanche per grandi doti nei tempi di inserimento. In fase di non possesso il suo apporto è spesso quasi nullo, soprattutto in copertu",
+    "ult5": "E30 T74 E27 E34 E14",
+    "voti5": "6/6 6/6 6/6 5,5/5,5 5,5/5,5",
+    "pg": 13,
+    "tit": 4
+   },
+   "6217": {
+    "mv": 6.05,
+    "fm": 6.35,
+    "qa": 13,
+    "pv": 10,
+    "gol": 1,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrale di difesa con un’attitudine aggressiva, sia in fase di possesso che in fase di non possesso. Si presenta infatti come un calciatore che fa della fisicità il suo punto di forza, ma che mostra di avere una buona tecnica di base. È abile nel giocare con una difesa con baricentro alto, riuscendo spesso a pressare il diretto avversario e cercare l’anticipo o il tackle, intervenendo duro. Gioca",
+    "ult5": "T82 S4 S4 T90 S2",
+    "voti5": "5,5/5,5 - - 6,5/6,5 -",
+    "pg": 10,
+    "tit": 9
+   },
+   "6229": {
+    "mv": 5.68,
+    "fm": 5.75,
+    "qa": 6,
+    "pv": 14,
+    "gol": 0,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Prima punta di movimento veloce e dotata di una buona fisicità, capace di essere utilizzata sia in un attacco a due che come terminale offensivo di un attacco a tre. Calciatore rapido nei movimenti, si smarca sia in appoggio che in ampiezza, mostrando particolari capacità nel gioco spalle alla porta e nel dribbling quando punta l’uomo nell’uno contro uno. Si presenta come un calciatore generoso, c",
+    "ult5": "T74 E68 T66 T90 E22",
+    "voti5": "6,5/6,5 5/5 6/6 5,5/5,5 6/6",
+    "pg": 14,
+    "tit": 12
+   },
+   "6274": {
+    "mv": 6.32,
+    "fm": 6.86,
+    "qa": 17,
+    "pv": 11,
+    "gol": 0,
+    "ass": 6,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrocampista ben strutturato fisicamente che può agire sia una mediana a due che in un centrocampo a tre, come mezzala. Senza dubbio più dedito al lavoro sporco, molto fisico e non particolarmente tecnico. Si inserisce poco in area, allo stesso tempo però percorre tantissimi kilometri all'indietro.",
+    "ult5": "T72 E3 S4 T90 E14",
+    "voti5": "5,5/5,5 - - 7/8 6,5/7,5",
+    "pg": 12,
+    "tit": 9
+   },
+   "6344": {
+    "mv": 6.33,
+    "fm": 5,
+    "qa": 6,
+    "pv": 3,
+    "gs": 4,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore di piede destro, di esperienza e di caratura internazionale. Dalla statura fisica imponente (197 cm), spicca per posizionamento e reattività tra i pali. Non proprio ferratissimo nelle uscite, anche quelle aeree nonostante l'altezza. Uno dei primi costruttori in fase di possesso, abilissimo con i piedi.",
+    "ult5": "S4 T90 S4 S4 S4",
+    "voti5": "- 6/4 - - -",
+    "pg": 3,
+    "tit": 3
+   },
+   "6372": {
+    "mv": 6.85,
+    "fm": 8.35,
+    "qa": 22,
+    "pv": 10,
+    "gol": 4,
+    "ass": 4,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Laterale di piede mancino, molto abile però anche con il destro. Può giocare su entrambe le fasce, anche più avanzato a supporto del centravanti. Calciatore di gamba, parecchio prestante e sempre molto aggressivo in fase di non possesso. Dinamico negli 1vs1, ha ampi margini di miglioramento nei contrasti difensivi, a tratti risulta troppo irruente.",
+    "ult5": "T89 T90 T90 T90 T90",
+    "voti5": "8/12,5 6,5/6,5 7/8 6,5/6 7/7",
+    "pg": 10,
+    "tit": 8
+   },
+   "6397": {
+    "mv": 6,
+    "fm": 6.5,
+    "qa": 18,
+    "pv": 14,
+    "gol": 3,
+    "ass": 2,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Centravanti completo, ben strutturato fisicamente nonostante non sia altissimo (184 cm). Abbastanza agile e veloce, sicuramente risulta più ferrato nell’attacco alla profondità che spalle alla porta. In fase di non possesso aiuta sempre con un pressing abbastanza aggressivo. Di piede destro.",
+    "ult5": "T89 T90 T51 T91 T90",
+    "voti5": "6/6 6,5/7,5 7/10 5,5/5,5 5,5/5,5",
+    "pg": 14,
+    "tit": 14,
+    "rig": 1
+   },
+   "6434": {
+    "mv": 5.5,
+    "fm": 5.5,
+    "qa": 11,
+    "pv": 1,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Ala d’attacco di piede destro capace di giocare in tutti i ruoli della trequarti, agile e rapido nel dribbling, dotato di una buona progressione palla al piede. Si presenta come un calciatore che sa smarcarsi tra le linee e che punta spesso l’avversario nell’uno contro uno per creare superiorità numerica. Si dimostra pericoloso in zona di rifinitura con passaggi chiave e conclusione dalla distanza",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 1,
+    "tit": 1
+   },
+   "6435": {
+    "mv": 6.29,
+    "fm": 8.32,
+    "qa": 29,
+    "pv": 14,
+    "gol": 9,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Attaccante centrale che ricopre prettamente il ruolo di terminale offensivo di un attacco a tre, rapace in area di rigore e dotato di un’ottima freddezza. Calciatore fisico, abile nel giocare a due tocchi e nel liberarsi dalla marcatura, si presenta come un attaccante capace di segnare in tutti modi, spesso di prima intenzione. Si smarca sia in appoggio che in profondità alle spalle dell’ultimo di",
+    "ult5": "T90 T83 T88 T90 T90",
+    "voti5": "5/5 7/10 5,5/5,5 7/10 7/10",
+    "pg": 14,
+    "tit": 10
+   },
+   "6462": {
+    "mv": 6,
+    "fm": 4.07,
+    "qa": 5,
+    "pv": 14,
+    "gs": 30,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 1,
+    "desc": "Portiere di piede destro molto alto e abile nell’occupare lo specchio della porta, sia in caso di tiro dalla distanza che in caso di uscita uno contro uno. Portiere sicuro tra i pali, è dotato di una buona estensione e dona sicurezza a tutto il reparto quando esce sulle palle alte.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5/0 5,5/3,5 6,5/5,5 6,5/6,5 6/2",
+    "pg": 14,
+    "tit": 14
+   },
+   "6482": {
+    "mv": 6.46,
+    "fm": 5.82,
+    "qa": 18,
+    "pv": 14,
+    "gs": 12,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 1,
+    "desc": "Giovane estremo difensore classe 2001, dalle belle speranze e di prospettiva. Tecnicamente ben dotato, dimostra sicurezza nel gioco con i piedi. Ha dimostrato di avere ottimi riflessi, ma in uscita (sia alta che bassa) deve migliorare.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6/5 7/6 6,5/6,5 7/6 6/4",
+    "pg": 14,
+    "tit": 14
+   },
+   "6495": {
+    "mv": 5.88,
+    "fm": 6.12,
+    "qa": 10,
+    "pv": 13,
+    "gol": 1,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Giovane difensore centrale, capace di agire sia in una linea a quattro che in una linea a tre. Di piede destro, risulta un calciatore molto aggressivo e particolarmente abile nelle letture. Veloce nel pensiero, ha nell'anticipo una delle sue principali caratteristiche. Molto istintivo, non predilige temporeggiare nell'uno contro uno. Dotato di una buona tecnica di base, si limita ad una costruzion",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5,5/5,5 7/7 5,5/5 5,5/5,5 6,5/7,5",
+    "pg": 13,
+    "tit": 13
+   },
+   "6496": {
+    "mv": 6,
+    "fm": 5.67,
+    "qa": 4,
+    "pv": 6,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Giovanissimo terzino di piede sinistro. Corsa e fisicità sono le sue caratteristiche principali: alto 193 centimetri, si distingue anche per un ottimo tempismo nello stacco aereo. Dotato di una buona tecnica di base, risulta un abile tiratore in termini di calci piazzati. Nell'uno contro uno non ama temporeggiare, tentando spesso l'intervento immediato.",
+    "ult5": "E7 S4 T46 S2 T57",
+    "voti5": "- - 6/6 - 6/6",
+    "pg": 8,
+    "tit": 5
+   },
+   "6519": {
+    "mv": 5,
+    "fm": 5,
+    "qa": 2,
+    "pv": 1,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Attaccante completo, bravo con entrambi i piedi, ben piazzato fisicamente. Alto 184 centimetri, ha dimostrato di essere molto ferrato nel gioco aereo, ma allo stesso tempo in generale proprio in termini di finalizzazione. Centravanti furbo e scaltro, che cerca spesso di scappare in profondità alle spalle degli avversari. Molto opportunista, non predilige ripiegare per legare il gioco. Non particol",
+    "ult5": "S4 S4 S4 S4 E8",
+    "voti5": "- - - - -",
+    "pg": 5,
+    "tit": 0
+   },
+   "6531": {
+    "mv": 5.88,
+    "fm": 6.54,
+    "qa": 15,
+    "pv": 13,
+    "gol": 2,
+    "ass": 3,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Giovane terzino di piede destro, ma capace di agire serenamente su entrambe le corsie laterali. Esterno di spinta e di ottima qualità, bravo anche nell'uno contro uno e che predilige la sovrapposizione in area per arrivare poi al cross oppure al tiro. Deve migliorare invece in fase di non possesso nell'uno contro uno, dove risulta molto istintivo nel primo pressing. Nella gestione del possesso ten",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5/5 6,5/6,5 5/5 5/5 6,5/7,5",
+    "pg": 13,
+    "tit": 12
+   },
+   "6534": {
+    "mv": 6.04,
+    "fm": 4.54,
+    "qa": 9,
+    "pv": 12,
+    "gs": 18,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Imperioso per la sua statura fisica, imponente dall'alto dei suoi 197 cm. Sempre molto sicuro nella gestione del possesso con i piedi (destrorso). Buon senso del posizionamento e discreta reattività tra i pali, deve migliorare nelle uscite basse.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5,5/3,5 6/5 7/6 6,5/4,5 5,5/3,5",
+    "pg": 12,
+    "tit": 12
+   },
+   "6572": {
+    "mv": 6.1,
+    "fm": 6.8,
+    "qa": 16,
+    "pv": 10,
+    "gol": 2,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centravanti moderno, dotato di un'ottima tecnica di base, abile nel giocare spalle alla porta, ma allo stesso tempo agile e veloce quanto basta per scattare in profondità. Alto 179 centimetri, non spicca nel gioco aereo, ma sa farsi rispettare nei duelli con i difensori. Ama dialogare con i centrocampisti e legare il gioco. Non un bomber di razza, ma il tipico attaccante dal baricentro basso molto",
+    "ult5": "E31 E14 S4 E44 T46",
+    "voti5": "6,5/7,5 - - 6,5/9,5 5/5",
+    "pg": 11,
+    "tit": 3,
+    "rig": 3
+   },
+   "6642": {
+    "mv": 5.96,
+    "fm": 5.89,
+    "qa": 8,
+    "pv": 14,
+    "gol": 0,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Difensore centrale di piede destro, che può giocare sia in una linea difensiva a tre che in una difesa a quattro. Alto 187 centimetri, si presenta come un calciatore molto fisico. Forte e duro nei contrasti, spicca anche tanto nel gioco aereo. Una delle sue caratteristiche è sicuramente la capacità di impostazione: predilige lanci lunghi in verticali e non si fa pregare due volte per concludere da",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "7/6,5 6/6 6,5/6,5 5/4,5 5,5/5,5",
+    "pg": 14,
+    "tit": 14
+   },
+   "6646": {
+    "mv": 6.33,
+    "fm": 7.58,
+    "qa": 20,
+    "pv": 12,
+    "gol": 5,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Attaccante mobile, di piede destro, che preferisce agire al fianco di un centravanti, ma che può anche ricoprire il ruolo di unico punto di riferimento all’occorrenza, seppur in maniera atipica. Alto 179 centimetri, ama spaziare sul fronte d’attacco per non concedere punti di riferimento agli avversari. Dispone di una buona visione di gioco e non disdegna l’imbucata veloce per i propri compagni. I",
+    "ult5": "T71 E44 T90 T80 T90",
+    "voti5": "5,5/5,5 6/6 6/6 7/10 5/5",
+    "pg": 12,
+    "tit": 10
+   },
+   "6662": {
+    "mv": 5.94,
+    "fm": 4.06,
+    "qa": 4,
+    "pv": 8,
+    "gs": 15,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore di piede destro. Alto 187 centimetri, si presenta come un portiere ancora incerto sulle uscite e non ferratissimo nel gioco con i piedi. Spicca invece tanto per i suoi ottimi riflessi. Portiere particolarmente reattivo anche nelle conclusioni ravvicinate.",
+    "ult5": "S4 S4 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 8,
+    "tit": 8
+   },
+   "6664": {
+    "mv": 5.79,
+    "fm": 5.64,
+    "qa": 5,
+    "pv": 14,
+    "gol": 0,
+    "ass": 0,
+    "amm": 4,
+    "esp": 0,
+    "desc": "Difensore di piede destro, alto 183 centimetri che ha cambiato tanti ruoli nel corso della sua carriera. Sembrerebbe aver trovato la sua dimensione nel ruolo di terzino destro, ma pronto anche per ricoprire il ruolo di braccetto. Calciatore molto intelligente sotto l’aspetto tattico, dotato di un’ottima tecnica di base. Non spicca per la sua fisicità, mentre è sicuramente da apprezzare per il suo ",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6,5/6,5 6/5,5 5/5 5/4,5 6/6",
+    "pg": 14,
+    "tit": 14
+   },
+   "6669": {
+    "mv": 6.19,
+    "fm": 6.94,
+    "qa": 13,
+    "pv": 8,
+    "gol": 2,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centravanti di piede destro alto 189 centimetri. Si presenta come un attaccante ben strutturato fisicamente: classico attaccante di manovra che con la sua imponente presenza attira i difensori avversari per lasciare spazi preziosi ai compagni pronti per inserirsi. Non un killer d’area di rigore, ma una punta comunque abbastanza veloce e abituata a cercare la verticalità. Aggressivo nel primo press",
+    "ult5": "E8 E18 S2 S2 E14",
+    "voti5": "- 6/6 - - 6/6",
+    "pg": 11,
+    "tit": 1
+   },
+   "6672": {
+    "mv": 5.94,
+    "fm": 5.81,
+    "qa": 5,
+    "pv": 8,
+    "gol": 0,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Difensore di piede destro alto 190 centimetri, bravo nel gioco aereo e dotato di una buona proprietà di palleggio. Fisicamente ben strutturato, si presenta come un calciatore duttile, capace di giocare sia da centrale di una difesa a quattro che in una linea a tre, anche da braccetto. Ferrato nel gioco aereo, nell'uno contro uno difensivo risulta spesso istintivo e irruente.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "5,5/5,5 5/5 5,5/5,5 6,5/6 6,5/6,5",
+    "pg": 8,
+    "tit": 8
+   },
+   "6675": {
+    "mv": 5.75,
+    "fm": 6.38,
+    "qa": 7,
+    "pv": 4,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centravanti di piede mancino, ben strutturato fisicamente. Ferrato nel gioco aereo grazie anche ai suoi 189 centimetri, si presenta come un calciatore davvero imponente dal punto di vista fisico. Abile nel gioco spalle alla porta, è bravo a liberare spazio per i compagni e a lottare sulle palle vaganti. Non dotato di grande velocità, cerca anche raramente la profondità. In fase di non possesso non",
+    "ult5": "E7 S4 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 5,
+    "tit": 0,
+    "rig": 3
+   },
+   "6684": {
+    "mv": 6,
+    "fm": 6.68,
+    "qa": 18,
+    "pv": 14,
+    "gol": 3,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Calciatore di qualità che con il passare del tempo ha avanzato il suo raggio d'azione. Pronto a ricoprire praticamente tutti i ruoli del centrocampo. Profilo di 188 centimetri, ben strutturato fisicamente, che sa far girare la palla con lucidità e velocità. Di piede destro, ama imbucare per i propri compagni verticalizzando rasoterra. Dotato di un'ottima visione e di un buon tempo d'inserimento, r",
+    "ult5": "T56 T88 T90 T90 T90",
+    "voti5": "5,5/5,5 6/6 6/6 6,5/6 5/5",
+    "pg": 14,
+    "tit": 14
+   },
+   "6752": {
+    "mv": 6.14,
+    "fm": 7.05,
+    "qa": 22,
+    "pv": 11,
+    "gol": 3,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Attaccante parecchio duttile e completo. Sa sia attaccare la profondità che arretrare per legare il gioco. Alto 198 cm, ferrato di conseguenza nel gioco aereo, ma allo stesso tempo dotato di un'ottima tecnica di base e di una buona visione di gioco. Di piede destro, non attua un pressing particolarmente offensivo senza palla.",
+    "ult5": "T90 T57 E44 T70 T78",
+    "voti5": "6,5/6,5 6,5/9,5 7,5/11,5 6/6 7/10",
+    "pg": 12,
+    "tit": 5,
+    "rig": 2
+   },
+   "6831": {
+    "mv": 5.8,
+    "fm": 5.7,
+    "qa": 3,
+    "pv": 5,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Esterno offensivo di piede mancino, alto 176 centimetri, che ama partire da destra per rientrare sul piede forte. Predilige puntare quasi sempre il diretto avversario, superandolo e andando dritto in porta, ma non disdegna anche andare sul fondo per poi rifinire l’azione con il destro. Non freddissimo in termini di realizzazione, si presenta come un calciatore funambolica che crea sempre superiori",
+    "ult5": "S2 S2 S4 E29 E29",
+    "voti5": "- - - 6/5,5 5,5/5,5",
+    "pg": 6,
+    "tit": 1
+   },
+   "6833": {
+    "mv": 6.62,
+    "fm": 8.88,
+    "qa": 12,
+    "pv": 4,
+    "gol": 3,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Esterno offensivo dal baricentro basso, che ama partire dalla sinistra per accentrarsi e rientrare sul piede preferito. Pur non essendo altissimo (171 cm), resta un calciatore abile ad utilizzare il fisico. Cerca spesso la profondità, sfruttando la sua velocità in campo aperto. In fase di non possesso ripiega raramente, mentre attua un pressing molto offensivo sulla costruzione degli avversari. No",
+    "ult5": "E26 E63 E10 T56 S4",
+    "voti5": "5,5/5,5 6,5/6,5 - 5,5/5,5 -",
+    "pg": 8,
+    "tit": 2
+   },
+   "6844": {
+    "mv": 5.67,
+    "fm": 5.71,
+    "qa": 6,
+    "pv": 12,
+    "gol": 0,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Fantasista dal baricentro basso, ma comunque ben strutturato fisicamente. Di piede destro, parliamo di un calciatore da 178 centimetri, molto agile e veloce, particolarmente abile nell'uno contro uno. Cerca spesso la porta, rientra quasi sempre sul piede preferito e ama svariare su tutto il fronte offensivo. In fase di non possesso non offre un grandissimo supporto in copertura. Molto frenetico ne",
+    "ult5": "T67 E14 E22 E30 E31",
+    "voti5": "5/5 6/6 6,5/7,5 6/6 5,5/5",
+    "pg": 12,
+    "tit": 6
+   },
+   "6869": {
+    "mv": 6.32,
+    "fm": 6.93,
+    "qa": 20,
+    "pv": 14,
+    "gol": 3,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore centrale dai movimenti sinuosi e leggiadri nonostante i 188 centimetri di altezza. Di piede destro, risulta sempre molto lucido e qualitativo nella gestione del possesso. Molto ferrato anche nel gioco aereo, stacca sempre con un ottimo tempismo. Non proprio velocissimo, negli 1vs1 difensivi è sempre molto cauto.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6,5/6,5 5/5 7,5/10,5 7/7 5/5",
+    "pg": 14,
+    "tit": 12
+   },
+   "6875": {
+    "mv": 6.31,
+    "fm": 7.5,
+    "qa": 29,
+    "pv": 13,
+    "gol": 4,
+    "ass": 4,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Ben strutturato fisicamente, nonostante i 186 centimetri di altezza riesce comunque a far emergere la grande tecnica di base a disposizione. Di piede mancino, può giocare praticamente su tutta la trequarti: ama partire leggermente più arretrato per impossessarsi della palla a difesa schierata e condurre la sfera fino al limite dell'area di rigore avversaria prima di decidere come concludere l'azio",
+    "ult5": "T73 T90 E33 T90 T90",
+    "voti5": "6/6 5/5 6/6 8/12 5/5",
+    "pg": 13,
+    "tit": 12
+   },
+   "6884": {
+    "mv": 6.17,
+    "fm": 6.67,
+    "qa": 13,
+    "pv": 9,
+    "gol": 1,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista di stampo offensivo che ama agire largo, sia a destra che a sinistra. Parte lontano dall'area, ma ci entra spesso: di piede mancino, se la cava benissimo anche con il destro. Alto 170 cm, risulta molto agile negli uno contro uno offensivi, ma naturalmente poco ferrato nel gioco aereo. Dotato di un'ottima tecnica e visione di gioco, tenta spesso l'imbucata per i compagni. In fase di ",
+    "ult5": "S2 S2 S4 E20 T70",
+    "voti5": "- - - 5,5/5,5 7/8",
+    "pg": 9,
+    "tit": 7
+   },
+   "6893": {
+    "mv": 6.11,
+    "fm": 6.11,
+    "qa": 8,
+    "pv": 9,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrale difensivo ben strutturato, alto 186 centimetri e di piede mancino. Lucido e diligente nella gestione del possesso, osa poco con la palla tra i piedi, ma non disdegna le verticalizzazioni. Non velocissimo, negli uno contro uno si limita a temporeggiare, affondando raramente l'intervento. Dotato di un ottimo stacco e un buon tempismo, sa farsi valere nel gioco aereo.",
+    "ult5": "T90 T90 T90 E21 S4",
+    "voti5": "6,5/6,5 5/5 6/6 6/6 -",
+    "pg": 10,
+    "tit": 7
+   },
+   "6908": {
+    "mv": 5.5,
+    "fm": 5.5,
+    "qa": 8,
+    "pv": 6,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centrocampista di piede destro, alto 189 cm. Si presenta come un calciatore che spicca dal punto di vista fisico e che sulla fisicità basa anche il suo approccio alla fase di non possesso. Pressing aggressivo e costante, che di conseguenza però non gli permette di gestire sempre con lucidità la sfera in fase di possesso. Poco dedito all'inserimento, si concentra tanto sulla fase difensiva. Può gio",
+    "ult5": "S2 S2 S4 E10 E14",
+    "voti5": "- - - - 6/6",
+    "pg": 7,
+    "tit": 4
+   },
+   "6956": {
+    "mv": 5.83,
+    "fm": 5.78,
+    "qa": 7,
+    "pv": 9,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrale di piede destro ben strutturato fisicamente. Alto 192 centimetri, può giocare sia da braccetto che da centrale in una linea difensiva a tre, ma preparato anche per una difesa a quattro. Abbastanza veloce e abile nel gioco aereo, presenta ancora ampi margini di miglioramento invece nella gestione del possesso. Nell'uno contro uno difensivo si presenta come un calciatore molto istintivo, ch",
+    "ult5": "S2 T88 T90 T90 T90",
+    "voti5": "- 6,5/6,5 6/5,5 6,5/6,5 5/5",
+    "pg": 9,
+    "tit": 9,
+    "rig": 2
+   },
+   "6966": {
+    "mv": 6,
+    "fm": 5.27,
+    "qa": 15,
+    "pv": 11,
+    "gs": 8,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Portiere classe 1995 di 188cm. Piede destro, risulta abbastanza abile nella gestione del possesso. Grazie anche alla sua altezza, risulta particolarmente ferrato nelle uscite, sia alte che basse. Un po' macchinoso quando si tratta di andare giù rapidamente, sicuramente meglio nel ribattere palloni alti.",
+    "ult5": "T90 S4 T90 T90 T90",
+    "voti5": "6/6 - 6/6 6/6 6/4",
+    "pg": 11,
+    "tit": 11
+   },
+   "6967": {
+    "mv": 6.21,
+    "fm": 7.07,
+    "qa": 12,
+    "pv": 7,
+    "gol": 2,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Esterno ben strutturato fisicamente. Alto 185 centimetri, si presenta come un calciatore molto abile anche nel gioco aere, particolarmente ferrato nel tempismo d'inserimento. Ama scappare alle spalle della difesa, ma non disdegna ovviamente l'1vs1. Ancora forse troppo indisciplinato tatticamente, offre in poche occasioni il raddoppio in copertura. Ama partire largo, preferibilmente a piede inverti",
+    "ult5": "S2 S2 S2 S4 E32",
+    "voti5": "- - - - 5,5/5,5",
+    "pg": 7,
+    "tit": 5
+   },
+   "6986": {
+    "mv": 5.6,
+    "fm": 5.5,
+    "qa": 3,
+    "pv": 5,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "La sua caratteristica principale è sicuramente quella di sapersi adattare. Difensore di 181 centimetri e di piede destro che può ricoprire serenamente qualsiasi ruolo della difesa: terzino o braccetto preferibilmente, ma allo stesso tempo anche quinto o addirittura centrale. Molto veloce, in costruzione si limita sempre ad una gestione del possesso molto basic. Negli uno contro uno difensivi tende",
+    "ult5": "E11 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 7,
+    "tit": 2
+   },
+   "6989": {
+    "mv": 5.82,
+    "fm": 6.32,
+    "qa": 11,
+    "pv": 11,
+    "gol": 2,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore centrale molto imponente dal punto di vista fisico. Data la sua altezza (194 cm) risulta particolarmente ferrato nel gioco aereo. Non sempre però attentissimo in marcatura. Dotato di una buona tecnica di base, spesso risulta troppo irruente nei contrasti e negli 1vs1 difensivi.",
+    "ult5": "T90 T90 T90 S4 S2",
+    "voti5": "5/5 6,5/6,5 5,5/5,5 - -",
+    "pg": 11,
+    "tit": 10
+   },
+   "7017": {
+    "mv": 6.21,
+    "fm": 7.71,
+    "qa": 29,
+    "pv": 14,
+    "gol": 7,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Centravanti di 186 centimetri e di piede destro. Dotato di un'ottima tecnica di base, si presenta come un attaccante molto agile e dinamico. Abile nel legare il gioco, sa dividersi bene tra il ruolo di regista offensivo e finalizzatore. Non ferratissimo nel gioco aereo, riesce però a compensare con un buon tempo d'inserimento. Sa muoversi sulla linea del fuorigioco, ma preferisce gestire il posses",
+    "ult5": "T90 T90 T90 T84 T90",
+    "voti5": "6,5/6,5 5/5 6/6 8/14 5/5",
+    "pg": 14,
+    "tit": 13,
+    "rig": 3
+   },
+   "7023": {
+    "mv": 5.89,
+    "fm": 7.11,
+    "qa": 18,
+    "pv": 14,
+    "gol": 6,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Centravanti imponente sotto l'aspetto fisico dall'alto dei suoi 192 centimetri. Ovviamente ferrato nel gioco aereo, ma allo stesso tempo anche abile nel gioco spalle alla porta. Dotato di una buona tecnica di base, di piede destro, offre sempre una mano in gestione del possesso. Attua un pressing offensivo sulla costruzione avversaria.",
+    "ult5": "T77 T86 T90 T80 T88",
+    "voti5": "7/10 7/10 5/5 5,5/5,5 8/14",
+    "pg": 14,
+    "tit": 12
+   },
+   "7071": {
+    "mv": 6.67,
+    "fm": 8.67,
+    "qa": 28,
+    "pv": 12,
+    "gol": 8,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Classico centravanti ben strutturato fisicamente, abilissimo spalle alla porta. Non proprio veloce, ma comunque ferrato nell'attacco alla profondità. Spicca nel gioco aereo anche grazie ai suoi 189 centimetri di altezza. In fase di non possesso applica spesso un pressing costante, ma non troppo aggressivo. Buon rifinitore, ma ovviamente si distingue per le sue doti da finalizzatore.",
+    "ult5": "E8 T72 T78 E32 E34",
+    "voti5": "- 7/9,5 8/17 6/6 8/14",
+    "pg": 14,
+    "tit": 9
+   },
+   "7078": {
+    "mv": 6.04,
+    "fm": 6.82,
+    "qa": 19,
+    "pv": 14,
+    "gol": 4,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Classe 2007, fantasista di piede mancino, dotato di una splendida tecnica di base. Ottima visione di gioco, funambolico negli 1vs1 offensivi, cerca spesso la conclusione. In fase di non possesso risulta parecchio aggressivo nel primo pressing, ma allo stesso tempo offre poco supporto invece in ripiego.",
+    "ult5": "T89 T90 T66 T68 T76",
+    "voti5": "7/10 6/6 5/5 5/5 6/6",
+    "pg": 14,
+    "tit": 14,
+    "rig": 2
+   },
+   "7126": {
+    "mv": 6.08,
+    "fm": 6.69,
+    "qa": 20,
+    "pv": 13,
+    "gol": 3,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Fantasista che può svariare in più posizioni, ma che predilige principalmente toccare tante volte il pallone. Un regista offensivo a tutti gli effetti, capace sia di rifinire per i propri compagni che di finalizzare mettendosi in proprio. In fase di non possesso si limita ad una copertura basica della propria posizione. Di piede destro, alto 172 centimetri.",
+    "ult5": "T85 T46 T88 T90 E32",
+    "voti5": "6,5/6,5 5,5/5,5 6,5/6,5 5,5/5,5 5,5/5,5",
+    "pg": 13,
+    "tit": 10
+   },
+   "7129": {
+    "mv": 5.88,
+    "fm": 5.88,
+    "qa": 5,
+    "pv": 4,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Esterno di stampo offensivo molto completo. Di piede destro, ma può agire serenamente su entrambe le corsie laterali. Di 185 centimetri, ama inserirsi senza palla e chiudere l'azione sul secondo pallo. Tanta gamba e corsa, sia per attaccare la porta che per offrire il proprio supporto in fase di non possesso.",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 4,
+    "tit": 1
+   },
+   "7131": {
+    "mv": 6.07,
+    "fm": 6.46,
+    "qa": 12,
+    "pv": 14,
+    "gol": 2,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Laterale destro che può agire serenamente sia come terzino che a tutta fascia. Completo, classico calciatore bifase. Di piede destro, incline alla sovrapposizione e molto abile nei cross. Anche ben strutturato fisicamente, dall'alto dei suoi 188 cm si presenta come un calciatore molto abile anche nel gioco aereo.",
+    "ult5": "T90 T61 T90 T82 T83",
+    "voti5": "6/6 6/6 6,5/6,5 5,5/5,5 7/10",
+    "pg": 14,
+    "tit": 13
+   },
+   "7181": {
+    "mv": 6.54,
+    "fm": 7.04,
+    "qa": 22,
+    "pv": 12,
+    "gol": 0,
+    "ass": 6,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Laterale di piede destro molto agile e veloce, dal baricentro molto basso. Dotato di buona tecnica, ama sovrapporsi sia internamente che esternamente. Non proprio un abile crossatore, risulta invece una spina nel fianco quando si inserisce per chiudere l'azione sul secondo palo. Grintoso, negli 1vs1 difensivi raramente tende a temporeggiare.",
+    "ult5": "T79 T90 E34 T70 T14",
+    "voti5": "6,5/7,5 6,5/6,5 8/11 6,5/6,5 6,5/6,5",
+    "pg": 13,
+    "tit": 10
+   },
+   "7219": {
+    "mv": 5.5,
+    "fm": 5.5,
+    "qa": 4,
+    "pv": 9,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Laterale di piede mancino alto 190 centimetri. Esterno di grande spinta, sempre puntuale nelle sovrapposizioni. Bravo nel gioco aereo e parecchio lucido in marcatura, ha ampi margini di miglioramento invece negli 1vs1 difensivi.",
+    "ult5": "T90 T90 E2 S4 S4",
+    "voti5": "5/5 6/6 - - -",
+    "pg": 10,
+    "tit": 6
+   },
+   "7220": {
+    "mv": 6.18,
+    "fm": 6.64,
+    "qa": 14,
+    "pv": 11,
+    "gol": 1,
+    "ass": 3,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Laterale di piede destro che può agire serenamente come terzino, ma anche a tutta fascia. Di 180 centimetri, ama molto sovrapporsi sia internamente che esternamente. Buon crossatore, in fase difensiva risulta però spesso molto irruente. Basico con la palla tra i piedi, aggressivo nel pressing.",
+    "ult5": "T71 T90 T40 S2 E31",
+    "voti5": "6/6 6,5/6,5 6/6 - 5,5/5,5",
+    "pg": 11,
+    "tit": 8
+   },
+   "7223": {
+    "mv": 6,
+    "fm": 6.43,
+    "qa": 10,
+    "pv": 7,
+    "gol": 1,
+    "ass": 1,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Fantasista di piede mancino che può serenamente agire sia lateralmente che in posizione centrale. Abile nel dribbling e dotato di un'ottima visione di gioco. In fase di non possesso si limita ad una copertura basica della propria zona di competenza, senza un pressing particolarmente offensivo.",
+    "ult5": "E29 T74 T13 S2 S2",
+    "voti5": "5,5/5,5 5,5/5 - - -",
+    "pg": 8,
+    "tit": 4
+   },
+   "7311": {
+    "mv": 6,
+    "fm": 6.18,
+    "qa": 12,
+    "pv": 14,
+    "gol": 1,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Classico regista dotato di una grande qualità tecnica e di un'ottima visione di gioco. Dal baricentro basso (180 cm) e di piede mancino. Sempre ben posizionato, risulta un giocane promettente e abbastanza completo. Non proprio velocissimo, supporta davvero poco la manovra offensiva.",
+    "ult5": "T90 T78 T90 T74 T81",
+    "voti5": "5,5/5,5 6/6 5,5/5,5 6/6 5,5/5",
+    "pg": 14,
+    "tit": 14
+   },
+   "7314": {
+    "mv": 6.5,
+    "fm": 7.08,
+    "qa": 18,
+    "pv": 12,
+    "gol": 2,
+    "ass": 2,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Centrocampista mancino dal baricentro basso, di piede mancino e dalla qualità importante soprattutto al limite dell'area avversaria. Dotato di una buona visione di gioco, spicca anche per balistica. Pecca invece nella fase difensiva, dove non garantisce tanta attenzione. Poco offensivo nel pressing, si limita a coprire la propria zona di campo in fase di non possesso.",
+    "ult5": "T90 T90 T90 S2 S2",
+    "voti5": "6,5/6,5 6,5/6,5 7/8 - -",
+    "pg": 12,
+    "tit": 12,
+    "rig": 2
+   },
+   "7332": {
+    "mv": 6.07,
+    "fm": 4.5,
+    "qa": 9,
+    "pv": 14,
+    "gs": 22,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore che spicca per struttura fisica, grazie anche ai suoi 188 centimetri risulta parecchio ferrato soprattutto nelle uscite alte. Non proprio reattivissimo tra i pali, soprattutto in presa bassa. Si limita ad una gestione basica del possesso con i piedi.",
+    "ult5": "T90 T90 T90 T90 T90",
+    "voti5": "6,5/5,5 6/4 6,5/6,5 5,5/1,5 6/4",
+    "pg": 14,
+    "tit": 14
+   },
+   "7337": {
+    "mv": 0,
+    "fm": 0,
+    "qa": 1,
+    "pv": 0,
+    "gs": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore di 194 centimetri, imponente per struttura fisica. Sempre molto attento e puntuale nelle uscite alte. Non dotato di grandissimi riflessi, ma sempre ben posizionato. In fase di possesso si limita ad una gestione molto basilare con i piedi.",
+    "ult5": "S4 S4 S4 S4 S4",
+    "voti5": "- - - - -",
+    "pg": 0,
+    "tit": 0
+   },
+   "7347": {
+    "mv": 5.71,
+    "fm": 6.04,
+    "qa": 10,
+    "pv": 14,
+    "gol": 2,
+    "ass": 0,
+    "amm": 1,
+    "esp": 1,
+    "desc": "Attaccante molto duttile, capace di spaziare praticamente su tutto il fronte offensivo. Sa allargarsi e giocare di supporto, ma anche occupare bene l'area di rigore e farsi sentire nei duelli con i difensori. Ferrato nel gioco aereo, non disdegna anche l'attacco alla profondità. Di piede mancino, non predilige attuare un pressing particolarmente offensivo.",
+    "ult5": "E31 E45 E44 T64 T90",
+    "voti5": "5,5/5,5 5,5/5,5 5,5/5,5 5,5/5,5 5/7",
+    "pg": 14,
+    "tit": 6
+   },
+   "7351": {
+    "mv": 6.12,
+    "fm": 6.12,
+    "qa": 6,
+    "pv": 4,
+    "gol": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Fantasista di stampo offensivo che ama spaziare sul fronte della trequarti, soprattutto lateralmente. Molto abile nell'uno contro uno, ama agire sulla corsia mancina, a piede invertito. Buona visione di gioco, non particolarmente aggressivo in fase di pressing. Non molto fisico, ma spicca per velocità e agilità.",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 4,
+    "tit": 2
+   },
+   "7414": {
+    "mv": 6.27,
+    "fm": 6.59,
+    "qa": 16,
+    "pv": 11,
+    "gol": 1,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Laterale di piede mancino dal baricentro molto basso. Alto 172 cm, ovviamente pecca nel gioco aereo e in marcatura, molto irruente negli 1vs1 difensivi. Molto propositivo e offensivo, sempre puntuale nel supportare la manovra d’attacco. Dotato di grandi mezzi tecnici, sempre lucido e qualitativo nello stretto.",
+    "ult5": "T90 E17 T90 E54 E20",
+    "voti5": "6/5,5 6/6 6,5/6,5 6/6 6/6",
+    "pg": 12,
+    "tit": 5
+   },
+   "7436": {
+    "mv": 6.12,
+    "fm": 6.67,
+    "qa": 15,
+    "pv": 12,
+    "gol": 2,
+    "ass": 1,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Fantasista di piede destro, ma molto abile anche con il mancino. Ama partire largo per poi accentrarsi ed incidere, spesso puntando la porta. Funambolico negli 1vs1, offre allo stesso tempo poco sostegno in ripiego. Senza palla è parecchio aggressivo in fase di pressing.",
+    "ult5": "T72 E33 T46 E20 T83",
+    "voti5": "7,5/10 6/6 5,5/5,5 5,5/5,5 7/10",
+    "pg": 13,
+    "tit": 8
+   },
+   "7472": {
+    "mv": 6.64,
+    "fm": 7.82,
+    "qa": 22,
+    "pv": 14,
+    "gol": 5,
+    "ass": 2,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Centrocampista che spicca per qualità tecnica e visione di gioco. Uno specialista dei piazzati, non particolarmente dinamico, ma comunque sempre ben posizionato. Intelligente sotto l’aspetto tattico, si presenta come il classico regista che offre il via alla costruzione dell’azione. Di piede destro, 180 cm, non spicca per fisicità.",
+    "ult5": "T90 T90 T76 T78 T90",
+    "voti5": "7,5/10,5 6,5/6,5 5/4,5 6,5/6,5 6,5/6,5",
+    "pg": 14,
+    "tit": 14,
+    "rig": 1
+   },
+   "7529": {
+    "mv": 6,
+    "fm": 6,
+    "qa": 5,
+    "pv": 5,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Difensore di piede mancino che predilige agire soprattutto nella posizione di braccetto sx, pronto a staccarsi sempre con una certa frequenza per supportare la manovra. In fase di non possesso tende molto spesso a temporeggiare. Con la palla tra i piedi ha molta dimestichezza, ama andare in progressione e verticalizzare per i compagni. Ferrato nel gioco aereo.",
+    "ult5": "E6 E14 E6 E20 T90",
+    "voti5": "- - - 6/6 6/6",
+    "pg": 9,
+    "tit": 3
+   },
+   "7547": {
+    "mv": 5.5,
+    "fm": 5.4,
+    "qa": 5,
+    "pv": 5,
+    "gol": 0,
+    "ass": 0,
+    "amm": 1,
+    "esp": 0,
+    "desc": "Attaccante dal baricentro basso (186 cm), ma comunque ben strutturato fisicamente. Disponibile nel legare il gioco, ma propenso per lo più ad attaccare la profondità. Dotato di una buona tecnica di base, in fase di non possesso predilige attuare un pressing abbastanza aggressivo.",
+    "ult5": "E1 E25 S4 S4 E1",
+    "voti5": "- 5,5/5,5 - - -",
+    "pg": 8,
+    "tit": 0,
+    "rig": 2
+   },
+   "7556": {
+    "mv": 6.54,
+    "fm": 7.88,
+    "qa": 27,
+    "pv": 12,
+    "gol": 5,
+    "ass": 1,
+    "amm": 0,
+    "esp": 0,
+    "desc": "Calciatore dal talento cristallino, classe 2007, dal baricentro basso (168 cm), molto agile. Abilissimo nello stretto, più veloce con il pallone tra i piedi che senza palla. Non particolarmente aggressivo in fase di pressing, è dotato di una grande visione di gioco e di una splendida tecnica di base. Brillante negli 1vs1, risulta sempre imprevedibile con il pallone tra i piedi.",
+    "ult5": "T59 T65 T84 T88 T46",
+    "voti5": "7/10 7/10 7/10 7/8 5,5/5,5",
+    "pg": 12,
+    "tit": 8
+   },
+   "7603": {
+    "mv": 0,
+    "fm": 0,
+    "qa": 1,
+    "pv": 0,
+    "gs": 0,
+    "ass": 0,
+    "amm": 0,
+    "esp": 0,
+    "rp": 0,
+    "desc": "Estremo difensore che spicca ovviamente, soprattutto, per l'imponente struttura fisica dall'alto dei suoi 195 centimetri di altezza. Dotato di un buon posizionamento, ha ampi margini di miglioramento sulle uscite invece, sia alte che basse. Molto confident in fase di possesso nella gestione con i piedi.",
+    "ult5": "S2 S2 S2 S2 S2",
+    "voti5": "- - - - -",
+    "pg": 0,
+    "tit": 0
+   },
+   "7623": {
+    "mv": 5.56,
+    "fm": 5.44,
+    "qa": 4,
+    "pv": 8,
+    "gol": 0,
+    "ass": 0,
+    "amm": 2,
+    "esp": 0,
+    "desc": "Ala d'attacco di piede destro, ma pronto a giocare su entrambe le corsie laterali. Abile in progressione, abbastanza agile e dal baricentro basso (170 cm). Non abilissimo nell'uno contro uno, è un calciatore che spicca anche per freddezza e opportunismo in area di rigore. In fase di non possesso è abbastanza aggressivo, specialmente nel primo pressing.",
+    "ult5": "E27 E4 T66 S4 S4",
+    "voti5": "6/5,5 - 5/5 - -",
+    "pg": 10,
+    "tit": 2
+   }
+  },
+  "schede_nota": "Schede Fantacalcio.it lette l'11/12 (media voto, fantamedia, quotazione, statistiche, ultime 5, descrizione) e rigoristi Fantacalcio.it.",
+  "costi_letti": "2026-12-11"
+ },
+ "squadra": "BERLING-11",
+ "aggiornato": "2026-12-11T11:00:00+01:00",
+ "fonti": [
+  {
+   "nome": "Probabili Fantacalcio.it",
+   "url": "https://www.fantacalcio.it/probabili-formazioni-serie-a",
+   "nota": "percentuali e infortuni, agg. 11/12 07:57-10:53"
+  },
+  {
+   "nome": "Rigoristi Fantacalcio.it",
+   "url": "https://www.fantacalcio.it/rigoristi-serie-a",
+   "nota": "gerarchie ufficiose"
+  },
+  {
+   "nome": "Leghe Fantacalcio",
+   "url": "https://leghe.fantacalcio.it/zio-ricky-enjoyers/view/competition/518897/lineup",
+   "nota": "formazione salvata, FM e MV stagionali"
+  },
+  {
+   "nome": "Fanta Brain",
+   "url": "https://fanta-brain.com/giocatori",
+   "nota": "xFM e titolarità stagionale, dati del 10/12"
+  },
+  {
+   "nome": "Goal.com su Sucic rigorista",
+   "url": "https://www.goal.com/it/notizie/chi-e-il-rigorista-dell-inter-senza-calhanoglu-non-tira-lautaro-martinez-perche-chivu-ha-scelto-sucic/bltb517d150f4243698",
+   "nota": "3 rigori su 3 senza Calhanoglu"
+  },
+  {
+   "nome": "FotMob statistiche Serie A",
+   "url": "https://www.fotmob.com/leagues/55/stats/serie",
+   "nota": "gol, assist, xG e xA stagionali (Goncalves stimato: non compare nelle classifiche xG/xA)"
+  },
+  {
+   "nome": "Notizie di calciomercato",
+   "url": "https://www.tuttomercatoweb.com/serie-a/lazio-sirene-premier-league-noslin-lotito-chiede-25-30-2302002",
+   "nota": "TMW, Calcionews24, Affaritaliani, FantaMaster: novembre-dicembre 2026"
+  },
+  {
+   "nome": "Fantacalcio.it schede giocatore",
+   "url": "https://www.fantacalcio.it/serie-a/squadre",
+   "nota": "titolare/entrato e minuti delle ultime 5 giornate"
+  },
+  {
+   "nome": "Radiomercato",
+   "url": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
+   "nota": "Stadiosport 10/12, Sportivo24 11/12, TMW 07/12, Milannews24 09/12"
+  }
+ ],
+ "partite": [
+  {
+   "id": "UDI-FRO",
+   "casa": "udinese",
+   "trasf": "frosinone",
+   "ko": "2026-12-11T20:45:00+01:00"
+  },
+  {
+   "id": "CAG-VEN",
+   "casa": "cagliari",
+   "trasf": "venezia",
+   "ko": "2026-12-12T15:00:00+01:00"
+  },
+  {
+   "id": "LEC-SAS",
+   "casa": "lecce",
+   "trasf": "sassuolo",
+   "ko": "2026-12-12T18:00:00+01:00"
+  },
+  {
+   "id": "COM-BOL",
+   "casa": "como",
+   "trasf": "bologna",
+   "ko": "2026-12-12T20:45:00+01:00"
+  },
+  {
+   "id": "LAZ-ROM",
+   "casa": "lazio",
+   "trasf": "roma",
+   "ko": "2026-12-13T12:30:00+01:00"
+  },
+  {
+   "id": "INT-TOR",
+   "casa": "inter",
+   "trasf": "torino",
+   "ko": "2026-12-13T15:00:00+01:00"
+  },
+  {
+   "id": "PAR-FIO",
+   "casa": "parma",
+   "trasf": "fiorentina",
+   "ko": "2026-12-13T18:00:00+01:00"
+  },
+  {
+   "id": "NAP-MIL",
+   "casa": "napoli",
+   "trasf": "milan",
+   "ko": "2026-12-13T20:45:00+01:00"
+  },
+  {
+   "id": "ATA-GEN",
+   "casa": "atalanta",
+   "trasf": "genoa",
+   "ko": "2026-12-14T18:30:00+01:00"
+  },
+  {
+   "id": "JUV-MON",
+   "casa": "juventus",
+   "trasf": "monza",
+   "ko": "2026-12-14T20:45:00+01:00"
+  }
+ ],
+ "classifica": [
+  "lazio",
+  "roma",
+  "inter",
+  "milan",
+  "como",
+  "frosinone",
+  "juventus",
+  "bologna",
+  "napoli",
+  "atalanta",
+  "genoa",
+  "cagliari",
+  "torino",
+  "monza",
+  "lecce",
+  "fiorentina",
+  "venezia",
+  "sassuolo",
+  "udinese",
+  "parma"
+ ],
+ "salvata": {
+  "modulo": "3-5-2",
+  "titolari": [
+   "svilar",
+   "couto",
+   "hermoso",
+   "doekhi",
+   "sucic",
+   "goncalves",
+   "pisilli",
+   "zaniolo",
+   "zaccagni",
+   "malen",
+   "kvernadze"
+  ],
+  "panchina": [
+   "caprile",
+   "lucumi",
+   "valeri",
+   "vojvoda",
+   "kabasele",
+   "kessie",
+   "mckennie",
+   "bernabe",
+   "beto",
+   "piccoli",
+   "adams",
+   "sulemana"
+  ],
+  "letta": "2026-12-11T17:30:00+01:00"
+ },
+ "giocatori": [
+  {
+   "id": "svilar",
+   "nome": "Svilar",
+   "r": "P",
+   "club": "roma",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 5.51,
+   "fm": 5.8,
+   "mv": 6.4,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Titolare nel derby in trasferta. Roma seconda miglior difesa (12 gol subiti).",
+   "pg": 8,
+   "min": 720,
+   "xg": 0,
+   "xa": 0,
+   "tit": 88,
+   "ult5": "S2 S2 T90 T90 T90",
+   "voti5": "- - 7/6 6/6 6/5"
+  },
+  {
+   "id": "caprile",
+   "nome": "Caprile",
+   "r": "P",
+   "club": "cagliari",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 4.88,
+   "fm": 4.9,
+   "mv": 6.4,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Titolare in casa col Venezia, penultimo attacco del campionato (10 gol fatti).",
+   "pg": 14,
+   "min": 1260,
+   "xg": 0,
+   "xa": 0,
+   "tit": 90,
+   "ult5": "T90 T90 T90 T90 T90",
+   "voti5": "6,5/4,5 7,5/7,5 6,5/4,5 4,5/3,5 6,5/3,5"
+  },
+  {
+   "id": "gollini",
+   "nome": "Gollini",
+   "r": "P",
+   "club": "roma",
+   "p": 5,
+   "stato": "pan",
+   "xfm": 5.06,
+   "fm": 5.0,
+   "mv": 6.4,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Secondo di Svilar.",
+   "pg": 5,
+   "min": 450,
+   "xg": 0,
+   "xa": 0,
+   "tit": 10,
+   "ult5": "T90 S2 S4 S4 S4",
+   "voti5": "6/4 - - - -"
+  },
+  {
+   "id": "hermoso",
+   "nome": "Hermoso",
+   "r": "D",
+   "club": "roma",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 6.42,
+   "fm": 6.8,
+   "mv": 6.4,
+   "rig": 0,
+   "g": 2,
+   "a": 0,
+   "news": "Titolare fisso nella difesa a tre di Gasperini.",
+   "pg": 12,
+   "min": 886,
+   "xg": 0.6,
+   "xa": 1.4,
+   "tit": 81,
+   "ult5": "T84 T76 T90 T70 S4",
+   "voti5": "6/6 7,5/10,5 6,5/6,5 7/7 -"
+  },
+  {
+   "id": "couto",
+   "nome": "Couto",
+   "r": "D",
+   "club": "como",
+   "p": 75,
+   "stato": "tit",
+   "xfm": 6.21,
+   "fm": 6.2,
+   "mv": 6.0,
+   "rig": 0,
+   "g": 0,
+   "a": 4,
+   "news": "Titolare a destra, Como in casa col Bologna.",
+   "pg": 13,
+   "min": 1087,
+   "xg": 0.3,
+   "xa": 1.7,
+   "tit": 76,
+   "ult5": "T82 T73 T90 T90 T90",
+   "voti5": "6,5/6,5 5,5/5,5 7/9 6,5/6,5 4,5/4,5"
+  },
+  {
+   "id": "doekhi",
+   "nome": "Doekhi",
+   "r": "D",
+   "club": "lazio",
+   "p": 75,
+   "stato": "tit",
+   "xfm": 6.18,
+   "fm": 6.4,
+   "mv": 6.3,
+   "rig": 0,
+   "g": 0,
+   "a": 1,
+   "news": "Titolare al centro con Provstgaard, Lazio prima con la miglior difesa.",
+   "pg": 7,
+   "min": 569,
+   "xg": 1,
+   "xa": 0.2,
+   "tit": 65,
+   "ult5": "S4 S4 T90 T90 T66",
+   "voti5": "- - 6,5/6,5 6,5/6,5 6/6"
+  },
+  {
+   "id": "valeri",
+   "nome": "Valeri",
+   "r": "D",
+   "club": "parma",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 6.04,
+   "fm": 5.9,
+   "mv": 5.9,
+   "rig": 3,
+   "g": 0,
+   "a": 0,
+   "news": "Titolare a tutta fascia. Terzo nella lista rigoristi del Parma.",
+   "pg": 13,
+   "min": 1110,
+   "xg": 0.2,
+   "xa": 2.9,
+   "tit": 76,
+   "ult5": "T90 T90 T90 S4 T90",
+   "voti5": "6,5/6,5 5,5/5,5 5/4,5 - 6,5/6,5"
+  },
+  {
+   "id": "lucumi",
+   "nome": "Lucumì",
+   "r": "D",
+   "club": "juventus",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 5.91,
+   "fm": 5.7,
+   "mv": 5.8,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Titolare nella difesa a tre, Juve in casa col Monza (14°).",
+   "pg": 11,
+   "min": 911,
+   "xg": 0.3,
+   "xa": 0.3,
+   "tit": 68,
+   "ult5": "T72 T89 S4 T90 S4",
+   "voti5": "6/5,5 5/5 - 6/6 -"
+  },
+  {
+   "id": "vojvoda",
+   "nome": "Vojvoda",
+   "r": "D",
+   "club": "udinese",
+   "p": 60,
+   "stato": "tit",
+   "xfm": 5.88,
+   "fm": 5.5,
+   "mv": 5.5,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Ballottaggio con Palma (60-40). Si gioca stasera alle 20:45.",
+   "pg": 14,
+   "min": 1016,
+   "xg": 0.4,
+   "xa": 1.4,
+   "tit": 70,
+   "ult5": "T90 T90 E10 T61 T83",
+   "voti5": "5/5 5,5/5,5 - 6/6 5/5"
+  },
+  {
+   "id": "kabasele",
+   "nome": "Kabasele",
+   "r": "D",
+   "club": "udinese",
+   "p": 80,
+   "stato": "tit",
+   "xfm": 5.72,
+   "fm": 5.2,
+   "mv": 5.4,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Guida la difesa friulana. Udinese 19ª con 30 gol subiti.",
+   "pg": 10,
+   "min": 766,
+   "xg": 0.5,
+   "xa": 0.2,
+   "tit": 66,
+   "ult5": "T90 E15 T87 T90 T90",
+   "voti5": "4/4 5,5/5,5 6/6 6,5/6,5 4,5/2,5"
+  },
+  {
+   "id": "marusic",
+   "nome": "Marusic",
+   "r": "D",
+   "club": "lazio",
+   "p": 0,
+   "stato": "out",
+   "xfm": 6.02,
+   "fm": 6.0,
+   "mv": 6.0,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Infortunato: problema muscolare, rientro da inizio gennaio.",
+   "pg": 1,
+   "min": 19,
+   "xg": 0,
+   "xa": 0,
+   "tit": 42,
+   "ult5": "S2 S4 S2 S2 S2",
+   "voti5": "- - - - -"
+  },
+  {
+   "id": "zaccagni",
+   "nome": "Zaccagni",
+   "r": "C",
+   "club": "lazio",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 7.11,
+   "fm": 7.5,
+   "mv": 6.5,
+   "rig": 1,
+   "g": 3,
+   "a": 7,
+   "news": "Titolare e primo rigorista della Lazio. 5 assist in stagione.",
+   "pg": 12,
+   "min": 990,
+   "xg": 4.3,
+   "xa": 3.3,
+   "tit": 84,
+   "ult5": "T55 S2 S2 T70 T76",
+   "voti5": "6/6 - - 7/9 7/10"
+  },
+  {
+   "id": "zaniolo",
+   "nome": "Zaniolo",
+   "r": "C",
+   "club": "udinese",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 6.87,
+   "fm": 6.7,
+   "mv": 6.0,
+   "rig": 3,
+   "g": 2,
+   "a": 1,
+   "news": "Falso nove contro il Frosinone, Davis infortunato. Batte le punizioni, terzo rigorista.",
+   "pg": 9,
+   "min": 645,
+   "xg": 1.9,
+   "xa": 1.7,
+   "tit": 73,
+   "ult5": "T67 T75 T80 T89 T90",
+   "voti5": "6/9 5,5/5,5 7/10 7/8 5/5"
+  },
+  {
+   "id": "kessie",
+   "nome": "Kessiè",
+   "r": "C",
+   "club": "atalanta",
+   "p": 50,
+   "stato": "dub",
+   "xfm": 6.78,
+   "fm": 6.8,
+   "mv": 6.0,
+   "rig": 1,
+   "g": 3,
+   "a": 0,
+   "news": "Acciaccato (lombalgia), prova a recuperare in extremis. Se non ce la fa gioca Gaetano. Primo rigorista. Si gioca lunedì.",
+   "pg": 8,
+   "min": 514,
+   "xg": 3.5,
+   "xa": 0.2,
+   "tit": 63,
+   "ult5": "S2 E7 T90 T90 T83",
+   "voti5": "- - 6,5/9,5 5/2 6,5/9"
+  },
+  {
+   "id": "pisilli",
+   "nome": "Pisilli",
+   "r": "C",
+   "club": "roma",
+   "p": 45,
+   "stato": "pan",
+   "xfm": 6.69,
+   "fm": 7.1,
+   "mv": 6.2,
+   "rig": 0,
+   "g": 3,
+   "a": 0,
+   "news": "Parte dalla panchina: in mezzo Cristante e Koné. Insidia Dybala sulla trequarti solo come terza scelta.",
+   "pg": 13,
+   "min": 462,
+   "xg": 1.4,
+   "xa": 0.8,
+   "tit": 61,
+   "ult5": "E31 E25 E6 E2 E8",
+   "voti5": "6/6 6,5/6,5 - - -"
+  },
+  {
+   "id": "sucic",
+   "nome": "Sucic P.",
+   "r": "C",
+   "club": "inter",
+   "p": 60,
+   "stato": "bal",
+   "xfm": 6.64,
+   "fm": 6.9,
+   "mv": 6.2,
+   "rig": 1,
+   "g": 3,
+   "a": 0,
+   "news": "Ballottaggio con Barella (45-55). Senza Calhanoglu e Zielinski è il rigorista di fatto: 3 su 3 con Chivu.",
+   "pg": 13,
+   "min": 755,
+   "xg": 2.9,
+   "xa": 1.2,
+   "tit": 63,
+   "ult5": "T90 E9 E57 T90 T90",
+   "voti5": "5/5 - 7/10 7/10 5,5/5"
+  },
+  {
+   "id": "goncalves",
+   "nome": "Goncalves P.",
+   "r": "C",
+   "club": "fiorentina",
+   "p": 80,
+   "stato": "tit",
+   "xfm": 6.56,
+   "fm": 6.3,
+   "mv": 6.1,
+   "rig": 1,
+   "g": 0,
+   "a": 0,
+   "news": "Titolare a Parma contro l'ultima in classifica. Primo rigorista della Fiorentina.",
+   "pg": 10,
+   "min": 700,
+   "xg": 0.8,
+   "xa": 0.8,
+   "tit": 65,
+   "ult5": "E13 T65 T45 E44 T76",
+   "voti5": "7/8 6,5/7,5 6/6 6/6 6,5/6"
+  },
+  {
+   "id": "mckennie",
+   "nome": "McKennie",
+   "r": "C",
+   "club": "juventus",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 6.44,
+   "fm": 6.2,
+   "mv": 6.0,
+   "rig": 0,
+   "g": 1,
+   "a": 0,
+   "news": "Titolare a destra, Juve in casa col Monza. Si gioca lunedì sera.",
+   "pg": 11,
+   "min": 883,
+   "xg": 1.5,
+   "xa": 1,
+   "tit": 77,
+   "ult5": "T46 T78 T90 T90 T90",
+   "voti5": "5,5/5,5 6/6 6,5/6,5 5,5/5,5 6,5/6,5"
+  },
+  {
+   "id": "bernabe",
+   "nome": "Bernabè",
+   "r": "C",
+   "club": "parma",
+   "p": 55,
+   "stato": "bal",
+   "xfm": 6.1,
+   "fm": 5.3,
+   "mv": 5.6,
+   "rig": 1,
+   "g": 0,
+   "a": 0,
+   "news": "Ballottaggio con Ordonez (55-45) per la squalifica di Fabbian. Primo rigorista del Parma.",
+   "pg": 8,
+   "min": 429,
+   "xg": 0.9,
+   "xa": 1,
+   "tit": 63,
+   "ult5": "S2 S2 S4 E31 S4",
+   "voti5": "- - - 5,5/5,5 -"
+  },
+  {
+   "id": "malen",
+   "nome": "Malen",
+   "r": "A",
+   "club": "roma",
+   "p": 90,
+   "stato": "tit",
+   "xfm": 8.54,
+   "fm": 9.6,
+   "mv": 6.7,
+   "rig": 1,
+   "g": 13,
+   "a": 3,
+   "news": "Titolare e primo rigorista della Roma. Capocannoniere della tua rosa.",
+   "pg": 13,
+   "min": 832,
+   "xg": 12.9,
+   "xa": 0.8,
+   "tit": 92,
+   "ult5": "T59 T76 T90 T46 E44",
+   "voti5": "7/10 6,5/7,5 9/21 7,5/11,5 5/1,5"
+  },
+  {
+   "id": "kvernadze",
+   "nome": "Kvernadze",
+   "r": "A",
+   "club": "frosinone",
+   "p": 35,
+   "stato": "dub",
+   "xfm": 6.87,
+   "fm": 7.5,
+   "mv": 6.6,
+   "rig": 0,
+   "g": 3,
+   "a": 4,
+   "news": "In dubbio (peroneo). Punta alla convocazione, al massimo dalla panchina: Zerbin favorito 55-45.",
+   "pg": 13,
+   "min": 1037,
+   "xg": 2.8,
+   "xa": 2.3,
+   "tit": 84,
+   "ult5": "T80 T65 T63 T74 S2",
+   "voti5": "7/8 5/5 6/6 6/6 -"
+  },
+  {
+   "id": "piccoli",
+   "nome": "Piccoli",
+   "r": "A",
+   "club": "bologna",
+   "p": 55,
+   "stato": "bal",
+   "xfm": 6.5,
+   "fm": 6.2,
+   "mv": 5.9,
+   "rig": 0,
+   "g": 1,
+   "a": 0,
+   "news": "Ballottaggio con Odgaard (55-45), Bologna a Como.",
+   "pg": 11,
+   "min": 536,
+   "xg": 1.8,
+   "xa": 0.1,
+   "tit": 67,
+   "ult5": "S2 E31 E5 E24 E26",
+   "voti5": "- 6/6 - 5,5/5,5 6,5/6,5"
+  },
+  {
+   "id": "beto",
+   "nome": "Beto",
+   "r": "A",
+   "club": "fiorentina",
+   "p": 40,
+   "stato": "pan",
+   "xfm": 6.48,
+   "fm": 5.9,
+   "mv": 5.8,
+   "rig": 3,
+   "g": 0,
+   "a": 2,
+   "news": "Parte dalla panchina, davanti c'è Pellegrino.",
+   "pg": 12,
+   "min": 246,
+   "xg": 2.3,
+   "xa": 0.1,
+   "tit": 61,
+   "ult5": "E13 E4 E24 E22 E2",
+   "voti5": "6/6 - 6/6 5,5/5,5 6/7"
+  },
+  {
+   "id": "sulemana",
+   "nome": "Sulemana K.",
+   "r": "A",
+   "club": "atalanta",
+   "p": 30,
+   "stato": "pan",
+   "xfm": 6.39,
+   "fm": 5.5,
+   "mv": 5.5,
+   "rig": 0,
+   "g": 0,
+   "a": 0,
+   "news": "Riserva, entra solo a partita in corso.",
+   "pg": 3,
+   "min": 36,
+   "xg": 0,
+   "xa": 0.1,
+   "tit": 35,
+   "ult5": "E23 S4 S4 S4 E7",
+   "voti5": "5,5/5,5 - - - -"
+  },
+  {
+   "id": "adams",
+   "nome": "Adams A.",
+   "r": "A",
+   "club": "venezia",
+   "p": 60,
+   "stato": "bal",
+   "xfm": 6.33,
+   "fm": 6.1,
+   "mv": 5.7,
+   "rig": 3,
+   "g": 2,
+   "a": 0,
+   "news": "Ballottaggio con Adorante (60-40), che arriva da una doppietta. Venezia a Cagliari.",
+   "pg": 14,
+   "min": 1186,
+   "xg": 4.6,
+   "xa": 0.6,
+   "tit": 87,
+   "ult5": "T90 T90 T87 T71 T84",
+   "voti5": "5,5/5,5 5,5/5,5 5/5 5,5/5,5 5,5/5,5"
+  }
+ ],
+ "live": {
+  "zaniolo": {
+   "v": 6.5,
+   "fv": 9.0,
+   "b": [
+    "golFatto",
+    "ammonito"
+   ]
+  },
+  "vojvoda": {
+   "v": 6.5,
+   "fv": 7.5,
+   "b": [
+    "assist"
+   ]
+  }
+ },
+ "crediti": 9,
+ "rosa_qa": {
+  "marusic": [
+   1,
+   1
+  ],
+  "sulemana": [
+   2,
+   2
+  ],
+  "kabasele": [
+   1,
+   3
+  ],
+  "beto": [
+   24,
+   9
+  ],
+  "bernabe": [
+   4,
+   3
+  ],
+  "gollini": [
+   1,
+   7
+  ],
+  "vojvoda": [
+   1,
+   4
+  ],
+  "piccoli": [
+   1,
+   9
+  ],
+  "lucumi": [
+   1,
+   5
+  ]
+ },
+ "svincolati": [
+  {
+   "id": "varela",
+   "nome": "Varela G.",
+   "r": "A",
+   "club": "monza",
+   "pg": 13,
+   "min": 1119,
+   "xg": 7.5,
+   "g": 12,
+   "xa": 0.7,
+   "a": 1,
+   "mv": 6.9,
+   "fm": 9.7,
+   "qa": 25,
+   "p": 60,
+   "rig": 2,
+   "nota": "12 gol, secondo marcatore della Serie A. Noie muscolari in settimana.",
+   "top": 4,
+   "merc": "Il più forte ma il più rischioso: il Monza valuta offerte da 25 milioni a gennaio. Su di lui ci sono Napoli e Juve, ma anche Tottenham e Brighton (Calcionews24 16/11, TMW 03/12).",
+   "ult5": "T71 T90 T90 T90 T90",
+   "voti5": "7/10 5,5/5,5 8/14 5,5/5,5 8/11"
+  },
+  {
+   "id": "noslin",
+   "nome": "Noslin",
+   "r": "A",
+   "club": "lazio",
+   "pg": 13,
+   "min": 887,
+   "xg": 2.8,
+   "g": 6,
+   "xa": 1.1,
+   "a": 5,
+   "mv": 6.5,
+   "fm": 8.5,
+   "qa": 22,
+   "p": 90,
+   "rig": 0,
+   "nota": "Titolare nel tridente della capolista. 6 gol e 5 assist.",
+   "top": 1,
+   "merc": "Resta: Lotito chiede 25-30 milioni a chi lo cerca dalla Premier, e a gennaio dalla Lazio dovrebbero partire Cataldi e Cancellieri, non lui (TMW 09/12).",
+   "ult5": "T90 T90 T83 T70 T66",
+   "voti5": "6,5/7,5 6,5/7,5 7,5/13,5 5/5 6,5/7,5"
+  },
+  {
+   "id": "osmajic",
+   "nome": "Osmajic",
+   "r": "A",
+   "club": "genoa",
+   "pg": 13,
+   "min": 1064,
+   "xg": 4.6,
+   "g": 6,
+   "xa": 0.3,
+   "a": 1,
+   "mv": 6.2,
+   "fm": 7.7,
+   "qa": 20,
+   "p": 90,
+   "rig": 1,
+   "nota": "Prima punta e primo rigorista del Genoa.",
+   "top": 3,
+   "merc": "Ha offerte da club più grandi ma decide il Genoa, che punta a tenerlo fino a fine stagione (TMW e FantaMaster 11/11).",
+   "ult5": "T86 T90 T83 T66 T90",
+   "voti5": "7/10 5,5/5,5 7,5/13,5 5,5/5,5 6/6"
+  },
+  {
+   "id": "ghedjemis",
+   "nome": "Ghedjemis",
+   "r": "A",
+   "club": "frosinone",
+   "pg": 12,
+   "min": 956,
+   "xg": 3.4,
+   "g": 2,
+   "xa": 1.8,
+   "a": 4,
+   "mv": 6.6,
+   "fm": 7.5,
+   "qa": 20,
+   "p": 90,
+   "rig": 0,
+   "nota": "Titolare nel Frosinone, sesto con 32 gol fatti.",
+   "top": 5,
+   "merc": "Resta: il Frosinone chiede 25 milioni e lo darebbe solo a una squadra che gioca in Europa (TMW 06/11).",
+   "ult5": "T90 T90 T90 T90 T90",
+   "voti5": "7,5/10,5 6/6 5,5/5,5 7/7 7,5/10,5"
+  },
+  {
+   "id": "bobcek",
+   "nome": "Bobcek",
+   "r": "A",
+   "club": "frosinone",
+   "pg": 5,
+   "min": 216,
+   "xg": 1.9,
+   "g": 4,
+   "xa": 0.1,
+   "a": 1,
+   "mv": 6.6,
+   "fm": 9.2,
+   "qa": 12,
+   "p": 90,
+   "rig": 3,
+   "nota": "4 gol in 216 minuti, ora è la prima punta titolare.",
+   "ult5": "S4 E19 S4 T82 T69",
+   "voti5": "- 6/6 - 8/17 7,5/11,5"
+  },
+  {
+   "id": "robinson",
+   "nome": "Robinson J.",
+   "r": "A",
+   "club": "monza",
+   "pg": 12,
+   "min": 785,
+   "xg": 1.7,
+   "g": 3,
+   "xa": 1.1,
+   "a": 1,
+   "mv": 6.6,
+   "fm": 7.5,
+   "qa": 17,
+   "p": 90,
+   "rig": 0,
+   "nota": "Titolare nel Monza.",
+   "top": 10,
+   "merc": "Nessuna voce di mercato, titolare nel Monza.",
+   "ult5": "E44 T61 T67 T69 T74",
+   "voti5": "6,5/6,5 6,5/6,5 7,5/10,5 5,5/5,5 7/7"
+  },
+  {
+   "id": "isaksen",
+   "nome": "Isaksen",
+   "r": "C",
+   "club": "lazio",
+   "pg": 14,
+   "min": 885,
+   "xg": 2.2,
+   "g": 5,
+   "xa": 1.2,
+   "a": 2,
+   "mv": 6.6,
+   "fm": 7.9,
+   "qa": 22,
+   "p": 90,
+   "rig": 0,
+   "nota": "Esterno titolare della Lazio: 5 gol.",
+   "top": 2,
+   "merc": "Resta: la Lazio lo considera incedibile a gennaio e tratta il rinnovo fino al 2031 (Affaritaliani 29/11).",
+   "ult5": "T90 T90 T78 T82 T76",
+   "voti5": "7,5/10,5 6,5/6,5 6,5/7,5 7/10 6,5/6,5"
+  },
+  {
+   "id": "cisse",
+   "nome": "Cissè A.",
+   "r": "C",
+   "club": "milan",
+   "pg": 12,
+   "min": 498,
+   "xg": 3.1,
+   "g": 6,
+   "xa": 0.5,
+   "a": 0,
+   "mv": 6.6,
+   "fm": 8.4,
+   "qa": 15,
+   "p": 55,
+   "rig": 0,
+   "nota": "6 gol in 498 minuti, ma è in ballottaggio con Hutchinson.",
+   "ult5": "E7 T61 E39 E17 E33",
+   "voti5": "- 7/10 7/9,5 6/6 6,5/6,5"
+  },
+  {
+   "id": "schmid",
+   "nome": "Schmid",
+   "r": "C",
+   "club": "frosinone",
+   "pg": 14,
+   "min": 1079,
+   "xg": 1.3,
+   "g": 2,
+   "xa": 1.6,
+   "a": 4,
+   "mv": 6.4,
+   "fm": 7.0,
+   "qa": 20,
+   "p": 90,
+   "rig": 2,
+   "nota": "Sempre titolare, secondo rigorista e tiratore di punizioni.",
+   "top": 9,
+   "merc": "Appena riscattato dal Werder con un contratto di 4 anni, nessuna voce di cessione.",
+   "ult5": "T67 T65 T74 T90 T78",
+   "voti5": "6,5/6,5 6/6 5,5/5,5 6/6 6,5/6,5"
+  },
+  {
+   "id": "zalewski",
+   "nome": "Zalewski",
+   "r": "C",
+   "club": "atalanta",
+   "pg": 12,
+   "min": 665,
+   "xg": 0.9,
+   "g": 1,
+   "xa": 2.1,
+   "a": 7,
+   "mv": 6.4,
+   "fm": 7.3,
+   "qa": 17,
+   "p": 60,
+   "rig": 0,
+   "nota": "7 assist, primo in Serie A a pari merito.",
+   "ult5": "T75 T90 T74 T82 T68",
+   "voti5": "5,5/5,5 6,5/6,5 7/9 7/9 6,5/6,5"
+  },
+  {
+   "id": "njie",
+   "nome": "Njie",
+   "r": "C",
+   "club": "fiorentina",
+   "pg": 13,
+   "min": 844,
+   "xg": 3.1,
+   "g": 3,
+   "xa": 1.5,
+   "a": 2,
+   "mv": 6.2,
+   "fm": 6.9,
+   "qa": 15,
+   "p": 45,
+   "rig": 0,
+   "nota": "Alterna titolarità e panchina.",
+   "ult5": "T63 T86 E45 T90 E14",
+   "voti5": "7,5/11 7/10 5,5/5,5 5,5/5,5 6/6"
+  },
+  {
+   "id": "elmas",
+   "nome": "Elmas",
+   "r": "C",
+   "club": "atalanta",
+   "pg": 12,
+   "min": 695,
+   "xg": 1.9,
+   "g": 3,
+   "xa": 1.3,
+   "a": 1,
+   "mv": 6.0,
+   "fm": 6.8,
+   "qa": 13,
+   "p": 85,
+   "rig": 0,
+   "nota": "Titolare nell'Atalanta.",
+   "ult5": "E28 T76 T68 T90 T83",
+   "voti5": "5,5/5,5 6/6 6,5/9,5 6,5/9,5 6/6"
+  },
+  {
+   "id": "pobega",
+   "nome": "Pobega",
+   "r": "C",
+   "club": "bologna",
+   "pg": 13,
+   "min": 1002,
+   "xg": 2.6,
+   "g": 3,
+   "xa": 0.8,
+   "a": 0,
+   "mv": 6.4,
+   "fm": 6.9,
+   "qa": 18,
+   "p": 90,
+   "rig": 0,
+   "nota": "Titolare fisso nel Bologna.",
+   "top": 7,
+   "merc": "Nessuna voce di mercato, titolare fisso con Palladino.",
+   "ult5": "T74 T90 T90 T90 T90",
+   "voti5": "7/9,5 6/6 5,5/5,5 6,5/6,5 7,5/10"
+  },
+  {
+   "id": "messias",
+   "nome": "Messias",
+   "r": "C",
+   "club": "genoa",
+   "pg": 14,
+   "min": 786,
+   "xg": 1.6,
+   "g": 3,
+   "xa": 1.4,
+   "a": 1,
+   "mv": 6.3,
+   "fm": 7.1,
+   "qa": 18,
+   "p": 90,
+   "rig": 2,
+   "nota": "Titolare, secondo rigorista del Genoa.",
+   "ult5": "T86 T62 T74 T56 T76",
+   "voti5": "8/12 6/6 6,5/7,5 5/5 7,5/10,5"
+  },
+  {
+   "id": "hainaut",
+   "nome": "Hainaut",
+   "r": "D",
+   "club": "venezia",
+   "pg": 14,
+   "min": 1210,
+   "xg": 2.3,
+   "g": 2,
+   "xa": 1.9,
+   "a": 3,
+   "mv": 6.2,
+   "fm": 6.8,
+   "qa": 17,
+   "p": 90,
+   "rig": 0,
+   "nota": "Sempre titolare, 2 gol e 3 assist.",
+   "top": 6,
+   "merc": "Resta: ha appena rinnovato fino al 2030 (TMW 26/11).",
+   "ult5": "T62 T90 T84 T90 T90",
+   "voti5": "5,5/5,5 7/8 6/6 6,5/6 7,5/8"
+  },
+  {
+   "id": "mangas",
+   "nome": "Mangas",
+   "r": "D",
+   "club": "monza",
+   "pg": 14,
+   "min": 1161,
+   "xg": 1.9,
+   "g": 2,
+   "xa": 1.3,
+   "a": 3,
+   "mv": 6.1,
+   "fm": 6.7,
+   "qa": 15,
+   "p": 90,
+   "rig": 0,
+   "nota": "Esterno sempre titolare, 2 gol e 3 assist.",
+   "top": 8,
+   "merc": "Nessuna voce di mercato, sempre titolare.",
+   "ult5": "T90 T90 T90 T90 T90",
+   "voti5": "6/5,5 5,5/5,5 6,5/6,5 5/5 7,5/11,5"
+  },
+  {
+   "id": "lulli",
+   "nome": "Lulli",
+   "r": "D",
+   "club": "roma",
+   "pg": 10,
+   "min": 699,
+   "xg": 0.7,
+   "g": 2,
+   "xa": 1.9,
+   "a": 2,
+   "mv": 6.6,
+   "fm": 7.4,
+   "qa": 12,
+   "p": 90,
+   "rig": 0,
+   "nota": "Titolare a destra nella Roma di Gasperini.",
+   "ult5": "S4 S4 T56 T90 E76",
+   "voti5": "- - 6,5/7,5 6,5/6,5 6,5/6,5"
+  },
+  {
+   "id": "provstgaard",
+   "nome": "Provstgaard",
+   "r": "D",
+   "club": "lazio",
+   "pg": 12,
+   "min": 991,
+   "xg": 0.7,
+   "g": 2,
+   "xa": 0.2,
+   "a": 0,
+   "mv": 6.2,
+   "fm": 6.5,
+   "qa": 12,
+   "p": 90,
+   "rig": 0,
+   "nota": "Centrale titolare della miglior difesa.",
+   "ult5": "T75 T90 S4 T90 T90",
+   "voti5": "6/6 6/6 - 7,5/10,5 6/6"
+  },
+  {
+   "id": "oyono",
+   "nome": "Oyono A.",
+   "r": "D",
+   "club": "frosinone",
+   "pg": 13,
+   "min": 1073,
+   "xg": 1.2,
+   "g": 1,
+   "xa": 0.7,
+   "a": 1,
+   "mv": 6.3,
+   "fm": 6.5,
+   "qa": 13,
+   "p": 90,
+   "rig": 0,
+   "nota": "Terzino titolare.",
+   "ult5": "S4 T71 T90 T90 T90",
+   "voti5": "- 6/5,5 5/4,5 7/7 6,5/9,5"
+  }
+ ],
+ "rimborso": 0.5,
+ "budget_asta": 100,
+ "piano_asta": [
+  {
+   "id": "noslin",
+   "max": 32,
+   "taglio": "sulemana"
+  },
+  {
+   "id": "osmajic",
+   "max": 25,
+   "taglio": "beto",
+   "alt": "varela"
+  },
+  {
+   "id": "isaksen",
+   "max": 28,
+   "taglio": "bernabe"
+  },
+  {
+   "id": "hainaut",
+   "max": 15,
+   "taglio": "marusic"
+  },
+  {
+   "id": "mangas",
+   "max": 12,
+   "taglio": "kabasele"
+  }
+ ],
+ "ult5_nota": "Giornate 10-14 da Fantacalcio.it: T=titolare (minuti), E=entrato (minuti); voti5 = voto/fantavoto per giornata, trattino = senza voto, S2=infortunato, S4=non entrato",
+ "risultati": {
+  "UDI-FRO": "2-3"
+ },
+ "mercato_date": "Mercato: 2 gen – 1 feb",
+ "radiomercato": [
+  {
+   "chi": "Varela",
+   "club": "monza",
+   "verso": "Inter, Napoli, Juventus",
+   "stato": "trattativa",
+   "testo": "L'Inter prepara un'offerta da circa 25 milioni più bonus, il Monza parte da 35. L'idea dell'Inter è lasciarlo in prestito al Monza fino a giugno.",
+   "fanta": "Se resta in prestito al Monza non cambia nulla, anzi è il miglior attaccante libero. Se va subito in una big rischia di partire dalla panchina.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12",
+   "sv": "varela"
+  },
+  {
+   "chi": "Endrick",
+   "club": null,
+   "da": "Real Madrid",
+   "verso": "Milan (anche Roma)",
+   "stato": "voce",
+   "testo": "Il Milan lo considera il primo nome per l'attacco a gennaio, la Roma segue la situazione.",
+   "fanta": "Arriverebbe come vice o alternativa in attacco: da tenere d'occhio all'asta solo se gioca titolare.",
+   "fonte": "https://www.milannews24.com/calciomercato-milan-moretto-tresoldi-parole/",
+   "data": "09/12"
+  },
+  {
+   "chi": "Tresoldi",
+   "club": null,
+   "da": "Club Brugge",
+   "verso": "Milan",
+   "stato": "sfumata",
+   "testo": "Il Milan ha comunicato al Brugge che non è un obiettivo per gennaio.",
+   "fanta": "Non arriverà in Serie A a gennaio.",
+   "fonte": "https://www.milannews24.com/calciomercato-milan-moretto-tresoldi-parole/",
+   "data": "09/12"
+  },
+  {
+   "chi": "André",
+   "club": null,
+   "da": "Corinthians",
+   "verso": "Napoli",
+   "stato": "voce",
+   "testo": "È la priorità del Napoli a centrocampo: si parla di 15-20 milioni.",
+   "fanta": "Centrocampista: poco impatto sui bonus.",
+   "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
+   "data": "10/12"
+  },
+  {
+   "chi": "Kostov",
+   "club": null,
+   "da": "Stella Rossa",
+   "verso": "Inter e Milan",
+   "stato": "voce",
+   "testo": "Derby di mercato: lo seguono entrambe (8 gol in 24 partite).",
+   "fanta": "Solo un nome per ora.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12"
+  },
+  {
+   "chi": "Raum",
+   "club": null,
+   "da": "RB Lipsia",
+   "verso": "Milan e Juventus",
+   "stato": "voce",
+   "testo": "Contratto in scadenza nel 2027. Il Milan vuole cedere Estupiñan.",
+   "fanta": "Terzino che fa assist: se arriva, Estupiñan perde il posto.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12"
+  },
+  {
+   "chi": "Balde",
+   "club": null,
+   "da": "Barcellona",
+   "verso": "Roma",
+   "stato": "voce",
+   "testo": "La Roma cerca un terzino sinistro in prestito con riscatto dopo l'infortunio di Wesley (3-6 settimane). Il Barcellona lo valuta 25 milioni.",
+   "fanta": "Wesley è fuori per settimane: occhio alla fascia sinistra della Roma.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12"
+  },
+  {
+   "chi": "Robinson J.",
+   "club": "monza",
+   "verso": "Como",
+   "stato": "voce",
+   "testo": "Il Como pensa al classe 2007 del Monza come alternativa per l'attacco.",
+   "fanta": "È nella tua top 10: al Como avrebbe meno spazio, al Monza è titolare.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12",
+   "sv": "robinson"
+  },
+  {
+   "chi": "Castellanos, Dia, Pedro",
+   "club": "lazio",
+   "verso": "in uscita",
+   "stato": "voce",
+   "testo": "La Lazio ha richieste dall'Italia e dall'estero per tutti e tre.",
+   "fanta": "Se partono, Noslin (1° della tua top 10) diventa ancora più centrale.",
+   "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
+   "data": "10/12"
+  },
+  {
+   "chi": "Neres",
+   "club": "napoli",
+   "verso": "in uscita",
+   "stato": "voce",
+   "testo": "Dopo il problema muscolare non è più considerato incedibile.",
+   "fanta": "Può liberare un posto sulla fascia del Napoli.",
+   "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
+   "data": "10/12"
+  },
+  {
+   "chi": "Retegui",
+   "club": null,
+   "da": "Al-Qadisiyah",
+   "verso": "Juventus",
+   "stato": "smentita",
+   "testo": "Il procuratore smentisce contatti con la Juventus.",
+   "fanta": "Nessun ritorno in Serie A per ora.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12"
+  },
+  {
+   "chi": "Aït-Nouri",
+   "club": null,
+   "da": "Manchester City",
+   "verso": "Juventus",
+   "stato": "voce",
+   "testo": "La Juve lo seguiva già in estate.",
+   "fanta": "Terzino offensivo, da bonus.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12"
+  },
+  {
+   "chi": "Hermoso",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "La Roma gli ha proposto il rinnovo fino al 2029, si aspetta la risposta.",
+   "fanta": "Tuo giocatore: resta titolare alla Roma.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12",
+   "mio": "hermoso"
+  },
+  {
+   "chi": "Malen",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "La Roma lavora per blindarlo insieme a Soulé e N'Dicka.",
+   "fanta": "Tuo giocatore: nessun rischio di cessione a gennaio.",
+   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
+   "data": "07/12",
+   "mio": "malen"
+  },
+  {
+   "chi": "Thuram",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Passi avanti sul rinnovo con l'Inter (aumento tramite bonus).",
+   "fanta": "Resta all'Inter.",
+   "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
+   "data": "10/12"
+  },
+  {
+   "chi": "Rabiot",
+   "club": "milan",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Vicino al rinnovo con il Milan secondo Fabrizio Romano.",
+   "fanta": "Resta al Milan.",
+   "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
+   "data": "10/12"
+  },
+  {
+   "chi": "Noslin",
+   "club": "lazio",
+   "verso": "resta",
+   "stato": "voce",
+   "testo": "Lotito chiede 25-30 milioni a chi lo cerca dalla Premier: a gennaio dovrebbero partire altri.",
+   "fanta": "1° della tua top 10: dovrebbe restare.",
+   "fonte": "https://www.transfermarkt.it",
+   "data": "09/12",
+   "sv": "noslin"
+  },
+  {
+   "chi": "Isaksen",
+   "club": "lazio",
+   "verso": "resta",
+   "stato": "rinnovo",
+   "testo": "La Lazio lo considera incedibile e tratta il rinnovo fino al 2031.",
+   "fanta": "2° della tua top 10: resta.",
+   "fonte": "https://www.affaritaliani.it",
+   "data": "29/11",
+   "sv": "isaksen"
+  }
+ ],
+ "regole": {
+  "bonus": {
+   "golFatto": [
+    8,
+    3,
+    3,
+    3
+   ],
+   "rigoreSegnato": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "assist": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "assistSoft": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "assistGold": [
+    1.5,
+    1.5,
+    1.5,
+    1.5
+   ],
+   "golVittoria": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "golPareggio": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mom": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "portiereImbattuto": [
+    1,
+    null,
+    null,
+    null
+   ],
+   "rigoreParato": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "golSubito": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "rigoreSbagliato": [
+    -3,
+    -3,
+    -3,
+    -3
+   ],
+   "autogol": [
+    -2,
+    -2,
+    -2,
+    -2
+   ],
+   "espulso": [
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "ammonito": [
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5
+   ]
+  },
+  "soglie": {
+   "primo": 66,
+   "passo": 6
+  },
+  "punti": "3 vittoria, 1 pareggio, 0 sconfitta; niente fattore campo",
+  "sostituzioni": "5 cambi, solo tra pari ruolo (nessun cambio modulo); niente switch",
+  "modificatori": "nessuno (portiere, difesa, centrocampo, attacco, modulo, capitano tutti spenti)",
+  "fonte_voti": "Fantacalcio",
+  "non_schierata": "sconfitta a tavolino 0-3",
+  "moduli": "3-4-3, 3-5-2, 4-3-3, 4-4-2, 4-5-1, 5-3-2, 5-4-1",
+  "panchina": "12 riserve"
+ },
+ "storico": {
+  "1": {
+   "modulo": "3-4-3",
+   "punti": 70.5,
+   "migliore": 78.5,
+   "modulo_migliore": "4-3-3",
+   "persi": 8.0,
+   "da_schierare": [
+    "Couto",
+    "Lucumì",
+    "Baldanzi",
+    "Piccoli"
+   ]
+  },
+  "2": {
+   "modulo": "3-4-3",
+   "punti": 75.5,
+   "migliore": 80.0,
+   "modulo_migliore": "3-4-3",
+   "persi": 4.5,
+   "da_schierare": [
+    "Vojvoda",
+    "Bernabè",
+    "Baldanzi",
+    "Adams A."
+   ]
+  },
+  "3": {
+   "modulo": "3-4-3",
+   "punti": 69.5,
+   "migliore": 76.0,
+   "modulo_migliore": "3-4-3",
+   "persi": 6.5,
+   "da_schierare": [
+    "Caprile",
+    "Valeri",
+    "Lucumì",
+    "Sucic P."
+   ]
+  },
+  "4": {
+   "modulo": "3-4-3",
+   "punti": 71.5,
+   "migliore": 74.5,
+   "modulo_migliore": "3-4-3",
+   "persi": 3.0,
+   "da_schierare": [
+    "Caprile",
+    "Sucic P.",
+    "Kessiè",
+    "Piccoli"
+   ]
+  },
+  "5": {
+   "modulo": "3-4-3",
+   "punti": 63.5,
+   "migliore": 70.0,
+   "modulo_migliore": "3-4-3",
+   "persi": 6.5,
+   "da_schierare": [
+    "Gollini",
+    "Valeri",
+    "Bernabè",
+    "Sucic P."
+   ]
+  },
+  "6": {
+   "modulo": "3-4-3",
+   "punti": 62.0,
+   "migliore": 64.0,
+   "modulo_migliore": "3-4-3",
+   "persi": 2.0,
+   "da_schierare": [
+    "Caprile",
+    "Lucumì",
+    "Kabasele",
+    "Sucic P.",
+    "Zaniolo",
+    "Bernabè"
+   ]
+  },
+  "7": {
+   "modulo": "3-4-3",
+   "punti": 72.5,
+   "migliore": 85.0,
+   "modulo_migliore": "4-3-3",
+   "persi": 12.5,
+   "da_schierare": [
+    "Kabasele",
+    "Valeri",
+    "Baldanzi"
+   ]
+  },
+  "8": {
+   "modulo": "3-4-3",
+   "punti": 74.0,
+   "migliore": 76.5,
+   "modulo_migliore": "4-3-3",
+   "persi": 2.5,
+   "da_schierare": [
+    "Caprile",
+    "Valeri",
+    "Lucumì",
+    "Beto"
+   ]
+  },
+  "9": {
+   "modulo": "4-3-3",
+   "punti": 68.0,
+   "migliore": 69.5,
+   "modulo_migliore": "4-3-3",
+   "persi": 1.5,
+   "da_schierare": [
+    "Caprile",
+    "Vojvoda",
+    "Baldanzi",
+    "Piccoli",
+    "Adams A."
+   ]
+  },
+  "10": {
+   "modulo": "3-4-3",
+   "punti": 96.0,
+   "migliore": 97.5,
+   "modulo_migliore": "3-4-3",
+   "persi": 1.5,
+   "da_schierare": [
+    "Doekhi",
+    "Kabasele",
+    "Sucic P.",
+    "Beto"
+   ]
+  },
+  "11": {
+   "modulo": "3-5-2",
+   "punti": 79.5,
+   "migliore": 84.0,
+   "modulo_migliore": "4-4-2",
+   "persi": 4.5,
+   "da_schierare": [
+    "Kabasele",
+    "Goncalves P."
+   ]
+  },
+  "12": {
+   "modulo": "3-5-2",
+   "punti": 64.0,
+   "migliore": 73.0,
+   "modulo_migliore": "3-4-3",
+   "persi": 9.0,
+   "da_schierare": [
+    "Valeri",
+    "Vojvoda",
+    "McKennie",
+    "Goncalves P.",
+    "Beto",
+    "Piccoli"
+   ]
+  }
+ },
+ "seriea_prossime": {
+  "16": [
+   [
+    "frosinone",
+    "lazio"
+   ],
+   [
+    "lecce",
+    "inter"
+   ],
+   [
+    "sassuolo",
+    "parma"
+   ],
+   [
+    "milan",
+    "como"
+   ],
+   [
+    "roma",
+    "juventus"
+   ],
+   [
+    "fiorentina",
+    "bologna"
+   ],
+   [
+    "torino",
+    "cagliari"
+   ],
+   [
+    "venezia",
+    "monza"
+   ],
+   [
+    "genoa",
+    "udinese"
+   ],
+   [
+    "atalanta",
+    "napoli"
+   ]
+  ],
+  "17": [
+   [
+    "cagliari",
+    "genoa"
+   ],
+   [
+    "fiorentina",
+    "lazio"
+   ],
+   [
+    "torino",
+    "venezia"
+   ],
+   [
+    "roma",
+    "frosinone"
+   ],
+   [
+    "monza",
+    "milan"
+   ],
+   [
+    "inter",
+    "sassuolo"
+   ],
+   [
+    "como",
+    "lecce"
+   ],
+   [
+    "udinese",
+    "atalanta"
+   ],
+   [
+    "parma",
+    "napoli"
+   ],
+   [
+    "bologna",
+    "juventus"
+   ]
+  ],
+  "18": [
+   [
+    "genoa",
+    "monza"
+   ],
+   [
+    "venezia",
+    "roma"
+   ],
+   [
+    "milan",
+    "fiorentina"
+   ],
+   [
+    "juventus",
+    "torino"
+   ],
+   [
+    "frosinone",
+    "bologna"
+   ],
+   [
+    "lecce",
+    "parma"
+   ],
+   [
+    "atalanta",
+    "como"
+   ],
+   [
+    "lazio",
+    "inter"
+   ],
+   [
+    "sassuolo",
+    "udinese"
+   ],
+   [
+    "napoli",
+    "cagliari"
+   ]
+  ],
+  "19": [
+   [
+    "monza",
+    "frosinone"
+   ],
+   [
+    "roma",
+    "milan"
+   ],
+   [
+    "bologna",
+    "genoa"
+   ],
+   [
+    "como",
+    "lazio"
+   ],
+   [
+    "fiorentina",
+    "lecce"
+   ],
+   [
+    "parma",
+    "venezia"
+   ],
+   [
+    "torino",
+    "atalanta"
+   ],
+   [
+    "inter",
+    "juventus"
+   ],
+   [
+    "cagliari",
+    "sassuolo"
+   ],
+   [
+    "udinese",
+    "napoli"
+   ]
+  ],
+  "20": [
+   [
+    "atalanta",
+    "roma"
+   ],
+   [
+    "cagliari",
+    "como"
+   ],
+   [
+    "juventus",
+    "genoa"
+   ],
+   [
+    "lazio",
+    "bologna"
+   ],
+   [
+    "lecce",
+    "udinese"
+   ],
+   [
+    "milan",
+    "torino"
+   ],
+   [
+    "napoli",
+    "fiorentina"
+   ],
+   [
+    "parma",
+    "inter"
+   ],
+   [
+    "sassuolo",
+    "monza"
+   ],
+   [
+    "venezia",
+    "frosinone"
+   ]
+  ]
+ }
+}

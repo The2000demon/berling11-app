@@ -1,10 +1,13 @@
 # berling11-app
 
-Dati e aggiornamenti per l'app Android BERLING-11 (fantacalcio, lega Zio Ricky Enjoyers).
+Dati e aggiornamenti per l'app Android FantaAI (fantacalcio, lega Zio Ricky Enjoyers).
 
-- `index.html`: la pagina dell'app (la stessa pubblicata su claude.ai)
+- `index.html`: la pagina dell'app
 - `app.json`: partite della giornata e giocatori, per le notifiche live
-- `live/gNN.json`: formazioni lette da Leghe, voti e risultati ufficiali della giornata
-- `BERLING-11.apk` e `apk.json`: ultima versione dell'app; l'app propone da sola l'aggiornamento
+- `live/gNN.json`: formazioni lette da Leghe, risultati e highlights della giornata
+- `FantaAI.apk` e `apk.json`: ultima versione dell'app; l'app propone da sola l'aggiornamento
+- `src/`: sorgenti della pagina e dati della giornata
+- `robot/` e `.github/workflows/aggiorna-dati.yml`: robot che ogni 15 minuti aggiorna probabili, orari, risultati,
+  classifica e highlights (Shorts) da fonti pubbliche e cambia giornata da solo. Leghe resta manuale.
 
-Contiene solo dati della lega. Nessuna password.
+Contiene solo dati della lega. Nessuna password: la chiave di firma è un segreto di GitHub (MANIFEST_KEY).

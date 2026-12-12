@@ -1,0 +1,36 @@
+# Robot dati FantaAI: ogni 15 minuti legge probabili, orari, risultati, classifica e highlights
+# e pubblica i dati aggiornati nella repo (l'app li scarica da sola). Si può lanciare a mano da Actions > Run workflow.
+name: Aggiorna dati FantaAI
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aggiorna-dati
+  cancel-in-progress: false
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q beautifulsoup4 cryptography
+      - name: Aggiorna
+        env:
+          MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
+        run: python robot/aggiorna.py
+      - name: Pubblica se qualcosa è cambiato
+        run: |
+          git config user.name "FantaAI robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
+          G=$(python -c "import json;print(json.load(open('app.json'))['giornata'])")
+          git commit -qm "Robot: dati giornata $G"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          exit 1
