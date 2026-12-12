@@ -342,11 +342,11 @@ function model(p,oi,home){const why=[];const n90=(p.min||0)/90;const pr=PRIOR[p.
   const pcs=Math.max(.08,Math.min(.6,.3+(oi-9.5)/9.5*.12+(9.5-tr)/9.5*.1+(home==null?0:home?.04:-.03)));
   const pb=p.r==='P'?pcs:1-Math.exp(-(lg+la));
   return{v:Math.round(v*100)/100,lg,la,pg,pb,pcs,mins,why}}
-for(const p of P){const m=match(p.club);p.m=m;p.home=m.casa===p.club;p.opp=p.home?m.trasf:m.casa;Object.assign(p,model(p,rank(p.opp),p.home));p.pr=p.p/100;p.ev=p.pr*p.v}
+for(const p of P){if(p.pres==null)p.pres=p.pg;const m=match(p.club);p.m=m;p.home=m.casa===p.club;p.opp=p.home?m.trasf:m.casa;Object.assign(p,model(p,rank(p.opp),p.home));p.pr=p.p/100;p.ev=p.pr*p.v}
 const share=p=>Math.min(1,(p.min||0)/(14*90));
 const seasonP0=p=>p.stato==='out'?(p.tit||0)/200:p.tit!=null?(.5*p.tit/100+.5*share(p)):(.5*p.p/100+.5*share(p));
-const seasonP=p=>{const b=seasonP0(p),r=rec(p);return p.stato==='out'||!r?b:.4*b+.6*(.5*r.tit+.5*r.share)};
-for(const s of SV){Object.assign(s,model(s,9.5,null));s.pr=seasonP(s);s.ev=s.pr*s.v}
+const seasonP=p=>{const b=seasonP0(p),r=rec(p);return p.stato==='out'||!r?b:.7*b+.3*(.5*r.tit+.5*r.share)};
+for(const s of SV){if(s.pres==null)s.pres=s.pg;Object.assign(s,model(s,9.5,null));s.pr=seasonP(s);s.ev=s.pr*s.v}
 const sd={P:1.1,D:1,C:1.5,A:1.9};
 const unavWhy=p=>{const n=(p.news||'').toLowerCase();if(p.stato==='squal'||/squalific|espuls/.test(n))return'squalificato';if(/infortun|lesion|indisponib|non convocat|operat/.test(n))return'infortunato';if(p.stato==='out')return'fuori';return''};
 const unav=p=>p.stato==='out'||p.stato==='squal'||!!unavWhy(p)&&p.p<=10;
@@ -489,25 +489,32 @@ function rosaIdx(p){const Lg=DATA.lega||{};const S=(Lg.squadre||[]).find(s=>s.no
 function costOf(p){const Q=DATA.rosa_qa||{};const {S,i}=rosaIdx(p);const fid=i>=0?S.rosa[i][3]:p.fid;const K=fid!=null?((DATA.lega||{}).schede||{})[fid]:null;
   if(Q[p.id])return{paid:Q[p.id][0],qa:Q[p.id][1]};if(i>=0&&S.costi&&S.costi[i]!=null)return{paid:S.costi[i],qa:K&&K.qa!=null?K.qa:null};return null}
 const refundOf=p=>{const c=costOf(p);return c?Math.floor(c.paid*(DATA.rimborso||.5)):0};
+const gRate=p=>(.6*(p.g||0)+.4*(p.xg||0))/Math.max(1,p.pres||0),aRate=p=>(.6*(p.a||0)+.4*(p.xa||0))/Math.max(1,p.pres||0);
+const bonusP=p=>Math.min(.9,1-Math.exp(-(gRate(p)+aRate(p)))+(p.rig===1?.08:0));
+const relV=p=>{const mv=p.pres?(p.mv||6):5.5;return seasonP(p)*(mv+3*gRate(p)+aRate(p))*(unav(p)?.5:1)};
+const seasonLine=p=>`media voto ${p.pres?fmt(p.mv||6):'—'} · bonus ${pc(bonusP(p))} a partita · ${p.pres||0} presenz${p.pres===1?'a':'e'}`;
 const injN=p=>(p.ult5||'').split(' ').filter(x=>x==='S2').length;
 /* quanto lo vorranno gli altri: gol, assist e fantamedia sono quello che guardano tutti */
 const svPop=s=>(s.g||0)+.5*(s.a||0)+Math.max(0,(s.fm||6)-6)*1.5;
 function svPrice(s){const L=SV.filter(x=>x.r===s.r).map(svPop).sort((a,b)=>a-b);const med=L[Math.floor(L.length/2)]||0,mx=L[L.length-1]||1;const h=Math.max(0,Math.min(1,(svPop(s)-med)/Math.max(1,mx-med)));return{est:Math.max(1,Math.round((s.qa||1)*(1.1+.9*h*h))),hot:h>.75,h}}
-function relWhy(p){const r=rec(p),F=form(p),rf=refundOf(p),W=[];const inj=injN(p);
-  if(p.stato==='out')W.push('ora è fuori');else if(inj>=2)W.push(`infortunato in ${inj} delle ultime 5`);
-  if(r&&r.st===0)W.push(`mai titolare nelle ultime ${r.n}`);else if(r&&r.st===1)W.push(`titolare solo 1 volta nelle ultime ${r.n}`);
-  if(F&&F.fv<6)W.push(`fantamedia recente ${fmt(F.fv)}`);else if(!F&&p.fm&&p.fm<6)W.push(`fantamedia ${fmt(p.fm)}`);
-  const Lr=P.filter(x=>x.r===p.r).map(myVal);const avg=Lr.reduce((a,x)=>a+x,0)/Math.max(1,Lr.length);const v=myVal(p);if(v<avg-.3)W.push(`rende ${fmt(v)} a giornata, ${fmt(avg-v)} meno della media dei tuoi ${RNP[p.r]}`);
+function relWhy(p){const r=rec(p),F=form(p),rf=refundOf(p),W=[];const inj=injN(p);const G=Math.max(1,(DATA.giornata||15)-1);
+  if(unav(p))W.push('ora è '+(unavWhy(p)||'fuori'));
+  const L=P.filter(x=>x.r===p.r&&x.pres);const am=L.reduce((a,x)=>a+(x.mv||6),0)/Math.max(1,L.length),ab=L.reduce((a,x)=>a+bonusP(x),0)/Math.max(1,L.length);
+  if(!p.pres)W.push('in stagione non ha mai preso voto');else{
+    W.push(`in stagione media voto ${fmt(p.mv||6)}${(p.mv||6)<am-.1?` (i tuoi ${RNP[p.r]} ${fmt(am)})`:''}`);
+    const b=bonusP(p);W.push(`${pc(b)} di probabilità di portare un bonus a partita${b<ab-.03?` (media dei tuoi ${pc(ab)})`:''}: ${p.g||0} gol e ${p.a||0} assist${p.rig===1?' (anche se tira i rigori)':''}`);
+    if(p.pres<G*.6)W.push(`ha giocato ${p.pres} partit${p.pres===1?'a':'e'} su ${G}`)}
+  if(!unav(p)){const rr=[];if(inj>=2)rr.push(`infortunato in ${inj} delle ultime 5`);if(r&&r.st===0)rr.push(`mai titolare nelle ultime ${r.n}`);else if(r&&r.st===1)rr.push(`titolare 1 volta nelle ultime ${r.n}`);if(F&&F.n>=3&&F.mv<(p.mv||6)-.3)rr.push(`in calo (media voto ${fmt(F.mv)} nelle ultime ${F.n})`);if(rr.length)W.push('di recente '+rr.join(' e '))}
   const hard=nextOpps(p.club).filter(o=>{const k=rank(o.opp);return k>=0&&k<=5}).length;if(hard>=3)W.push(`calendario duro: ${hard} big nelle prossime 5`);
   if(typeof sv!=='undefined'&&sv.st&&!sv.st.some(x=>x.id===p.id)&&p.r!=='P')W.push('non entra nella formazione consigliata');
   if(rf>=1)W.push(`ti ridà ${rf} credit${rf===1?'o':'i'}`);return W}
-function buyWhy(s,pr){const r=rec(s),W=[];W.push(`${s.g} gol${s.a?' e '+s.a+' assist':''} in stagione`);if(s.xg>=1)W.push(`xG ${fmt(s.xg)}${s.xg>s.g+1?': i gol dovrebbero arrivare':s.g>s.xg+3?': segna più del previsto, può calare':''}`);
+function buyWhy(s,pr){const r=rec(s),W=[];W.push(`media voto ${s.pres?fmt(s.mv||6):'—'}, bonus ${pc(bonusP(s))} a partita`);W.push(`${s.g} gol${s.a?' e '+s.a+' assist':''} in stagione`);if(s.xg>=1)W.push(`xG ${fmt(s.xg)}${s.xg>s.g+1?': i gol dovrebbero arrivare':s.g>s.xg+3?': segna più del previsto, può calare':''}`);
   if(r)W.push(`titolare ${r.st} su ${r.n}`);if(s.rig===1)W.push('tira i rigori');const N=nextOpps(s.club).filter(o=>{const k=rank(o.opp);return k>=14}).length;if(N>=2)W.push(`${N} partite facili nelle prossime 5`);return W}
 const comb=(a,k)=>{const o=[];const f=(i,c)=>{if(c.length===k){o.push(c.slice());return}for(let j=i;j<a.length;j++){c.push(a[j]);f(j+1,c);c.pop()}};f(0,[]);return o};
 let ADV=null;function asAdvice(){if(ADV)return ADV;const B0=(DATA.budget_asta||100)+(DATA.crediti||0);const roles=['D','C','A'].filter(r=>SV.some(s=>s.r===r));const opts={};
-  for(const r of roles){const mine=P.filter(p=>p.r===r).map(p=>({p,v:myVal(p),rf:refundOf(p)})).sort((a,b)=>a.v-b.v);
+  for(const r of roles){const mine=P.filter(p=>p.r===r).map(p=>({p,v:myVal(p),k:relV(p),rf:refundOf(p)})).sort((a,b)=>a.k-b.k);
     const sv=SV.filter(s=>s.r===r).map(s=>Object.assign({s,v:s.ev},svPrice(s))).sort((a,b)=>b.v-a.v).slice(0,7);const L=[{k:0,rel:[],buy:[],gain:0,cost:0,ref:0}];
-    for(let k=1;k<=3&&k<=mine.length;k++){const rel=mine.slice(0,k);const top=rel[k-1].v;for(const buy of comb(sv,k)){if(buy.some(x=>x.v<top+.3))continue;L.push({k,rel,buy,gain:buy.reduce((a,x)=>a+x.v,0)-rel.reduce((a,x)=>a+x.v,0),cost:buy.reduce((a,x)=>a+x.est,0),ref:rel.reduce((a,x)=>a+x.rf,0)})}}opts[r]=L}
+    for(let k=1;k<=3&&k<=mine.length;k++){const rel=mine.slice(0,k);const top=Math.max(...rel.map(o=>o.v));for(const buy of comb(sv,k)){if(buy.some(x=>x.v<top+.3))continue;L.push({k,rel,buy,gain:buy.reduce((a,x)=>a+x.v,0)-rel.reduce((a,x)=>a+x.v,0),cost:buy.reduce((a,x)=>a+x.est,0),ref:rel.reduce((a,x)=>a+x.rf,0)})}}opts[r]=L}
   let best=null;const go=(i,acc)=>{if(i===roles.length){const n=acc.reduce((a,o)=>a+o.k,0);if(n>5)return;const B=B0+acc.reduce((a,o)=>a+o.ref,0);const cost=acc.reduce((a,o)=>a+o.cost,0);if(cost>B)return;
       const buys=acc.flatMap(o=>o.buy);const one=Math.max(0,...buys.map(x=>x.est));const sc=acc.reduce((a,o)=>a+o.gain,0)-(one>.5*B?(one-.5*B)*.06:0)-buys.filter(x=>x.hot).length*.5-.15*n;
       if(!best||sc>best.sc)best={sc,acc:acc.slice(),B,cost};return}for(const o of opts[roles[i]]){acc.push(o);go(i+1,acc);acc.pop()}};go(0,[]);
@@ -530,14 +537,14 @@ function advBox(){const A=asAdvice();const nm=s=>esc(s.nome);const wk=A.bal.slic
 /* --- Piano asta: per ogni ruolo più candidati da svincolare (con il perché) e più acquisti a prezzi diversi --- */
 function pianoBox(){const A=asAdvice();const B0=(DATA.budget_asta||100)+(DATA.crediti||0);const RL={D:'Difensori',C:'Centrocampisti',A:'Attaccanti'};
   const roles=['D','C','A'].filter(r=>SV.some(s=>s.r===r));let h=`<p class="note">Per ogni ruolo: chi conviene lasciare e perché, poi più giocatori da prendere a prezzi diversi. Scegli tu la combinazione; il simulatore fa i conti. Crediti di partenza: ${B0} + i rimborsi.</p>`;
-  for(const r of roles){const mine=P.filter(p=>p.r===r).map(p=>({p,v:myVal(p),rf:refundOf(p),W:relWhy(p)})).sort((a,b)=>a.v-b.v);const rel=mine.slice(0,3);if(!rel.length)continue;
-    const thr=rel[0].v+.3;const C=SV.filter(s=>s.r===r).map(s=>Object.assign({s,v:s.ev},svPrice(s))).filter(x=>x.v>=thr);
+  for(const r of roles){const mine=P.filter(p=>p.r===r).map(p=>({p,v:myVal(p),k:relV(p),rf:refundOf(p),W:relWhy(p)})).sort((a,b)=>a.k-b.k);const rel=mine.slice(0,3);if(!rel.length)continue;
+    const thr=Math.min(...rel.map(o=>o.v))+.3;const C=SV.filter(s=>s.r===r).map(s=>Object.assign({s,v:s.ev},svPrice(s))).filter(x=>x.v>=thr);
     const pick=[],seen=new Set();const add=(x,lab)=>{if(x&&!seen.has(x.s.id)){seen.add(x.s.id);pick.push(Object.assign({lab},x))}};
     add(C.slice().sort((a,b)=>b.v-a.v)[0],'Il più forte');add(C.filter(x=>!x.hot).sort((a,b)=>b.v/b.est-a.v/a.est)[0],'Miglior rapporto qualità/prezzo');
     add(C.slice().sort((a,b)=>a.est-b.est||b.v-a.v)[0],'Low cost');C.slice().sort((a,b)=>b.v-a.v).forEach(x=>{if(pick.length<4)add(x,'Alternativa')});
     pick.sort((a,b)=>b.est-a.est);
-    h+=`<div class="box piano"><h3>${RL[r]}</h3><h4>Chi svincolare</h4><ol class="adv">${rel.map(o=>`<li><b>${esc(o.p.nome)}</b> ${crest(o.p.club)} <small class="note">${fmt(o.v)} a giornata${o.rf?' · rimborso '+o.rf:''}</small><p><b>Perché svincolarlo:</b> ${esc((o.W.length?o.W:['è il '+RN[r]+' che rende meno della tua rosa']).join(', '))}.</p></li>`).join('')}</ol>
-      <h4>Chi prendere</h4>${pick.length?`<div class="plist">${pick.map(x=>{const s=x.s;return `<div class="li" data-sv="${esc(s.id)}" role="button" tabindex="0"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g"><span class="ptag">${esc(x.lab)}</span><br><b>${esc(s.nome)}</b> ${crest(s.club)}<small>${esc(buyWhy(s).slice(0,3).join(' · '))}</small><small>stima ${x.est} crediti${x.hot?' · lo vorranno in tanti':''}</small></span><span class="v">${fmt(x.v)}<small class="d">+${fmt(x.v-rel[0].v)}</small></span></div>`}).join('')}</div>`:'<p class="note">Nessuno svincolato rende più dei tuoi: qui conviene tenere.</p>'}</div>`}
+    h+=`<div class="box piano"><h3>${RL[r]}</h3><h4>Chi svincolare</h4><ol class="adv">${rel.map(o=>`<li><b>${esc(o.p.nome)}</b> ${crest(o.p.club)} <small class="note">${esc(seasonLine(o.p))}${o.rf?' · rimborso '+o.rf:''}</small><p><b>Perché svincolarlo:</b> ${esc((o.W.length?o.W:['è il '+RN[r]+' che rende meno della tua rosa']).join(', '))}.</p></li>`).join('')}</ol>
+      <h4>Chi prendere</h4>${pick.length?`<div class="plist">${pick.map(x=>{const s=x.s;return `<div class="li" data-sv="${esc(s.id)}" role="button" tabindex="0"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g"><span class="ptag">${esc(x.lab)}</span><br><b>${esc(s.nome)}</b> ${crest(s.club)}<small>${esc(buyWhy(s).slice(0,3).join(' · '))}</small><small>stima ${x.est} crediti${x.hot?' · lo vorranno in tanti':''}</small></span><span class="v">${fmt(x.v)}<small class="d">+${fmt(x.v-Math.min(...rel.map(o=>o.v)))}</small></span></div>`}).join('')}</div>`:'<p class="note">Nessuno svincolato rende più dei tuoi: qui conviene tenere.</p>'}</div>`}
   return h.replace(/\.\.( |<)/g,'.$1')+'<p class="note">Stime: i prezzi sono una previsione su quanto offriranno gli altri, non un dato certo. Il "+" è quanto rende in più a giornata rispetto al tuo peggiore del ruolo.</p>'}
 /* --- scambi equi: tutti e due ci guadagnano e i giocatori valgono uguale --- */
 function market(){const T=SV.filter(s=>s.top).sort((a,b)=>a.top-b.top);
@@ -545,7 +552,7 @@ function market(){const T=SV.filter(s=>s.top).sort((a,b)=>a.top-b.top);
   sv+=`<h3 class="t10h">Tutti gli svincolati</h3><div class="mkt">`;
   for(const r of ['D','C','A']){const mine=P.filter(p=>p.r===r).map(p=>({p,ev:myVal(p)})).sort((a,b)=>a.ev-b.ev);const worst=mine[0];const list=SV.filter(s=>s.r===r).sort((a,b)=>b.ev-a.ev);if(!worst)continue;
     sv+=`<div class="box"><h3>${{D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[r]}</h3><p class="note">Il tuo peggiore: ${esc(worst.p.nome)} ${fmt(worst.ev)}</p>`+
-    list.map(s=>`<button class="li" data-sv="${esc(s.id)}"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g">${esc(s.nome)} ${crest(s.club)}<small>${s.g}G ${s.a}A · xG ${fmt(s.xg)} · tit ${(rec(s)||{st:'?'}).st}/5${(F=>F?' · fv '+fmt(F.fv):'')(form(s))} · Q ${s.qa}</small></span><span class="v">${fmt(s.ev)}<small class="d">${(s.ev-worst.ev>=0?'+':'')+fmt(s.ev-worst.ev)}</small></span></button>`).join('')+'</div>'}
+    list.map(s=>`<button class="li" data-sv="${esc(s.id)}"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g">${esc(s.nome)} ${crest(s.club)}<small>mv ${s.pres?fmt(s.mv||6):'—'} · bonus ${pc(bonusP(s))} · ${s.g}G ${s.a}A · xG ${fmt(s.xg)} · tit ${(rec(s)||{st:'?'}).st}/5${(F=>F?' · fv '+fmt(F.fv):'')(form(s))} · Q ${s.qa}</small></span><span class="v">${fmt(s.ev)}<small class="d">${(s.ev-worst.ev>=0?'+':'')+fmt(s.ev-worst.ev)}</small></span></button>`).join('')+'</div>'}
   sv+='</div>';
   document.getElementById('market').innerHTML=`<div data-sg="Consigli asta">${advBox()}</div><div data-sg="Piano asta">${pianoBox()}</div><div data-sg="Simulatore asta">${asBox()}</div><div data-sg="Svincolati">${sv}</div><div data-sg="Scambi consigliati">${propBox()}</div><div data-sg="Simulatore scambi"><div class="box" id="tsim">${tsBox()}</div></div>`}
 function static_(){
