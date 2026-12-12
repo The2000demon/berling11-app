@@ -6,7 +6,7 @@ Gira su GitHub Actions (vedi .github/workflows/aggiorna-dati.yml) dalla radice d
 
 Fonti (tutte pubbliche, senza account):
   - Fantacalcio.it probabili formazioni: giornata in corso, titolari/panchina/ballottaggi/infortunati con %
-  - ESPN: orari delle partite, risultati finali, classifica Serie A
+  - Fantacalcio.it calendario: orari, risultati finali, classifica Serie A (ESPN come riserva)
   - YouTube (feed RSS del canale ufficiale Serie A): highlights delle partite finite, SOLO Shorts
 Leghe Fantacalcio NON viene letto: formazioni salvate e voti delle squadre della lega restano manuali.
 
@@ -25,7 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 PROVA = '--prova' in sys.argv
 TZ = dt.timezone(dt.timedelta(hours=1))  # ora italiana (solare); ESPN dà UTC, convertiamo sotto
-UA = {'User-Agent': 'Mozilla/5.0 (compatible; FantaAI-robot/1.0)', 'Accept-Language': 'it-IT,it;q=0.9'}
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+      'Accept-Language': 'it-IT,it;q=0.9'}
 CLUBS = ['atalanta', 'bologna', 'cagliari', 'como', 'fiorentina', 'frosinone', 'genoa', 'inter', 'juventus', 'lazio',
          'lecce', 'milan', 'monza', 'napoli', 'parma', 'roma', 'sassuolo', 'torino', 'udinese', 'venezia',
          'verona', 'empoli', 'pisa', 'cremonese', 'salernitana', 'spezia', 'sampdoria', 'palermo', 'bari', 'pescara']
@@ -134,7 +135,47 @@ def probabili():
     return out
 
 
-# ---------------------------------------------------------------- ESPN
+# ---------------------------------------------------------------- Fantacalcio.it calendario (orari, risultati, classifica)
+def it_to_utc(day, hm):
+    """'2026-12-18' + '18:30' (ora italiana) -> datetime UTC."""
+    loc = dt.datetime.fromisoformat(day + 'T' + hm)
+    for off in (1, 2):
+        t = (loc - dt.timedelta(hours=off)).replace(tzinfo=dt.timezone.utc)
+        if it_time(t)[11:16] == hm:
+            return t
+    return (loc - dt.timedelta(hours=1)).replace(tzinfo=dt.timezone.utc)
+
+
+def fc_calendario(n):
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(get('https://www.fantacalcio.it/serie-a/calendario/%d' % n), 'html.parser')
+    ev = []
+    for p in soup.select('.match-list .match-pill'):
+        mw = p.select_one('.matchweek')
+        if not mw or mw.get_text(strip=True) != str(n):
+            continue
+        t = [a['href'].rstrip('/').split('/')[-1] for a in p.select('a.team-link')]
+        sd, hr = p.select_one('[itemprop=startDate]'), p.select_one('.hours')
+        if len(t) < 2 or not sd or not hr or sd.get('content', '').startswith('1970'):
+            continue
+        st = int(p.get('data-match-status') or 0)
+        sh, sa = p.select_one('.score-home'), p.select_one('.score-away')
+        ev.append({'casa': t[0], 'trasf': t[1], 'ko': it_to_utc(sd['content'], hr.get_text(strip=True)),
+                   'stato': 'post' if st == 4 else 'in' if st else 'pre', 'finita': st == 4,
+                   'gol': '%s-%s' % (sh.get_text(strip=True) if sh else 0, sa.get_text(strip=True) if sa else 0)})
+    cl, visti = [], set()
+    for tr in soup.select('table.serie-a-table tbody tr[data-team-position]'):
+        a = tr.select_one('a.team-link')
+        c = a['href'].rstrip('/').split('/')[-1] if a else None
+        if c and c not in visti:
+            visti.add(c)
+            cl.append((int(tr['data-team-position']), c))
+    cl = [c for _, c in sorted(cl)]
+    log('fantacalcio calendario %d: %d partite, classifica %d squadre' % (n, len(ev), len(cl)))
+    return ev, (cl if len(cl) >= 18 else None)
+
+
+# ---------------------------------------------------------------- ESPN (riserva)
 def espn_events(days_back=4, days_fwd=12):
     a = (now() - dt.timedelta(days=days_back)).strftime('%Y%m%d')
     b = (now() + dt.timedelta(days=days_fwd)).strftime('%Y%m%d')
@@ -339,15 +380,23 @@ def main():
     log('giornata attuale', G, os.path.relpath(path, ROOT))
 
     try:
-        ev = espn_events()
-    except Exception as e:
-        ev = []
-        log('ESPN non raggiungibile:', e)
-    try:
         pr = probabili()
     except Exception as e:
         pr = None
-        log('Fantacalcio.it non raggiungibile:', e)
+        log('Fantacalcio.it probabili non raggiungibili:', e)
+    ev, cl_fc = [], None
+    for n in sorted({G, (pr or {}).get('giornata') or G}):
+        try:
+            e_, c_ = fc_calendario(n)
+            ev += e_
+            cl_fc = c_ or cl_fc
+        except Exception as e:
+            log('Fantacalcio.it calendario %d non raggiungibile:' % n, e)
+    if not ev:
+        try:
+            ev = espn_events()
+        except Exception as e:
+            log('ESPN non raggiungibile:', e)
 
     def evento(m):
         return next((x for x in ev if x['casa'] == m['casa'] and x['trasf'] == m['trasf']), None)
@@ -381,7 +430,7 @@ def main():
     if pr and pr['giornata'] == G:
         applica_probabili(d, pr, iniziate)
     try:
-        cl = espn_classifica()
+        cl = cl_fc or espn_classifica()
         if cl and cl != d.get('classifica'):
             d['classifica'] = cl
             log('classifica Serie A aggiornata')
