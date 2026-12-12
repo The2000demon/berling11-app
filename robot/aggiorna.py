@@ -175,6 +175,116 @@ def fc_calendario(n):
     return ev, (cl if len(cl) >= 18 else None)
 
 
+# ---------------------------------------------------------------- voti live Fantacalcio.it (tutti i giocatori)
+FCEV = {1: 'ammonito', 2: 'espulso', 3: 'golFatto', 4: 'golSubito', 7: 'rigoreParato', 8: 'rigoreSbagliato', 9: 'rigoreSegnato',
+        10: 'autogol', 11: 'golVittoria', 12: 'golPareggio', 14: 'uscito', 15: 'entrato', 17: 'infortunio', 21: 'assistSoft',
+        22: 'assist', 23: 'assistGold', 26: 'mom'}
+CODE = {c: c[:3].upper() for c in CLUBS}
+
+
+def pnrm(s):
+    """Come nrm() della pagina: senza accenti, minuscolo, solo lettere e spazi."""
+    s = unicodedata.normalize('NFD', s or '')
+    s = ''.join(ch for ch in s if not unicodedata.combining(ch)).lower()
+    return re.sub(r'\s+', ' ', re.sub(r'[^a-z ]', ' ', s)).strip()
+
+
+def pb_read(b):
+    import struct
+    i, out = 0, []
+    def vi():
+        nonlocal i
+        r = sh = 0
+        while True:
+            x = b[i]; i += 1
+            r |= (x & 127) << sh; sh += 7
+            if not x & 128:
+                return r
+    while i < len(b):
+        k = vi(); f, w = k >> 3, k & 7
+        if w == 0:
+            v = vi()
+        elif w == 1:
+            v = struct.unpack('<d', b[i:i + 8])[0]; i += 8
+        elif w == 2:
+            n = vi(); v = b[i:i + n]; i += n
+        elif w == 5:
+            v = b[i:i + 4]; i += 4
+        else:
+            raise ValueError('pb')
+        out.append((f, w, v))
+    return out
+
+
+def pb_ints(w, v):
+    if w == 0:
+        return [v - (1 << 64) if v >= 1 << 63 else v]
+    r, a, sh = [], 0, 0
+    for x in v:
+        a |= (x & 127) << sh; sh += 7
+        if not x & 128:
+            r.append(a - (1 << 64) if a >= 1 << 63 else a); a = sh = 0
+    return r
+
+
+def fc_live(d):
+    """Voti e bonus di tutti i giocatori dal live di Fantacalcio.it. Formato = FC.map della pagina:
+    {"club|nome": {v, fv, b, sv, fin}}."""
+    S, G = d.get('fcSeason') or 21, d['giornata']
+    res = 'https://api.fantacalcio.it/v1/st/%d/matches/live/%d.dat' % (S, G)
+    req = urllib.request.Request('https://www.fantacalcio.it/api/v1/SignedUri', method='POST',
+                                 data=json.dumps({'resourcesUri': [res]}).encode(),
+                                 headers=dict(UA, **{'Content-Type': 'application/json'}))
+    with urllib.request.urlopen(req, timeout=25) as r:
+        su = json.loads(r.read())[res]['resources'][0]['signedUri']
+    if not re.match(r'^https://api\.fantacalcio\.it/v1/st/\d+/matches/live/\d+\.dat\?[A-Za-z0-9=&_~.-]+$', su):
+        raise ValueError('url firmato inatteso')
+    with urllib.request.urlopen(urllib.request.Request(su, headers=UA), timeout=25) as r:
+        raw = r.read()
+    bonus = (d.get('regole') or {}).get('bonus') or {}
+    def bv(k, ruolo):
+        a = bonus.get(k)
+        return (a['PDCA'.index(ruolo)] or 0) if a and ruolo in 'PDCA' else 0
+    def club(t):
+        n = pnrm(t)
+        for m in d['partite']:
+            for c in (m['casa'], m['trasf']):
+                if pnrm(c) == n or pnrm(CODE.get(c, '')) == n or n.startswith(pnrm(c)):
+                    return c
+        return n
+    out = {}
+    for f, _, m in pb_read(raw):
+        if f != 1:
+            continue
+        md = {'ph': [], 'pa': [], 'st': 0, 'th': '', 'ta': ''}
+        for g, w, v in pb_read(m):
+            if g == 10: md['st'] = v
+            elif g == 13: md['th'] = v.decode('utf-8', 'replace')
+            elif g == 14: md['ta'] = v.decode('utf-8', 'replace')
+            elif g in (15, 16):
+                pl = {'ev': [], 'v': None, 'n': '', 'r': ''}
+                for h, w2, x in pb_read(v):
+                    if h == 2: pl['n'] = x.decode('utf-8', 'replace')
+                    elif h == 3: pl['r'] = x.decode('utf-8', 'replace')
+                    elif h == 4: pl['v'] = x if w2 == 1 else None
+                    elif h == 5: pl['ev'] += pb_ints(w2, x)
+                md['ph' if g == 15 else 'pa'].append(pl)
+        fin = md['st'] == 4
+        for cl, arr in ((club(md['th']), md['ph']), (club(md['ta']), md['pa'])):
+            for pl in arr:
+                if not pl['n'] or pl['r'] == 'ALL':
+                    continue
+                r0 = (pl['r'] or 'C')[0]
+                b = [FCEV[e] for e in pl['ev'] if e in FCEV]
+                if r0 == 'P' and fin and pl['v'] and 4 not in pl['ev']:
+                    b.append('portiereImbattuto')
+                sv = not (pl['v'] and pl['v'] > 0)
+                fv = None if sv else int((pl['v'] + sum(bv(k, r0) for k in b)) * 10 + 0.5) / 10
+                out[cl + '|' + pnrm(pl['n'])] = {'fc': True, 'v': None if sv else pl['v'], 'fv': fv, 'b': b, 'sv': sv, 'fin': fin}
+    log('voti live Fantacalcio.it: %d giocatori' % len(out))
+    return out
+
+
 # ---------------------------------------------------------------- ESPN (riserva)
 def espn_events(days_back=4, days_fwd=12):
     a = (now() - dt.timedelta(days=days_back)).strftime('%Y%m%d')
@@ -309,8 +419,10 @@ def applica_probabili(d, pr, iniziate):
     # probabili delle altre squadre della lega: {fid: "s90" / "r55"}
     lp = dict(d.get('lega', {}).get('probabili') or {})
     for fid, g in pr['giocatori'].items():
-        if g['match'] in iniziate or g['match'] not in ok_match:
+        if g['match'] not in ok_match:
             continue
+        if g['match'] in iniziate and str(fid) in lp:
+            continue  # partita iniziata: si tengono le ultime probabili, si aggiunge solo chi manca
         if g.get('flag') in ('out', 'squal'):
             v = 'r0'
         elif g.get('lista'):
@@ -434,6 +546,13 @@ def main():
     for k, v in ris.items():
         if r0.get(k, '').split(' · ')[0] != v:
             r0[k] = v
+    if iniziate:
+        try:
+            fcm = fc_live(d)
+            if fcm and fcm != live.get('fc'):
+                live['fc'] = fcm
+        except Exception as e:
+            log('voti live non letti:', e)
     try:
         fin = [m for m in d['partite'] if m['id'] in ris]
         hl = highlights(fin, live.get('highlights', {})) if fin else {}
