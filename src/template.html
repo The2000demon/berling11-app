@@ -248,6 +248,7 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .fcr{display:inline-block;vertical-align:-3px;flex:none}img.fcr{border-radius:4px;object-fit:contain}.fown{opacity:.9}
 .mxg{margin-top:10px;padding:6px 0 4px 10px;border-left:3px solid var(--acc)}.mxg.op{border-left-color:#e0795b}.mxgh{display:flex;align-items:center;gap:6px;font-size:13px}.mxgh small{color:var(--mut);font-weight:500}.mxg.op .mxgh b{color:#f0a48c}.mxg ul{margin-top:4px}.mxg li span:first-child{display:flex;align-items:center;gap:6px}.mxg li .crest,.mxg li img{flex:none}
 .mxpan{color:var(--mut);font-size:11px;font-weight:500}.mx li.off{opacity:.45}
+.mxsplit{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}.mxsplit .mxs+.mxs{border-left:1px solid var(--line);padding-left:10px}.mxsh{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--mut);margin:2px 0 2px}.mxsh .crest{width:14px;height:14px}.mxs .note{margin:2px 0;font-size:12px}.mxs li span:first-child{min-width:0}.mxs li .mxn{font-style:normal;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mxs li .mxpan{flex:none}.mxs li .crest{display:none}.mxs li .vv{white-space:nowrap;flex:none}@media(max-width:360px){.mxsplit{grid-template-columns:1fr}.mxsplit .mxs+.mxs{border-left:0;padding-left:0}}
 .fullbox li.mine b,.fullbox li.mine{color:var(--acc)}
 .piano h4{margin:12px 0 4px}.piano ol.adv p{font-weight:400}.plist{display:flex;flex-direction:column;gap:6px}.plist .li{width:100%}.ptag{display:inline-block;font-size:11px;font-weight:700;color:var(--acc);border:1px solid var(--line);border-radius:8px;padding:0 6px;margin-right:4px}
 .gx{font:600 12px Barlow,sans-serif;color:var(--mut);margin-left:4px;letter-spacing:0;white-space:nowrap}
@@ -427,9 +428,9 @@ function mxBody(m,my,ot,col,val,mine,on){if(!my.length&&!ot.length)return '<p cl
   const myRow=p=>{const t=mine.has(p.id);return {n:p.nome,club:p.club,r:p.r,t,L:live[p.id]}};
   const otRow=x=>({n:x.n,club:x.club,r:x.r,t:x.t,L:x.L});
   const A=my.map(myRow).sort((a,b)=>b.t-a.t||ord(a,b)),B=ot.map(otRow).sort((a,b)=>b.t-a.t||ord(a,b));
-  const tag=x=>x.t?'':' <small class="mxpan">panchina</small>';const go=new Date(m.ko)<=new Date();const lit=x=>go?votato(x.L):x.t;
-  const li=x=>`<li class="${lit(x)?'':'off'}"><span>${crest(x.club)} ${lit(x)?'<b>'+esc(x.n)+'</b>':esc(x.n)}${tag(x)}</span><span class="vv">${val(x.L)}</span></li>`;
-  const grp=(k,team,rows)=>rows.length?`<div class="mxg ${k}"><div class="mxgh">${fcr(team)} <b>${k==='me'?'I tuoi':esc(team)}</b> <small>${rows.filter(x=>x.t).length} in campo${rows.some(x=>!x.t)?' · '+rows.filter(x=>!x.t).length+' in panchina':''}</small></div><ul>${rows.map(li).join('')}</ul></div>`:'';
+  const tag=x=>x.t?'':'<small class="mxpan">panch.</small>';const go=new Date(m.ko)<=new Date();const lit=x=>go?votato(x.L):x.t;
+  const li=x=>`<li class="${lit(x)?'':'off'}"><span>${crest(x.club)} <i class="mxn">${lit(x)?'<b>'+esc(x.n)+'</b>':esc(x.n)}</i>${tag(x)}</span><span class="vv">${val(x.L)}</span></li>`;
+  const grp=(k,team,rows)=>rows.length?`<div class="mxg ${k}"><div class="mxgh">${fcr(team)} <b>${k==='me'?'I tuoi':esc(team)}</b> <small>${rows.filter(x=>x.t).length} in campo${rows.some(x=>!x.t)?' · '+rows.filter(x=>!x.t).length+' in panchina':''}</small></div>${(()=>{const H=rows.filter(x=>x.club===m.casa),T=rows.filter(x=>x.club!==m.casa);const col=(c,L)=>`<div class="mxs"><div class="mxsh">${crest(c)} ${esc(CODE[c]||c)}</div>${L.length?`<ul>${L.map(li).join('')}</ul>`:'<p class="note">nessuno</p>'}</div>`;return `<div class="mxsplit">${col(m.casa,H)}${col(m.trasf,T)}</div>`})()}</div>`:'';
   return grp('me',me,A)+(on?grp('op',on,B):'')}
 function drawLive(){const now=new Date();const mine=new Set(sv.st.map(p=>p.id));const LL=lineupLive(sv.st,sv.bn,sv.r.fp);const real=LL.real,proj=LL.proj,played=LL.played;
   document.getElementById('livenote').textContent='';
