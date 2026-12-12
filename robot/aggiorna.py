@@ -236,11 +236,11 @@ def is_short(v):
 
 def highlights(partite, gia):
     """Cerca nel feed del canale ufficiale Serie A uno Short con i nomi delle due squadre (solo Shorts, scelta di Jordi)."""
-    cid = os.environ.get('YT_CHANNEL_ID', '')
+    cid = os.environ.get('YT_CHANNEL_ID', '') or 'UCBJeMCIeLQos7wacox4hmLQ'  # canale ufficiale "Serie A" (@SerieA)
     if not cid:
         for handle in ('@SerieA', '@seriea'):
             try:
-                m = re.search(r'"(?:externalId|channelId)":"(UC[\w-]{22})"', get('https://www.youtube.com/' + handle))
+                m = re.search(r'rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', get('https://www.youtube.com/' + handle))
                 if m:
                     cid = m.group(1)
                     break
