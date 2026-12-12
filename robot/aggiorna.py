@@ -278,7 +278,7 @@ def fc_live(d):
                 b = [FCEV[e] for e in pl['ev'] if e in FCEV]
                 if r0 == 'P' and fin and pl['v'] and 4 not in pl['ev']:
                     b.append('portiereImbattuto')
-                sv = not (pl['v'] and pl['v'] > 0)
+                sv = not (pl['v'] and 0 < pl['v'] <= 10)  # 55 = senza voto su Fantacalcio.it
                 fv = None if sv else int((pl['v'] + sum(bv(k, r0) for k in b)) * 10 + 0.5) / 10
                 out[cl + '|' + pnrm(pl['n'])] = {'fc': True, 'v': None if sv else pl['v'], 'fv': fv, 'b': b, 'sv': sv, 'fin': fin}
     log('voti live Fantacalcio.it: %d giocatori' % len(out))
