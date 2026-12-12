@@ -261,19 +261,41 @@ def highlights(partite, gia):
     if '--debug-yt' in sys.argv or os.environ.get('DEBUG_YT'):
         for v in vids[:6]:
             log('  yt:', v['t'][:70], '|', v['href'], '|', is_short(v))
-    vids = [v for v in vids if v['yt'] and is_short(v)]  # Jordi: solo gli Shorts
+    recenti = now() - dt.timedelta(days=3)
+    vids = [v for v in vids if v['yt'] and v['p'] and parse_ko(v['p']) > recenti and is_short(v)]  # Jordi: solo gli Shorts
     log('highlights: canale %s, %d video nel feed, %d Shorts, esempio: %s' % (cid, tot, len(vids), (vids or [{}])[0].get('t', '')))
+    # Gli Shorts ufficiali sono di solito un gol o un'azione: "ZACCAGNI's outrageous BACKHEEL goal".
+    # Li abbiniamo alla partita se nel titolo c'è una delle due squadre o il cognome di un loro giocatore,
+    # e se sono usciti dopo il calcio d'inizio (entro 2 giorni). Si tiene il più recente.
+    nomi = {}
+    try:
+        sg = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
+        cols = sg['cols']
+        for r in sg['p']:
+            x = dict(zip(cols, r))
+            sur = nrm(re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', x['nome']))
+            if len(sur) >= 4:
+                nomi.setdefault(x['sq'].upper(), set()).add(sur)
+    except Exception:
+        pass
     out = {}
     for m in partite:
         if m['id'] in gia:
             continue
         ko = parse_ko(m['ko'])
+        chiavi = {m['casa'], m['trasf']} | nomi.get(m['casa'][:3].upper(), set()) | nomi.get(m['trasf'][:3].upper(), set())
+        best = None
         for v in vids:
+            if not v['p']:
+                continue
+            pub = parse_ko(v['p'])
+            if not (ko < pub < ko + dt.timedelta(days=2)):
+                continue
             T = ' ' + nrm(v['t']) + ' '
-            if (' ' + m['casa'] + ' ' in T and ' ' + m['trasf'] + ' ' in T
-                    and v['p'] and parse_ko(v['p']) > ko):
-                out[m['id']] = {'yt': v['yt'], 't': v['t'], 'c': v['c'], 'short': True}
-                break
+            if any(' ' + k + ' ' in T for k in chiavi) and (best is None or pub > parse_ko(best['p'])):
+                best = v
+        if best:
+            out[m['id']] = {'yt': best['yt'], 't': best['t'], 'c': best['c'], 'short': True}
     log('highlights: %d nuovi' % len(out))
     return out
 
