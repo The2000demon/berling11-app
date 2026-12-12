@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FantaAI</title>
 <link rel="icon" type="image/png" href="/*FAVICON*/">
+<link rel="apple-touch-icon" href="/*APPICON*/">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access", "notifications"]}</script>
 <meta name="claude:search" content="Consigliere di formazione per il fantacalcio Classic di Serie A: un campo da gioco con le figurine dei titolari, fantapunti attesi, rischio di giocare in meno di undici, panchina ordinata e cambi rispetto alla formazione salvata. Schede giocatore con probabilità di giocare, rigori, avversario e notizie, più una sezione live che segue la giornata.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -173,6 +174,7 @@ header.band .wrap{position:relative}.thm{position:absolute;right:0;top:0;font:70
 .act.sm{min-height:34px;font-size:14px;padding:0 12px}
 @media(max-width:700px){.asg{grid-template-columns:minmax(0,1fr)}}
 .totop{position:fixed;right:16px;bottom:20px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--acc);color:#13261c;font:800 22px Barlow;box-shadow:0 6px 16px rgba(0,0,0,.35);cursor:pointer}@media(max-width:600px){.totop{bottom:calc(76px + env(safe-area-inset-bottom))}}
+.blogo{width:24px;height:24px;border-radius:6px;vertical-align:-7px;margin-right:6px}
 .brand{font-weight:800;letter-spacing:.04em;font-size:.85rem;opacity:.75;margin:0 0 2px}
 .segoff{display:none!important}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chip,.btn{font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.chip.on{background:var(--acc);color:#13261c;border-color:var(--acc)}.btn{line-height:36px}#ctxb{margin-left:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:inherit;border-radius:14px;padding:2px 10px;font:700 14px "Barlow Condensed",sans-serif;cursor:pointer;vertical-align:middle}#dlg form{display:grid;gap:10px;max-width:560px}
@@ -267,7 +269,7 @@ chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk)}
 </head>
 <body>
 <header class="band"><div class="wrap"><button class="thm" id="thm" type="button" aria-label="Cambia tema"></button>
-  <div class="brand">⚽ FantaAI <button type="button" id="ctxb"></button></div>
+  <div class="brand"><img class="blogo" src="/*APPICON*/" alt="">FantaAI <button type="button" id="ctxb"></button></div>
   <h1 id="ttl">Formazione consigliata</h1>
   <p class="sub"><span id="subt">BERLING-11 · Zio Ricky Enjoyers</span></p>
 </div></header>
