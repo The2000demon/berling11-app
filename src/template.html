@@ -236,6 +236,8 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .crm{border-top:1px solid var(--line,rgba(255,255,255,.12));padding:4px 0}.crm>summary{cursor:pointer;padding:8px 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;list-style:none}.crm>summary::-webkit-details-marker{display:none}.crm>summary::before{content:'▸';opacity:.6;transition:transform .15s}.crm[open]>summary::before{transform:rotate(90deg)}.crm .crs{padding:0 4px}.crm .st{margin-left:2px}
 @media (max-width:999.98px){.cmpbar{display:none!important}}
 .segdup{display:none!important}@media(max-width:900px){.hsx .hsdup{display:none!important}}
+.hlg{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.hlc{display:flex;flex-direction:column;gap:6px}.hlh{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hlp{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;overflow:hidden;background:#000;padding:0;cursor:pointer}.hlp img{width:100%;height:100%;object-fit:cover;display:block}.hlp b{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -275,7 +277,7 @@ chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk)}
   </div>
 </div></section>
 <section class="band" data-pane="mercato"><div class="wrap"><div id="market"></div></div></section>
-<section class="band" data-pane="live"><div class="wrap"><div id="feedbox"></div><div class="box" id="mylive"></div><div id="live"></div><div id="sfide"></div><div class="box" id="cronaca" hidden></div><p class="note" id="livenote" hidden></p></div></section>
+<section class="band" data-pane="live"><div class="wrap"><div id="feedbox"></div><div class="box" id="mylive"></div><div id="live"></div><div id="sfide"></div><div class="box" id="cronaca" hidden></div><div class="box" id="hlbox" hidden></div><p class="note" id="livenote" hidden></p></div></section>
 <section class="band" data-pane="lega"><div class="wrap"><div id="lega"></div></div></section>
 <section class="band" data-pane="notizie"><div class="wrap"><div id="nmine"><div id="newslive"></div><div class="news" id="news"></div></div><div id="nmerc"><div id="newsmk"></div><div class="news" id="radio"></div><p class="note" id="mdate"></p></div></div></section>
 <section class="band" data-pane="rosa"><div class="wrap"><div class="scroll"><table id="tab"></table></div><p class="note">✈ = partita in trasferta. Prossime 5: rosso = avversario tra le prime 6, verde = tra le ultime 6.</p></div></section>
@@ -382,7 +384,7 @@ function draw(){
   const li=p=>`<button class="li${sel===p.id?' sel':''}" data-id="${esc(p.id)}"><span class="rl r${p.r}">${p.r}</span>${face(p,'f')}<span class="g">${esc(p.nome)}<small>${p.home?'in casa con':'fuori con'} ${esc(CODE[p.opp])} · ${esc(day(p.m.ko))} · ${p.p}%</small></span><span class="v">${fmt(p.ev)}</span></button>`;
   document.getElementById('bench').innerHTML=cur.bn.map(li).join('');
   document.getElementById('out').innerHTML=P.filter(p=>p.stato==='out').map(li).join('')||'<p class="note">Nessuno.</p>';
-  drawLive();drawMyLive();drawCmp();drawLega();drawSfide();drawCronaca();drawAlert();
+  drawLive();drawMyLive();drawCmp();drawLega();drawSfide();drawCronaca();drawHL();drawAlert();
 }
 function drawLive(){const now=new Date();const mine=new Set(sv.st.map(p=>p.id));const LL=lineupLive(sv.st,sv.bn,sv.r.fp);const real=LL.real,proj=LL.proj,played=LL.played;
   document.getElementById('livenote').textContent='';
@@ -404,13 +406,26 @@ function drawLive(){const now=new Date();const mine=new Set(sv.st.map(p=>p.id));
     const col=club=>{const a=my.filter(p=>p.club===club).sort((x,y)=>mine.has(y.id)-mine.has(x.id)).map(p=>`<li><span>${mine.has(p.id)?'<b>'+esc(p.nome)+'</b>':esc(p.nome)}</span><span>${val(live[p.id])}</span></li>`);
       const b=ot.filter(x=>x.club===club).sort((x,y)=>y.t-x.t).map(x=>`<li class="ov"><span>${x.t?esc(x.n):esc(x.n)+' <small>panch.</small>'}</span><span>${val(x.L)}</span></li>`);return '<ul>'+a.concat(b).join('')+'</ul>'};
     const tags=(my.length?`<span class="tgm">${nm?nm+' tuoi titolari'+(my.length>nm?' · '+(my.length-nm)+' in rosa':''):my.length+' in rosa, non titolari'}</span>`:'')+(ot.length?`<span class="tgo">${ot.filter(x=>x.t).length} di ${esc(on)}</span>`:'');
-    const hl=hlBox(m,res,now>=end);return `<div class="mx${my.length?'':' oth'}"><div class="h"><span class="tm">${crest(m.casa)} ${esc(CODE[m.casa])}</span><span class="mid">${mid}${st}</span><span class="tm a">${esc(CODE[m.trasf])} ${crest(m.trasf)}</span></div><div class="mxt"><button type="button" class="hide" data-hide="${esc(m.id)}">${hid?'Mostra':'Nascondi'}</button></div>${my.length||ot.length?`<div class="cols">${col(m.casa)}${col(m.trasf)}</div>`:'<p class="note">Nessuno dei tuoi.</p>'}${hl}</div>`}).join('');
+    const hl='';return `<div class="mx${my.length?'':' oth'}"><div class="h"><span class="tm">${crest(m.casa)} ${esc(CODE[m.casa])}</span><span class="mid">${mid}${st}</span><span class="tm a">${esc(CODE[m.trasf])} ${crest(m.trasf)}</span></div><div class="mxt"><button type="button" class="hide" data-hide="${esc(m.id)}">${hid?'Mostra':'Nascondi'}</button></div>${my.length||ot.length?`<div class="cols">${col(m.casa)}${col(m.trasf)}</div>`:'<p class="note">Nessuno dei tuoi.</p>'}${hl}</div>`}).join('');
   document.getElementById('live').innerHTML=bar+`<div class="live">${cards||'<p class="note">Nessuna partita.</p>'}</div>`}
 /* Highlights: solo Shorts ufficiali su YouTube (verticali). Se il robot dati ha trovato il video (DATA.highlights[id partita] = {yt, t}) si vede l'anteprima; altrimenti un link alla ricerca su YouTube. Si aprono sempre su YouTube. */
 const CLN={atalanta:'Atalanta',bologna:'Bologna',cagliari:'Cagliari',como:'Como',fiorentina:'Fiorentina',frosinone:'Frosinone',genoa:'Genoa',inter:'Inter',juventus:'Juventus',lazio:'Lazio',lecce:'Lecce',milan:'Milan',monza:'Monza',napoli:'Napoli',parma:'Parma',roma:'Roma',sassuolo:'Sassuolo',torino:'Torino',udinese:'Udinese',venezia:'Venezia'};
-function hlBox(m,res,ended){if(!ended&&!(res&&!String(res).includes('·')))return'';const H=(DATA.highlights||{})[m.id];
-  if(H&&/^[A-Za-z0-9_-]{6,20}$/.test(H.yt||''))return `<a class="hlv" href="https://www.youtube.com/shorts/${H.yt}" target="_blank" rel="noopener noreferrer"><span class="hlimg"><img src="https://i.ytimg.com/vi/${H.yt}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><b>▶</b></span><small>${esc(H.t||'Highlights')}${H.c?' · '+esc(H.c):''}</small></a>`;
-  const q=`${CLN[m.casa]||m.casa} ${CLN[m.trasf]||m.trasf} highlights #shorts`;return `<a class="hl0" href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">▶ Highlights su YouTube</a>`}
+/* Highlights: video completo della partita (Sky Sport su YouTube) dentro la pagina.
+   Il robot dati scrive DATA.highlights[id partita] = {yt:"<id video>", t:"titolo", c:"canale", emb:false se il video non si può incorporare}.
+   Il video si carica solo quando tocchi l'anteprima. Nell'app Android si vede dentro solo con l'APK nuovo (B11Native.embed()); prima si apre YouTube. */
+const ytOk=id=>/^[A-Za-z0-9_-]{6,20}$/.test(id||'');
+const canEmbed=()=>{try{return !window.B11Native||(typeof B11Native.embed==='function'&&!!B11Native.embed())}catch(e){return false}};
+function drawHL(){const el=document.getElementById('hlbox');if(!el)return;const now=new Date(),PM=DATA.partite||[],H=DATA.highlights||{};
+  const fin=PM.filter(m=>{const ko=new Date(m.ko);const r=(DATA.risultati||{})[m.id];return now>=new Date(ko.getTime()+115*6e4)||(r&&!String(r).includes('·'))}).sort((a,b)=>new Date(b.ko)-new Date(a.ko));
+  el.hidden=!fin.length;if(!fin.length){el.innerHTML='';return}const emb=canEmbed();
+  el.innerHTML=`<h3>Highlights</h3><div class="hlg">${fin.map(m=>{const h=H[m.id]||{};const res=(DATA.risultati||{})[m.id];
+    const head=`<div class="hlh">${crest(m.casa)} ${esc(CLN[m.casa]||m.casa)} <b>${res?esc(String(res).split(' · ')[0]):''}</b> ${esc(CLN[m.trasf]||m.trasf)} ${crest(m.trasf)}</div>`;
+    if(ytOk(h.yt)){const inPage=emb&&h.emb!==false;
+      return `<div class="hlc">${head}<${inPage?'button type="button" data-yt="'+h.yt+'"':'a href="https://www.youtube.com/watch?v='+h.yt+'" target="_blank" rel="noopener noreferrer"'} class="hlp" aria-label="Guarda gli highlights"><img src="https://i.ytimg.com/vi/${h.yt}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><b>▶</b></${inPage?'button':'a'}><small class="note">${esc(h.t||'Highlights')}${h.c?' · '+esc(h.c):''}${inPage?'':' · si apre su YouTube'}</small></div>`}
+    const q=`highlights ${CLN[m.casa]||m.casa} ${CLN[m.trasf]||m.trasf} Sky Sport`;
+    return `<div class="hlc">${head}<p class="note">Video non ancora disponibile. <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Cercalo su YouTube</a></p></div>`}).join('')}</div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-yt]');if(!b||!ytOk(b.dataset.yt))return;const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&playsinline=1&rel=0';f.className='hlp';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title='Highlights';b.replaceWith(f)});
 /* ===== Mercato e asta: tutto calcolato sulla squadra scelta ===== */
 const RN={P:'portiere',D:'difensore',C:'centrocampista',A:'attaccante'},RNP={P:'portieri',D:'difensori',C:'centrocampisti',A:'attaccanti'};
 function rosaIdx(p){const Lg=DATA.lega||{};const S=(Lg.squadre||[]).find(s=>s.nome===Lg.mia);if(!S)return{S:null,i:-1};let i=S.rosa.findIndex(e=>e[1]===p.nome&&e[2]===p.club);if(i<0)i=S.rosa.findIndex(e=>nrm(surnameOf(e[1]))===nrm(surnameOf(p.nome))&&e[2]===p.club);return{S,i}}
@@ -924,7 +939,7 @@ function segGroups(pane){const G=[];const add=(n,els)=>G.push([n,els.filter(Bool
   const bySg=root=>{if(!root)return;const M={};[...root.querySelectorAll(':scope > [data-sg]')].forEach(e=>{(M[e.dataset.sg]=M[e.dataset.sg]||[]).push(e)});Object.entries(M).forEach(([n,els])=>add(n,els))};
   if(pane==='formazione'){if(innerWidth>=1000)return null;add('Campo',[g('pitch')&&g('pitch').parentElement]);add('Cambi e panchina',[g('chg')&&g('chg').closest('.box'),g('bench')&&g('bench').closest('.box'),g('out')&&g('out').closest('.box')]);add('Confronto',[g('cmp')]);if(!cmpOn){cmpOn=true;try{drawCmp()}catch(e){}}}
   else if(pane==='mercato')bySg(g('market'));
-  else if(pane==='live'){add('La tua squadra',[g('mylive')]);add('Partite',[g('live')]);add('Sfide della lega',[g('sfide')]);if(g('cronaca')&&!g('cronaca').hidden)add('Cronaca',[g('cronaca')])}
+  else if(pane==='live'){add('La tua squadra',[g('mylive')]);add('Partite',[g('live')]);add('Sfide della lega',[g('sfide')]);if(g('cronaca')&&!g('cronaca').hidden)add('Cronaca',[g('cronaca')]);if(g('hlbox')&&!g('hlbox').hidden)add('Highlights',[g('hlbox')])}
   else if(pane==='lega')bySg(g('lega'));
   else if(pane==='notizie'){add('I tuoi giocatori',[g('nmine')]);add('Calciomercato',[g('nmerc')])}
   else if(pane==='regole'){add('Regole',[g('regole')]);add('Legenda',[g('legenda')])}
