@@ -241,6 +241,8 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .fullrow{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}.fullbtn{background:none;border:0;padding:4px 0;font:600 13px Barlow,sans-serif;color:var(--mut);cursor:pointer}.fullbtn::before{content:'▾ ';opacity:.7}.fullbtn[aria-expanded=true]::before{content:'▴ '}
 .fullbox .fsub{margin:6px 0 2px;font-size:12px}.fullbox .rr{display:inline-block;width:14px;color:var(--mut);font-weight:600}.fullbox .fpan{opacity:.8}.fullbox .fpan summary{cursor:pointer;list-style:none}.fullbox .fpan summary::before{content:'▸ '}.fullbox .fpan[open] summary::before{content:'▾ '}
 .fcr{display:inline-block;vertical-align:-3px;flex:none}img.fcr{border-radius:4px;object-fit:contain}.fown{opacity:.9}
+.mxg{margin-top:10px;padding:6px 0 4px 10px;border-left:3px solid var(--acc)}.mxg.op{border-left-color:#e0795b}.mxgh{display:flex;align-items:center;gap:6px;font-size:13px}.mxgh small{color:var(--mut);font-weight:500}.mxg.op .mxgh b{color:#f0a48c}.mxg ul{margin-top:4px}.mxg li span:first-child{display:flex;align-items:center;gap:6px}.mxg li .crest,.mxg li img{flex:none}
+.mxpan{color:var(--mut);font-size:11px;font-weight:500}.mx li.off{opacity:.6}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -503,6 +505,16 @@ function draw(){
   document.getElementById('out').innerHTML=P.filter(p=>p.stato==='out').map(li).join('')||'<p class="note">Nessuno.</p>';
   drawLive();drawMyLive();drawCmp();drawLega();drawSfide();drawCronaca();drawHL();drawAlert();
 }
+/* Corpo della card partita nel Live. Gruppi "I tuoi" (giallo) e avversario (arancio) uno sotto l'altro, voti allineati a destra (scelta di Jordi 12/12). */
+function mxBody(m,my,ot,col,val,mine,on){if(!my.length&&!ot.length)return '<p class="note mxnone">Nessun giocatore tuo o di '+esc(on||"dell'avversario")+'.</p>';
+  const me=DATA.lega.mia;const ord=(a,b)=>('PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r));
+  const myRow=p=>{const t=mine.has(p.id);return {n:p.nome,club:p.club,r:p.r,t,L:live[p.id]}};
+  const otRow=x=>({n:x.n,club:x.club,r:x.r,t:x.t,L:x.L});
+  const A=my.map(myRow).sort((a,b)=>b.t-a.t||ord(a,b)),B=ot.map(otRow).sort((a,b)=>b.t-a.t||ord(a,b));
+  const tag=x=>x.t?'':' <small class="mxpan">panchina</small>';
+  const li=x=>`<li class="${x.t?'':'off'}"><span>${crest(x.club)} ${x.t?'<b>'+esc(x.n)+'</b>':esc(x.n)}${tag(x)}</span><span class="vv">${val(x.L)}</span></li>`;
+  const grp=(k,team,rows)=>rows.length?`<div class="mxg ${k}"><div class="mxgh">${fcr(team)} <b>${k==='me'?'I tuoi':esc(team)}</b> <small>${rows.filter(x=>x.t).length} in campo${rows.some(x=>!x.t)?' · '+rows.filter(x=>!x.t).length+' in panchina':''}</small></div><ul>${rows.map(li).join('')}</ul></div>`:'';
+  return grp('me',me,A)+(on?grp('op',on,B):'')}
 function drawLive(){const now=new Date();const mine=new Set(sv.st.map(p=>p.id));const LL=lineupLive(sv.st,sv.bn,sv.r.fp);const real=LL.real,proj=LL.proj,played=LL.played;
   document.getElementById('livenote').textContent='';
   const ab=((DATA.lega||{}).abbinamenti||[]).find(x=>x.includes(DATA.lega.mia));const on=ab&&ab.find(x=>x!==DATA.lega.mia);let OT=[];try{if(on){const F=legaForm(on)||{tit:[],pan:[]};const S=DATA.lega.squadre.find(s=>s.nome===on);const kk=x=>x.n+'|'+x.club;const tit=new Set(F.tit.map(kk));const seen=new Set();
@@ -523,7 +535,7 @@ function drawLive(){const now=new Date();const mine=new Set(sv.st.map(p=>p.id));
     const col=club=>{const a=my.filter(p=>p.club===club).sort((x,y)=>mine.has(y.id)-mine.has(x.id)).map(p=>`<li><span>${mine.has(p.id)?'<b>'+esc(p.nome)+'</b>':esc(p.nome)}</span><span>${val(live[p.id])}</span></li>`);
       const b=ot.filter(x=>x.club===club).sort((x,y)=>y.t-x.t).map(x=>`<li class="ov"><span>${x.t?esc(x.n):esc(x.n)+' <small>panch.</small>'}</span><span>${val(x.L)}</span></li>`);return '<ul>'+a.concat(b).join('')+'</ul>'};
     const tags=(my.length?`<span class="tgm">${nm?nm+' tuoi titolari'+(my.length>nm?' · '+(my.length-nm)+' in rosa':''):my.length+' in rosa, non titolari'}</span>`:'')+(ot.length?`<span class="tgo">${ot.filter(x=>x.t).length} di ${esc(on)}</span>`:'');
-    const op=FULLOPEN.has(m.id);const hl=`<div class="fullrow"><button type="button" class="fullbtn" data-full="${esc(m.id)}" aria-expanded="${op}">${op?'Nascondi formazioni complete':'Formazioni complete'}</button></div>${op?fullTeams(m,val):''}`;return `<div class="mx${my.length?'':' oth'}"><div class="h"><span class="tm">${crest(m.casa)} ${esc(CODE[m.casa])}</span><span class="mid">${mid}${st}</span><span class="tm a">${esc(CODE[m.trasf])} ${crest(m.trasf)}</span></div><div class="mxt"><button type="button" class="hide" data-hide="${esc(m.id)}">${hid?'Mostra':'Nascondi'}</button></div>${my.length||ot.length?`<div class="cols">${col(m.casa)}${col(m.trasf)}</div>`:'<p class="note">Nessuno dei tuoi.</p>'}${hl}</div>`}).join('');
+    const op=FULLOPEN.has(m.id);const hl=`<div class="fullrow"><button type="button" class="fullbtn" data-full="${esc(m.id)}" aria-expanded="${op}">${op?'Nascondi formazioni complete':'Formazioni complete'}</button></div>${op?fullTeams(m,val):''}`;return `<div class="mx${my.length?'':' oth'}"><div class="h"><span class="tm">${crest(m.casa)} ${esc(CODE[m.casa])}</span><span class="mid">${mid}${st}</span><span class="tm a">${esc(CODE[m.trasf])} ${crest(m.trasf)}</span></div><div class="mxt"><button type="button" class="hide" data-hide="${esc(m.id)}">${hid?'Mostra':'Nascondi'}</button></div>${mxBody(m,my,ot,col,val,mine,on)}${hl}</div>`}).join('');
   document.getElementById('live').innerHTML=bar+`<div class="live">${cards||'<p class="note">Nessuna partita.</p>'}</div>`}
 /* Highlights: solo Shorts ufficiali su YouTube (verticali). Se il robot dati ha trovato il video (DATA.highlights[id partita] = {yt, t}) si vede l'anteprima; altrimenti un link alla ricerca su YouTube. Si aprono sempre su YouTube. */
 const CLN={atalanta:'Atalanta',bologna:'Bologna',cagliari:'Cagliari',como:'Como',fiorentina:'Fiorentina',frosinone:'Frosinone',genoa:'Genoa',inter:'Inter',juventus:'Juventus',lazio:'Lazio',lecce:'Lecce',milan:'Milan',monza:'Monza',napoli:'Napoli',parma:'Parma',roma:'Roma',sassuolo:'Sassuolo',torino:'Torino',udinese:'Udinese',venezia:'Venezia'};
