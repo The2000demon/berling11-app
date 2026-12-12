@@ -18,11 +18,11 @@ namespace FantaAI
         const string HOST = "app.fantaai", HOME = "https://" + HOST + "/index.html";
         /// <summary>Come nell'APK: la pagina non scarica nulla da sola, passa dal ponte. In più le anteprime YouTube.</summary>
         const string CSP = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; "
-            + "font-src https://fonts.gstatic.com data:; img-src data: https://i.ytimg.com; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'";
+            + "font-src https://fonts.gstatic.com data:; img-src data: https://i.ytimg.com; connect-src 'none'; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'none'; form-action 'none'";
         static readonly Regex LIVE = new Regex(@"^live/g[0-9]{1,3}\.json$");
         const string SHIM = @"(function(){if(location.host!=='app.fantaai'||!window.chrome||!chrome.webview)return;
 var w=chrome.webview,s=function(o){w.postMessage(JSON.stringify(o))};
-window.B11Native={get:function(u,c){s({k:'get',u:String(u),c:String(c)})},fc:function(a,g,c){s({k:'fc',a:String(a),g:String(g),c:String(c)})},setCtx:function(j){s({k:'ctx',j:String(j)})}};
+window.B11Native={get:function(u,c){s({k:'get',u:String(u),c:String(c)})},fc:function(a,g,c){s({k:'fc',a:String(a),g:String(g),c:String(c)})},setCtx:function(j){s({k:'ctx',j:String(j)})},embed:function(){return true}};
 window.B11Desktop=true;})();";
 
         readonly WebView2 wv = new WebView2();
@@ -66,8 +66,30 @@ window.B11Desktop=true;})();";
                 e.Cancel = true; if (e.IsUserInitiated) Open(e.Uri);
             };
             cw.NewWindowRequested += (s, e) => { e.Handled = true; Open(e.Uri); };
+            // Nei riquadri solo il player YouTube degli highlights.
+            cw.FrameNavigationStarting += (s, e) =>
+            {
+                Uri f; if (!Uri.TryCreate(e.Uri, UriKind.Absolute, out f)) { e.Cancel = true; return; }
+                if (f.Scheme == "about") return;
+                if (!(f.Scheme == "https" && (f.Host == "www.youtube-nocookie.com" || f.Host == "www.youtube.com"))) e.Cancel = true;
+            };
+            // Video a schermo intero.
+            FormBorderStyle prevBorder = FormBorderStyle; FormWindowState prevState = WindowState;
+            cw.ContainsFullScreenElementChanged += (s, e) =>
+            {
+                if (cw.ContainsFullScreenElement) { prevBorder = FormBorderStyle; prevState = WindowState; FormBorderStyle = FormBorderStyle.None; if (WindowState == FormWindowState.Maximized) WindowState = FormWindowState.Normal; WindowState = FormWindowState.Maximized; }
+                else { FormBorderStyle = prevBorder; WindowState = prevState; }
+            };
             cw.WebMessageReceived += OnMessage;
             ready = true; cw.Navigate(HOME);
+        }
+
+        static readonly string[] VIDEO = { ".youtube-nocookie.com", ".youtube.com", ".ytimg.com", ".googlevideo.com", ".ggpht.com", ".gstatic.com", ".google.com", ".doubleclick.net" };
+        static bool VideoHost(string h)
+        {
+            if (h == "jnn-pa.googleapis.com") return true;
+            foreach (var d in VIDEO) if (h == d.Substring(1) || h.EndsWith(d)) return true;
+            return false;
         }
 
         static void Open(string uri) { if (uri != null && uri.StartsWith("https://")) try { Process.Start(new ProcessStartInfo(uri) { UseShellExecute = true }); } catch { } }
@@ -84,6 +106,7 @@ window.B11Desktop=true;})();";
                 return;
             }
             if (u.Scheme == "https" && (u.Host == "fonts.googleapis.com" || u.Host == "fonts.gstatic.com" || u.Host == "i.ytimg.com")) return;
+            if (u.Scheme == "https" && VideoHost(u.Host)) return; // player YouTube degli highlights (solo dentro il riquadro, la pagina principale non può andarci)
             e.Response = env.CreateWebResourceResponse(null, 403, "Forbidden", "");
         }
 

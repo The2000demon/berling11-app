@@ -11,8 +11,8 @@ namespace FantaAI
     static class Program
     {
         /// <summary>Numero di versione dell'app per PC: alzarlo a ogni nuovo FantaAI.exe (vedi exe.json nella repo).</summary>
-        public const int CODE = 1;
-        public const string VERSION = "1.0";
+        public const int CODE = 2;
+        public const string VERSION = "1.1";
         public const string NAME = "FantaAI";
         public static readonly string InstallDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", NAME);
         public static string InstalledExe { get { return Path.Combine(InstallDir, NAME + ".exe"); } }
@@ -110,7 +110,6 @@ namespace FantaAI
                 k.SetValue("UninstallString", "\"" + InstalledExe + "\" --uninstall");
                 k.SetValue("NoModify", 1); k.SetValue("NoRepair", 1);
             }
-            SetAutostart(true);
         }
 
         static void Shortcut(string lnk)

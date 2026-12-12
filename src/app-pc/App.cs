@@ -77,6 +77,19 @@ namespace FantaAI
             }
             win.Show(); if (win.WindowState == FormWindowState.Minimized) win.WindowState = FormWindowState.Normal;
             win.Activate(); win.BringToFront();
+            if (Store.Read("avvio_chiesto.txt") == null) invoker.BeginInvoke((Action)AskAutostart);
+        }
+
+        /// <summary>Una sola volta: chiede se avviare FantaAI con il PC (non è attivo di default).</summary>
+        void AskAutostart()
+        {
+            if (Store.Read("avvio_chiesto.txt") != null) return;
+            Store.Write("avvio_chiesto.txt", new byte[] { 49 });
+            bool si = MessageBox.Show(win, "Vuoi che FantaAI si avvii da sola quando accendi il PC?\n\nCosì ricevi le notifiche live delle partite anche senza aprirla. "
+                + "Puoi cambiare idea quando vuoi: tasto destro sull'icona di FantaAI vicino all'orologio → Avvia con Windows.",
+                "FantaAI", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+            try { Program.SetAutostart(si); } catch { }
+            miAuto.Checked = Program.Autostart;
         }
 
         /// <summary>Dati e pagina nuovi + nuova versione dell'app per PC.</summary>
