@@ -23,6 +23,7 @@ jobs:
       - name: Aggiorna
         env:
           MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
+          DEBUG_YT: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python robot/aggiorna.py
       - name: Pubblica se qualcosa è cambiato
         run: |

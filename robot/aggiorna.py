@@ -18,7 +18,7 @@ Cosa scrive:
   - manifest.json + manifest.sig (firma con la chiave nel segreto MANIFEST_KEY)
 Ogni passo è protetto: se una fonte non risponde o cambia forma, quella parte viene saltata e il resto va avanti.
 """
-import copy, datetime as dt, glob, json, os, re, subprocess, sys, time, unicodedata, urllib.request
+import copy, datetime as dt, glob, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -222,9 +222,15 @@ def is_short(v):
         return True
     try:
         op = urllib.request.build_opener(_NoRedirect)
-        r = op.open(urllib.request.Request('https://www.youtube.com/shorts/' + v['yt'], headers=UA, method='HEAD'), timeout=15)
+        r = op.open(urllib.request.Request('https://www.youtube.com/shorts/' + v['yt'], headers=UA), timeout=15)
         return r.status == 200
-    except Exception:
+    except urllib.error.HTTPError as e:
+        if os.environ.get('DEBUG_YT'):
+            log('  shorts check', v['yt'], e.code, e.headers.get('Location', ''))
+        return False
+    except Exception as e:
+        if os.environ.get('DEBUG_YT'):
+            log('  shorts check', v['yt'], e)
         return False
 
 
@@ -252,6 +258,9 @@ def highlights(partite, gia):
                      'c': e.findtext('a:author/a:name', '', ns), 'p': e.findtext('a:published', '', ns),
                      'href': ln.get('href', '') if ln is not None else ''})
     tot = len(vids)
+    if '--debug-yt' in sys.argv or os.environ.get('DEBUG_YT'):
+        for v in vids[:6]:
+            log('  yt:', v['t'][:70], '|', v['href'], '|', is_short(v))
     vids = [v for v in vids if v['yt'] and is_short(v)]  # Jordi: solo gli Shorts
     log('highlights: canale %s, %d video nel feed, %d Shorts, esempio: %s' % (cid, tot, len(vids), (vids or [{}])[0].get('t', '')))
     out = {}
