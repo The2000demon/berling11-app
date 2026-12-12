@@ -270,6 +270,8 @@ def fc_live(d):
                     elif h == 5: pl['ev'] += pb_ints(w2, x)
                 md['ph' if g == 15 else 'pa'].append(pl)
         fin = md['st'] == 4
+        if not md['st']:
+            continue  # partita non iniziata: Fantacalcio.it mette 6,0 di base, non è un voto
         for cl, arr in ((club(md['th']), md['ph']), (club(md['ta']), md['pa'])):
             for pl in arr:
                 if not pl['n'] or pl['r'] == 'ALL':
