@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>FantaAI</AssemblyName>
+    <RootNamespace>FantaAI</RootNamespace>
+    <ApplicationIcon>res\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <Product>FantaAI</Product>
+    <Description>FantaAI - fantacalcio</Description>
+    <Copyright>FantaAI</Copyright>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="res\app.ico" LogicalName="res.app.ico" />
+    <EmbeddedResource Include="res\index.html" LogicalName="res.index.html" />
+    <EmbeddedResource Include="res\app.json" LogicalName="res.app.json" />
+  </ItemGroup>
+  <!-- Le DLL di WebView2 vanno dentro l'exe: un solo file da passare agli amici. -->
+  <Target Name="EmbedWebView2" BeforeTargets="PrepareForBuild">
+    <ItemGroup>
+      <EmbeddedResource Include="$(NuGetPackageRoot)microsoft.web.webview2/1.0.2903.40/lib/net462/Microsoft.Web.WebView2.Core.dll" LogicalName="res.Microsoft.Web.WebView2.Core.dll" />
+      <EmbeddedResource Include="$(NuGetPackageRoot)microsoft.web.webview2/1.0.2903.40/lib/net462/Microsoft.Web.WebView2.WinForms.dll" LogicalName="res.Microsoft.Web.WebView2.WinForms.dll" />
+      <EmbeddedResource Include="$(NuGetPackageRoot)microsoft.web.webview2/1.0.2903.40/runtimes/win-x64/native/WebView2Loader.dll" LogicalName="res.WebView2Loader.dll" />
+    </ItemGroup>
+  </Target>
+</Project>

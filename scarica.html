@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scarica FantaAI</title>
+<meta name="description" content="FantaAI, l'app della lega: scaricala per PC Windows o per telefono Android.">
+<style>
+  :root{--bg:#121820;--card:#1b232e;--line:#2a3542;--txt:#e8edf2;--mut:#9aa8b6;--acc:#3ecf8e;--acc2:#4c9eff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:30px;margin:6px 0 4px}
+  .sub{color:var(--mut);margin:0 0 24px}
+  .btns{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:26px}
+  @media(max-width:560px){.btns{grid-template-columns:1fr}}
+  a.big{display:flex;flex-direction:column;gap:2px;padding:18px 18px;border-radius:14px;text-decoration:none;color:#fff;border:2px solid transparent}
+  a.big b{font-size:20px} a.big span{font-size:14px;opacity:.85}
+  a.win{background:var(--acc2)} a.and{background:var(--acc);color:#06281a}
+  a.big.consigliato{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.15)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}
+  section h2{font-size:18px;margin:0 0 8px}
+  ol{margin:0;padding-left:22px} li{margin:4px 0}
+  .nota{color:var(--mut);font-size:14px}
+  code{background:#0e141b;padding:1px 6px;border-radius:6px}
+  .tag{display:inline-block;font-size:12px;background:#0e141b;border:1px solid var(--line);border-radius:20px;padding:1px 8px;margin-left:6px;color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+  <h1>FantaAI</h1>
+  <p class="sub">L'app della lega: formazione consigliata, live con notifiche, rosa, mercato e lega. Gratis, si aggiorna da sola.</p>
+
+  <div class="btns">
+    <a class="big win" id="bw" href="FantaAI.exe" download><b>⬇ Windows</b><span>App per PC (Windows 10 e 11) · 4 MB</span></a>
+    <a class="big and" id="ba" href="FantaAI.apk" download><b>⬇ Android</b><span>App per telefono · 2 MB</span></a>
+  </div>
+
+  <section id="s-win">
+    <h2>Installare su PC Windows</h2>
+    <ol>
+      <li>Premi <b>Windows</b> qui sopra e apri il file <code>FantaAI.exe</code> scaricato.</li>
+      <li>Se il browser dice che il file "non viene scaricato spesso", scegli <b>Mantieni</b>.</li>
+      <li>Se compare la schermata blu <b>"Windows ha protetto il PC"</b>: clicca <b>Ulteriori informazioni</b> e poi <b>Esegui comunque</b>.</li>
+      <li>Fatto: FantaAI si installa da sola (senza password di amministratore) e si apre. La trovi sul Desktop e nel menu Start.</li>
+    </ol>
+    <p class="nota">L'avviso blu compare perché l'app è nuova e non ha una firma a pagamento di Microsoft, non perché sia pericolosa. Compare solo la prima volta: gli aggiornamenti arrivano da soli dentro l'app.<br>
+    Quando chiudi la finestra, FantaAI resta vicino all'orologio per mandarti le notifiche delle partite. Per chiuderla del tutto: tasto destro sull'icona → Esci. Per toglierla: Impostazioni → App → FantaAI → Disinstalla.</p>
+  </section>
+
+  <section id="s-and">
+    <h2>Installare su telefono Android</h2>
+    <ol>
+      <li>Premi <b>Android</b> qui sopra e apri il file <code>FantaAI.apk</code> scaricato.</li>
+      <li>Il telefono chiede di consentire l'installazione da questa fonte (Chrome o WhatsApp): apri <b>Impostazioni</b>, attiva <b>Consenti</b> e torna indietro.</li>
+      <li>Premi <b>Installa</b>. Se Play Protect avvisa che l'app è sconosciuta: <b>Altri dettagli → Installa comunque</b>.</li>
+      <li>Al primo avvio consenti le <b>notifiche</b>, così ti avvisa di gol, cartellini e risultati dei tuoi giocatori.</li>
+    </ol>
+  </section>
+
+  <section id="s-ios">
+    <h2>iPhone<span class="tag">versione web</span></h2>
+    <p style="margin:0">Su iPhone non si possono installare app fuori dall'App Store. Apri <a href="./" style="color:var(--acc2)">questa pagina</a> in Safari, premi <b>Condividi</b> e poi <b>Aggiungi alla schermata Home</b>: avrai l'icona come un'app.</p>
+  </section>
+
+  <p class="nota">Le app leggono solo dati pubblici della lega e le verificano con una firma digitale prima di usarli. Non chiedono account né password.</p>
+</main>
+<script>
+  (function(){var u=navigator.userAgent||'';var id=/Android/i.test(u)?'ba':/iPhone|iPad|iPod/i.test(u)?null:/Windows/i.test(u)?'bw':null;
+    if(id){document.getElementById(id).classList.add('consigliato');var s=document.getElementById(id==='ba'?'s-and':'s-win');s.parentNode.insertBefore(s,document.getElementById('s-win'));}
+    if(/iPhone|iPad|iPod/i.test(u)){var i=document.getElementById('s-ios');i.parentNode.insertBefore(i,document.getElementById('s-win'));}
+  })();
+</script>
+</body>
+</html>
