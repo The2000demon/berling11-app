@@ -251,7 +251,9 @@ def highlights(partite, gia):
         vids.append({'yt': e.findtext('yt:videoId', '', ns), 't': e.findtext('a:title', '', ns),
                      'c': e.findtext('a:author/a:name', '', ns), 'p': e.findtext('a:published', '', ns),
                      'href': ln.get('href', '') if ln is not None else ''})
+    tot = len(vids)
     vids = [v for v in vids if v['yt'] and is_short(v)]  # Jordi: solo gli Shorts
+    log('highlights: canale %s, %d video nel feed, %d Shorts, esempio: %s' % (cid, tot, len(vids), (vids or [{}])[0].get('t', '')))
     out = {}
     for m in partite:
         if m['id'] in gia:
@@ -263,7 +265,7 @@ def highlights(partite, gia):
                     and v['p'] and parse_ko(v['p']) > ko):
                 out[m['id']] = {'yt': v['yt'], 't': v['t'], 'c': v['c'], 'short': True}
                 break
-    log('highlights: %d video nel feed, %d nuovi' % (len(vids), len(out)))
+    log('highlights: %d nuovi' % len(out))
     return out
 
 
