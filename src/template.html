@@ -248,6 +248,9 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .piano h4{margin:12px 0 4px}.piano ol.adv p{font-weight:400}.plist{display:flex;flex-direction:column;gap:6px}.plist .li{width:100%}.ptag{display:inline-block;font-size:11px;font-weight:700;color:var(--acc);border:1px solid var(--line);border-radius:8px;padding:0 6px;margin-right:4px}
 .gx{font:600 12px Barlow,sans-serif;color:var(--mut);margin-left:4px;letter-spacing:0;white-space:nowrap}
 .crbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:6px 0 12px}.crb{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;padding:8px 6px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:600 14px Barlow,sans-serif;cursor:pointer}.crb small{width:100%;text-align:center;color:var(--mut);font-weight:500;font-size:11px}.crb[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}.crb .dot{width:7px;height:7px;border-radius:50%;background:#e0524a;display:inline-block}.crh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 0 8px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.tscols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}@media(max-width:700px){.tscols{grid-template-columns:1fr}}.tscols h4{display:flex;align-items:center;gap:6px;margin:6px 0}
+.tsr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.tsp{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:10px;padding:4px 8px;font-size:14px;cursor:pointer}.tsp input{margin:0;accent-color:var(--acc)}.tsp small{color:var(--mut)}.tsp.on{border-color:var(--acc);background:rgba(232,195,90,.12)}
+.tsres{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.tsv{display:inline-block;font:800 20px "Barlow Condensed",sans-serif;padding:2px 12px;border-radius:10px;margin-bottom:6px}.tsv.ok{background:rgba(70,180,110,.2);color:#6fd394}.tsv.mid{background:rgba(232,195,90,.18);color:var(--acc)}.tsv.no{background:rgba(224,82,74,.18);color:#ff8a7a}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -533,7 +536,7 @@ function market(){const T=SV.filter(s=>s.top).sort((a,b)=>a.top-b.top);
     sv+=`<div class="box"><h3>${{D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[r]}</h3><p class="note">Il tuo peggiore: ${esc(worst.p.nome)} ${fmt(worst.ev)}</p>`+
     list.map(s=>`<button class="li" data-sv="${esc(s.id)}"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g">${esc(s.nome)} ${crest(s.club)}<small>${s.g}G ${s.a}A · xG ${fmt(s.xg)} · tit ${(rec(s)||{st:'?'}).st}/5${(F=>F?' · fv '+fmt(F.fv):'')(form(s))} · Q ${s.qa}</small></span><span class="v">${fmt(s.ev)}<small class="d">${(s.ev-worst.ev>=0?'+':'')+fmt(s.ev-worst.ev)}</small></span></button>`).join('')+'</div>'}
   sv+='</div>';
-  document.getElementById('market').innerHTML=`<div data-sg="Consigli asta">${advBox()}</div><div data-sg="Piano asta">${pianoBox()}</div><div data-sg="Simulatore">${asBox()}</div><div data-sg="Svincolati">${sv}</div><div data-sg="Scambi">${propBox()}</div>`}
+  document.getElementById('market').innerHTML=`<div data-sg="Consigli asta">${advBox()}</div><div data-sg="Piano asta">${pianoBox()}</div><div data-sg="Simulatore asta">${asBox()}</div><div data-sg="Svincolati">${sv}</div><div data-sg="Scambi consigliati">${propBox()}</div><div data-sg="Simulatore scambi"><div class="box" id="tsim">${tsBox()}</div></div>`}
 function static_(){
   const order=[...P].sort((a,b)=>(a.stato==='out')-(b.stato==='out')||(b.stato==='dub')-(a.stato==='dub')||a.p-b.p);
   {const ST={voce:'VOCE',trattativa:'TRATTATIVA',ufficiale:'UFFICIALE',rinnovo:'RINNOVO',sfumata:'SFUMATA',smentita:'SMENTITA'};
@@ -790,6 +793,34 @@ function propBox(){const L=proposals();const q=x=>x.qa!=null?`, Q.att. ${x.qa}`:
    <p><b>Per te:</b> ${o.dm?`${esc(o.get.n)} giocherebbe al posto di ${esc(o.dm.n)}`:`${esc(o.get.n)} rinforza i tuoi ${RNP[o.get.r]}`}${o.give.r!==o.get.r?`, e tra i ${RNP[o.give.r]} hai già abbastanza titolari`:''}.</p>
    <p><b>Per loro:</b> ${o.dt?`${esc(o.give.n)} giocherebbe al posto di ${esc(o.dt.n)}`:`${esc(o.give.n)} rinforza i loro ${RNP[o.give.r]}`}.</p>
    <p><b>Alla pari:</b> ${esc(o.give.n)} vale ${fmt(o.give.g)} a giornata${q(o.give)}; ${esc(o.get.n)} ${fmt(o.get.g)}${q(o.get)}.</p></li>`).join('')}</ol>`:'<p class="note">Nessuno scambio equo che migliori entrambe le squadre.</p>'}</div>`.replace(/\.\.<\/p>/g,'.</p>')}
+/* --- simulatore di scambi: scegli più tuoi giocatori e più giocatori di un'altra squadra --- */
+const TS={team:null,give:new Set(),get:new Set()};
+function tsData(){const Lg=DATA.lega;const PRB=Lg.probabili||{};const SCH=Lg.schede||{};const pcOf=fid=>{const q=PRB[fid];return q?+q.slice(1)||0:null};
+  const mine=P.map(p=>{const c=costOf(p);const {S,i}=rosaIdx(p);const fid=i>=0?S.rosa[i][3]:p.fid;return{k:'m'+p.id,n:p.nome,r:p.r,club:p.club,fid,g:gVal(p.r,p.club,p.p,fid),qa:c&&c.qa!=null?c.qa:(SCH[fid]||{}).qa,rig:p.rig===1}});
+  const teams=Lg.squadre.filter(S=>S.nome!==Lg.mia).map(S=>({nome:S.nome,list:S.rosa.map((x,j)=>({k:'t'+j,n:x[1],r:x[0],club:x[2],fid:x[3],g:gVal(x[0],x[2],pcOf(x[3]),x[3]),qa:(SCH[x[3]]||{}).qa}))}));return{mine,teams}}
+function tsXI(list){const v={P:[],D:[],C:[],A:[]};list.forEach(x=>v[x.r].push(x.g));for(const k in v)v[k].sort((a,b)=>b-a);return bestXI(v)}
+function tsBox(){const D=tsData();if(!TS.team||!D.teams.some(T=>T.nome===TS.team))TS.team=(D.teams[0]||{}).nome;const T=D.teams.find(x=>x.nome===TS.team);if(!T)return'';
+  const RO=['P','D','C','A'];const pick=(list,set,attr)=>RO.map(r=>{const L=list.filter(x=>x.r===r).sort((a,b)=>b.g-a.g);return L.length?`<div class="tsr"><span class="rl r${r}">${r}</span>${L.map(x=>`<label class="tsp${set.has(x.k)?' on':''}"><input type="checkbox" ${attr}="${esc(x.k)}"${set.has(x.k)?' checked':''}> ${esc(x.n)} <small>${fmt(x.g)}${x.qa!=null?' · Q '+x.qa:''}</small></label>`).join('')}</div>`:''}).join('');
+  let h=`<p class="note">Scegli la squadra, poi spunta chi dai e chi ricevi. Puoi mettere più giocatori per parte: il giudizio si aggiorna subito.</p>
+   <div class="chips" role="group" aria-label="Squadra con cui scambiare">${D.teams.map(x=>`<button type="button" data-tst="${esc(x.nome)}" aria-pressed="${x.nome===TS.team}">${fcr(x.nome)} ${esc(x.nome)}</button>`).join('')}</div>
+   <div class="tscols"><div><h4>${fcr(DATA.lega.mia)} Dai (${esc(DATA.lega.mia)})</h4>${pick(D.mine,TS.give,'data-tsg')}</div><div><h4>${fcr(T.nome)} Ricevi (${esc(T.nome)})</h4>${pick(T.list,TS.get,'data-tsr')}</div></div>`;
+  const G=D.mine.filter(x=>TS.give.has(x.k)),R=T.list.filter(x=>TS.get.has(x.k));
+  if(!G.length||!R.length)return h+'<div class="tsres note">Spunta almeno un giocatore per parte.</div>';
+  const me0=tsXI(D.mine),me1=tsXI(D.mine.filter(x=>!TS.give.has(x.k)).concat(R)),th0=tsXI(T.list),th1=tsXI(T.list.filter(x=>!TS.get.has(x.k)).concat(G));
+  const dJ=me1.v-me0.v,dT=th1.v-th0.v;const sq=L=>L.reduce((a,x)=>a+(x.qa||0),0);const qG=sq(G),qR=sq(R);
+  const cnt=L=>RO.map(r=>L.filter(x=>x.r===r).length);const before=cnt(D.mine),after=cnt(D.mine.filter(x=>!TS.give.has(x.k)).concat(R));
+  const W=[];
+  W.push(dJ>=.15?`La tua formazione migliore guadagna circa ${fmt(dJ)} fantapunti a giornata${me1.m!==me0.m?` (passeresti al ${me1.m})`:''}.`:dJ>-.15?`La tua formazione migliore resta più o meno uguale (${dJ>=0?'+':''}${fmt(dJ)} a giornata).`:`La tua formazione migliore perde circa ${fmt(-dJ)} fantapunti a giornata.`);
+  W.push(dT>=.15?`Anche ${esc(T.nome)} ci guadagna (+${fmt(dT)}): è probabile che accettino.`:dT>-.15?`Per ${esc(T.nome)} cambia poco: potrebbero accettare.`:`${esc(T.nome)} ci perde ${fmt(-dT)} a giornata: difficilmente accetteranno.`);
+  if(G.concat(R).every(x=>x.qa!=null&&x.qa>0))W.push(`Quotazioni: dai ${qG}, ricevi ${qR}${Math.abs(qG-qR)>Math.max(4,.25*Math.max(qG,qR))?(qR>qG?' (ci guadagni in valore di mercato)':' (stai dando via più valore di quello che ricevi)'):' (alla pari)'}.`);
+  const RN2={P:'portieri',D:'difensori',C:'centrocampisti',A:'attaccanti'};const ch=RO.map((r,j)=>after[j]!==before[j]?`${RN2[r]} ${before[j]} → ${after[j]}`:'').filter(Boolean);
+  if(ch.length)W.push(`Reparti: ${ch.join(', ')}.${after[0]<2?' Attenzione: resti con meno di 2 portieri.':''}`);
+  const rg=G.filter(x=>x.rig).map(x=>x.n);if(rg.length)W.push(`Dai via un rigorista (${esc(rg.join(', '))}): sono bonus sicuri in meno.`);
+  const easy=L=>L.reduce((a,x)=>a+nextOpps(x.club).filter(o=>{const k=rank(o.opp);return k>=14}).length,0);const eR=easy(R),eG=easy(G);if(eR!==eG)W.push(`Calendario: chi ricevi ha ${eR} partit${eR===1?'a facile':'e facili'} nelle prossime 5, chi dai ${eG}.`);
+  const ver=dJ>=.15&&dT>=-.15?['ok','Conviene']:dJ>=.15?['mid','Conviene a te, ma difficile che accettino']:dJ>-.15?['mid','Alla pari']:['no','Non conviene'];
+  return h+`<div class="tsres"><div class="tsv ${ver[0]}">${ver[1]}</div><ul class="adv">${W.map(x=>`<li>${x}</li>`).join('')}</ul></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tst]');if(!b)return;TS.team=b.dataset.tst;TS.get.clear();const el=document.getElementById('tsim');if(el)el.innerHTML=tsBox()});
+document.addEventListener('change',e=>{const x=e.target;if(!x.matches('[data-tsg],[data-tsr]'))return;const S=x.dataset.tsg?TS.give:TS.get;const k=x.dataset.tsg||x.dataset.tsr;x.checked?S.add(k):S.delete(k);const el=document.getElementById('tsim');if(el)el.innerHTML=tsBox()});
 /* --- riepilogo per WhatsApp --- */
 function waText(){const Lg=DATA.lega;const on=started();const ab=Lg.abbinamenti;let t=`⚽ *${Lg.nome}*${Lg.giornata_lega?' · '+Lg.giornata_lega+'ª giornata':''}\n\n`;
   for(const [a,b] of ab){const A=legaTot(a)||{},B=legaTot(b)||{};if(on){t+=`${a} *${golsOf(A.real||0)}-${golsOf(B.real||0)}* ${b} (${fmt(A.real||0)} - ${fmt(B.real||0)})\n`}else{let O=null;try{O=vsOdds(a,b)}catch(e){}t+=`${a} vs ${b}${O?` · ${pc(O.w)} / ${pc(O.d)} / ${pc(O.l)}`:''}\n`}}
@@ -862,6 +893,8 @@ function drawCronaca(){const E=(DATA.feedEventi&&DATA.feedEventi.length)?DATA.fe
     return `<button type="button" class="crb${s===0?' live':''}" data-crm="${esc(k)}" aria-pressed="${k===CRSEL}">${m?`${crest(m.casa)} <b>${esc(CODE[m.casa])}</b> ${res?esc(String(res).split(' · ')[0]):'-'} <b>${esc(CODE[m.trasf])}</b> ${crest(m.trasf)}`:'Altri'}${s===0?' <span class="dot"></span>':''}<small>${ev.length} event${ev.length===1?'o':'i'}${tuoi?' · '+tuoi+' tuoi':''}</small></button>`};
   const GS=grp.find(x=>(x.m?x.m.id:'_')===CRSEL);const m=GS&&GS.m;const s=stOf(m);const res=m?(DATA.risultati||{})[m.id]:null;
   el.innerHTML=`<h3>Cronaca live</h3><div class="crbs">${grp.map(btn).join('')}</div>`+(GS?`<div class="crsel"><div class="crh">${m?`${crest(m.casa)} ${esc(CLN[m.casa]||m.casa)} <b>${res?esc(String(res).split(' · ')[0]):'-'}</b> ${esc(CLN[m.trasf]||m.trasf)} ${crest(m.trasf)} ${s===0?'<span class="st l">In corso</span>':s===1?'<span class="st f">Finita</span>':''}`:'Altri eventi'}</div>${GS.ev.slice().sort((x,y)=>mn(y)-mn(x)||(y.t||0)-(x.t||0)).map(row).join('')}</div>`:'')}
+/* Barre di sistema del telefono dello stesso colore dell'intestazione (APK 1.9+: B11Native.setBars) */
+(()=>{const R=document.documentElement;const go=()=>{try{if(window.B11Native&&typeof B11Native.setBars==='function'){const c=getComputedStyle(R).getPropertyValue('--head').trim();if(/^#[0-9a-f]{6}$/i.test(c))B11Native.setBars(c)}}catch(e){}};go();new MutationObserver(go).observe(R,{attributes:true,attributeFilter:['data-theme','data-pal']})})();
 let CRSEL=null;document.addEventListener('click',e=>{const b=e.target.closest('[data-crm]');if(!b)return;CRSEL=b.dataset.crm;drawCronaca()});
 (async()=>{try{if(!window.claude||!window.claude.use)return;const db=await window.claude.use("db");if(!db)return;
   db.doc("live/g"+DATA.giornata).onSnapshot(sn=>{if(!sn.exists)return;const d=JSON.parse(JSON.stringify(sn.data()));
@@ -1011,7 +1044,7 @@ function segApply(){const pane=document.body.dataset.tab;$q(document,'.segdup').
   bar.hidden=false;bar.innerHTML=G.map(([n])=>`<button type="button" role="tab" data-seg="${esc(n)}" aria-selected="${n===cur}">${esc(n)}</button>`).join('');bar.dataset.pane=pane;
   G.forEach(([n,els])=>{if(n!==cur)els.forEach(e=>e.classList.add('segoff'))});G.filter(z=>z[0]===cur).forEach(z=>z[1].forEach(e=>e.classList.remove('segoff')));
   /* niente doppioni: se il primo titolo della sezione ripete il nome della scheda, lo nascondo */
-  const nz=s=>(s||'').trim().toLowerCase();const AL={'simulatore':'simulatore asta','andamento':'il tuo andamento','scambi':'scambi equi'};G.filter(z=>z[0]===cur).forEach(z=>{const el=z[1][0];const h=el&&el.querySelector('h3');if(h&&(nz(h.textContent)===nz(cur)||nz(h.textContent)===AL[nz(cur)]))h.classList.add('segdup')})}
+  const nz=s=>(s||'').trim().toLowerCase();const AL={'simulatore':'simulatore asta','andamento':'il tuo andamento','scambi consigliati':'scambi equi'};G.filter(z=>z[0]===cur).forEach(z=>{const el=z[1][0];const h=el&&el.querySelector('h3');if(h&&(nz(h.textContent)===nz(cur)||nz(h.textContent)===AL[nz(cur)]))h.classList.add('segdup')})}
 document.addEventListener('click',e=>{const t=e.target;const sb=t.closest('.segbar [data-seg]');if(sb){try{localStorage.setItem('b11seg_'+sb.parentElement.dataset.pane,sb.dataset.seg)}catch(x){}segApply();return}
   const lf=t.closest('[data-lflt]');if(lf){try{localStorage.setItem('b11lflt',lf.dataset.lflt)}catch(x){}drawLive();segApply();return}
   const hd=t.closest('[data-hide]');if(hd){e.stopPropagation();const K='b11hide_g'+DATA.giornata;let H=[];try{H=JSON.parse(localStorage.getItem(K)||'[]')}catch(x){}const id=hd.dataset.hide;H=H.includes(id)?H.filter(z=>z!==id):H.concat(id);try{localStorage.setItem(K,JSON.stringify(H))}catch(x){}drawLive();segApply();return}
