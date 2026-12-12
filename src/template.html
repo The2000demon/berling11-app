@@ -234,6 +234,7 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .tabs button[aria-selected=true] i{animation:b11pop .25s ease}
 }
 .crm{border-top:1px solid var(--line,rgba(255,255,255,.12));padding:4px 0}.crm>summary{cursor:pointer;padding:8px 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;list-style:none}.crm>summary::-webkit-details-marker{display:none}.crm>summary::before{content:'▸';opacity:.6;transition:transform .15s}.crm[open]>summary::before{transform:rotate(90deg)}.crm .crs{padding:0 4px}.crm .st{margin-left:2px}
+@media (max-width:999.98px){.cmpbar{display:none!important}}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -920,7 +921,7 @@ const $q=(r,q)=>[...(r||document).querySelectorAll(q)];
 const h3t=(el,t)=>{const h=el.querySelector&&el.querySelector('h3');return h&&h.textContent.trim().startsWith(t)};
 function segGroups(pane){const G=[];const add=(n,els)=>G.push([n,els.filter(Boolean)]);const g=id=>document.getElementById(id);
   const bySg=root=>{if(!root)return;const M={};[...root.querySelectorAll(':scope > [data-sg]')].forEach(e=>{(M[e.dataset.sg]=M[e.dataset.sg]||[]).push(e)});Object.entries(M).forEach(([n,els])=>add(n,els))};
-  if(pane==='formazione'){if(innerWidth>=1000)return null;add('Campo',[g('pitch')&&g('pitch').parentElement]);add('Cambi e panchina',[g('chg')&&g('chg').closest('.box'),g('bench')&&g('bench').closest('.box'),g('out')&&g('out').closest('.box')]);add('Confronto',[$q(document,'.cmpbar')[0],g('cmp')])}
+  if(pane==='formazione'){if(innerWidth>=1000)return null;add('Campo',[g('pitch')&&g('pitch').parentElement]);add('Cambi e panchina',[g('chg')&&g('chg').closest('.box'),g('bench')&&g('bench').closest('.box'),g('out')&&g('out').closest('.box')]);add('Confronto',[g('cmp')]);if(!cmpOn){cmpOn=true;try{drawCmp()}catch(e){}}}
   else if(pane==='mercato')bySg(g('market'));
   else if(pane==='live'){add('La tua squadra',[g('mylive')]);add('Partite',[g('live')]);add('Sfide della lega',[g('sfide')]);if(g('cronaca')&&!g('cronaca').hidden)add('Cronaca',[g('cronaca')])}
   else if(pane==='lega')bySg(g('lega'));
