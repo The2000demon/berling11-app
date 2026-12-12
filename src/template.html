@@ -185,7 +185,7 @@ header.band .wrap{position:relative}.thm{position:absolute;right:0;top:0;font:70
 .tgm,.tgo{border-radius:10px;padding:2px 8px;font-weight:700}.tgm{background:rgba(240,200,60,.18);color:var(--acc)}.tgo{background:rgba(220,70,60,.18);color:#ff8a7a}
 .mx.oth{opacity:.85}.mx .mn{font:600 12px/1 "Barlow Condensed";color:var(--mut,#9bb);opacity:.85}.mx .mxt{justify-content:flex-end}.mx li.ov span:first-child{color:#ff9d90}.mx i.tg{font-style:normal;font-size:10px;font-weight:800;background:rgba(220,70,60,.25);border-radius:4px;padding:0 4px;margin-right:2px}
 .lview{margin:8px 0}
-#mylive .kpis.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#mylive .kpis.mk .kpi{padding:6px 8px}#mylive .kpis.mk .kpi b{font-size:22px}#mylive .kpis.mk .kpi span{font-size:11px;line-height:1.2}
+#mylive .kpis.mk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#mylive .kpis.mk .kpi{padding:6px 8px}#mylive .kpis.mk .kpi b{font-size:22px}#mylive .kpis.mk .kpi span{font-size:11px;line-height:1.2}
 @media(max-width:600px){header.band .sub{display:none}}
 @media(max-width:600px){section.band[data-pane]:not([data-pane=formazione]) .wrap>h2:first-child{display:none}}
 @media(max-width:900px){
@@ -244,6 +244,7 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .mxg{margin-top:10px;padding:6px 0 4px 10px;border-left:3px solid var(--acc)}.mxg.op{border-left-color:#e0795b}.mxgh{display:flex;align-items:center;gap:6px;font-size:13px}.mxgh small{color:var(--mut);font-weight:500}.mxg.op .mxgh b{color:#f0a48c}.mxg ul{margin-top:4px}.mxg li span:first-child{display:flex;align-items:center;gap:6px}.mxg li .crest,.mxg li img{flex:none}
 .mxpan{color:var(--mut);font-size:11px;font-weight:500}.mx li.off{opacity:.6}
 .piano h4{margin:12px 0 4px}.piano ol.adv p{font-weight:400}.plist{display:flex;flex-direction:column;gap:6px}.plist .li{width:100%}.ptag{display:inline-block;font-size:11px;font-weight:700;color:var(--acc);border:1px solid var(--line);border-radius:8px;padding:0 6px;margin-right:4px}
+.gx{font:600 12px Barlow,sans-serif;color:var(--mut);margin-left:4px;letter-spacing:0;white-space:nowrap}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -383,8 +384,8 @@ function draw(){
   const cd=left>0?(Math.floor(left/36e5)+'h '+Math.floor(left%36e5/6e4)+'m'):'Iniziata';
   document.getElementById('kpis').innerHTML=[
    ['hl',fmt(cur.r.fp),cur.custom?'attesi (tua versione)':'fantapunti attesi'],['',Math.round(cur.r.risk*100)+'%','rischio meno di 11'],['',fmt(cur.r.fp-sv.r.fp).replace(/^(?!-)/,'+'),'vs salvata ('+fmt(sv.r.fp)+')'],['',cd,'alla prima partita']
-  ].map(k=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}</b><span>${esc(k[2])}</span></div>`).join('');
-  document.getElementById('mods').innerHTML=all.slice().sort((a,b)=>a.mod.localeCompare(b.mod)).map(f=>`<button data-m="${f.mod}" aria-pressed="${f===cur}">${f.mod}<small>${fmt(f.r.fp)}${f===best?' · top':''}</small></button>`).join('')+(cur.custom||cur!==best?'<button data-reset="1">Torna al consiglio</button>':'');
+  ].map((k,i)=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}${i===0?gx(cur.r.fp):''}</b><span>${esc(k[2])}</span></div>`).join('');
+  document.getElementById('mods').innerHTML=all.slice().sort((a,b)=>a.mod.localeCompare(b.mod)).map(f=>`<button data-m="${f.mod}" aria-pressed="${f===cur}">${f.mod}<small>${fmt(f.r.fp)} · ${golsOf(f.r.fp)} gol${f===best?' · top':''}</small></button>`).join('')+(cur.custom||cur!==best?'<button data-reset="1">Torna al consiglio</button>':'');
   const sb=document.getElementById('swapbar');
   sb.innerHTML=sel?`<span>Scambia <b>${esc(byId[sel].nome)}</b> con…</span><button data-cancel="1">Annulla</button>`:msg?`<span>${esc(msg)}</span><button data-cancel="1">Ok</button>`:'';sb.hidden=!sel&&!msg;
   sb.className='swapbar'+(sel?' on':msg?' warn':'');
@@ -586,6 +587,8 @@ document.getElementById('dlg').addEventListener('click',e=>{if(e.target.id==='dl
 
 const BNAME={golFatto:'gol',rigoreSegnato:'rigore segnato',assist:'assist',assistSoft:'assist soft',assistGold:'assist gold',golVittoria:'gol vittoria',golPareggio:'gol pareggio',mom:'migliore in campo',portiereImbattuto:'porta inviolata',rigoreParato:'rigore parato',golSubito:'gol subito',rigoreSbagliato:'rigore sbagliato',autogol:'autogol',espulso:'espulsione',ammonito:'ammonizione',entrato:'entrato',uscito:'uscito',infortunio:'infortunio',rigoreAssegnato:'rigore assegnato'};
 const BEMO={infortunio:'🚑',rigoreAssegnato:'🎯'};const bi=ks=>(ks||[]).map(k=>BON[k]?`<img class="bi" src="${BON[k]}" alt="${esc(BNAME[k]||k)}" title="${esc(BNAME[k]||k)}">`:BEMO[k]?`<span title="${esc(BNAME[k]||k)}">${BEMO[k]}</span>`:'').join('');
+/* gol corrispondenti a un punteggio, in piccolo accanto al numero */
+const gx=x=>x==null||isNaN(x)?'':` <small class="gx">${golsOf(x)} gol</small>`;
 const golsOf=tot=>{const S=(DATA.regole||{}).soglie||{primo:66,passo:6};return tot<S.primo?0:1+Math.floor((tot-S.primo)/S.passo)};
 const started=()=>DATA.partite.some(m=>new Date(m.ko)<=new Date())||Object.keys(live).length>0;
 const mState=m=>{const now=new Date(),ko=new Date(m.ko);return now<ko?'pre':now<new Date(ko.getTime()+115*6e4)?'live':'end'};
@@ -605,7 +608,7 @@ const LVIEW=()=>{try{return localStorage.getItem('b11lview')||'campo'}catch(e){r
 function drawMyLive(){const s=lineupLive(sv.st,sv.bn,sv.r.fp);const on=started();const g=golsOf(s.real),gp=golsOf(s.proj);
   const opp=((DATA.lega||{}).abbinamenti||[]).find(a=>a.includes(DATA.lega.mia));const o=opp&&opp.find(x=>x!==DATA.lega.mia);
   document.getElementById('mylive').innerHTML=`<h3>${fcr(DATA.lega.mia,1)} ${esc(DATA.lega.mia)} ${o?'<small class="note">vs '+fcr(o)+' '+esc(o)+'</small>':''}</h3>
-   <div class="kpis mk">${[[on?fmt(s.real):'—','fatti ('+s.played+'/11)'],[fmt(s.proj),'proiezione'],[on?(g+' gol'):(gp+' gol'),on?'gol adesso':'gol previsti']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${esc(k[1])}</span></div>`).join('')}</div>
+   <div class="kpis mk">${[[on?fmt(s.real)+gx(s.real):'—','fatti ('+s.played+'/11)'],[fmt(s.proj)+gx(s.proj),'proiezione']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${esc(k[1])}</span></div>`).join('')}</div>
    <div class="chips lview" role="group" aria-label="Vista"><button type="button" data-lview="campo" aria-pressed="${LVIEW()==='campo'}">Campo</button><button type="button" data-lview="elenco" aria-pressed="${LVIEW()==='elenco'}">Elenco</button></div>
    ${LVIEW()==='campo'?mpitch(s.rows.map(r=>rowCard(r,false)))+`<div class="benchrow" aria-label="Panchina">${sv.bn.slice(0,12).filter(b=>!s.rows.some(r=>r.sub===b)).map(b=>mcard(rowCard({p:b,L:live[b.id]},false))).join('')}</div>`:s.rows.map(r=>lnRow(r)).join('')}`}
 
@@ -623,7 +626,7 @@ let cmpOn=false;
 function drawCmp(){const box=document.getElementById('cmp');box.hidden=!cmpOn;document.getElementById('cmpbtn').textContent=cmpOn?'Chiudi':'Confronta';if(!cmpOn)return;
   const on=started();const A=lineupLive(sv.st,sv.bn,sv.r.fp),B=lineupLive(cur.st,cur.bn,cur.r.fp);const ia=new Set(sv.st.map(p=>p.id)),ib=new Set(cur.st.map(p=>p.id));
   const va=on?A.proj:sv.r.fp,vb=on?B.proj:cur.r.fp;
-  const col=(t,f,S,va,other,win)=>`<div class="box${win?' win':''}"><h3>${t} <small class="note">${esc(f.mod)}</small></h3><div class="tot">${fmt(va)}</div><p class="note">${on?`fatti ${fmt(S.real)} (${S.played}/11) · proiez. ${fmt(S.proj)} · ${golsOf(on?S.real:va)} gol`:`attesi · rischio ${Math.round(f.r.risk*100)}% · ${golsOf(va)} gol`}</p>${mpitch(S.rows.map(r=>rowCard(r,!other.has(r.p.id))))}<div class="benchrow" aria-label="Panchina">${f.bn.slice(0,12).filter(b=>!S.rows.some(r=>r.sub===b)).map(b=>mcard(rowCard({p:b,L:live[b.id]},false))).join('')}</div></div>`;
+  const col=(t,f,S,va,other,win)=>`<div class="box${win?' win':''}"><h3>${t} <small class="note">${esc(f.mod)}</small></h3><div class="tot">${fmt(va)}${gx(va)}</div><p class="note">${on?`fatti ${fmt(S.real)} (${S.played}/11) · proiez. ${fmt(S.proj)} · ${golsOf(on?S.real:va)} gol`:`attesi · rischio ${Math.round(f.r.risk*100)}% · ${golsOf(va)} gol`}</p>${mpitch(S.rows.map(r=>rowCard(r,!other.has(r.p.id))))}<div class="benchrow" aria-label="Panchina">${f.bn.slice(0,12).filter(b=>!S.rows.some(r=>r.sub===b)).map(b=>mcard(rowCard({p:b,L:live[b.id]},false))).join('')}</div></div>`;
   box.innerHTML=`<div class="cmp">${col('La tua su Leghe<small class="note">'+esc(lettaTxt())+'</small>',sv,A,va,ib,va>vb)}${col(cur.custom?'La tua versione modificata':'Consigliata',cur,B,vb,ia,vb>va)}</div><p class="note">Differenza: ${fmt(Math.abs(vb-va))} punti a favore della ${vb>=va?(cur.custom?'tua versione modificata':'consigliata'):'tua su Leghe'}.</p>`}
 let legaSel=null,legaVs=null;
 const MODS_L=['3-4-3','3-5-2','4-3-3','4-4-2','4-5-1','5-3-2','5-4-1'];
@@ -641,8 +644,8 @@ const TSC={};function tsMean(team){const k=JSON.stringify(live).length+'|'+JSON.
 const lcOf=(team,F,on)=>p=>{const L=p.L;const im=p.id?IMG[p.id]:figTeam(team,p.n,p.club);return{r:p.r,id:p.id,fid:p.fid,n:p.n,club:p.club,img:im,pct:!on&&p.pc!=null?p.pc:null,val:L&&!L.prov&&L.fv!=null?fmt(L.fv):L&&L.sv?'s.v.':'',b:L&&L.b,sv:L&&L.sv,note:L&&!L.prov&&L.v!=null?'voto '+fmt(L.v):''}};
 function teamBox(team,on,vs){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nome===team);const F=legaForm(team);const T=legaTot(team);const lc=lcOf(team,F,on);
   const tag=F.prob?' · <span class="tag dub">probabile</span>':'';
-  const pre=F.mine?sv.r.fp:T&&T.proj;const head=vs?`<div class="tot">${on&&T?fmt(T.real):pre!=null?fmt(pre):'—'}</div><p class="note">${on&&T?`${golsOf(T.real)} gol${T.n!=null?' · '+T.n+'/11':''}${T.proj!=null?' · proiez. '+fmt(T.proj):''}`:pre!=null?'attesi':''}</p>`
-    :(on&&T?`<div class="kpis mk"><div class="kpi"><b>${fmt(T.real)}</b><span>fatti${T.n!=null?' ('+T.n+'/11)':''}</span></div><div class="kpi"><b>${golsOf(T.real)}</b><span>gol adesso</span></div>${T.proj!=null?`<div class="kpi"><b>${fmt(T.proj)}</b><span>proiezione</span></div>`:''}</div>`:pre!=null?`<div class="kpis mk"><div class="kpi"><b>${fmt(pre)}</b><span>fantapunti attesi</span></div><div class="kpi"><b>${golsOf(pre)}</b><span>gol previsti</span></div></div>`:'');
+  const pre=F.mine?sv.r.fp:T&&T.proj;const head=vs?`<div class="tot">${on&&T?fmt(T.real)+gx(T.real):pre!=null?fmt(pre)+gx(pre):'—'}</div><p class="note">${on&&T?`${golsOf(T.real)} gol${T.n!=null?' · '+T.n+'/11':''}${T.proj!=null?' · proiez. '+fmt(T.proj)+' ('+golsOf(T.proj)+' gol)':''}`:pre!=null?'attesi':''}</p>`
+    :(on&&T?`<div class="kpis mk"><div class="kpi"><b>${fmt(T.real)}${gx(T.real)}</b><span>fatti${T.n!=null?' ('+T.n+'/11)':''}</span></div><div class="kpi"><b>${golsOf(T.real)}</b><span>gol adesso</span></div>${T.proj!=null?`<div class="kpi"><b>${fmt(T.proj)}${gx(T.proj)}</b><span>proiezione</span></div>`:''}</div>`:pre!=null?`<div class="kpis mk"><div class="kpi"><b>${fmt(pre)}</b><span>fantapunti attesi</span></div><div class="kpi"><b>${golsOf(pre)}</b><span>gol previsti</span></div></div>`:'');
   return `<div class="box"><h3>${fcr(team,1)} ${esc(team)} <small class="note">${esc(F.modulo||'')}${tag} · ${esc(S.allenatore)}</small></h3>${head}${mpitch(F.tit.map(lc))}<h3 style="font-size:18px;margin-top:12px">Panchina</h3>${F.pan.length?`<div class="benchrow">${F.pan.map(lc).map(mcard).join('')}</div>`:'<p class="note">—</p>'}</div>`}
 /* Probabilità della sfida: simulazione Monte Carlo dei fantavoti (stessa logica del modello, più il live). */
 const mulb=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -818,7 +821,7 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 setInterval(()=>{try{if(!feedDesk||!feedDesk.notification)return;const ko=Math.min(...DATA.partite.map(m=>+new Date(m.ko)));const dt=ko-Date.now();if(dt>65*6e4||dt<50*6e4)return;const k='b11alert'+DATA.giornata;if(localStorage.getItem(k))return;localStorage.setItem(k,'1');
   const A=lineupAlerts();feedDesk.notification.show({body:A.length?('Allerta formazione: '+A.map(a=>a.p.nome+(a.alt?' → '+a.alt.nome:' (nessun cambio)')).join(', ')+'. Si chiude tra un\'ora.').slice(0,300):'Formazione ok: nessun titolare in dubbio. Si chiude tra un\'ora.'}).catch(()=>{})}catch(e){}},5*6e4);
 function drawSfide(){const Lg=DATA.lega;const el=document.getElementById('sfide');if(!Lg||!el)return;const on=started();const ab=Lg.abbinamenti||[];
-  const sc=t=>{const T=legaTot(t);if(!T)return'<small class="note">—</small>';return on?`<b class="sc">${fmt(T.real)}</b> <small class="note">${golsOf(T.real)} gol${T.proj!=null?' · proiez. '+fmt(T.proj):''}</small>`:`<small class="note">attesi ${T.proj!=null?fmt(T.proj):t===Lg.mia?fmt(sv.r.fp):'—'}</small>`};
+  const sc=t=>{const T=legaTot(t);if(!T)return'<small class="note">—</small>';return on?`<b class="sc">${fmt(T.real)}</b> <small class="note">${golsOf(T.real)} gol${T.proj!=null?' · proiez. '+fmt(T.proj)+' ('+golsOf(T.proj)+' gol)':''}</small>`:`<small class="note">attesi ${(v=>v!=null?fmt(v)+' · '+golsOf(v)+' gol':'—')(T.proj!=null?T.proj:t===Lg.mia?sv.r.fp:null)}</small>`};
   const gl=t=>golsOf((legaTot(t)||{real:0}).real);
   const h=`<div class="h2h">${ab.map(([a,b])=>`<div class="mx${a===Lg.mia||b===Lg.mia?' me':''}${legaVs&&legaVs[0]===a&&legaVs[1]===b?' on':''}" data-vs="${esc(a+'|'+b)}" role="button" tabindex="0"><div class="h"><span class="tm">${fcr(a)} ${esc(a)}</span><span class="mid">${on?`${gl(a)} - ${gl(b)}`:'vs'}</span><span class="tm a">${esc(b)} ${fcr(b)}</span></div><div class="cols"><span>${sc(a)}</span><span style="text-align:right">${sc(b)}</span></div></div>`).join('')}</div>`;
   if(!legaVs){el.innerHTML=(Lg.giornata_lega?`<p class="note">${Lg.giornata_lega}ª giornata di lega · tocca una sfida per vedere campi e probabilità</p>`:'')+h;return}
