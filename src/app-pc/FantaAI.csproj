@@ -7,7 +7,7 @@
     <RootNamespace>FantaAI</RootNamespace>
     <ApplicationIcon>res\app.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>1.2.0</Version>
+    <Version>1.3.0</Version>
     <Product>FantaAI</Product>
     <Description>FantaAI - fantacalcio</Description>
     <Copyright>FantaAI</Copyright>

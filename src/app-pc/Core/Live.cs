@@ -88,16 +88,16 @@ namespace FantaAI
             return true;
         }
 
-        /// <summary>Ciclo continuo: ogni minuto durante le partite, altrimenti ogni 5 minuti; ogni 15 minuti controlla dati nuovi.</summary>
+        /// <summary>Ciclo continuo: ogni minuto durante le partite, altrimenti ogni 2 minuti; ogni 2 minuti controlla pagina e dati nuovi e ricarica da sola.</summary>
         public void Run(CancellationToken ct, Action onData)
         {
             long lastUpd = 0;
             while (!ct.IsCancellationRequested)
             {
                 long now = Now();
-                if (now - lastUpd > 15 * 60000L) { lastUpd = now; if (Store.Update()) onData(); }
+                if (now - lastUpd > 2 * 60000L - 5000) { lastUpd = now; if (Store.Update()) onData(); }
                 bool live = false; try { live = Tick(); } catch { }
-                ct.WaitHandle.WaitOne(live ? 60000 : 5 * 60000);
+                ct.WaitHandle.WaitOne(live ? 60000 : 2 * 60000);
             }
         }
     }
