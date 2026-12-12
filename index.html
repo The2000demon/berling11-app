@@ -235,6 +235,7 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 }
 .crm{border-top:1px solid var(--line,rgba(255,255,255,.12));padding:4px 0}.crm>summary{cursor:pointer;padding:8px 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;list-style:none}.crm>summary::-webkit-details-marker{display:none}.crm>summary::before{content:'▸';opacity:.6;transition:transform .15s}.crm[open]>summary::before{transform:rotate(90deg)}.crm .crs{padding:0 4px}.crm .st{margin-left:2px}
 @media (max-width:999.98px){.cmpbar{display:none!important}}
+.segdup{display:none!important}@media(max-width:900px){.hsx .hsdup{display:none!important}}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -1036,13 +1037,15 @@ function segGroups(pane){const G=[];const add=(n,els)=>G.push([n,els.filter(Bool
   else if(pane==='regole'){add('Regole',[g('regole')]);add('Legenda',[g('legenda')])}
   else return null;
   return G.filter(z=>z[1].length)}
-function segApply(){const pane=document.body.dataset.tab;$q(document,'.segoff').forEach(e=>e.classList.remove('segoff'));$q(document,'.segbar').forEach(b=>b.hidden=true);
+function segApply(){const pane=document.body.dataset.tab;$q(document,'.segdup').forEach(e=>e.classList.remove('segdup'));$q(document,'.segoff').forEach(e=>e.classList.remove('segoff'));$q(document,'.segbar').forEach(b=>b.hidden=true);
   const G=segGroups(pane);if(!G||G.length<2)return;
   let cur;try{cur=localStorage.getItem('b11seg_'+pane)}catch(e){}if(!G.some(z=>z[0]===cur))cur=G[0][0];
   const sec=document.querySelector(`section[data-pane=${pane}] .wrap`);let bar=sec.querySelector(':scope > .segbar');
   if(!bar){bar=document.createElement('div');bar.className='segbar';bar.setAttribute('role','tablist');const ht=sec.querySelector(':scope > h2');ht?ht.after(bar):sec.prepend(bar)}
   bar.hidden=false;bar.innerHTML=G.map(([n])=>`<button type="button" role="tab" data-seg="${esc(n)}" aria-selected="${n===cur}">${esc(n)}</button>`).join('');bar.dataset.pane=pane;
-  G.forEach(([n,els])=>{if(n!==cur)els.forEach(e=>e.classList.add('segoff'))});G.filter(z=>z[0]===cur).forEach(z=>z[1].forEach(e=>e.classList.remove('segoff')))}
+  G.forEach(([n,els])=>{if(n!==cur)els.forEach(e=>e.classList.add('segoff'))});G.filter(z=>z[0]===cur).forEach(z=>z[1].forEach(e=>e.classList.remove('segoff')));
+  /* niente doppioni: se il primo titolo della sezione ripete il nome della scheda, lo nascondo */
+  const nz=s=>(s||'').trim().toLowerCase();const AL={'simulatore':'simulatore asta','andamento':'il tuo andamento','scambi':'scambi equi'};G.filter(z=>z[0]===cur).forEach(z=>{const el=z[1][0];const h=el&&el.querySelector('h3');if(h&&(nz(h.textContent)===nz(cur)||nz(h.textContent)===AL[nz(cur)]))h.classList.add('segdup')})}
 document.addEventListener('click',e=>{const t=e.target;const sb=t.closest('.segbar [data-seg]');if(sb){try{localStorage.setItem('b11seg_'+sb.parentElement.dataset.pane,sb.dataset.seg)}catch(x){}segApply();return}
   const lf=t.closest('[data-lflt]');if(lf){try{localStorage.setItem('b11lflt',lf.dataset.lflt)}catch(x){}drawLive();segApply();return}
   const hd=t.closest('[data-hide]');if(hd){e.stopPropagation();const K='b11hide_g'+DATA.giornata;let H=[];try{H=JSON.parse(localStorage.getItem(K)||'[]')}catch(x){}const id=hd.dataset.hide;H=H.includes(id)?H.filter(z=>z!==id):H.concat(id);try{localStorage.setItem(K,JSON.stringify(H))}catch(x){}drawLive();segApply();return}
@@ -1055,9 +1058,10 @@ function hsSlides(el){return [...el.children].flatMap(c=>c.matches('.cmp.vs')?[.
 function hsInit(){const narrow=innerWidth<=900;
   $q(document,'.vsgrid,.mkt,.cmp:not(.vs),.lgcols').forEach((el,ix)=>{const key=(el.closest('[data-pane]')||{}).dataset?.pane+':'+el.className.replace(/\s*hsx/,'')+':'+ix;
     let d=el.previousElementSibling&&el.previousElementSibling.classList.contains('hsdots')?el.previousElementSibling:null;
-    if(!narrow){el.classList.remove('hsx');el.style.height='';if(d)d.remove();return}
+    $q(el,'.hsdup').forEach(h=>h.classList.remove('hsdup'));if(!narrow){el.classList.remove('hsx');el.style.height='';if(d)d.remove();return}
     el.classList.add('hsx');const S=hsSlides(el);if(S.length<2){if(d)d.remove();return}
     const lab=c=>{const h=c.querySelector('h3,h4');const t=h?h.textContent.trim().split(/\s{2,}|\n| · /)[0].slice(0,22):'';return c.matches('.vsside')?'% '+t:t};
+    S.forEach(c=>{const h=c.querySelector('h3,h4');if(h&&!c.matches('.vsside')&&h.textContent.trim().replace(/\s+/g,' ')===lab(c))h.classList.add('hsdup')});
     if(!d){d=document.createElement('div');d.className='hsdots';el.before(d)}
     d.innerHTML=S.map((c,i)=>`<button type="button" data-hsi="${i}" aria-label="${esc(lab(c)||('Parte '+(i+1)))}">${esc(lab(c)||String(i+1))}</button>`).join('');
     const cur=()=>{const x=el.scrollLeft+el.clientWidth/2;let b=0,bd=1e9;S.forEach((c,i)=>{const m=c.offsetLeft-el.offsetLeft+c.offsetWidth/2;const dd=Math.abs(m-x);if(dd<bd){bd=dd;b=i}});return b};
