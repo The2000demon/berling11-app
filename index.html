@@ -528,7 +528,7 @@ function mcard(o){/* o: {r,n,club,img,val,b,sv,diff,subw,note} */
 const mpitch=(cards,lab)=>`<div class="pitch mp${lab?" ro":""}">${['A','C','D','P'].map(r=>{const c=cards.filter(x=>x.r===r);return c.length?(lab?`<div class="rlab">${lab[r]}</div>`:'')+`<div class="row">${c.map(mcard).join('')}</div>`:''}).join('')}</div>`;
 function rowCard(o,diff){const p=o.sub||o.p,L=o.sub?o.SL:o.L;const st=mState(p.m);
   const ev=(form(p)||{}).mv??p.mv;
-  const val=L&&!L.prov&&L.v!=null?fmt(L.v):L&&L.sv?'s.v.':st==='end'?'—':'';
+  const val=L&&!L.prov&&L.fv!=null?fmt(L.fv):L&&L.sv?'s.v.':st==='end'?'—':'';
   return{r:o.p.r,id:p.id,n:p.nome,club:p.club,img:IMG[p.id],val,b:L&&L.b,sv:!o.sub&&L&&L.sv,diff,subw:o.sub?`entra per ${esc(o.p.nome)}`:'',note:L&&!L.prov&&L.fv!=null&&L.v!=null?'fantavoto '+fmt(L.fv):(st==='pre'?esc(day(p.m.ko)):'')}}
 const lettaTxt=()=>DATA.salvata.letta?' · letta da Leghe '+new Date(DATA.salvata.letta).toLocaleString('it-IT',{weekday:'short',hour:'2-digit',minute:'2-digit'}):'';
 let cmpOn=false;
@@ -549,7 +549,7 @@ function legaForm(team){const Lg=DATA.lega;if(team===Lg.mia){const mk=p=>({r:p.r
   const f=Lg.formazioni[team];if(!f)return probXI(team);const PRB=Lg.probabili||{};const SQ=Lg.squadre.find(q=>q.nome===team);const pcOf=(n,c)=>{const e=SQ&&SQ.rosa.find(y=>y[1]===n&&y[2]===c);const q=e&&e[3]!=null?PRB[e[3]]:null;return e?(q?+q.slice(1)||0:0):null};const fidOf=(n,c)=>{const e=SQ&&SQ.rosa.find(y=>y[1]===n&&y[2]===c);return e?e[3]:null};const mk=x=>({r:x[0],n:x[1],club:x[2],fid:fidOf(x[1],x[2]),pc:pcOf(x[1],x[2]),L:x[3]!=null||x[4]!=null||x[6]?{v:x[3],fv:x[4],b:x[5]||[],sv:!!x[6]}:(()=>{const C=fcGet(x[1],x[2]);if(C)return C;const F=feedFor(team,x[1],x[2]);return F&&(F.played||F.b.length)?{v:null,fv:F.fv,b:F.b,prov:true}:null})()});return{modulo:f.modulo,tit:f.tit.map(mk),pan:(f.pan||[]).map(mk),real:true}}
 function legaTot(team){const Lg=DATA.lega;if(team===Lg.mia){const s=lineupLive(sv.st,sv.bn,sv.r.fp);return{real:s.real,proj:s.proj,n:s.played}}
   const x=Lg.live[team];if(x)return{real:x.tot,proj:x.proj??x.tot,n:x.n??null};const f=legaForm(team);if(!f)return null;let r=0,n=0;f.tit.forEach(p=>{if(p.L&&p.L.fv!=null){r+=p.L.fv;n++}});return{real:r,proj:null,n}}
-const lcOf=(team,F,on)=>p=>{const L=p.L;const im=p.id?IMG[p.id]:figTeam(team,p.n,p.club);return{r:p.r,id:p.id,fid:p.fid,n:p.n,club:p.club,img:im,pct:!on&&p.pc!=null?p.pc:null,val:L&&!L.prov&&L.v!=null?fmt(L.v):L&&L.sv?'s.v.':'',b:L&&L.b,sv:L&&L.sv,note:L&&!L.prov&&L.fv!=null&&L.v!=null?'fantavoto '+fmt(L.fv):''}};
+const lcOf=(team,F,on)=>p=>{const L=p.L;const im=p.id?IMG[p.id]:figTeam(team,p.n,p.club);return{r:p.r,id:p.id,fid:p.fid,n:p.n,club:p.club,img:im,pct:!on&&p.pc!=null?p.pc:null,val:L&&!L.prov&&L.fv!=null?fmt(L.fv):L&&L.sv?'s.v.':'',b:L&&L.b,sv:L&&L.sv,note:L&&!L.prov&&L.v!=null?'voto '+fmt(L.v):''}};
 function teamBox(team,on,vs){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nome===team);const F=legaForm(team);const T=legaTot(team);const lc=lcOf(team,F,on);
   const tag=F.prob?' · <span class="tag dub">probabile</span>':'';
   const head=vs?`<div class="tot">${on&&T?fmt(T.real):F.mine?fmt(sv.r.fp):'—'}</div><p class="note">${on&&T?`${golsOf(T.real)} gol${T.n!=null?' · '+T.n+'/11':''}${T.proj!=null?' · proiez. '+fmt(T.proj):''}`:F.mine?'attesi':''}</p>`
