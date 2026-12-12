@@ -147,7 +147,7 @@ footer a,.box a{color:inherit}
 .howto{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px;font-size:14px}.howto summary{cursor:pointer;font:700 17px "Barlow Condensed",sans-serif;min-height:30px;display:flex;align-items:center}.howto ul{margin:6px 0 4px;padding-left:18px}.howto li{margin:3px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin:0 2px}
 header.band .wrap{position:relative}.thm{position:absolute;right:0;top:0;font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.2);color:var(--chalk);cursor:pointer}
 :root[data-theme=dark]{--grass:#0b3a28;--grass2:#0e4530}
-@media(max-width:600px){.thm{position:static;float:right;margin:0 0 6px 8px}}
+@media(max-width:600px){.thm{position:static;float:right;margin:0 0 6px 8px}.thm{position:relative;z-index:5}}
 .tabs i,.tabs .ts{display:none}.tabs i{font-style:normal}
 .foot{background:transparent}.foot p{font-size:13px}
 #tab td:nth-child(2),#tab th:nth-child(2){position:sticky;left:0;background:var(--card);z-index:1}#tab td:nth-child(3){white-space:nowrap}
@@ -243,6 +243,7 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .fcr{display:inline-block;vertical-align:-3px;flex:none}img.fcr{border-radius:4px;object-fit:contain}.fown{opacity:.9}
 .mxg{margin-top:10px;padding:6px 0 4px 10px;border-left:3px solid var(--acc)}.mxg.op{border-left-color:#e0795b}.mxgh{display:flex;align-items:center;gap:6px;font-size:13px}.mxgh small{color:var(--mut);font-weight:500}.mxg.op .mxgh b{color:#f0a48c}.mxg ul{margin-top:4px}.mxg li span:first-child{display:flex;align-items:center;gap:6px}.mxg li .crest,.mxg li img{flex:none}
 .mxpan{color:var(--mut);font-size:11px;font-weight:500}.mx li.off{opacity:.6}
+.piano h4{margin:12px 0 4px}.piano ol.adv p{font-weight:400}.plist{display:flex;flex-direction:column;gap:6px}.plist .li{width:100%}.ptag{display:inline-block;font-size:11px;font-weight:700;color:var(--acc);border:1px solid var(--line);border-radius:8px;padding:0 6px;margin-right:4px}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -478,7 +479,10 @@ function relWhy(p){const r=rec(p),F=form(p),rf=refundOf(p),W=[];const inj=injN(p
   if(p.stato==='out')W.push('ora è fuori');else if(inj>=2)W.push(`infortunato in ${inj} delle ultime 5`);
   if(r&&r.st===0)W.push(`mai titolare nelle ultime ${r.n}`);else if(r&&r.st===1)W.push(`titolare solo 1 volta nelle ultime ${r.n}`);
   if(F&&F.fv<6)W.push(`fantamedia recente ${fmt(F.fv)}`);else if(!F&&p.fm&&p.fm<6)W.push(`fantamedia ${fmt(p.fm)}`);
-  if(rf>=3)W.push(`ti ridà ${rf} crediti`);return W}
+  const Lr=P.filter(x=>x.r===p.r).map(myVal);const avg=Lr.reduce((a,x)=>a+x,0)/Math.max(1,Lr.length);const v=myVal(p);if(v<avg-.3)W.push(`rende ${fmt(v)} a giornata, ${fmt(avg-v)} meno della media dei tuoi ${RNP[p.r]}`);
+  const hard=nextOpps(p.club).filter(o=>{const k=rank(o.opp);return k>=0&&k<=5}).length;if(hard>=3)W.push(`calendario duro: ${hard} big nelle prossime 5`);
+  if(typeof sv!=='undefined'&&sv.st&&!sv.st.some(x=>x.id===p.id)&&p.r!=='P')W.push('non entra nella formazione consigliata');
+  if(rf>=1)W.push(`ti ridà ${rf} credit${rf===1?'o':'i'}`);return W}
 function buyWhy(s,pr){const r=rec(s),W=[];W.push(`${s.g} gol${s.a?' e '+s.a+' assist':''} in stagione`);if(s.xg>=1)W.push(`xG ${fmt(s.xg)}${s.xg>s.g+1?': i gol dovrebbero arrivare':s.g>s.xg+3?': segna più del previsto, può calare':''}`);
   if(r)W.push(`titolare ${r.st} su ${r.n}`);if(s.rig===1)W.push('tira i rigori');const N=nextOpps(s.club).filter(o=>{const k=rank(o.opp);return k>=14}).length;if(N>=2)W.push(`${N} partite facili nelle prossime 5`);return W}
 const comb=(a,k)=>{const o=[];const f=(i,c)=>{if(c.length===k){o.push(c.slice());return}for(let j=i;j<a.length;j++){c.push(a[j]);f(j+1,c);c.pop()}};f(0,[]);return o};
@@ -500,15 +504,23 @@ let ADV=null;function asAdvice(){if(ADV)return ADV;const B0=(DATA.budget_asta||1
 function advBox(){const A=asAdvice();const nm=s=>esc(s.nome);const wk=A.bal.slice().sort((a,b)=>a.a-b.a)[0];
   const RL={D:'Difesa',C:'Centrocampo',A:'Attacco'};
   let h=`<div class="kpis mk"><div class="kpi"><b>${A.B}</b><span>crediti all'asta</span></div><div class="kpi"><b>${A.cost}</b><span>spesa stimata</span></div><div class="kpi"><b>${A.left}</b><span>margine</span></div></div>`;
-  h+=`<div class="box"><h3>La tua squadra oggi</h3><ul class="adv">${A.bal.map(x=>`<li><b>${RL[x.r]}:</b> ${fmt(x.a)} a giornata${A.pairs.length?` → <b>${fmt(x.b)}</b> col piano`:''}${x===wk?' <span class="tag dub">reparto più debole</span>':''}</li>`).join('')}</ul>
+  h+=`<div class="box"><h3>La tua squadra oggi</h3><ul class="adv">${A.bal.map(x=>`<li><b>${RL[x.r]}:</b> ${fmt(x.a)} a giornata${x===wk?' <span class="tag dub">reparto più debole</span>':''}</li>`).join('')}</ul>
    <p class="note">Crediti: ${DATA.budget_asta||100} dell'asta + ${DATA.crediti||0} residui + i rimborsi di chi svincoli (${Math.round((DATA.rimborso||.5)*100)}% del prezzo pagato).</p></div>`;
-  h+=`<div class="box"><h3>Piano consigliato</h3>${A.pairs.length?`<ol class="adv">${A.pairs.map(q=>{const p=q.rel.p,s=q.buy.s,W=relWhy(p);return `<li><div class="li" data-sv="${esc(s.id)}" role="button" tabindex="0"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g">Svincola ${esc(p.nome)} → prendi <b>${nm(s)}</b> ${crest(s.club)}<small>offri fino a ${q.max} · stima ${q.buy.est}</small></span><span class="v">${fmt(q.buy.v)}<small class="d">invece di ${fmt(q.rel.v)}</small></span></div>
-    <p><b>Perché lasciare ${esc(p.nome)}:</b> ${W.length?esc(W.join(', ')):'è il '+RN[p.r]+' che rende meno ('+fmt(q.rel.v)+' a giornata)'}.</p>
-    <p><b>Perché ${nm(s)}:</b> ${esc(buyWhy(s).join(', '))}. ${q.buy.hot?`Lo vorranno in tanti: non andare oltre ${q.max}.`:`Non è tra i nomi più cercati: dovresti prenderlo intorno a ${q.buy.est}.`}${s.nota?` <small class="note">${esc(s.nota)}</small>`:''}</p></li>`}).join('')}</ol>`:'<p class="note">Nessuno svincolato migliora davvero la tua rosa: conviene tenere i crediti.</p>'}</div>`;
-  if(A.hot.length)h+=`<div class="box"><h3>Attenzione</h3><ul class="adv">${A.hot.map(x=>`<li><b>${nm(x.s)}</b>: ${esc(buyWhy(x.s)[0])}, il nome che tutti guardano. Rischia di andare oltre ${x.est} crediti${x.est>A.B*.5?`, metà del tuo budget,`:''} e ti lascerebbe scoperto negli altri ruoli.${A.pairs.length?' Con gli stessi crediti il piano sopra rende di più.':''}</li>`).join('')}</ul></div>`;
+  if(A.hot.length)h+=`<div class="box"><h3>Attenzione</h3><ul class="adv">${A.hot.map(x=>`<li><b>${nm(x.s)}</b>: ${esc(buyWhy(x.s)[0])}, il nome che tutti guardano. Rischia di andare oltre ${x.est} crediti${x.est>A.B*.5?`, metà del tuo budget,`:''} e ti lascerebbe scoperto negli altri ruoli.${A.pairs.length?' Nella scheda Piano asta trovi alternative che con gli stessi crediti rendono di più.':''}</li>`).join('')}</ul></div>`;
   if(A.deals.length)h+=`<div class="box"><h3>Occasioni</h3><ul class="adv">${A.deals.map(x=>`<li><b>${nm(x.s)}</b> ${crest(x.s.club)}: ${esc(buyWhy(x.s).slice(0,2).join(', '))}. Pochi lo cercheranno, stima ${x.est} crediti.</li>`).join('')}</ul></div>`;
-  if(A.keep.length)h+=`<div class="box"><h3>Da tenere</h3><ul class="adv">${A.keep.map(o=>`<li><b>${esc(o.p.nome)}</b>: svincolarlo ti ridarebbe ${o.rf} crediti, ma è tra i tuoi ${RNP[o.p.r]} migliori (${fmt(o.v)} a giornata). Non vale la pena solo per i crediti.</li>`).join('')}</ul></div>`;
   return `<div id="advbox">${h.replace(/\.\.( |<)/g,'.$1')}<p class="note">Stime: i prezzi sono una previsione su quanto offriranno gli altri, non un dato certo.</p></div>`}
+/* --- Piano asta: per ogni ruolo più candidati da svincolare (con il perché) e più acquisti a prezzi diversi --- */
+function pianoBox(){const A=asAdvice();const B0=(DATA.budget_asta||100)+(DATA.crediti||0);const RL={D:'Difensori',C:'Centrocampisti',A:'Attaccanti'};
+  const roles=['D','C','A'].filter(r=>SV.some(s=>s.r===r));let h=`<p class="note">Per ogni ruolo: chi conviene lasciare e perché, poi più giocatori da prendere a prezzi diversi. Scegli tu la combinazione; il simulatore fa i conti. Crediti di partenza: ${B0} + i rimborsi.</p>`;
+  for(const r of roles){const mine=P.filter(p=>p.r===r).map(p=>({p,v:myVal(p),rf:refundOf(p),W:relWhy(p)})).sort((a,b)=>a.v-b.v);const rel=mine.slice(0,3);if(!rel.length)continue;
+    const thr=rel[0].v+.3;const C=SV.filter(s=>s.r===r).map(s=>Object.assign({s,v:s.ev},svPrice(s))).filter(x=>x.v>=thr);
+    const pick=[],seen=new Set();const add=(x,lab)=>{if(x&&!seen.has(x.s.id)){seen.add(x.s.id);pick.push(Object.assign({lab},x))}};
+    add(C.slice().sort((a,b)=>b.v-a.v)[0],'Il più forte');add(C.filter(x=>!x.hot).sort((a,b)=>b.v/b.est-a.v/a.est)[0],'Miglior rapporto qualità/prezzo');
+    add(C.slice().sort((a,b)=>a.est-b.est||b.v-a.v)[0],'Low cost');C.slice().sort((a,b)=>b.v-a.v).forEach(x=>{if(pick.length<4)add(x,'Alternativa')});
+    pick.sort((a,b)=>b.est-a.est);
+    h+=`<div class="box piano"><h3>${RL[r]}</h3><h4>Chi svincolare</h4><ol class="adv">${rel.map(o=>`<li><b>${esc(o.p.nome)}</b> ${crest(o.p.club)} <small class="note">${fmt(o.v)} a giornata${o.rf?' · rimborso '+o.rf:''}</small><p><b>Perché svincolarlo:</b> ${esc((o.W.length?o.W:['è il '+RN[r]+' che rende meno della tua rosa']).join(', '))}.</p></li>`).join('')}</ol>
+      <h4>Chi prendere</h4>${pick.length?`<div class="plist">${pick.map(x=>{const s=x.s;return `<div class="li" data-sv="${esc(s.id)}" role="button" tabindex="0"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g"><span class="ptag">${esc(x.lab)}</span><br><b>${esc(s.nome)}</b> ${crest(s.club)}<small>${esc(buyWhy(s).slice(0,3).join(' · '))}</small><small>stima ${x.est} crediti${x.hot?' · lo vorranno in tanti':''}</small></span><span class="v">${fmt(x.v)}<small class="d">+${fmt(x.v-rel[0].v)}</small></span></div>`}).join('')}</div>`:'<p class="note">Nessuno svincolato rende più dei tuoi: qui conviene tenere.</p>'}</div>`}
+  return h.replace(/\.\.( |<)/g,'.$1')+'<p class="note">Stime: i prezzi sono una previsione su quanto offriranno gli altri, non un dato certo. Il "+" è quanto rende in più a giornata rispetto al tuo peggiore del ruolo.</p>'}
 /* --- scambi equi: tutti e due ci guadagnano e i giocatori valgono uguale --- */
 function market(){const T=SV.filter(s=>s.top).sort((a,b)=>a.top-b.top);
   let sv=`<h3 class="t10h">I 10 migliori svincolati</h3><div class="mkt top10">`+['D','C','A'].map(r=>{const L=T.filter(s=>s.r===r);return `<div class="box"><h3>${{D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[r]} <small class="d">${L.length} su 10</small></h3>${L.map((s,i)=>`<button class="li" data-sv="${esc(s.id)}"><span class="rk">${i+1}</span>${face(s,'f')}<span class="g">${esc(s.nome)} ${crest(s.club)}<small>${oppChips(s.club)}</small></span><span class="v">${fmt(s.ev)}<small class="d">Q.att. ${s.qa}</small></span></button>`).join('')}</div>`}).join('')+`</div>`;
@@ -517,7 +529,7 @@ function market(){const T=SV.filter(s=>s.top).sort((a,b)=>a.top-b.top);
     sv+=`<div class="box"><h3>${{D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[r]}</h3><p class="note">Il tuo peggiore: ${esc(worst.p.nome)} ${fmt(worst.ev)}</p>`+
     list.map(s=>`<button class="li" data-sv="${esc(s.id)}"><span class="rl r${s.r}">${s.r}</span>${face(s,'f')}<span class="g">${esc(s.nome)} ${crest(s.club)}<small>${s.g}G ${s.a}A · xG ${fmt(s.xg)} · tit ${(rec(s)||{st:'?'}).st}/5${(F=>F?' · fv '+fmt(F.fv):'')(form(s))} · Q ${s.qa}</small></span><span class="v">${fmt(s.ev)}<small class="d">${(s.ev-worst.ev>=0?'+':'')+fmt(s.ev-worst.ev)}</small></span></button>`).join('')+'</div>'}
   sv+='</div>';
-  document.getElementById('market').innerHTML=`<div data-sg="Consigli asta">${advBox()}</div><div data-sg="Simulatore">${asBox()}</div><div data-sg="Svincolati">${sv}</div><div data-sg="Scambi">${propBox()}</div>`}
+  document.getElementById('market').innerHTML=`<div data-sg="Consigli asta">${advBox()}</div><div data-sg="Piano asta">${pianoBox()}</div><div data-sg="Simulatore">${asBox()}</div><div data-sg="Svincolati">${sv}</div><div data-sg="Scambi">${propBox()}</div>`}
 function static_(){
   const order=[...P].sort((a,b)=>(a.stato==='out')-(b.stato==='out')||(b.stato==='dub')-(a.stato==='dub')||a.p-b.p);
   {const ST={voce:'VOCE',trattativa:'TRATTATIVA',ufficiale:'UFFICIALE',rinnovo:'RINNOVO',sfumata:'SFUMATA',smentita:'SMENTITA'};
