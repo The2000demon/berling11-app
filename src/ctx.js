@@ -70,9 +70,12 @@ function ctxDialog(){const d=document.getElementById('dlg');const L=CTX.leghe;co
   const blk=(id,nome,teams,del)=>`<div class="box"><h3>${esc(nome)}${del?` <button class="lk" data-ldel="${esc(id)}">✕</button>`:''}</h3><div class="chips">${teams.map(t=>`<button class="chip${cur.lega===id&&cur.team===t?' on':''}" data-lg="${esc(id)}" data-tm="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>`;
   const zioTeams=CTX.orig.teams;const IL=cur.lega!=='zio'&&L[cur.lega];
   const oppB=IL?`<div class="box"><h3>Avversario</h3><div class="chips">${IL.squadre.map(s=>s.nome).filter(t=>t!==cur.team).map(t=>`<button class="chip${cur.opp===t?' on':''}" data-op="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>`:'';
+  const PAL=[['ardesia','Ardesia','#22272e'],['nord','Notte blu','#2e3440'],['grafite','Grafite','#201f1d'],['verde','Verde','#0e2219']];let pal='ardesia';try{pal=localStorage.getItem('b11pal')||'ardesia'}catch(e){}
+  const palB=`<div class="box"><h3>Colori</h3><div class="pals">${PAL.map(([k,n,c])=>`<button type="button" data-pal="${k}" aria-pressed="${k===pal}"><i style="background:${c}"></i>${n}</button>`).join('')}</div></div>`;
   d.innerHTML=`<form method="dialog"><h2>Lega e squadra</h2>${oppB}${blk('zio',CTX.orig.nome,zioTeams,false)}${Object.values(L).map(l=>blk(l.id,l.nome,l.squadre.map(s=>s.nome),true)).join('')}
     <label class="btn" style="display:inline-block;margin-top:8px">Importa rose (.xlsx)<input type="file" id="ximp" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label> <span class="note" id="xmsg"></span>
-    <p style="margin-top:12px"><button class="btn">Chiudi</button></p></form>`;
+    ${palB}<p style="margin-top:12px"><button class="btn">Chiudi</button></p></form>`;
+  d.querySelectorAll('[data-pal]').forEach(b=>b.onclick=e=>{e.preventDefault();const k=b.dataset.pal;try{localStorage.setItem('b11pal',k)}catch(x){}if(k==='verde')delete document.documentElement.dataset.pal;else document.documentElement.dataset.pal=k;d.querySelectorAll('[data-pal]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   d.querySelectorAll('[data-lg]').forEach(b=>b.onclick=e=>{e.preventDefault();ctxSet({lega:b.dataset.lg,team:b.dataset.tm})});
   d.querySelectorAll('[data-op]').forEach(b=>b.onclick=e=>{e.preventDefault();ctxSet(Object.assign({},cur,{opp:b.dataset.op}))});
   d.querySelectorAll('[data-ldel]').forEach(b=>b.onclick=e=>{e.preventDefault();delete L[b.dataset.ldel];localStorage.setItem('b11leghe',JSON.stringify(L));if(cur.lega===b.dataset.ldel)ctxSet({lega:'zio',team:CTX.orig.mia});else ctxDialog()});
@@ -83,3 +86,22 @@ function ctxDialog(){const d=document.getElementById('dlg');const L=CTX.leghe;co
 /* Telefono: la squadra scelta (e il suo avversario) per le notifiche. */
 try{if(window.B11Native&&B11Native.setCtx){if(CTX.custom){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nome===Lg.mia);const ab=(Lg.abbinamenti||[]).find(a=>a.includes(Lg.mia));const opp=ab?ab.find(x=>x!==Lg.mia):'';const O=Lg.squadre.find(s=>s.nome===opp);
   B11Native.setCtx(JSON.stringify({team:Lg.mia,opp,p:S.rosa.map(x=>[x[1],x[2],'mine']).concat(O?O.rosa.map(x=>[x[1],x[2],'opp']):[])}))}else B11Native.setCtx('')}}catch(e){}
+/* Schermata d'ingresso: la prima volta (anche per gli amici) si sceglie lega e squadra; poi si cambia dal tasto in alto. */
+(function(){let st=null;try{st=localStorage.getItem('b11ctx')}catch(e){}if(st)return;
+  const w=document.createElement('div');w.id='welcome';w.setAttribute('role','dialog');w.setAttribute('aria-label','Scegli lega e squadra');document.body.appendChild(w);document.documentElement.classList.add('wlon');
+  let lg='zio',tm=null;
+  const draw=()=>{const L=CTX.leghe;const leghe=[{id:'zio',nome:CTX.orig.nome,n:CTX.orig.teams.length}].concat(Object.values(L).map(l=>({id:l.id,nome:l.nome,n:l.squadre.length})));
+    const teams=lg==='zio'?CTX.orig.teams:(L[lg]?L[lg].squadre.map(s=>s.nome):[]);
+    w.innerHTML=`<div class="wlin"><p class="wlb">⚽ FantaAI</p><h1>Benvenuto</h1><p class="wls">Formazione consigliata, live, mercato e asta per la tua squadra di fantacalcio.</p>
+      <h2><span>1</span> La tua lega</h2><div class="wll">${leghe.map(x=>`<button type="button" data-wlg="${esc(x.id)}" aria-pressed="${x.id===lg}"><b>${esc(x.nome)}</b><small>${x.n} squadre</small></button>`).join('')}
+      <label class="wlimp"><b>+ Un'altra lega</b><small>Carica il file delle rose di Leghe Fantacalcio</small><input type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label></div>
+      <p class="note" id="wlmsg">Il file si scarica da Leghe Fantacalcio: Rose, menu ⁝, Scarica XLSX. Resta solo sul tuo telefono.</p>
+      <h2><span>2</span> La tua squadra</h2><div class="chips wlt">${teams.map(t=>`<button type="button" data-wtm="${esc(t)}" aria-pressed="${t===tm}">${esc(t)}</button>`).join('')||'<p class="note">Scegli prima la lega.</p>'}</div>
+      <button type="button" class="wlgo" data-wgo ${tm?'':'disabled'}>${tm?'Entra come '+esc(tm):'Scegli la tua squadra'}</button>
+      <p class="note">Puoi cambiare lega e squadra quando vuoi dal tasto in alto, accanto a FantaAI.</p></div>`};
+  w.addEventListener('click',e=>{const a=e.target.closest('[data-wlg]');if(a){lg=a.dataset.wlg;tm=null;draw();return}
+    const b=e.target.closest('[data-wtm]');if(b){tm=b.dataset.wtm;draw();w.querySelector('[data-wgo]').scrollIntoView({block:'nearest',behavior:'smooth'});return}
+    if(e.target.closest('[data-wgo]')&&tm)ctxSet({lega:lg,team:tm})});
+  w.addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const msg=w.querySelector('#wlmsg');try{const x=rosePars(await xlsxGrid(await f.arrayBuffer()));if(!x.squadre.length)throw new Error('vuoto');
+      CTX.leghe[x.id]=x;localStorage.setItem('b11leghe',JSON.stringify(CTX.leghe));lg=x.id;tm=null;draw()}catch(err){msg.textContent='Questo file non sembra quello delle rose di Leghe. Riprova con il file XLSX scaricato da Rose.'}});
+  draw()})();
