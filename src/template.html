@@ -148,7 +148,8 @@ footer a,.box a{color:inherit}
 .howto{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px;font-size:14px}.howto summary{cursor:pointer;font:700 17px "Barlow Condensed",sans-serif;min-height:30px;display:flex;align-items:center}.howto ul{margin:6px 0 4px;padding-left:18px}.howto li{margin:3px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin:0 2px}
 header.band .wrap{position:relative}.thm{position:absolute;right:0;top:0;font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.2);color:var(--chalk);cursor:pointer}
 :root[data-theme=dark]{--grass:#0b3a28;--grass2:#0e4530}
-@media(max-width:600px){.thm{position:static;float:right;margin:0 0 6px 8px}.thm{position:relative;z-index:5}}
+@media(max-width:600px){.thm{position:static;float:right;margin:0 0 6px 8px}.thm{position:relative;z-index:5}
+.modwhy{margin:6px 0 0;font-size:12.5px;line-height:1.45;color:var(--mut)}.modwhy b{color:var(--ink)}.modwhy .unav{display:block;margin-top:3px;color:var(--bad)}}
 .tabs i,.tabs .ts{display:none}.tabs i{font-style:normal}
 .foot{background:transparent}.foot p{font-size:13px}
 #tab td:nth-child(2),#tab th:nth-child(2){position:sticky;left:0;background:var(--card);z-index:1}#tab td:nth-child(3){white-space:nowrap}
@@ -280,7 +281,7 @@ chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk)}
 <button role="tab" data-tab="live"><i aria-hidden="true">🔴</i><span class="tl">Live</span><span class="ts">Live</span></button><button role="tab" data-tab="formazione"><i aria-hidden="true">⚽</i><span class="tl">Formazione</span><span class="ts">Formaz.</span></button><button role="tab" data-tab="rosa"><i aria-hidden="true">📋</i><span class="tl">Rosa</span><span class="ts">Rosa</span></button><button role="tab" data-tab="notizie"><i aria-hidden="true">📰</i><span class="tl">Notizie</span><span class="ts">Notizie</span></button><button role="tab" data-tab="mercato"><i aria-hidden="true">💰</i><span class="tl">Mercato</span><span class="ts">Mercato</span></button><button role="tab" data-tab="lega"><i aria-hidden="true">🏆</i><span class="tl">Lega</span><span class="ts">Lega</span></button><button role="tab" data-tab="regole"><i aria-hidden="true">📖</i><span class="tl">Regole</span><span class="ts">Regole</span></button>
 </div></nav>
 <main>
-<div class="fbar" data-pane="formazione"><div class="wrap"><div class="kpis" id="kpis"></div><div class="mods" id="mods" role="group" aria-label="Modulo"></div></div></div>
+<div class="fbar" data-pane="formazione"><div class="wrap"><div class="kpis" id="kpis"></div><div class="mods" id="mods" role="group" aria-label="Modulo"></div><p class="modwhy" id="modwhy"></p></div></div>
 <section class="band" data-pane="formazione"><div class="wrap"><div id="alert"></div><div class="cmpbar"><button class="act" id="cmpbtn" data-cmp="1">Confronta</button></div><div id="cmp" hidden></div></div><div class="wrap grid">
   <div><div class="swapbar" id="swapbar" role="status"></div><div class="pitch" id="pitch" aria-label="Titolari sul campo"></div></div>
   <div>
@@ -347,8 +348,12 @@ const seasonP0=p=>p.stato==='out'?(p.tit||0)/200:p.tit!=null?(.5*p.tit/100+.5*sh
 const seasonP=p=>{const b=seasonP0(p),r=rec(p);return p.stato==='out'||!r?b:.4*b+.6*(.5*r.tit+.5*r.share)};
 for(const s of SV){Object.assign(s,model(s,9.5,null));s.pr=seasonP(s);s.ev=s.pr*s.v}
 const sd={P:1.1,D:1,C:1.5,A:1.9};
+const unavWhy=p=>{const n=(p.news||'').toLowerCase();if(p.stato==='squal'||/squalific|espuls/.test(n))return'squalificato';if(/infortun|lesion|indisponib|non convocat|operat/.test(n))return'infortunato';if(p.stato==='out')return'fuori';return''};
+const unav=p=>p.stato==='out'||p.stato==='squal'||!!unavWhy(p)&&p.p<=10;
+const lowP=p=>p.p<25;
+const DEFPEN={3:0,4:1,5:2};
 function pick(mod){const n=MODS[mod],need={P:1,D:n[0],C:n[1],A:n[2]},st=[],bn=[];
-  for(const r of ['P','D','C','A']){const l=P.filter(p=>p.r===r&&p.stato!=='out').sort((a,b)=>b.ev-a.ev);st.push(...l.slice(0,need[r]));bn.push(...l.slice(need[r]))}
+  for(const r of ['P','D','C','A']){const l=P.filter(p=>p.r===r&&!unav(p)).sort((a,b)=>lowP(a)-lowP(b)||b.ev-a.ev);st.push(...l.slice(0,need[r]));bn.push(...l.slice(need[r]))}
   return{mod,st,bn:bn.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||b.ev-a.ev)}}
 let seed=15;const R=()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 function rnd(){let u=0,v=0;while(!u)u=R();v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
@@ -360,12 +365,12 @@ function sim(f,N=4000){seed=15;let tot=0,low=0;for(let i=0;i<N;i++){const used=n
 const confl=st=>{const L=[];for(const a of st)if(a.r==='P'||a.r==='D')for(const b of st)if((b.r==='C'||b.r==='A')&&b.club===a.opp)L.push([a,b,a.r==='P'?10:1.5*b.pb*b.pr]);return L};
 const cpen=st=>confl(st).reduce((s,x)=>s+x[2],0);
 const obj=st=>st.reduce((s,p)=>s+p.ev,0)-cpen(st);
-function coherent(f){let st=f.st.slice(),pool=P.filter(p=>p.stato!=='out'&&!st.includes(p));let imp=true;
+function coherent(f){let st=f.st.slice(),pool=P.filter(p=>!unav(p)&&!st.includes(p));let imp=true;
   while(imp){imp=false;let bs=obj(st),bi=-1,bj=-1;
-    for(let i=0;i<st.length;i++)for(let j=0;j<pool.length;j++){if(pool[j].r!==st[i].r)continue;const t2=st.slice();t2[i]=pool[j];const s=obj(t2);if(s>bs+1e-9){bs=s;bi=i;bj=j}}
+    for(let i=0;i<st.length;i++)for(let j=0;j<pool.length;j++){if(pool[j].r!==st[i].r||lowP(pool[j])&&!lowP(st[i]))continue;const t2=st.slice();t2[i]=pool[j];const s=obj(t2);if(s>bs+1e-9){bs=s;bi=i;bj=j}}
     if(bi>=0){const o=st[bi];st[bi]=pool[bj];pool[bj]=o;imp=true}}
   const bn=pool.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||b.ev-a.ev);return{mod:f.mod,st,bn}}
-const all=Object.keys(MODS).map(m=>{const f=coherent(pick(m));f.r=sim(f);f.pen=cpen(f.st);f.r.sc=f.r.fp-3*f.r.risk-f.pen;return f}).sort((a,b)=>b.r.sc-a.r.sc);
+const all=Object.keys(MODS).map(m=>{const f=coherent(pick(m));f.r=sim(f);f.pen=cpen(f.st);f.r.sc=f.r.fp-3*f.r.risk-f.pen-(DEFPEN[MODS[m][0]]||0);return f}).sort((a,b)=>b.r.sc-a.r.sc);
 const best=all[0];let cur=best,sel=null,msg='';
 if(DATA.salvata.auto){let bm=null,bo=-1e9;for(const m in MODS){const f=coherent(pick(m));const o=obj(f.st);if(o>bo){bo=o;bm=f}}DATA.salvata={modulo:bm.mod,titolari:bm.st.map(p=>p.id),panchina:bm.bn.map(p=>p.id),auto:true}}
 const sv=pick(DATA.salvata.modulo);sv.st=DATA.salvata.titolari.map(i=>byId[i]);sv.bn=DATA.salvata.panchina.map(i=>byId[i]);sv.r=sim(sv);
@@ -373,7 +378,7 @@ const live=DATA.live||{};
 const crest=t=>LOGO[t]?`<img class="crest" src="${LOGO[t]}" alt="${esc(CODE[t])}">`:`<span class="crest t" style="background:${COL[t]}">${esc(CODE[t])}</span>`;
 const face=(p,cls)=>IMG[p.id]?`<img class="${cls}" src="${IMG[p.id]}" alt="">`:`<span class="${cls} noimg">${esc(p.nome.slice(0,1))}</span>`;
 const pcol=x=>x>=80?'var(--ok)':x>=55?'var(--acc)':x>=35?'var(--warn)':'var(--bad)';
-function tags(p){let t='';if(p.rig===1)t+='<span class="tag rig">RIG</span>';if(p.pg>=.3)t+=`<span class="tag gol">GOL ${pc(p.pg)}</span>`;if(p.r==='P'?p.pb>=.35:p.pb>=.4)t+=`<span class="tag bon">${p.r==='P'?'IMBATT.':'BONUS'} ${pc(p.pb)}</span>`;if(p.stato==='dub')t+='<span class="tag dub">DUBBIO</span>';if(p.stato==='bal')t+='<span class="tag">BALLOTT.</span>';if(p.stato==='pan')t+='<span class="tag">PANCH.</span>';if(p.stato==='out')t+='<span class="tag out">OUT</span>';if(!DATA.salvata.titolari.includes(p.id))t+='<span class="tag new">NUOVO</span>';return t}
+function tags(p){let t='';if(p.rig===1)t+='<span class="tag rig">RIG</span>';if(p.pg>=.3)t+=`<span class="tag gol">GOL ${pc(p.pg)}</span>`;if(p.r==='P'?p.pb>=.35:p.pb>=.4)t+=`<span class="tag bon">${p.r==='P'?'IMBATT.':'BONUS'} ${pc(p.pb)}</span>`;if(p.stato==='dub')t+='<span class="tag dub">DUBBIO</span>';if(p.stato==='bal')t+='<span class="tag">BALLOTT.</span>';if(p.stato==='pan')t+='<span class="tag">PANCH.</span>';if(unav(p))t+=`<span class="tag out">${unavWhy(p)==='squalificato'?'SQUALIF.':unavWhy(p)==='infortunato'?'INFORT.':'OUT'}</span>`;if(!DATA.salvata.titolari.includes(p.id))t+='<span class="tag new">NUOVO</span>';return t}
 function card(p){const L=live[p.id];const top=L&&L.fv!=null?`<div class="xv">${fmt(L.fv)}</div>`:`<div class="xv">${fmt(p.v)}</div>`;
   return `<button class="card${sel===p.id?' sel':''}" data-id="${esc(p.id)}" aria-label="${esc(p.nome)}"><div class="ph"><span class="pct" style="background:${pcol(p.p)}">${p.p}%</span>${face(p,'c')}</div><div class="nm">${esc(p.nome)}</div><div class="mt">vs ${crest(p.opp)} ${esc(CODE[p.opp])}</div><div class="mt">${esc(day(p.m.ko))}</div>${top}<div class="tags">${tags(p)}</div></button>`}
 const roleKey=st=>{const c={P:0,D:0,C:0,A:0};st.forEach(p=>c[p.r]++);return c.P===1?`${c.D}-${c.C}-${c.A}`:null};
@@ -392,6 +397,12 @@ function draw(){
    ['hl',fmt(cur.r.fp),cur.custom?'attesi (tua versione)':'fantapunti attesi'],['',Math.round(cur.r.risk*100)+'%','rischio meno di 11'],['',fmt(cur.r.fp-sv.r.fp).replace(/^(?!-)/,'+'),'vs salvata ('+fmt(sv.r.fp)+')'],['',cd,'alla prima partita']
   ].map((k,i)=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}${i===0?gx(cur.r.fp):''}</b><span>${esc(k[2])}</span></div>`).join('');
   document.getElementById('mods').innerHTML=all.slice().sort((a,b)=>a.mod.localeCompare(b.mod)).map(f=>`<button data-m="${f.mod}" aria-pressed="${f===cur}">${f.mod}<small>${fmt(f.r.fp)} · ${golsOf(f.r.fp)} gol${f===best?' · top':''}</small></button>`).join('')+(cur.custom||cur!==best?'<button data-reset="1">Torna al consiglio</button>':'');
+  {const el=document.getElementById('modwhy');if(el){const nd=f=>MODS[f.mod][0];const b3=all.filter(f=>nd(f)===3)[0],b4=all.filter(f=>nd(f)>=4)[0];let s='';
+    if(nd(best)===3&&b4)s=`<b>Perché il ${best.mod}:</b> modulo offensivo con 3 difensori, come fa quasi tutta la lega. `+(b4.r.fp>best.r.fp?`Il ${b4.mod} renderebbe appena ${fmt(b4.r.fp-best.r.fp)} punti in più: troppo poco per rinunciare a un attaccante o centrocampista in più (più occasioni di bonus).`:`Rende ${fmt(best.r.fp-b4.r.fp)} punti in più del miglior modulo a 4 dietro (${b4.mod}).`);
+    else if(b3)s=`<b>Perché il ${best.mod}:</b> di solito conviene stare a 3 dietro, ma qui la difesa a ${nd(best)} rende ${fmt(best.r.fp-b3.r.fp)} punti in più del ${b3.mod}, abbastanza per cambiare.`;
+    const U=P.filter(unav);if(U.length)s+=` <span class="unav">Non disponibili, mai consigliati: ${U.map(p=>esc(p.nome)+' ('+(unavWhy(p)||'fuori')+')').join(', ')}.</span>`;
+    const L=cur.st.filter(lowP);if(L.length)s+=` <span class="unav">In campo con poche probabilità (non c'era di meglio): ${L.map(p=>esc(p.nome)+' '+p.p+'%').join(', ')}.</span>`;
+    el.innerHTML=s;el.hidden=!s}}
   const sb=document.getElementById('swapbar');
   sb.innerHTML=sel?`<span>Scambia <b>${esc(byId[sel].nome)}</b> con…</span><button data-cancel="1">Annulla</button>`:msg?`<span>${esc(msg)}</span><button data-cancel="1">Ok</button>`:'';sb.hidden=!sel&&!msg;
   sb.className='swapbar'+(sel?' on':msg?' warn':'');
@@ -751,10 +762,10 @@ function nextOpps(club){const out=[];const m=match(club);if(m)out.push({opp:m.ca
   const N=DATA.seriea_prossime||{};Object.keys(N).sort((a,b)=>a-b).forEach(g=>{const x=N[g].find(q=>q.includes(club));if(x&&out.length<5)out.push({opp:x[0]===club?x[1]:x[0],home:x[0]===club,g:+g})});return out}
 function oppChips(club){return `<span class="opps">${nextOpps(club).map(o=>{const rk=rank(o.opp);const cls=rk<0?'':rk<=5?'hard':rk>=14?'easy':'mid';return `<span class="oc ${cls}" title="${o.g}ª giornata: ${o.home?'in casa':'in trasferta'} contro ${esc(CODE[o.opp]||o.opp)} (${rk+1}ª in classifica)">${esc(CODE[o.opp]||o.opp)}${o.home?'':'✈'}</span>`}).join('')}</span>`}
 /* --- allerta formazione --- */
-function lineupAlerts(){const out=[];const used=new Set();for(const id of DATA.salvata.titolari){const p=byId[id];if(!p)continue;const bad=p.stato==='out'||p.stato==='dub'||p.p<50;if(!bad)continue;
+function lineupAlerts(){const out=[];const used=new Set();for(const id of DATA.salvata.titolari){const p=byId[id];if(!p)continue;const bad=unav(p)||p.stato==='dub'||p.p<50;if(!bad)continue;
   const alt=sv.bn.filter(b=>b.r===p.r&&!used.has(b.id)&&b.p>=Math.max(60,p.p+15)).sort((a,b)=>b.ev-a.ev)[0];if(alt)used.add(alt.id);out.push({p,alt})}return out}
 function drawAlert(){const el=document.getElementById('alert');if(!el)return;if(started()){el.innerHTML='';return}const A=lineupAlerts();
-  el.innerHTML=A.length?`<div class="alert" role="status"><b>⚠️ Allerta formazione</b> (quella salvata su Leghe): ${A.map(a=>`${esc(a.p.nome)} ${a.p.stato==='out'?'è fuori':a.p.stato==='dub'?'è in dubbio':'gioca poco'} (${a.p.p}%)${a.alt?` → metti <b>${esc(a.alt.nome)}</b> (${a.alt.p}%)`:' e non ho un cambio migliore in panchina'}`).join(' · ')}.</div>`:''}
+  el.innerHTML=A.length?`<div class="alert" role="status"><b>⚠️ Allerta formazione</b> (quella salvata su Leghe): ${A.map(a=>`${esc(a.p.nome)} ${unav(a.p)?'è '+(unavWhy(a.p)||'fuori'):a.p.stato==='dub'?'è in dubbio':'gioca poco'} (${a.p.p}%)${a.alt?` → metti <b>${esc(a.alt.nome)}</b> (${a.alt.p}%)`:' e non ho un cambio migliore in panchina'}`).join(' · ')}.</div>`:''}
 /* --- storico --- */
 function storicoBox(){const S=DATA.storico;if(!S)return'';const C=DATA.lega.calendario||{};const me=DATA.lega.mia;const rows=Object.keys(S).sort((a,b)=>a-b).map(g=>{const s=S[g];const ms=C[g]||[];const all=ms.flatMap(m=>m.length>3?[m[2],m[3]]:[]);const avg=all.length?all.reduce((a,b)=>a+b,0)/all.length:null;
     const mm=ms.find(m=>m.includes(me));let opp=null,op=null,res='';if(mm&&mm.length>3){const h=mm[0]===me;opp=h?mm[1]:mm[0];op=h?mm[3]:mm[2];const a=golsOf(s.punti),b=golsOf(op);res=a>b?'V':a===b?'N':'P';var resB=(x=>x>b?'V':x===b?'N':'P')(golsOf(s.migliore))}
