@@ -67,7 +67,7 @@ function rosePars(G){const R=['P','D','C','A'];const head=(G[0]||[])[0]||'';cons
   return{id,nome,url,squadre,agg:new Date().toISOString()}}
 function ctxSet(c){localStorage.setItem('b11ctx',JSON.stringify(c));location.hash='';location.reload()}
 function ctxDialog(){const d=document.getElementById('dlg');const L=CTX.leghe;const cur=CTX.cur;
-  const blk=(id,nome,teams,del)=>`<div class="box"><h3>${esc(nome)}${del?` <button class="lk" data-ldel="${esc(id)}">✕</button>`:''}</h3><div class="chips">${teams.map(t=>`<button class="chip${cur.lega===id&&cur.team===t?' on':''}" data-lg="${esc(id)}" data-tm="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>`;
+  const blk=(id,nome,teams,del)=>`<div class="box"><h3>${esc(nome)}${del?` <button class="lk" data-ldel="${esc(id)}">✕</button>`:''}</h3><div class="chips">${teams.map(t=>`<button class="chip${cur.lega===id&&cur.team===t?' on':''}" data-lg="${esc(id)}" data-tm="${esc(t)}">${typeof fcr==='function'&&id==='zio'?fcr(t)+' ':''}${esc(t)}</button>`).join('')}</div></div>`;
   const zioTeams=CTX.orig.teams;const IL=cur.lega!=='zio'&&L[cur.lega];
   const oppB=IL?`<div class="box"><h3>Avversario</h3><div class="chips">${IL.squadre.map(s=>s.nome).filter(t=>t!==cur.team).map(t=>`<button class="chip${cur.opp===t?' on':''}" data-op="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>`:'';
   const PAL=[['ardesia','Ardesia','#22272e'],['nord','Notte blu','#2e3440'],['grafite','Grafite','#201f1d'],['verde','Verde','#0e2219']];let pal='ardesia';try{pal=localStorage.getItem('b11pal')||'ardesia'}catch(e){}
@@ -96,7 +96,7 @@ try{if(window.B11Native&&B11Native.setCtx){if(CTX.custom){const Lg=DATA.lega;con
       <h2><span>1</span> La tua lega</h2><div class="wll">${leghe.map(x=>`<button type="button" data-wlg="${esc(x.id)}" aria-pressed="${x.id===lg}"><b>${esc(x.nome)}</b><small>${x.n} squadre</small></button>`).join('')}
       <label class="wlimp"><b>+ Un'altra lega</b><small>Carica il file delle rose di Leghe Fantacalcio</small><input type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label></div>
       <p class="note" id="wlmsg">Il file si scarica da Leghe Fantacalcio: Rose, menu ⁝, Scarica XLSX. Resta solo sul tuo telefono.</p>
-      <h2 class="${lg?'':'wloff'}"><span>2</span> La tua squadra</h2><div class="chips wlt" id="wlteams">${lg?teams.map(t=>`<button type="button" data-wtm="${esc(t)}" aria-pressed="${t===tm}">${esc(t)}</button>`).join(''):'<p class="note">Prima scegli la lega qui sopra.</p>'}</div>
+      <h2 class="${lg?'':'wloff'}"><span>2</span> La tua squadra</h2><div class="chips wlt" id="wlteams">${lg?teams.map(t=>`<button type="button" data-wtm="${esc(t)}" aria-pressed="${t===tm}">${typeof fcr==='function'&&lg==='zio'?fcr(t)+' ':''}${esc(t)}</button>`).join(''):'<p class="note">Prima scegli la lega qui sopra.</p>'}</div>
       <button type="button" class="wlgo" data-wgo ${tm?'':'disabled'}>${tm?'Entra come '+esc(tm):lg?'Scegli la tua squadra':'Scegli la lega'}</button>
       <p class="note">Puoi cambiare lega e squadra quando vuoi dal tasto in alto, accanto a FantaAI.</p></div>`};
   w.addEventListener('click',e=>{const a=e.target.closest('[data-wlg]');if(a){lg=a.dataset.wlg;tm=null;draw();const s=w.querySelector('#wlteams');if(s)s.scrollIntoView({block:'center',behavior:'smooth'});return}
