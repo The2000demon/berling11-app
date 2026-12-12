@@ -128,7 +128,8 @@ img.bi{width:18px;height:18px;vertical-align:-4px}
 .card.mini[role=button]{cursor:pointer}.card.mini{flex:0 1 104px;min-width:0;width:auto;padding:4px 4px 6px;cursor:default}
 .card.mini .nm{font-size:14px}.card.mini .xv{font-size:17px}.card.mini .mt{font-size:11px}
 .card.mini.diff{border:2px solid var(--warn);box-shadow:0 0 0 2px rgba(240,180,40,.35)}
-.card.mini.sv{opacity:.55}.card.mini .bis{display:flex;gap:2px;justify-content:center;flex-wrap:wrap;min-height:16px;margin-top:3px}.card.mini .bis img.bi{width:16px;height:16px}
+.card.mini.sv{opacity:.55}
+.card.mini .ph{aspect-ratio:162/240;background:none}.card.mini{padding:3px 3px 6px}.card.mini .bis{display:flex;gap:2px;justify-content:center;flex-wrap:wrap;min-height:16px;margin-top:3px}.card.mini .bis img.bi{width:16px;height:16px}
 .card.mini .subw{font-size:11px;color:var(--acc);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .benchrow{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;background:rgba(7,20,15,.35);border-radius:12px;padding:8px;margin-top:8px}
 .benchrow .card.mini{flex-basis:84px}
@@ -659,7 +660,7 @@ function drawMyLive(){const s=lineupLive(sv.st,sv.bn,sv.r.fp);const on=started()
 const figTeam=(team,n,club)=>{const S=((DATA.lega||{}).squadre||[]).find(s=>s.nome===team);const x=S&&S.rosa.find(e=>e[1]===n&&(!club||e[2]===club));return x&&x[3]!=null?IMG2['f'+x[3]]:null};
 function mcard(o){/* o: {r,n,club,img,val,b,sv,diff,subw,note} */
   const im=o.img?`<img class="c" src="${o.img}" alt="">`:`<span class="c noimg">${esc((o.n||'?').slice(0,1))}</span>`;
-  return `<div class="card mini${o.diff?' diff':''}${o.sv?' sv':''}"${o.id?` data-pid="${esc(o.id)}" role="button" tabindex="0"`:o.fid?` data-fx="${esc(o.fid)}" role="button" tabindex="0"`:''}><div class="ph">${o.club?crest(o.club):''}${o.pct!=null?`<span class="pct" style="background:${pcol(o.pct)}">${o.pct}%</span>`:''}${im}</div><div class="nm">${esc(o.n)}</div>${o.subw?`<div class="subw">${o.subw}</div>`:''}${o.note?`<div class="mt">${o.note}</div>`:''}<div class="xv">${o.val??''}</div><div class="bis">${bi(o.b)}</div></div>`}
+  return `<div class="card mini${o.diff?' diff':''}${o.sv?' sv':''}"${o.id?` data-pid="${esc(o.id)}" role="button" tabindex="0"`:o.fid?` data-fx="${esc(o.fid)}" role="button" tabindex="0"`:''}><div class="ph">${o.pct!=null?`<span class="pct" style="background:${pcol(o.pct)}">${o.pct}%</span>`:''}${im}</div><div class="nm">${esc(o.n)}</div>${o.subw?`<div class="subw">${o.subw}</div>`:''}${o.note?`<div class="mt">${o.note}</div>`:''}<div class="xv">${o.val??''}</div><div class="bis">${bi(o.b)}</div></div>`}
 const mpitch=(cards,lab)=>`<div class="pitch mp${lab?" ro":""}">${['A','C','D','P'].map(r=>{const c=cards.filter(x=>x.r===r);return c.length?(lab?`<div class="rlab">${lab[r]}</div>`:'')+`<div class="row">${c.map(mcard).join('')}</div>`:''}).join('')}</div>`;
 function rowCard(o,diff){const p=o.sub||o.p,L=o.sub?o.SL:o.L;const st=mState(p.m);
   const ev=(form(p)||{}).mv??p.mv;
