@@ -7,7 +7,7 @@ Gira su GitHub Actions (vedi .github/workflows/aggiorna-dati.yml) dalla radice d
 Fonti (tutte pubbliche, senza account):
   - Fantacalcio.it probabili formazioni: giornata in corso, titolari/panchina/ballottaggi/infortunati con %
   - Fantacalcio.it calendario: orari, risultati finali, classifica Serie A (ESPN come riserva)
-  - YouTube (feed RSS del canale ufficiale Serie A): highlights delle partite finite, SOLO Shorts
+  - YouTube (feed RSS del canale Sky Sport): video highlights standard delle partite finite
 Leghe Fantacalcio NON viene letto: formazioni salvate e voti delle squadre della lega restano manuali.
 
 Cosa scrive:
@@ -211,91 +211,47 @@ def espn_classifica():
 
 
 # ---------------------------------------------------------------- YouTube highlights
-class _NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *a, **k):
+def embeddabile(vid):
+    """oEmbed risponde 200 se il video si può incorporare in un'altra pagina, 401/403 se il canale lo vieta."""
+    try:
+        get('https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=' + vid, timeout=15)
+        return True
+    except urllib.error.HTTPError as e:
+        return False if e.code in (401, 403) else None
+    except Exception:
         return None
 
 
-def is_short(v):
-    """Uno Short ha il link /shorts/ nel feed; in dubbio: /shorts/<id> risponde 200, un video normale rimanda a /watch."""
-    if '/shorts/' in v.get('href', ''):
-        return True
-    try:
-        op = urllib.request.build_opener(_NoRedirect)
-        r = op.open(urllib.request.Request('https://www.youtube.com/shorts/' + v['yt'], headers=UA), timeout=15)
-        return r.status == 200
-    except urllib.error.HTTPError as e:
-        if os.environ.get('DEBUG_YT'):
-            log('  shorts check', v['yt'], e.code, e.headers.get('Location', ''))
-        return False
-    except Exception as e:
-        if os.environ.get('DEBUG_YT'):
-            log('  shorts check', v['yt'], e)
-        return False
-
-
 def highlights(partite, gia):
-    """Cerca nel feed del canale ufficiale Serie A uno Short con i nomi delle due squadre (solo Shorts, scelta di Jordi)."""
-    cid = os.environ.get('YT_CHANNEL_ID', '') or 'UCBJeMCIeLQos7wacox4hmLQ'  # canale ufficiale "Serie A" (@SerieA)
-    if not cid:
-        for handle in ('@SerieA', '@seriea'):
-            try:
-                m = re.search(r'rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', get('https://www.youtube.com/' + handle))
-                if m:
-                    cid = m.group(1)
-                    break
-            except Exception:
-                pass
-    if not cid:
-        log('highlights: canale non trovato')
-        return {}
+    """Video highlights standard di Sky Sport (canale YouTube ufficiale @skysport), uno per partita.
+    Titolo tipo "Udinese-Frosinone 2-3: gol e highlights | Serie A". Niente Shorts (scelta di Jordi, 12/12)."""
+    cid = os.environ.get('YT_CHANNEL_ID', '') or 'UCAvNr5DMVncoJnJAotXOjOQ'  # Sky Sport
     root = ET.fromstring(get('https://www.youtube.com/feeds/videos.xml?channel_id=' + cid))
-    ns = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015', 'media': 'http://search.yahoo.com/mrss/'}
+    ns = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
     vids = []
     for e in root.findall('a:entry', ns):
         ln = e.find('a:link', ns)
-        vids.append({'yt': e.findtext('yt:videoId', '', ns), 't': e.findtext('a:title', '', ns),
-                     'c': e.findtext('a:author/a:name', '', ns), 'p': e.findtext('a:published', '', ns),
-                     'href': ln.get('href', '') if ln is not None else ''})
-    tot = len(vids)
-    if '--debug-yt' in sys.argv or os.environ.get('DEBUG_YT'):
-        for v in vids[:6]:
-            log('  yt:', v['t'][:70], '|', v['href'], '|', is_short(v))
-    recenti = now() - dt.timedelta(days=3)
-    vids = [v for v in vids if v['yt'] and v['p'] and parse_ko(v['p']) > recenti and is_short(v)]  # Jordi: solo gli Shorts
-    log('highlights: canale %s, %d video nel feed, %d Shorts, esempio: %s' % (cid, tot, len(vids), (vids or [{}])[0].get('t', '')))
-    # Gli Shorts ufficiali sono di solito un gol o un'azione: "ZACCAGNI's outrageous BACKHEEL goal".
-    # Li abbiniamo alla partita se nel titolo c'è una delle due squadre o il cognome di un loro giocatore,
-    # e se sono usciti dopo il calcio d'inizio (entro 2 giorni). Si tiene il più recente.
-    nomi = {}
-    try:
-        sg = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
-        cols = sg['cols']
-        for r in sg['p']:
-            x = dict(zip(cols, r))
-            sur = nrm(re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', x['nome']))
-            if len(sur) >= 4:
-                nomi.setdefault(x['sq'].upper(), set()).add(sur)
-    except Exception:
-        pass
+        href = ln.get('href', '') if ln is not None else ''
+        v = {'yt': e.findtext('yt:videoId', '', ns), 't': e.findtext('a:title', '', ns),
+             'c': e.findtext('a:author/a:name', '', ns), 'p': e.findtext('a:published', '', ns)}
+        T = ' ' + nrm(v['t']) + ' '
+        if v['yt'] and v['p'] and '/shorts/' not in href and ' highlights ' in T and ' serie a ' in T:
+            vids.append(v)
+    log('highlights: canale %s, %d video highlights Serie A nel feed' % (cid, len(vids)))
     out = {}
     for m in partite:
         if m['id'] in gia:
             continue
         ko = parse_ko(m['ko'])
-        chiavi = {m['casa'], m['trasf']} | nomi.get(m['casa'][:3].upper(), set()) | nomi.get(m['trasf'][:3].upper(), set())
-        best = None
         for v in vids:
-            if not v['p']:
-                continue
-            pub = parse_ko(v['p'])
-            if not (ko < pub < ko + dt.timedelta(days=2)):
-                continue
             T = ' ' + nrm(v['t']) + ' '
-            if any(' ' + k + ' ' in T for k in chiavi) and (best is None or pub > parse_ko(best['p'])):
-                best = v
-        if best:
-            out[m['id']] = {'yt': best['yt'], 't': best['t'], 'c': best['c'], 'short': True}
+            pub = parse_ko(v['p'])
+            if ' ' + m['casa'] + ' ' in T and ' ' + m['trasf'] + ' ' in T and ko < pub < ko + dt.timedelta(days=2):
+                emb = embeddabile(v['yt'])
+                out[m['id']] = {'yt': v['yt'], 't': v['t'], 'c': v['c'], 'emb': emb is not False}
+                if emb is False:
+                    log('ATTENZIONE: %s non si può incorporare (%s), la pagina mostrerà il link' % (m['id'], v['yt']))
+                break
     log('highlights: %d nuovi' % len(out))
     return out
 
