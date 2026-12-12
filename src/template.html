@@ -233,6 +233,7 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 #welcome .wlt button{animation:b11in .25s ease both}#welcome .wlt button:nth-child(2){animation-delay:.03s}#welcome .wlt button:nth-child(3){animation-delay:.06s}#welcome .wlt button:nth-child(4){animation-delay:.09s}#welcome .wlt button:nth-child(n+5){animation-delay:.12s}
 .tabs button[aria-selected=true] i{animation:b11pop .25s ease}
 }
+.crm{border-top:1px solid var(--line,rgba(255,255,255,.12));padding:4px 0}.crm>summary{cursor:pointer;padding:8px 2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;list-style:none}.crm>summary::-webkit-details-marker{display:none}.crm>summary::before{content:'▸';opacity:.6;transition:transform .15s}.crm[open]>summary::before{transform:rotate(90deg)}.crm .crs{padding:0 4px}.crm .st{margin-left:2px}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -777,7 +778,16 @@ document.addEventListener('click',e=>{const t=e.target;const tb=t.closest('#tabs
 function drawCronaca(){const E=(DATA.feedEventi&&DATA.feedEventi.length)?DATA.feedEventi:(DATA.eventi||[]);const el=document.getElementById('cronaca');const sy=document.getElementById('livesync');
   sy.textContent=DATA.agg?'Dati live del '+new Date(DATA.agg).toLocaleString('it-IT',{weekday:'short',hour:'2-digit',minute:'2-digit'})+' (si aggiornano da soli)':'';
   el.hidden=!E.length;if(!E.length)return;const mine=new Set(sv.st.map(p=>p.id).concat(sv.bn.map(p=>p.id)));
-  el.innerHTML=`<h3>Cronaca live</h3>${E.slice().sort((a,b)=>(b.t||0)-(a.t||0)).map(e=>`<div class="ln${e.pid&&mine.has(e.pid)?' diff':''}"><span class="rl" style="background:var(--grass);width:auto;padding:0 5px">${esc(e.min!=null?e.min+"'":'')}</span><span>${bi([e.tipo])} <b>${esc(e.chi||'')}</b> ${e.club?crest(e.club):''} <small class="note">${esc(e.testo||BNAME[e.tipo]||'')}</small></span><span></span><span class="vv">${e.pid&&mine.has(e.pid)?'tuo':''}</span></div>`).join('')}`}
+  const now=new Date(),PM=DATA.partite||[];const mOf=e=>{if(e.id){const k=String(e.id).split('|')[0];const m=PM.find(x=>x.id===k);if(m)return m}return PM.find(x=>x.casa===e.club||x.trasf===e.club)||null};
+  const G=new Map();E.forEach(e=>{const m=mOf(e);const k=m?m.id:'_';if(!G.has(k))G.set(k,{m,ev:[]});G.get(k).ev.push(e)});
+  const stOf=m=>{if(!m)return 2;const ko=new Date(m.ko),end=new Date(ko.getTime()+115*6e4);return now<ko?3:now<end?0:1};
+  const grp=[...G.values()].sort((x,y)=>stOf(x.m)-stOf(y.m)||(x.m&&y.m?new Date(y.m.ko)-new Date(x.m.ko):0));
+  const row=e=>`<div class="ln${e.pid&&mine.has(e.pid)?' diff':''}"><span class="rl" style="background:var(--grass);width:auto;padding:0 5px">${esc(e.min!=null?e.min+"'":'')}</span><span>${bi([e.tipo])} <b>${esc(e.chi||'')}</b> ${e.club?crest(e.club):''} <small class="note">${esc(e.testo||BNAME[e.tipo]||'')}</small></span><span></span><span class="vv">${e.pid&&mine.has(e.pid)?'tuo':''}</span></div>`;
+  const mn=e=>{const n=parseInt(String(e.min==null?'':e.min).replace(/\D.*$/,''),10);return isNaN(n)?-1:n+(/\+/.test(String(e.min))?.5:0)};
+  el.innerHTML=`<h3>Cronaca live</h3>`+grp.map(({m,ev},i)=>{const s=stOf(m);const res=m?(DATA.risultati||{})[m.id]:null;const tuoi=ev.filter(e=>e.pid&&mine.has(e.pid)).length;
+    const head=m?`${crest(m.casa)} ${esc(CLN[m.casa]||m.casa)} <b class="crs">${res?esc(String(res).split(' · ')[0]):'-'}</b> ${esc(CLN[m.trasf]||m.trasf)} ${crest(m.trasf)}`:'Altri eventi';
+    const tag=s===0?'<span class="st l">In corso</span>':s===1?'<span class="st f">Finita</span>':'';
+    return `<details class="crm"${s===0||i===0?' open':''}><summary>${head} ${tag} <small class="note">${ev.length} eventi${tuoi?' · '+tuoi+' dei tuoi':''}</small></summary>${ev.slice().sort((x,y)=>mn(y)-mn(x)||(y.t||0)-(x.t||0)).map(row).join('')}</details>`}).join('')}
 (async()=>{try{if(!window.claude||!window.claude.use)return;const db=await window.claude.use("db");if(!db)return;
   db.doc("live/g"+DATA.giornata).onSnapshot(sn=>{if(!sn.exists)return;const d=JSON.parse(JSON.stringify(sn.data()));
     if(d.live){for(const k in live)delete live[k];Object.assign(live,d.live)}if(d.risultati)DATA.risultati=d.risultati;if(d.eventi)DATA.eventi=d.eventi;
