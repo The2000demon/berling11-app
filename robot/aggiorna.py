@@ -287,6 +287,32 @@ def fc_live(d):
     return out
 
 
+# ---------------------------------------------------------------- allenatori (pagine squadra Fantacalcio.it)
+PARTICELLE = {'de', 'di', 'da', 'del', 'della', 'dello', 'van', 'von', 'der', 'den', 'lo', 'la', 'le', 'dos', 'du'}
+
+
+def cognome(nome):
+    w = nome.split()
+    if len(w) >= 3 and w[-2].lower() in PARTICELLE:
+        return ' '.join(w[-2:])
+    return w[-1] if w else ''
+
+
+def allenatori(clubs):
+    """{club: cognome} letto da itemprop="coach" della pagina squadra. Un club che non risponde viene saltato."""
+    from bs4 import BeautifulSoup
+    out = {}
+    for c in sorted(clubs):
+        try:
+            dd = BeautifulSoup(get('https://www.fantacalcio.it/serie-a/squadre/' + c), 'html.parser').select_one('[itemprop=coach]')
+            if dd and dd.get_text(strip=True):
+                out[c] = cognome(dd.get_text(' ', strip=True))
+        except Exception as e:
+            log('allenatore %s non letto: %s' % (c, e))
+    log('allenatori: %d squadre' % len(out))
+    return out
+
+
 # ---------------------------------------------------------------- ESPN (riserva)
 def espn_events(days_back=4, days_fwd=12):
     a = (now() - dt.timedelta(days=days_back)).strftime('%Y%m%d')
@@ -532,6 +558,22 @@ def main():
             prima = ''
     if pr and pr['giornata'] == G:
         applica_probabili(d, pr, iniziate)
+    # allenatori: una volta ogni 12 ore (20 pagine), servono alle notifiche di espulsione delle app
+    stato_p0 = os.path.join(SRC, 'data', 'robot_stato.json')
+    st0 = json.load(open(stato_p0)) if os.path.exists(stato_p0) else {}
+    if not d.get('allenatori') or time.time() - st0.get('allenatori', 0) > 12 * 3600:
+        try:
+            al = allenatori({c for m in d['partite'] for c in (m['casa'], m['trasf'])})
+            if len(al) >= 15:
+                nuovo_al = dict(d.get('allenatori') or {}, **al)
+                if nuovo_al != d.get('allenatori'):
+                    log('allenatori cambiati:', {k: v for k, v in al.items() if (d.get('allenatori') or {}).get(k) != v})
+                    d['allenatori'] = nuovo_al
+                if not PROVA:
+                    st0['allenatori'] = int(time.time())
+                    json.dump(st0, open(stato_p0, 'w'))
+        except Exception as e:
+            log('allenatori non letti:', e)
     try:
         cl = cl_fc or espn_classifica()
         if cl and cl != d.get('classifica'):
@@ -586,7 +628,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(SRC, 'make_data.py'), path, ROOT], check=True)
         import shutil
         shutil.copy(os.path.join(SRC, 'dist', 'index.html'), os.path.join(ROOT, 'index.html'))
-        st = {'build': int(time.time()), 'giornata': G}
+        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0)}
     elif dati_cambiati:
         st['in_sospeso'] = True
     if ricostruisci or dati_cambiati:

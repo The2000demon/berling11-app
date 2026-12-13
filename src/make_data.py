@@ -10,5 +10,6 @@ for S in L['squadre']:
     pl+=[[x[1],x[2],'opp' if S['nome']==opp else S['nome'],S['nome']] for x in S['rosa']]
 out={'v':int(time.time()),'giornata':d['giornata'],'mia':mia,'opp':opp,'abbinamenti':L.get('abbinamenti',[]),
      'partite':[{'id':m['id'],'casa':m['casa'],'trasf':m['trasf'],'ko':ko(m['ko'])} for m in d['partite']],'players':pl}
+if d.get('allenatori'): out['allenatori']=d['allenatori']  # {club: cognome}, per le notifiche di espulsione
 json.dump(out,open(sys.argv[2].rstrip('/')+'/app.json','w'),ensure_ascii=False,separators=(',',':'))
 print('app.json',len(pl),'giocatori',len(out['partite']),'partite, opp',opp)
