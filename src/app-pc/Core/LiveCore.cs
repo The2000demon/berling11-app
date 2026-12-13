@@ -26,6 +26,8 @@ namespace FantaAI
         public readonly List<Player> players = new List<Player>();
         public readonly List<Match> matches = new List<Match>();
         public string mia = "", opp = "";
+        /// <summary>Allenatori per club (app.json "allenatori": {"roma":"Gasperini"}), facoltativo.</summary>
+        public readonly Dictionary<string, string> coaches = new Dictionary<string, string>();
         static readonly HashSet<string> BIG = new HashSet<string> { "golFatto", "rigoreSegnato", "rigoreSbagliato", "rigoreAssegnato", "autogol", "espulso", "infortunio" };
         static readonly Dictionary<string, string> LBL = new Dictionary<string, string> {
             {"golFatto","GOL"},{"rigoreSegnato","RIGORE"},{"rigoreSbagliato","RIGORE SBAGLIATO"},{"rigoreAssegnato","RIGORE PROCURATO"},
@@ -36,6 +38,8 @@ namespace FantaAI
             var c = new LiveCore(); c.mia = Json.S(a, "mia"); c.opp = Json.S(a, "opp");
             var p = Json.A(a, "partite");
             if (p != null) foreach (var o in p) c.matches.Add(new Match { id = Json.S(o, "id"), casa = Json.S(o, "casa"), trasf = Json.S(o, "trasf"), ko = Json.L(o, "ko") });
+            var al = Json.O(a, "allenatori");
+            if (al != null) foreach (var kv in al) if (kv.Value is string && ((string)kv.Value).Trim() != "") c.coaches[kv.Key] = ((string)kv.Value).Trim();
             var g = Json.A(a, "players");
             if (g != null) foreach (List<object> o in g.OfType<List<object>>()) c.players.Add(Mk(Json.At(o, 0), Json.At(o, 1), Json.At(o, 2), Json.At(o, 3)));
             object x = null; if (!string.IsNullOrEmpty(ctx)) try { x = Json.Parse(ctx); } catch { }
@@ -121,7 +125,7 @@ namespace FantaAI
             string who = p == null ? "" : p.tag == "mine" ? " (tuo)" : p.tag == "opp" ? " (" + opp + ")" : " (" + p.tag + ")";
             bool mine = p != null && (p.tag == "mine" || p.tag == "opp");
             if (!mine && !BIG.Contains(tipo)) return null;
-            string chi = p != null ? p.n : (disp ?? (tipo == "espulso" || tipo == "ammonito" ? "allenatore o panchina" : "giocatore non indicato"));
+            string coach; string chi = p != null ? p.n : (disp ?? (tipo == "espulso" || tipo == "ammonito" ? (club != null && coaches.TryGetValue(club, out coach) ? coach + ", allenatore" : "allenatore") : "giocatore non indicato"));
             var n = new Note(m.id + "|" + tipo + "|" + min + "|" + Nrm(disp), "", BIG.Contains(tipo))
             { tipo = tipo, min = min, disp = disp, sc = sc, label = LBL[tipo], chi = chi + (club != null ? " (" + club.ToUpperInvariant() + ")" : "") + who };
             n.Compose(); return n;
