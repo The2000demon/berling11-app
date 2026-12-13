@@ -13,12 +13,13 @@ namespace FantaAI
     public class Live
     {
         public const long PRE = 5 * 60000L, WIN = 150 * 60000L;
-        public Action<string, string, bool> Notify = (t, b, mine) => { };   // titolo, testo, è tuo/avversario
+        public Action<string, string, bool, string, bool> Notify = (t, b, mine, tag, upd) => { };   // titolo, testo, è tuo/avversario, etichetta, aggiorna una notifica già mandata
         public Action<string> Status = s => { };
         public Func<bool> Wanted = () => true;                               // notifiche attive?
         readonly HashSet<string> seen, init, done;
         readonly Dictionary<string, string> sig = new Dictionary<string, string>();
         readonly Dictionary<string, long> sumAt = new Dictionary<string, long>();
+        readonly Dictionary<string, long> pend = new Dictionary<string, long>();
         static readonly TimeZoneInfo Rome = FindRome();
 
         static TimeZoneInfo FindRome()
@@ -34,6 +35,9 @@ namespace FantaAI
         }
         static HashSet<string> Load(string k) { var s = Store.Read("live_" + k + ".txt"); return new HashSet<string>(s == null ? new string[0] : s.Split(new[] { '\n' }, StringSplitOptions.RemoveEmptyEntries)); }
         void Save() { foreach (var kv in new[] { ("seen", seen), ("init", init), ("done", done) }) try { Store.Write("live_" + kv.Item1 + ".txt", Encoding.UTF8.GetBytes(string.Join("\n", kv.Item2))); } catch { } }
+
+        /// <summary>Etichetta corta e stabile della notifica (serve per aggiornarla).</summary>
+        public static string Tag(string key) { using (var h = System.Security.Cryptography.SHA256.Create()) return BitConverter.ToString(h.ComputeHash(Encoding.UTF8.GetBytes(key)), 0, 8).Replace("-", ""); }
 
         public static long Now() { return DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(); }
         static DateTime RomeTime(long ms) { return TimeZoneInfo.ConvertTimeFromUtc(DateTimeOffset.FromUnixTimeMilliseconds(ms).UtcDateTime, Rome); }
@@ -59,26 +63,30 @@ namespace FantaAI
                     var notes = new List<LiveCore.Note>(core.FromScoreboard(e, m));
                     string s = st + "|" + sc + "|" + notes.Count; long last;
                     string prev; sig.TryGetValue(m.id, out prev);
-                    if (s != prev || !sumAt.TryGetValue(m.id, out last) || now - last > 5 * 60000L || st == "post")
+                    object sum = null;
+                    if (s != prev || !sumAt.TryGetValue(m.id, out last) || now - last > 5 * 60000L || st == "post" || LiveCore.HasPending(pend, m))
                     {
                         sig[m.id] = s; sumAt[m.id] = now;
-                        try { notes.AddRange(core.FromSummary(Json.Parse(Store.Http(Store.ESPN + "summary?event=" + Json.S(e, "id"))), m, sc)); } catch { }
+                        try { sum = Json.Parse(Store.Http(Store.ESPN + "summary?event=" + Json.S(e, "id"))); notes.AddRange(core.FromSummary(sum, m, sc)); } catch { }
                     }
+                    notes = core.Ready(notes, sum, m, now, pend, seen);
                     bool first = !init.Contains(m.id) && now > m.ko + 10 * 60000L; // app aperta a partita iniziata: niente raffica
                     foreach (var n in notes)
                     {
-                        if (seen.Contains(n.key)) continue; seen.Add(n.key);
+                        bool upd = n.update;
+                        if (!upd && seen.Contains(n.key)) continue;
+                        seen.Add(n.key); if (n.rich || first) seen.Add(n.key + "|rich");
                         if (first || !Wanted()) continue;
                         bool mine = n.text.Contains("(tuo)") || (core.opp != "" && n.text.Contains("(" + core.opp + ")"));
                         int k = n.text.IndexOf(':');
                         string title = k > 0 ? n.text.Substring(0, k) : "FantaAI";
-                        Notify(mine ? "FantaAI · " + title : title, k > 0 ? n.text.Substring(k + 1).Trim() : n.text, mine);
+                        Notify(mine ? "FantaAI · " + title : title, k > 0 ? n.text.Substring(k + 1).Trim() : n.text, mine, Tag(n.key), upd);
                     }
                     init.Add(m.id);
                     if (st == "post")
                     {
                         done.Add(m.id);
-                        if (core.Relevant(m) && !seen.Contains(m.id + "|fine")) { seen.Add(m.id + "|fine"); if (Wanted()) Notify("Finale", sc, true); }
+                        if (core.Relevant(m) && !seen.Contains(m.id + "|fine")) { seen.Add(m.id + "|fine"); if (Wanted()) Notify("Finale", sc, true, Tag(m.id + "|fine"), false); }
                     }
                 }
                 Save();

@@ -16,7 +16,7 @@ namespace FantaAI
         readonly CancellationTokenSource cts = new CancellationTokenSource();
         readonly SynchronizationContext ui;
         readonly Control invoker = new Control();
-        Web win; bool quitting; DateTime lastCheck = DateTime.MinValue;
+        Web win; bool quitting, toasts; DateTime lastCheck = DateTime.MinValue;
         ToolStripMenuItem miNotif, miAuto;
 
         static Icon LoadIcon() { var b = Program.Res("app.ico"); return b == null ? SystemIcons.Application : new Icon(new MemoryStream(b)); }
@@ -41,10 +41,15 @@ namespace FantaAI
             // Un'altra copia di FantaAI chiede di mostrare la finestra.
             new Thread(() => { while (!cts.IsCancellationRequested) { if (Program.ShowEvent.WaitOne(1000)) Ui(ShowWin); } }) { IsBackground = true }.Start();
 
+            try { toasts = Toast.Init(); Toast.OnClick = () => Ui(ShowWin); } catch { toasts = false; }
             var live = new Live
             {
                 Wanted = () => NotifOn,
-                Notify = (t, b, mine) => Ui(() => tray.ShowBalloonTip(15000, t, b, mine ? ToolTipIcon.Warning : ToolTipIcon.Info)),
+                Notify = (t, b, mine, tag, upd) => Ui(() =>
+                {
+                    if (toasts && Toast.Show(t, b, tag, upd)) return;
+                    if (!upd) tray.ShowBalloonTip(15000, t, b, mine ? ToolTipIcon.Warning : ToolTipIcon.Info); // il fumetto non si aggiorna
+                }),
                 Status = s => Ui(() => tray.Text = Trim63(s == "" ? "FantaAI" : "FantaAI · " + s)),
             };
             new Thread(() => live.Run(cts.Token, () => Ui(() => { if (win != null) win.Reload(); }))) { IsBackground = true, Name = "live" }.Start();

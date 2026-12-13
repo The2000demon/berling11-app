@@ -12,14 +12,21 @@ namespace FantaAI
     {
         public class Player { public string n, club, tag, s, i, team = ""; }
         public class Match { public string id, casa, trasf; public long ko; }
-        public class Note { public string key, text; public bool big; public Note(string k, string t, bool b) { key = k; text = t; big = b; } }
+        public class Note
+        {
+            public string key, text; public bool big;
+            // Per i gol: dati per arricchire il testo (tipo di gol e assist) quando arriva il riepilogo.
+            public string tipo, min, disp, chi, sc, label, extra = ""; public bool rich, update;
+            public Note(string k, string t, bool b) { key = k; text = t; big = b; }
+            public void Compose() { text = min + "' " + label + ": " + chi + extra + " · " + sc; }
+        }
 
         public readonly List<Player> players = new List<Player>();
         public readonly List<Match> matches = new List<Match>();
         public string mia = "", opp = "";
         static readonly HashSet<string> BIG = new HashSet<string> { "golFatto", "rigoreSegnato", "rigoreSbagliato", "rigoreAssegnato", "autogol", "espulso", "infortunio" };
         static readonly Dictionary<string, string> LBL = new Dictionary<string, string> {
-            {"golFatto","GOL"},{"rigoreSegnato","RIGORE SEGNATO"},{"rigoreSbagliato","RIGORE SBAGLIATO"},{"rigoreAssegnato","RIGORE PROCURATO"},
+            {"golFatto","GOL"},{"rigoreSegnato","RIGORE"},{"rigoreSbagliato","RIGORE SBAGLIATO"},{"rigoreAssegnato","RIGORE PROCURATO"},
             {"autogol","AUTOGOL"},{"espulso","ESPULSO"},{"infortunio","INFORTUNIO"},{"ammonito","AMMONITO"},{"assist","ASSIST"} };
 
         public static LiveCore FromJson(object a, string ctx)
@@ -112,8 +119,9 @@ namespace FantaAI
             bool mine = p != null && (p.tag == "mine" || p.tag == "opp");
             if (!mine && !BIG.Contains(tipo)) return null;
             string chi = p != null ? p.n : (disp ?? "?");
-            string t = min + "' " + LBL[tipo] + ": " + chi + (club != null ? " (" + club.ToUpperInvariant() + ")" : "") + who + " · " + sc;
-            return new Note(m.id + "|" + tipo + "|" + min + "|" + Nrm(disp), t, BIG.Contains(tipo));
+            var n = new Note(m.id + "|" + tipo + "|" + min + "|" + Nrm(disp), "", BIG.Contains(tipo))
+            { tipo = tipo, min = min, disp = disp, sc = sc, label = LBL[tipo], chi = chi + (club != null ? " (" + club.ToUpperInvariant() + ")" : "") + who };
+            n.Compose(); return n;
         }
 
         static string Min(object x, string k) { var c = Json.O(x, k); return c != null ? Json.S(c, "displayValue").Replace("'", "") : ""; }
@@ -137,7 +145,9 @@ namespace FantaAI
                     else if (Json.B(x, "scoringPlay")) tipo = "golFatto";
                     else if (Json.B(x, "redCard")) tipo = "espulso";
                     else if (Json.B(x, "yellowCard")) tipo = "ammonito";
-                    if (tipo == null) continue; var n = MkNote(m, tipo, min, disp, club, sc); if (n != null) outl.Add(n);
+                    if (tipo == null) continue; var n = MkNote(m, tipo, min, disp, club, sc);
+                    if (n != null && tipo == "golFatto") { var k = Kind(Json.S(Json.O(x, "type"), "text"), ""); if (k != null) { n.label = k; n.Compose(); } }
+                    if (n != null) outl.Add(n);
                 }
             return outl;
         }
@@ -167,6 +177,71 @@ namespace FantaAI
                     else if ((r = PEN.Match(tx)).Success) n = MkNote(m, "rigoreAssegnato", min, r.Groups[2].Value.Trim(), ClubOf(r.Groups[1].Value, m), sc);
                     if (n != null) { if (n.key.Contains("|infortunio|")) n.text = (min == "" ? "" : min + "' ") + n.text.Substring(2); outl.Add(n); }
                 }
+            return outl;
+        }
+    
+        /// <summary>Tipo di gol dalle parole di ESPN/Opta. null = non si sa (resta "GOL").</summary>
+        public static string Kind(string type, string text)
+        {
+            string t = ((type ?? "") + " " + (text ?? "")).ToLowerInvariant();
+            if (t.Contains("bicycle") || t.Contains("overhead")) return "ROVESCIATA";
+            if (t.Contains("penalty")) return "RIGORE";
+            if (t.Contains("free kick") || t.Contains("free-kick")) return "PUNIZIONE";
+            if (t.Contains("header")) return "COLPO DI TESTA";
+            if (t.Contains("very close range")) return "TAP-IN";
+            if (t.Contains("volley")) return "AL VOLO";
+            if (t.Contains("outside the box") || t.Contains("long range") || t.Contains("35 yards")) return "TIRO DA FUORI";
+            if (t.Contains("left footed")) return "SINISTRO";
+            if (t.Contains("right footed")) return "DESTRO";
+            return null;
+        }
+        static bool IsGoal(Note n) { return n.tipo == "golFatto" || n.tipo == "rigoreSegnato"; }
+        public static bool HasPending(Dictionary<string, long> pend, Match m) { return pend.Keys.Any(k => k.StartsWith(m.id + "|")); }
+
+        /// <summary>
+        /// Prepara le notifiche da mandare. Il gol parte subito; tipo di gol e assist (dal riepilogo, sum può essere null)
+        /// vengono scritti nella STESSA notifica: se arrivano dopo, la nota torna con update=true per aggiornarla.
+        /// L'assist già scritto nel gol non viene mandato da solo. pend = gol mandati senza dettagli (per rileggere il riepilogo).
+        /// </summary>
+        public List<Note> Ready(List<Note> notes, object sum, Match m, long now, Dictionary<string, long> pend, ICollection<string> seen)
+        {
+            var all = notes;
+            var covered = new HashSet<string>();
+            var ke = sum == null ? null : Json.A(sum, "keyEvents");
+            var tid = new Dictionary<string, string>();
+            if (sum != null) try { foreach (var c in Competitors(Json.O(sum, "header"))) { var t = Json.O(c, "team"); tid[Json.S(t, "id")] = ClubOf(TeamText(t), m); } } catch { }
+            foreach (var n in all.Where(IsGoal))
+            {
+                if (ke == null) continue;
+                string sur = Nrm(n.disp ?? ""); int sp = sur.LastIndexOf(' '); if (sp >= 0) sur = sur.Substring(sp + 1);
+                foreach (var x in ke)
+                {
+                    if (!Json.B(x, "scoringPlay") || Min(x, "clock") != n.min) continue;
+                    string tx = Json.S(x, "text"); if (sur != "" && !(" " + Nrm(tx) + " ").Contains(" " + sur + " ")) continue;
+                    var k = n.tipo == "rigoreSegnato" ? "RIGORE" : Kind(Json.S(Json.O(x, "type"), "text"), tx); if (k != null) n.label = k;
+                    var a = ASS.Match(tx);
+                    if (a.Success)
+                    {
+                        string ad = a.Groups[1].Value.Trim(), club = null; var tm = Json.O(x, "team"); if (tm != null) tid.TryGetValue(Json.S(tm, "id"), out club);
+                        var p = club != null ? Find(ad, club) : (Find(ad, m.casa) ?? Find(ad, m.trasf));
+                        string who = p == null ? "" : p.tag == "mine" ? " (tuo)" : p.tag == "opp" ? " (" + opp + ")" : " (" + p.tag + ")";
+                        n.extra = " · assist " + (p != null ? p.n : ad) + who;
+                        covered.Add(m.id + "|assist|" + n.min + "|" + Nrm(ad));
+                    }
+                    n.rich = true; n.Compose(); break;
+                }
+            }
+            // Tolgo quello già mandato (i gol già mandati restano solo se ora hanno i dettagli da aggiungere).
+            notes = all.Where(n => !seen.Contains(n.key) || (IsGoal(n) && !seen.Contains(n.key + "|rich"))).ToList();
+            foreach (var k in pend.Keys.Where(k => k.StartsWith(m.id + "|") && (now - pend[k] > 600000 || !notes.Any(n => n.key == k))).ToList()) pend.Remove(k);
+            var outl = new List<Note>();
+            foreach (var n in notes)
+            {
+                if (n.tipo == "assist" && covered.Contains(n.key)) continue;
+                if (seen.Contains(n.key)) { if (n.rich) { n.update = true; pend.Remove(n.key); outl.Add(n); } continue; }
+                if (IsGoal(n) && !n.rich) { if (!pend.ContainsKey(n.key)) pend[n.key] = now; } else pend.Remove(n.key);
+                outl.Add(n);
+            }
             return outl;
         }
     }

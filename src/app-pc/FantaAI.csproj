@@ -7,7 +7,7 @@
     <RootNamespace>FantaAI</RootNamespace>
     <ApplicationIcon>res\app.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <Version>1.3.0</Version>
+    <Version>1.4.0</Version>
     <Product>FantaAI</Product>
     <Description>FantaAI - fantacalcio</Description>
     <Copyright>FantaAI</Copyright>
@@ -21,6 +21,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+    <PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.19041.1" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Windows.Forms" />
@@ -29,6 +30,7 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="res\app.ico" LogicalName="res.app.ico" />
+    <EmbeddedResource Include="res\icon256.png" LogicalName="res.icon256.png" />
     <EmbeddedResource Include="res\index.html" LogicalName="res.index.html" />
     <EmbeddedResource Include="res\app.json" LogicalName="res.app.json" />
   </ItemGroup>
