@@ -789,6 +789,19 @@ function gVal(r,club,pcv,fid){const K=fid!=null&&(DATA.lega.schede||{})[fid];con
 function gVal0(r,club,pcv){let tr=rank(club);if(tr<0)tr=9.5;const tf=1+(9.5-tr)/9.5*.1;const pr=pcv!=null?pcv/100:.3;
   if(r==='P'){const pcs=Math.max(.08,Math.min(.6,.3+(9.5-tr)/9.5*.1));return pr*(6.1+Math.log(pcs)+pcs)}
   const lg=PRIOR[r][0]*80/90*tf,la=PRIOR[r][1]*80/90*tf;return pr*(6+3*lg+la-.15)}
+/* --- valore completo a giornata (scambi): media voto + bonus/malus della lega × probabilità di giocare, calendario prossime 5 --- */
+const FVC={};function fvD(r,club,fid,pcv,nome){const key=fid+'|'+nome+'|'+pcv;if(FVC[key])return FVC[key];
+  let K=fid!=null&&(DATA.lega.schede||{})[fid];if(!K){const SP=(DATA.seriea||{}).p||[];let row=fid!=null&&SP.find(x=>x[0]==fid);if(!row&&nome){const C=SP.filter(x=>x[2]===r&&nrm(x[1])===nrm(nome));row=C.find(x=>String(x[3]).toLowerCase()===String(club).slice(0,3).toLowerCase())||C[0]}if(row)K={pv:row[4],mv:row[5],gol:row[7],rig:row[8],ass:row[9],amm:row[10],esp:row[11]}}
+  K=K||{};const G=Math.max(1,(DATA.giornata||15)-1),pv=K.pv||0,base=gVal0(r,club,100);
+  let bon=0,gsr=0;if(pv){if(r==='P'){const tr=rank(club);gsr=K.gs!=null?K.gs/pv:.8+(tr<0?9.5:tr)/19*.9;bon=-gsr+Math.exp(-gsr)+3*(K.rp||0)/pv-.5*(K.amm||0)/pv-(K.esp||0)/pv}else bon=(3*(K.gol||0)+(K.ass||0)-.5*(K.amm||0)-(K.esp||0))/pv}
+  const ops=nextOpps(club).slice(0,5).map(o=>rank(o.opp)).filter(x=>x>=0);const oR=ops.length?ops.reduce((a,b)=>a+b,0)/ops.length:9.5;const fb=1+(oR-9.5)/9.5*.25;
+  const raw=pv?(K.mv||6)+bon*(bon>0?fb:1):base;const x=(pv*raw+3*base)/(pv+3);
+  const sea=Math.min(1,pv/G);const pres=pcv!=null?.5*pcv/100+.5*sea:sea||.3;
+  return FVC[key]={r,g:pres*x,x,pv,mv:K.mv,gol:K.gol||0,ass:K.ass||0,amm:K.amm||0,esp:K.esp||0,gs:K.gs||0,rp:K.rp||0,pres,fb}}
+const fvLine=d=>{if(!d.pv)return'nessuna partita a voto, stima dal ruolo e dalla squadra';const P=[];P.push('media voto '+fmt(d.mv||6));
+  if(d.r==='P'&&d.gs)P.push(d.gs+' gol subiti'+(d.rp?', '+d.rp+' rigori parati':''));else{if(d.gol)P.push(d.gol+' gol');if(d.ass)P.push(d.ass+' assist')}
+  if(d.amm||d.esp)P.push([d.amm?d.amm+' ammonizion'+(d.amm>1?'i':'e'):'',d.esp?d.esp+' espuls'+(d.esp>1?'ioni':'ione'):''].filter(Boolean).join(' e '));
+  return P.join(', ')+' in '+d.pv+' partite; gioca '+pc(d.pres)+(d.fb>1.03?', calendario facile':d.fb<.97?', calendario difficile':'')+' → '+fmt(d.g)+' punti a giornata'};
 const myVal=p=>seasonP(p)*model(p,9.5,null).v;
 /* --- calendario difficoltà --- */
 function nextOpps(club){const out=[];const m=match(club);if(m)out.push({opp:m.casa===club?m.trasf:m.casa,home:m.casa===club,g:DATA.giornata});
@@ -826,22 +839,27 @@ let PROP=null;function proposals(){if(PROP)return PROP;const Lg=DATA.lega;const 
   const vals=list=>{const v={P:[],D:[],C:[],A:[]};list.forEach(x=>v[x.r].push(x.g));for(const k in v)v[k].sort((a,b)=>b-a);return v};
   const xi=list=>bestXI(vals(list));
   const disp=(list,x)=>{const m=xi(list).m.split('-').map(Number);const k={P:1,D:m[0],C:m[1],A:m[2]}[x.r];const L=list.filter(y=>y.r===x.r&&y!==x).sort((a,b)=>b.g-a.g);const w=L[k-1];return w&&x.g>w.g?w:null};
-  const mine=P.map(p=>{const c=costOf(p);const {S,i}=rosaIdx(p);const fid=i>=0?S.rosa[i][3]:p.fid;return{id:p.id,n:p.nome,r:p.r,club:p.club,fid,g:gVal(p.r,p.club,p.p,fid),qa:c&&c.qa!=null?c.qa:(SCH[fid]||{}).qa}});const myXI=xi(mine).v;const out=[];
-  for(const S of Lg.squadre){if(S.nome===Lg.mia)continue;const th=S.rosa.map(x=>({n:x[1],r:x[0],club:x[2],fid:x[3],g:gVal(x[0],x[2],pcOf(x[3]),x[3]),qa:(SCH[x[3]]||{}).qa}));const thXI=xi(th).v;
+  const mine=P.map(p=>{const c=costOf(p);const {S,i}=rosaIdx(p);const fid=i>=0?S.rosa[i][3]:p.fid;return{id:p.id,n:p.nome,r:p.r,club:p.club,fid,d:fvD(p.r,p.club,fid,p.p,p.nome),qa:c&&c.qa!=null?c.qa:(SCH[fid]||{}).qa}});mine.forEach(x=>x.g=x.d.g);const myXI=xi(mine).v;const out=[];
+  for(const S of Lg.squadre){if(S.nome===Lg.mia)continue;const th=S.rosa.map(x=>({n:x[1],r:x[0],club:x[2],fid:x[3],d:fvD(x[0],x[2],x[3],pcOf(x[3]),x[1]),qa:(SCH[x[3]]||{}).qa}));th.forEach(x=>x.g=x.d.g);const thXI=xi(th).v;
     for(const a of mine)for(const b of th){if((a.r==='P')!==(b.r==='P'))continue;if(Math.abs(a.g-b.g)>.6)continue;if(a.qa!=null&&b.qa!=null&&Math.abs(a.qa-b.qa)>Math.max(5,.35*Math.max(a.qa,b.qa)))continue;
       const meA=mine.filter(x=>x!==a).concat([b]);const dJ=xi(meA).v-myXI;if(dJ<.15)continue;const thA=th.filter(x=>x!==b).concat([a]);const dT=xi(thA).v-thXI;if(dT<.15)continue;if(Math.min(dJ,dT)/Math.max(dJ,dT)<.35)continue;
-      out.push({team:S.nome,give:a,get:b,dJ,dT,sc:dJ+dT-Math.abs(dJ-dT),dm:disp(meA,b),dt:disp(thA,a)})}}
-  out.sort((x,y)=>y.sc-x.sc);const per={},seen=new Set();PROP=out.filter(o=>{if(seen.has(o.give.n)||seen.has(o.team+o.get.n)||(per[o.team]||0)>=2)return false;seen.add(o.give.n);seen.add(o.team+o.get.n);per[o.team]=(per[o.team]||0)+1;return true}).slice(0,6);return PROP}
+      out.push({team:S.nome,give:a,get:b,dJ,dT,sc:dJ+dT-Math.abs(dJ-dT),dm:disp(meA,b),dt:disp(thA,a)})}
+    /* 2 per 1: tu dai due giocatori e ricevi il migliore */
+    for(const b of th){if(b.r==='P')continue;for(let i=0;i<mine.length;i++){const a1=mine[i];if(a1.r==='P'||a1.g>b.g||b.g-a1.g>2.5)continue;for(let j=i+1;j<mine.length;j++){const a2=mine[j];if(a2.r==='P'||a2.g>b.g)continue;
+      if(a1.qa!=null&&a2.qa!=null&&b.qa!=null&&Math.abs(a1.qa+a2.qa-b.qa)>Math.max(6,.35*b.qa))continue;
+      const meA=mine.filter(x=>x!==a1&&x!==a2).concat([b]);const dJ=xi(meA).v-myXI;if(dJ<.15)continue;const thA=th.filter(x=>x!==b).concat([a1,a2]);const dT=xi(thA).v-thXI;if(dT<.15)continue;if(Math.min(dJ,dT)/Math.max(dJ,dT)<.35)continue;
+      out.push({team:S.nome,give:a1,give2:a2,get:b,dJ,dT,sc:dJ+dT-Math.abs(dJ-dT)-.1,dm:disp(meA,b),dt:disp(thA,a1.g>=a2.g?a1:a2)})}}}}
+  out.sort((x,y)=>y.sc-x.sc);const per={},seen=new Set();PROP=out.filter(o=>{if(seen.has(o.give.n)||(o.give2&&seen.has(o.give2.n))||seen.has(o.team+o.get.n)||(per[o.team]||0)>=2)return false;seen.add(o.give.n);if(o.give2)seen.add(o.give2.n);seen.add(o.team+o.get.n);per[o.team]=(per[o.team]||0)+1;return true}).slice(0,6);return PROP}
 function propBox(){const L=proposals();const q=x=>x.qa!=null?`, Q.att. ${x.qa}`:'';
-  return `<div class="box"><h3>Scambi equi</h3><p class="note">Solo scambi in cui migliorate tutti e due e i giocatori valgono più o meno uguale: proposte che l'altro può accettare.</p>${L.length?`<ol class="adv">${L.map(o=>`<li><div class="trade"><div>Dai <b>${esc(o.give.n)}</b> (${o.give.r}) a <b>${esc(o.team)}</b> per <b>${esc(o.get.n)}</b> (${o.get.r}) ${crest(o.get.club)}</div><small class="note">tu +${fmt(o.dJ)} · loro +${fmt(o.dT)} a giornata</small></div>
-   <p><b>Per te:</b> ${o.dm?`${esc(o.get.n)} giocherebbe al posto di ${esc(o.dm.n)}`:`${esc(o.get.n)} rinforza i tuoi ${RNP[o.get.r]}`}${o.give.r!==o.get.r?`, e tra i ${RNP[o.give.r]} hai già abbastanza titolari`:''}.</p>
-   <p><b>Per loro:</b> ${o.dt?`${esc(o.give.n)} giocherebbe al posto di ${esc(o.dt.n)}`:`${esc(o.give.n)} rinforza i loro ${RNP[o.give.r]}`}.</p>
-   <p><b>Alla pari:</b> ${esc(o.give.n)} vale ${fmt(o.give.g)} a giornata${q(o.give)}; ${esc(o.get.n)} ${fmt(o.get.g)}${q(o.get)}.</p></li>`).join('')}</ol>`:'<p class="note">Nessuno scambio equo che migliori entrambe le squadre.</p>'}</div>`.replace(/\.\.<\/p>/g,'.</p>')}
+  return `<div class="box"><h3>Scambi equi</h3><p class="note">Solo scambi in cui migliorate tutti e due e il guadagno è simile: proposte che l'altro può accettare. A volte sono due per uno: tu ricevi il giocatore migliore, loro due titolari. Il valore di ogni giocatore conta media voto, bonus e malus con le regole della lega (gol +3, assist +1, ammonizione −0,5, espulsione −1; per i portieri gol subiti, imbattibilità e rigori parati), quanto spesso gioca e il calendario delle prossime 5.</p>${L.length?`<ol class="adv">${L.map(o=>`<li><div class="trade"><div>Dai <b>${esc(o.give.n)}</b> (${o.give.r})${o.give2?` e <b>${esc(o.give2.n)}</b> (${o.give2.r})`:''} a <b>${esc(o.team)}</b> per <b>${esc(o.get.n)}</b> (${o.get.r}) ${crest(o.get.club)}</div><small class="note">tu +${fmt(o.dJ)} · loro +${fmt(o.dT)} a giornata</small></div>
+   <p><b>Per te:</b> ${o.dm?`${esc(o.get.n)} giocherebbe al posto di ${esc(o.dm.n)}`:`${esc(o.get.n)} rinforza i tuoi ${RNP[o.get.r]}`}${(R=>R.length?`, e tra i ${R.map(r=>RNP[r]).join(' e i ')} hai già abbastanza titolari`:'')([...new Set([o.give.r,o.give2&&o.give2.r].filter(r=>r&&r!==o.get.r))])}.</p>
+   <p><b>Per loro:</b> ${(G=>o.dt?`${esc(G.n)} giocherebbe al posto di ${esc(o.dt.n)}`:`${esc(G.n)} rinforza i loro ${RNP[G.r]}`)(o.give2&&o.give2.g>o.give.g?o.give2:o.give)}${o.give2?', e hanno un ricambio in più':''}.</p>
+   <p><b>${esc(o.give.n)}:</b> ${esc(fvLine(o.give.d))}${q(o.give)}.</p>${o.give2?`<p><b>${esc(o.give2.n)}:</b> ${esc(fvLine(o.give2.d))}${q(o.give2)}.</p>`:''}<p><b>${esc(o.get.n)}:</b> ${esc(fvLine(o.get.d))}${q(o.get)}.</p></li>`).join('')}</ol>`:'<p class="note">Nessuno scambio equo che migliori entrambe le squadre.</p>'}</div>`.replace(/\.\.<\/p>/g,'.</p>')}
 /* --- simulatore di scambi: scegli più tuoi giocatori e più giocatori di un'altra squadra --- */
 const TS={team:null,give:new Set(),get:new Set()};
 function tsData(){const Lg=DATA.lega;const PRB=Lg.probabili||{};const SCH=Lg.schede||{};const pcOf=fid=>{const q=PRB[fid];return q?+q.slice(1)||0:null};
-  const mine=P.map(p=>{const c=costOf(p);const {S,i}=rosaIdx(p);const fid=i>=0?S.rosa[i][3]:p.fid;return{k:'m'+p.id,n:p.nome,r:p.r,club:p.club,fid,g:gVal(p.r,p.club,p.p,fid),qa:c&&c.qa!=null?c.qa:(SCH[fid]||{}).qa,rig:p.rig===1}});
-  const teams=Lg.squadre.filter(S=>S.nome!==Lg.mia).map(S=>({nome:S.nome,list:S.rosa.map((x,j)=>({k:'t'+j,n:x[1],r:x[0],club:x[2],fid:x[3],g:gVal(x[0],x[2],pcOf(x[3]),x[3]),qa:(SCH[x[3]]||{}).qa}))}));return{mine,teams}}
+  const mine=P.map(p=>{const c=costOf(p);const {S,i}=rosaIdx(p);const fid=i>=0?S.rosa[i][3]:p.fid;return{k:'m'+p.id,n:p.nome,r:p.r,club:p.club,fid,g:fvD(p.r,p.club,fid,p.p,p.nome).g,qa:c&&c.qa!=null?c.qa:(SCH[fid]||{}).qa,rig:p.rig===1}});
+  const teams=Lg.squadre.filter(S=>S.nome!==Lg.mia).map(S=>({nome:S.nome,list:S.rosa.map((x,j)=>({k:'t'+j,n:x[1],r:x[0],club:x[2],fid:x[3],g:fvD(x[0],x[2],x[3],pcOf(x[3]),x[1]).g,qa:(SCH[x[3]]||{}).qa}))}));return{mine,teams}}
 function tsXI(list){const v={P:[],D:[],C:[],A:[]};list.forEach(x=>v[x.r].push(x.g));for(const k in v)v[k].sort((a,b)=>b-a);return bestXI(v)}
 function tsBox(){const D=tsData();if(!TS.team||!D.teams.some(T=>T.nome===TS.team))TS.team=(D.teams[0]||{}).nome;const T=D.teams.find(x=>x.nome===TS.team);if(!T)return'';
   const RO=['P','D','C','A'];const pick=(list,set,attr)=>RO.map(r=>{const L=list.filter(x=>x.r===r).sort((a,b)=>b.g-a.g);return L.length?`<div class="tsr"><span class="rl r${r}">${r}</span>${L.map(x=>`<label class="tsp${set.has(x.k)?' on':''}"><input type="checkbox" ${attr}="${esc(x.k)}"${set.has(x.k)?' checked':''}> ${esc(x.n)} <small>${fmt(x.g)}${x.qa!=null?' · Q '+x.qa:''}</small></label>`).join('')}</div>`:''}).join('');
