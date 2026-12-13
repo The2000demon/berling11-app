@@ -83,9 +83,10 @@ function ctxDialog(){const d=document.getElementById('dlg');const L=CTX.leghe;co
     if(!lg.squadre.length)throw new Error('vuoto');const miss=lg.squadre.reduce((s,t)=>s+t.rosa.filter(x=>x[3]==null).length,0);
     L[lg.id]=lg;localStorage.setItem('b11leghe',JSON.stringify(L));ctxDialog();const m2=document.querySelector('#xmsg');if(m2)m2.textContent=lg.nome+': '+lg.squadre.length+' squadre'+(miss?' · '+miss+' non trovati':'')}catch(e){msg.textContent='File non valido'}};
   if(!d.open)d.showModal()}
-/* Telefono: la squadra scelta (e il suo avversario) per le notifiche. */
-try{if(window.B11Native&&B11Native.setCtx){if(CTX.custom){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nome===Lg.mia);const ab=(Lg.abbinamenti||[]).find(a=>a.includes(Lg.mia));const opp=ab?ab.find(x=>x!==Lg.mia):'';const O=Lg.squadre.find(s=>s.nome===opp);
-  B11Native.setCtx(JSON.stringify({team:Lg.mia,opp,p:S.rosa.map(x=>[x[1],x[2],'mine']).concat(O?O.rosa.map(x=>[x[1],x[2],'opp']):[])}))}else B11Native.setCtx('')}}catch(e){}
+/* La squadra scelta (e il suo avversario) per le notifiche: all'APK/exe con B11Native.setCtx, alla web app in window.__b11ctx (stesso testo). */
+try{let cx='';if(CTX.custom){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nome===Lg.mia);const ab=(Lg.abbinamenti||[]).find(a=>a.includes(Lg.mia));const opp=ab?ab.find(x=>x!==Lg.mia):'';const O=Lg.squadre.find(s=>s.nome===opp);
+  cx=JSON.stringify({team:Lg.mia,opp,p:S.rosa.map(x=>[x[1],x[2],'mine']).concat(O?O.rosa.map(x=>[x[1],x[2],'opp']):[])})}
+  window.__b11ctx=cx;if(window.B11Native&&B11Native.setCtx)B11Native.setCtx(cx)}catch(e){}
 /* Schermata d'ingresso: la prima volta (anche per gli amici) si sceglie lega e squadra; poi si cambia dal tasto in alto. */
 (function(){let st=null;try{st=localStorage.getItem('b11ctx')}catch(e){}if(st)return;
   const w=document.createElement('div');w.id='welcome';w.setAttribute('role','dialog');w.setAttribute('aria-label','Scegli lega e squadra');document.body.appendChild(w);document.documentElement.classList.add('wlon');
