@@ -6521,7 +6521,7 @@
   "costi_letti": "2026-12-11"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-13T11:39:30+01:00",
+ "aggiornato": "2026-12-13T13:39:12+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8401,5 +8401,27 @@
     "frosinone"
    ]
   ]
+ },
+ "allenatori": {
+  "atalanta": "Sarri",
+  "bologna": "Tedesco",
+  "cagliari": "Pisacane",
+  "como": "Fabregas",
+  "fiorentina": "Grosso",
+  "frosinone": "Alvini",
+  "genoa": "De Rossi",
+  "inter": "Chivu",
+  "juventus": "Spalletti",
+  "lazio": "Gattuso",
+  "lecce": "Di Francesco",
+  "milan": "Amorim",
+  "monza": "Juric",
+  "napoli": "Allegri",
+  "parma": "Cuesta",
+  "roma": "Gasperini",
+  "sassuolo": "Aquilani",
+  "torino": "Abate",
+  "udinese": "Runjaic",
+  "venezia": "Stroppa"
  }
 }
