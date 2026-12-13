@@ -2560,7 +2560,7 @@
    "7529": "r35",
    "7547": "r60",
    "7556": "r60",
-   "7623": "r50",
+   "7623": "r55",
    "4360": "s90",
    "7274": "s90",
    "7532": "s55",
@@ -2771,7 +2771,7 @@
    "7561": "r55",
    "2874": "r1",
    "6149": "r35",
-   "7615": "r45",
+   "7615": "r40",
    "7581": "r15",
    "7276": "r35",
    "7138": "r55",
@@ -2786,7 +2786,7 @@
    "6294": "s100",
    "7464": "s100",
    "4947": "s100",
-   "7625": "r55",
+   "7625": "r0",
    "6403": "r5",
    "158": "r1",
    "7410": "r50",
@@ -2961,7 +2961,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-13 17:25",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-13 17:38",
   "formazioni_letta": "2026-12-11T17:30:00+01:00",
   "calendario": {
    "1": [
@@ -6521,7 +6521,7 @@
   "costi_letti": "2026-12-11"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-13T17:25:28+01:00",
+ "aggiornato": "2026-12-13T17:38:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7042,15 +7042,15 @@
    "nome": "Goncalves P.",
    "r": "C",
    "club": "fiorentina",
-   "p": 48,
-   "stato": "pan",
+   "p": 0,
+   "stato": "out",
    "xfm": 6.56,
    "fm": 6.3,
    "mv": 6.1,
    "rig": 1,
    "g": 0,
    "a": 0,
-   "news": "Parte dalla panchina.",
+   "news": "Infortunato: affaticamento muscolare alla gamba, in tribuna a Parma",
    "pg": 10,
    "min": 700,
    "xg": 0.8,
