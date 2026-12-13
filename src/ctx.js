@@ -74,7 +74,7 @@ function ctxDialog(){const d=document.getElementById('dlg');const L=CTX.leghe;co
   const palB=`<div class="box"><h3>Colori</h3><div class="pals">${PAL.map(([k,n,c])=>`<button type="button" data-pal="${k}" aria-pressed="${k===pal}"><i style="background:${c}"></i>${n}</button>`).join('')}</div></div>`;
   d.innerHTML=`<form method="dialog"><h2>Lega e squadra</h2>${oppB}${blk('zio',CTX.orig.nome,zioTeams,false)}${Object.values(L).map(l=>blk(l.id,l.nome,l.squadre.map(s=>s.nome),true)).join('')}
     <label class="btn" style="display:inline-block;margin-top:8px">Importa rose (.xlsx)<input type="file" id="ximp" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label> <span class="note" id="xmsg"></span>
-    ${palB}<p style="margin-top:12px"><button class="btn">Chiudi</button></p></form>`;
+    <p style="margin-top:12px"><button class="btn">Chiudi</button></p></form>`;
   d.querySelectorAll('[data-pal]').forEach(b=>b.onclick=e=>{e.preventDefault();const k=b.dataset.pal;try{localStorage.setItem('b11pal',k)}catch(x){}if(k==='verde')delete document.documentElement.dataset.pal;else document.documentElement.dataset.pal=k;d.querySelectorAll('[data-pal]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
   d.querySelectorAll('[data-lg]').forEach(b=>b.onclick=e=>{e.preventDefault();ctxSet({lega:b.dataset.lg,team:b.dataset.tm})});
   d.querySelectorAll('[data-op]').forEach(b=>b.onclick=e=>{e.preventDefault();ctxSet(Object.assign({},cur,{opp:b.dataset.op}))});

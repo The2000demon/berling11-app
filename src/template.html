@@ -280,8 +280,8 @@ chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk)}
 <script>(function(){var t="dark",p="ardesia";try{t=localStorage.getItem("b11theme")||"dark";p=localStorage.getItem("b11pal")||"ardesia"}catch(e){}document.documentElement.dataset.theme=t;if(p!=="verde")document.documentElement.dataset.pal=p;try{var z=+localStorage.getItem("b11zoom");if(z&&z!==100)document.documentElement.style.zoom=z/100;if(localStorage.getItem("b11anim")==="off")document.documentElement.dataset.anim="off"}catch(e){}})();</script>
 </head>
 <body>
-<header class="band"><div class="wrap"><button class="thm" id="thm" type="button" aria-label="Cambia tema"></button>
-  <div class="brand"><img class="blogo" src="/*APPICON*/" alt="">FantaAI <button type="button" id="ctxb"></button></div>
+<header class="band"><div class="wrap">
+  <div class="brand"><img class="blogo" src="/*APPICON*/" alt="">FantaAI</div>
   <h1 id="ttl">Formazione consigliata</h1>
   <p class="sub"><span id="subt">BERLING-11 · Zio Ricky Enjoyers</span></p>
 </div></header>
@@ -400,7 +400,7 @@ function swap(a,b){if(a===b){sel=null;msg='';draw();return}
     const k=roleKey(st);if(!k||!MODS[k]){msg=`Il modulo ${k||'con 2 portieri'} non è ammesso nel Classic.`;sel=null;draw();return}}
   const f={mod:roleKey(st),st,bn,custom:true};f.r=sim(f);cur=f;sel=null;msg='';draw()}
 function draw(){
-  document.getElementById('subt').textContent=DATA.lega.mia+' · '+DATA.lega.nome;const cb=document.getElementById('ctxb');cb.innerHTML=fcr(DATA.lega.mia)+' '+esc(DATA.lega.mia)+' ▾';cb.onclick=ctxDialog;
+  document.getElementById('subt').textContent=DATA.lega.mia+' · '+DATA.lega.nome;
   const first=DATA.partite.map(m=>new Date(m.ko)).sort((a,b)=>a-b)[0];const left=first-new Date();
   const cd=left>0?(Math.floor(left/36e5)+'h '+Math.floor(left%36e5/6e4)+'m'):'Iniziata';
   document.getElementById('kpis').innerHTML=[
@@ -932,7 +932,7 @@ function drawLega(){const Lg=DATA.lega;if(!Lg)return;const el=document.getElemen
 function drawRegole(){const G=DATA.regole;if(!G)return;const B=G.bonus;const v=x=>x==null?'':(x>0?'+':'')+fmt(x).replace(',0','');
   document.getElementById('regole').innerHTML=`<div class="lgcols"><div class="box"><h3>Bonus e malus</h3><table class="bt"><thead><tr><th></th><th>Evento</th><th class="c">P</th><th class="c">D</th><th class="c">C</th><th class="c">A</th></tr></thead><tbody>${Object.entries(B).map(([k,a])=>`<tr><td>${bi([k])}</td><td>${esc(BNAME[k]||k)}</td>${a.map(x=>`<td class="c" style="color:${x>0?'var(--ok)':x<0?'var(--bad)':'inherit'}">${v(x)}</td>`).join('')}</tr>`).join('')}</tbody></table><p class="note">Come su Leghe.</p></div>
   <div class="box"><h3>Calcolo giornata</h3><ul>${[['Gol in classifica',`${G.soglie.primo} punti = 1 gol, poi uno ogni ${G.soglie.passo} (72 = 2, 78 = 3...)`],['Punti partita',G.punti],['Cambi',G.sostituzioni],['Modificatori',G.modificatori],['Voti',G.fonte_voti],['Formazione non schierata',G.non_schierata],['Moduli',G.moduli],['Panchina',G.panchina]].map(([a,b])=>`<li><b>${esc(a)}:</b> ${esc(b)}</li>`).join('')}</ul></div></div>`}
-(()=>{const b=document.getElementById('thm');const set=t=>{document.documentElement.dataset.theme=t;b.innerHTML='<span class="sw" aria-hidden="true"><i class="s">☀️</i><i class="m">🌙</i><b></b></span>';b.setAttribute('role','switch');b.setAttribute('aria-checked',t==='dark');b.setAttribute('aria-label','Tema scuro');b.title=t==='dark'?'Tema scuro attivo: tocca per il chiaro':'Tema chiaro attivo: tocca per lo scuro';try{localStorage.setItem('b11theme',t)}catch(e){}};set(document.documentElement.dataset.theme||'dark');b.onclick=()=>set(document.documentElement.dataset.theme==='dark'?'light':'dark')})();
+function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('b11theme',t)}catch(e){}}
 const TABS=['live','formazione','rosa','notizie','mercato','lega','regole','impostazioni'];
 function showTab(tb){if(!TABS.includes(tb))tb='formazione';document.body.dataset.tab=tb;document.querySelectorAll('[data-pane]').forEach(s=>s.hidden=s.dataset.pane!==tb);document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===tb));if(location.hash!=='#'+tb)history.replaceState(null,'','#'+tb)}
 document.addEventListener('click',e=>{const t=e.target;const tb=t.closest('#tabs button[data-tab]');if(tb){showTab(tb.dataset.tab);scrollTo({top:0});return}
@@ -1152,14 +1152,14 @@ function drawSettings(){const el=document.getElementById('setbox');if(!el)return
   </div>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b||b.tagName==='SELECT')return;const k=b.dataset.set,v=b.dataset.v,H=document.documentElement;
   if(k==='zoom'){lsS('b11zoom',v==='100'?null:v);H.style.zoom=v==='100'?'':(+v/100)}
-  else if(k==='theme'){if((H.dataset.theme||'dark')!==v)document.getElementById('thm').click()}
+  else if(k==='theme')setTheme(v)
   else if(k==='pal'){lsS('b11pal',v);if(v==='verde')delete H.dataset.pal;else H.dataset.pal=v}
   else if(k==='anim'){lsS('b11anim',v==='off'?'off':null);if(v==='off')H.dataset.anim='off';else delete H.dataset.anim}
   else if(k==='ctx'){if(typeof ctxDialog==='function')ctxDialog();return}
   else if(k==='reset'){if(!confirm('Cancello tema, colori, zoom, pagina iniziale e squadra scelta su questo dispositivo?'))return;try{Object.keys(localStorage).filter(x=>x.startsWith('b11')).forEach(x=>localStorage.removeItem(x))}catch(x){}location.reload();return}
   drawSettings()});
 document.addEventListener('change',e=>{const s=e.target.closest('select[data-set=start]');if(s)lsS('b11start',s.value||null)});
-document.getElementById('thm').addEventListener('click',()=>setTimeout(drawSettings,0));
+
 let segRT;addEventListener('resize',()=>{clearTimeout(segRT);segRT=setTimeout(segApply,200)});
 static_();drawRegole();drawSettings();showTab((location.hash||'').slice(1)||lsG('b11start','')||(DATA.partite.some(m=>{const k=new Date(m.ko).getTime(),n=Date.now();return n>k-5*6e4&&n<k+115*6e4})?'live':''));draw();setInterval(()=>{if(!sel)draw()},60000);
 }
