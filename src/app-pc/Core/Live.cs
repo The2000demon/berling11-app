@@ -75,7 +75,7 @@ namespace FantaAI
                     {
                         bool upd = n.update;
                         if (!upd && seen.Contains(n.key)) continue;
-                        seen.Add(n.key); if (n.rich || first) seen.Add(n.key + "|rich");
+                        seen.Add(n.key); if (n.rich || first) seen.Add(n.DetailKey);
                         if (first || !Wanted()) continue;
                         bool mine = n.text.Contains("(tuo)") || (core.opp != "" && n.text.Contains("(" + core.opp + ")"));
                         int k = n.text.IndexOf(':');

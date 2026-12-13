@@ -19,6 +19,8 @@ namespace FantaAI
             public string tipo, min, disp, chi, sc, label, extra = ""; public bool rich, update;
             public Note(string k, string t, bool b) { key = k; text = t; big = b; }
             public void Compose() { text = min + "' " + label + ": " + chi + extra + " · " + sc; }
+            /// <summary>Cambia solo se cambiano tipo di gol o assist (non il punteggio): serve per aggiornare la notifica.</summary>
+            public string DetailKey { get { return key + "|d|" + label + extra; } }
         }
 
         public readonly List<Player> players = new List<Player>();
@@ -113,12 +115,13 @@ namespace FantaAI
 
         Note MkNote(Match m, string tipo, string min, string disp, string club, string sc)
         {
+            if (disp != null && disp.Trim() == "") disp = null;
             Player p = disp == null ? null : (club != null ? Find(disp, club) : (Find(disp, m.casa) ?? Find(disp, m.trasf)));
             if (club == null && p != null) club = p.club;
             string who = p == null ? "" : p.tag == "mine" ? " (tuo)" : p.tag == "opp" ? " (" + opp + ")" : " (" + p.tag + ")";
             bool mine = p != null && (p.tag == "mine" || p.tag == "opp");
             if (!mine && !BIG.Contains(tipo)) return null;
-            string chi = p != null ? p.n : (disp ?? "?");
+            string chi = p != null ? p.n : (disp ?? (tipo == "espulso" || tipo == "ammonito" ? "allenatore o panchina" : "giocatore non indicato"));
             var n = new Note(m.id + "|" + tipo + "|" + min + "|" + Nrm(disp), "", BIG.Contains(tipo))
             { tipo = tipo, min = min, disp = disp, sc = sc, label = LBL[tipo], chi = chi + (club != null ? " (" + club.ToUpperInvariant() + ")" : "") + who };
             n.Compose(); return n;
@@ -184,15 +187,29 @@ namespace FantaAI
         public static string Kind(string type, string text)
         {
             string t = ((type ?? "") + " " + (text ?? "")).ToLowerInvariant();
-            if (t.Contains("bicycle") || t.Contains("overhead")) return "ROVESCIATA";
+            if (t.Contains("bicycle") || t.Contains("overhead") || t.Contains("acrobatic")) return "ROVESCIATA";
             if (t.Contains("penalty")) return "RIGORE";
             if (t.Contains("free kick") || t.Contains("free-kick")) return "PUNIZIONE";
             if (t.Contains("header")) return "COLPO DI TESTA";
             if (t.Contains("very close range")) return "TAP-IN";
             if (t.Contains("volley")) return "AL VOLO";
+            if (t.Contains("curl")) return "TIRO A GIRO";
+            if (t.Contains("chip") || t.Contains("lob")) return "PALLONETTO";
             if (t.Contains("outside the box") || t.Contains("long range") || t.Contains("35 yards")) return "TIRO DA FUORI";
             if (t.Contains("left footed")) return "SINISTRO";
             if (t.Contains("right footed")) return "DESTRO";
+            return null;
+        }
+        /// <summary>Come è nata l'azione (dal testo Opta): "su cross", "in contropiede"…</summary>
+        public static string Situation(string text)
+        {
+            string t = (text ?? "").ToLowerInvariant();
+            if (t.Contains("following a corner")) return "da angolo";
+            if (t.Contains("fast break")) return "in contropiede";
+            if (t.Contains("with a cross")) return "su cross";
+            if (t.Contains("through ball")) return "su filtrante";
+            if (t.Contains("headed pass")) return "su sponda di testa";
+            if (t.Contains("set piece")) return "da palla inattiva";
             return null;
         }
         static bool IsGoal(Note n) { return n.tipo == "golFatto" || n.tipo == "rigoreSegnato"; }
@@ -219,6 +236,7 @@ namespace FantaAI
                     if (!Json.B(x, "scoringPlay") || Min(x, "clock") != n.min) continue;
                     string tx = Json.S(x, "text"); if (sur != "" && !(" " + Nrm(tx) + " ").Contains(" " + sur + " ")) continue;
                     var k = n.tipo == "rigoreSegnato" ? "RIGORE" : Kind(Json.S(Json.O(x, "type"), "text"), tx); if (k != null) n.label = k;
+                    var sit = n.tipo == "rigoreSegnato" ? null : Situation(tx); if (sit != null) n.label += " " + sit;
                     var a = ASS.Match(tx);
                     if (a.Success)
                     {
@@ -231,14 +249,14 @@ namespace FantaAI
                     n.rich = true; n.Compose(); break;
                 }
             }
-            // Tolgo quello già mandato (i gol già mandati restano solo se ora hanno i dettagli da aggiungere).
-            notes = all.Where(n => !seen.Contains(n.key) || (IsGoal(n) && !seen.Contains(n.key + "|rich"))).ToList();
+            // Tolgo quello già mandato. I gol già mandati restano se ora hanno dettagli nuovi (anche molto dopo: fino a fine partita).
+            notes = all.Where(n => !seen.Contains(n.key) || (IsGoal(n) && n.rich && !seen.Contains(n.DetailKey))).ToList();
             foreach (var k in pend.Keys.Where(k => k.StartsWith(m.id + "|") && (now - pend[k] > 600000 || !notes.Any(n => n.key == k))).ToList()) pend.Remove(k);
             var outl = new List<Note>();
             foreach (var n in notes)
             {
                 if (n.tipo == "assist" && covered.Contains(n.key)) continue;
-                if (seen.Contains(n.key)) { if (n.rich) { n.update = true; pend.Remove(n.key); outl.Add(n); } continue; }
+                if (seen.Contains(n.key)) { n.update = true; pend.Remove(n.key); outl.Add(n); continue; }
                 if (IsGoal(n) && !n.rich) { if (!pend.ContainsKey(n.key)) pend[n.key] = now; } else pend.Remove(n.key);
                 outl.Add(n);
             }
