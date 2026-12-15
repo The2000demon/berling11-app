@@ -8,7 +8,8 @@ Fonti (tutte pubbliche, senza account):
   - Fantacalcio.it probabili formazioni: giornata in corso, titolari/panchina/ballottaggi/infortunati con %
   - Fantacalcio.it calendario: orari, risultati finali, classifica Serie A (ESPN come riserva)
   - YouTube (feed RSS del canale Sky Sport): video highlights standard delle partite finite
-Leghe Fantacalcio NON viene letto: formazioni salvate e voti delle squadre della lega restano manuali.
+Leghe Fantacalcio: solo se ci sono i segreti LEGHE_USER/LEGHE_PASS (account di Jordi), a giornata iniziata
+legge le formazioni di tutte le squadre della lega (robot/leghe.py). Senza segreti resta tutto come prima.
 
 Cosa scrive:
   - src/data/gNN.json  (giornata, partite, probabilità dei tuoi giocatori, lega.probabili, classifica)
@@ -20,6 +21,9 @@ Ogni passo è protetto: se una fonte non risponde o cambia forma, quella parte v
 """
 import copy, datetime as dt, glob, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import leghe  # noqa: E402  formazioni della lega da Leghe (solo con i segreti LEGHE_USER/LEGHE_PASS)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
@@ -673,6 +677,28 @@ def main():
                 live['fc'] = fcm
         except Exception as e:
             log('voti live non letti:', e)
+    # formazioni della lega da Leghe (account di Jordi, segreti LEGHE_USER/LEGHE_PASS): solo a giornata iniziata
+    L = d.get('lega') or {}
+    lg_old = (live.get('lega') or {}).get('formazioni') or {}
+    completa = all(s['nome'] in lg_old for s in L.get('squadre', []) if s['nome'] != L.get('mia'))
+    if iniziate and L.get('abbinamenti') and leghe.credenziali() and not (finite and completa):
+        try:
+            F = leghe.formazioni(d, leghe.scarica(L['giornata_lega'], len(L['abbinamenti']), log), log)
+            mia = F.pop(L.get('mia'), None)
+            if F and any(lg_old.get(k) != v for k, v in F.items()):
+                lg = live.setdefault('lega', {})
+                lg['formazioni'] = dict(lg_old, **F)
+                lg['formazioni_letta'] = it_time(now())
+                log('Leghe: formazioni lette per %s' % ', '.join(F))
+            s = leghe.salvata(d, mia) if mia else None
+            sv0 = d.get('salvata') or {}
+            if s and (s['titolari'], s['panchina'], s['modulo']) != (sv0.get('titolari'), sv0.get('panchina'), sv0.get('modulo')):
+                s['letta'] = it_time(now())
+                d['salvata'] = s
+                live['salvata'] = s
+                log('Leghe: formazione salvata di %s aggiornata' % L.get('mia'))
+        except Exception as e:
+            log('Leghe non letto:', type(e).__name__, str(e)[:120])
     try:
         fin = [m for m in d['partite'] if m['id'] in ris]
         hl = highlights(fin, live.get('highlights', {})) if fin else {}
