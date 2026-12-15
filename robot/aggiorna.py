@@ -693,7 +693,8 @@ def main():
             st0['leghe_prova'] = {'v': leghe.PROVA_V, 't': it_time(now()), 'giornata_lega': gp, 'errore': type(e).__name__ + ': ' + str(e)[:120]}
         log('Leghe prova:', st0['leghe_prova'])
         json.dump(st0, open(stato_p0, 'w'))
-    if iniziate and L.get('abbinamenti') and leghe.credenziali() and not (finite and completa):
+    leghe_ok = ((st0.get('leghe_prova') or {}).get('squadre_lette') or 0) > 0  # se la prova di accesso è fallita non si riprova a ogni giro
+    if iniziate and L.get('abbinamenti') and leghe.credenziali() and leghe_ok and not (finite and completa):
         try:
             F = leghe.formazioni(d, leghe.scarica(L['giornata_lega'], len(L['abbinamenti']), log), log)
             mia = F.pop(L.get('mia'), None)
