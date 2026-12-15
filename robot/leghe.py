@@ -14,6 +14,7 @@ import os, subprocess, sys
 BASE = 'https://leghe.fantacalcio.it'
 ALIAS = 'zio-ricky-enjoyers'
 COMP = 518897
+PROVA_V = 2  # alza per far ripetere la prova di accesso
 
 
 def credenziali():
@@ -50,11 +51,21 @@ def scarica(giornata_lega, n_sfide, log=print):
             pass
         pg.get_by_placeholder('Username').fill(cr[0])
         pg.get_by_placeholder('Password').fill(cr[1])
+        risp = {}
+
+        def su_risposta(r):  # solo esito della richiesta di accesso: codice e codice errore, mai dati personali
+            if r.request.method == 'POST' and r.url.rstrip('/').endswith('/login'):
+                risp['status'] = r.status
+                try:
+                    risp['code'] = (r.json() or {}).get('code')
+                except Exception:
+                    pass
+        pg.on('response', su_risposta)
         pg.get_by_placeholder('Password').press('Enter')
         try:
             pg.wait_for_url(lambda u: '/login' not in u, timeout=45000)
         except Exception:
-            raise RuntimeError('accesso a Leghe non riuscito (credenziali o verifica anti-robot)')
+            raise RuntimeError('accesso a Leghe non riuscito: risposta login %s %s' % (risp.get('status', 'nessuna'), risp.get('code') or ''))
         pg.close()
         for i in range(n_sfide):
             q = ctx.new_page()  # pagina nuova = niente cache della sessione, la risposta arriva intera

@@ -683,14 +683,14 @@ def main():
     completa = all(s['nome'] in lg_old for s in L.get('squadre', []) if s['nome'] != L.get('mia'))
     # prova una tantum appena ci sono i segreti: rilegge la giornata di lega precedente e scrive l'esito
     # (solo quante squadre ha letto, nessun dato personale) in src/data/robot_stato.json -> leghe_prova
-    if leghe.credenziali() and not st0.get('leghe_prova') and not PROVA:
+    if leghe.credenziali() and (st0.get('leghe_prova') or {}).get('v') != leghe.PROVA_V and not PROVA:
         gp = (L.get('giornata_lega') or 1) - 1
         abp = [x[:2] for x in (L.get('calendario') or {}).get(str(gp), [])]
         try:
             Fp = leghe.formazioni(d, leghe.scarica(gp, len(abp), log), log, abp) if abp else {}
-            st0['leghe_prova'] = {'t': it_time(now()), 'giornata_lega': gp, 'squadre_lette': len(Fp)}
+            st0['leghe_prova'] = {'v': leghe.PROVA_V, 't': it_time(now()), 'giornata_lega': gp, 'squadre_lette': len(Fp)}
         except Exception as e:
-            st0['leghe_prova'] = {'t': it_time(now()), 'giornata_lega': gp, 'errore': type(e).__name__ + ': ' + str(e)[:120]}
+            st0['leghe_prova'] = {'v': leghe.PROVA_V, 't': it_time(now()), 'giornata_lega': gp, 'errore': type(e).__name__ + ': ' + str(e)[:120]}
         log('Leghe prova:', st0['leghe_prova'])
         json.dump(st0, open(stato_p0, 'w'))
     if iniziate and L.get('abbinamenti') and leghe.credenziali() and not (finite and completa):
