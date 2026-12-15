@@ -317,6 +317,59 @@ def allenatori(clubs):
     return out
 
 
+# ---------------------------------------------------------------- Fantacalcio.it listone (quotazioni + statistiche)
+LISTONE_COLS = ['fid', 'nome', 'r', 'sq', 'pv', 'mv', 'fm', 'gol', 'rig', 'ass', 'amm', 'esp',
+                'gs', 'rp', 'rigt', 'qi', 'qa', 'fvm', 'rm']  # le prime 12 come prima: la pagina le legge per posizione
+
+
+def _num(t):
+    t = (t or '').strip().replace(',', '.')
+    try:
+        return int(t) if re.fullmatch(r'-?\d+', t) else float(t)
+    except ValueError:
+        return 0
+
+
+def _righe(html):
+    """Righe tr.player-row di una tabella Fantacalcio.it -> {fid: {nome, r, rm, sq, <data-col-key>: testo}}."""
+    from bs4 import BeautifulSoup
+    out = {}
+    for tr in BeautifulSoup(html, 'html.parser').select('tr.player-row'):
+        a = tr.select_one('a.player-link')
+        mm = re.search(r'/(\d+)/?$', a.get('href', '')) if a else None
+        if not mm:
+            continue
+        rc = tr.select_one('.player-role-classic .role[data-value]')
+        rec = {'nome': a.get_text(' ', strip=True), 'r': (rc['data-value'] if rc else '').upper(),
+               'rm': '/'.join(x['data-value'].capitalize() for x in tr.select('.player-role-mantra .role[data-value]'))}
+        for td in tr.select('td[data-col-key]'):
+            rec[td['data-col-key']] = td.get_text(' ', strip=True)
+        out[int(mm.group(1))] = rec
+    return out
+
+
+def listone(stagione):
+    """Listone ufficiale (giocatori in Serie A con quotazioni) + statistiche di stagione, pagine pubbliche senza login.
+    Base = quotazioni (chi è ancora in Serie A); le statistiche si agganciano per id Fantacalcio.it."""
+    q = _righe(get('https://www.fantacalcio.it/quotazioni-fantacalcio'))
+    s = _righe(get('https://www.fantacalcio.it/statistiche-serie-a/%s/fantacalcio/riepilogo' % stagione))
+    if len(q) < 400:  # pagina cambiata o vuota: meglio tenere il listone vecchio (le statistiche a inizio stagione possono mancare)
+        raise ValueError('listone incompleto: %d quotazioni, %d statistiche' % (len(q), len(s)))
+    p = []
+    for fid, x in q.items():
+        y = s.get(fid, {})
+        rig = [_num(v) for v in (y.get('rig') or '0 / 0').split('/')] + [0, 0]
+        rig[1] = max(rig[1], rig[0])  # tirati mai meno dei segnati
+        p.append([fid, x['nome'], x['r'] or y.get('r', ''), (x.get('sq') or y.get('sq') or '').upper(),
+                  _num(y.get('pg')), _num(y.get('mv')), _num(y.get('mfv')), _num(y.get('gol')), rig[0],
+                  _num(y.get('ass')), _num(y.get('amm')), _num(y.get('esp')),
+                  _num(y.get('gs')), _num(y.get('rp')), rig[1],
+                  _num(x.get('c_qi')), _num(x.get('c_qa')), _num(x.get('c_fvm')), x['rm'] or y.get('rm', '')])
+    p.sort(key=lambda r: ('PDCA'.find(r[2] or 'X'), -r[16], r[1]))
+    log('listone: %d giocatori, %d con statistiche' % (len(p), sum(1 for r in p if r[4])))
+    return {'stagione': stagione, 'cols': LISTONE_COLS, 'p': p}
+
+
 # ---------------------------------------------------------------- ESPN (riserva)
 def espn_events(days_back=4, days_fwd=12):
     a = (now() - dt.timedelta(days=days_back)).strftime('%Y%m%d')
@@ -654,6 +707,29 @@ def main():
                     json.dump(st0, open(stato_p0, 'w'))
         except Exception as e:
             log('allenatori non letti:', e)
+    # listone con statistiche: ogni 6 ore (2 pagine); cambia DATA.seriea nella pagina, quindi conta come dato cambiato
+    listone_cambiato = False
+    if time.time() - st0.get('listone', 0) > 6 * 3600:
+        try:
+            oggi = now()
+            stag = '%d-%02d' % ((oggi.year, (oggi.year + 1) % 100) if oggi.month >= 7 else (oggi.year - 1, oggi.year % 100))
+            lp_ = os.path.join(SRC, 'data', 'seriea_giocatori.json')
+            vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
+            nuovo_l = listone(stag)
+            if nuovo_l['p'] != vecchio.get('p') or nuovo_l['cols'] != vecchio.get('cols'):
+                nuovo_l['agg'] = it_time(oggi)[:10]
+                listone_cambiato = True
+                log('listone aggiornato')
+                if not PROVA:
+                    json.dump(nuovo_l, open(lp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            if not PROVA:
+                st0['listone'] = int(time.time())
+                json.dump(st0, open(stato_p0, 'w'))
+        except Exception as e:
+            log('listone non letto:', e)
+            if not PROVA:  # riprova tra un'ora, non a ogni giro
+                st0['listone'] = int(time.time()) - 5 * 3600
+                json.dump(st0, open(stato_p0, 'w'))
     try:
         cl = cl_fc or espn_classifica()
         if cl and cl != d.get('classifica'):
@@ -721,7 +797,7 @@ def main():
         log('highlights non letti:', e)
     live_cambiato = json.dumps(live, sort_keys=True) != live_prima
 
-    dati_cambiati = json.dumps(d, sort_keys=True, ensure_ascii=False) != prima
+    dati_cambiati = json.dumps(d, sort_keys=True, ensure_ascii=False) != prima or listone_cambiato
     stato_p = os.path.join(SRC, 'data', 'robot_stato.json')
     st = json.load(open(stato_p)) if os.path.exists(stato_p) else {}
     ultima = st.get('build', 0)
@@ -743,7 +819,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(SRC, 'make_data.py'), path, ROOT], check=True)
         import shutil
         shutil.copy(os.path.join(SRC, 'dist', 'index.html'), os.path.join(ROOT, 'index.html'))
-        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
+        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), 'listone': st.get('listone', 0), **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
     elif dati_cambiati:
         st['in_sospeso'] = True
     if ricostruisci or dati_cambiati:
