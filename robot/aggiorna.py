@@ -681,6 +681,18 @@ def main():
     L = d.get('lega') or {}
     lg_old = (live.get('lega') or {}).get('formazioni') or {}
     completa = all(s['nome'] in lg_old for s in L.get('squadre', []) if s['nome'] != L.get('mia'))
+    # prova una tantum appena ci sono i segreti: rilegge la giornata di lega precedente e scrive l'esito
+    # (solo quante squadre ha letto, nessun dato personale) in src/data/robot_stato.json -> leghe_prova
+    if leghe.credenziali() and not st0.get('leghe_prova') and not PROVA:
+        gp = (L.get('giornata_lega') or 1) - 1
+        abp = [x[:2] for x in (L.get('calendario') or {}).get(str(gp), [])]
+        try:
+            Fp = leghe.formazioni(d, leghe.scarica(gp, len(abp), log), log, abp) if abp else {}
+            st0['leghe_prova'] = {'t': it_time(now()), 'giornata_lega': gp, 'squadre_lette': len(Fp)}
+        except Exception as e:
+            st0['leghe_prova'] = {'t': it_time(now()), 'giornata_lega': gp, 'errore': type(e).__name__ + ': ' + str(e)[:120]}
+        log('Leghe prova:', st0['leghe_prova'])
+        json.dump(st0, open(stato_p0, 'w'))
     if iniziate and L.get('abbinamenti') and leghe.credenziali() and not (finite and completa):
         try:
             F = leghe.formazioni(d, leghe.scarica(L['giornata_lega'], len(L['abbinamenti']), log), log)
@@ -730,7 +742,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(SRC, 'make_data.py'), path, ROOT], check=True)
         import shutil
         shutil.copy(os.path.join(SRC, 'dist', 'index.html'), os.path.join(ROOT, 'index.html'))
-        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0)}
+        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
     elif dati_cambiati:
         st['in_sospeso'] = True
     if ricostruisci or dati_cambiati:

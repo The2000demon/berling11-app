@@ -71,12 +71,12 @@ def scarica(giornata_lega, n_sfide, log=print):
     return out
 
 
-def formazioni(d, risposte, log=print):
+def formazioni(d, risposte, log=print, abbinamenti=None):
     """Da risposte teamLineup a {squadra: {modulo, tit, pan}} nel formato di lega.formazioni."""
     L = d['lega']
     rose = {s['nome']: {str(x[3]): x for x in s['rosa'] if len(x) > 3} for s in L['squadre']}
     out = {}
-    for ab, js in zip(L.get('abbinamenti') or [], risposte or []):
+    for ab, js in zip(abbinamenti or L.get('abbinamenti') or [], risposte or []):
         if not js:
             continue
         for lato, squadra in (('home', ab[0]), ('away', ab[1])):
