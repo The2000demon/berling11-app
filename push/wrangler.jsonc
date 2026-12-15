@@ -1,0 +1,11 @@
+// Mittente notifiche FantaAI su Cloudflare Workers (piano gratuito).
+// Memoria = un Durable Object con SQLite (gratuito, si crea da solo al primo deploy). Le chiavi VAPID le crea il worker.
+{
+  "name": "fantaai-push",
+  "main": "src/index.js",
+  "compatibility_date": "2025-06-01",
+  "durable_objects": { "bindings": [{ "name": "MITTENTE", "class_name": "Mittente" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Mittente"] }],
+  "triggers": { "crons": ["* * * * *"] },
+  "observability": { "enabled": true }
+}

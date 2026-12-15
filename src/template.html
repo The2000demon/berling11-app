@@ -2,10 +2,14 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>FantaAI</title>
 <link rel="icon" type="image/png" href="/*FAVICON*/">
-<link rel="apple-touch-icon" href="/*APPICON*/">
+<link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+<link rel="manifest" href="app.webmanifest">
+<meta name="theme-color" content="#2d333b">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="FantaAI">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access", "notifications"]}</script>
 <meta name="claude:search" content="Consigliere di formazione per il fantacalcio Classic di Serie A: un campo da gioco con le figurine dei titolari, fantapunti attesi, rischio di giocare in meno di undici, panchina ordinata e cambi rispetto alla formazione salvata. Schede giocatore con probabilità di giocare, rigori, avversario e notizie, più una sezione live che segue la giornata.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +31,7 @@ h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0;text-wrap:balance}
 h2{font-size:30px;line-height:1.1;margin:0 0 14px}
 .band{padding:clamp(20px,3.5vw,48px) max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-header.band{background:var(--head);color:var(--chalk);padding-bottom:18px}
+header.band{background:var(--head);color:var(--chalk);padding-top:calc(clamp(20px,3.5vw,48px) + env(safe-area-inset-top,0px));padding-bottom:18px}
 .sub{color:#cfe3d6;margin:6px 0 0}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}#kpis.kpis{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}@media(max-width:600px){#kpis.kpis{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}}
 .kpi{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 14px}
@@ -114,7 +118,7 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .v small.d{display:block;font:600 13px Barlow;color:var(--ok)}
 @media(max-width:900px){.mkt{grid-template-columns:minmax(0,1fr)}.kpis.mk{grid-template-columns:minmax(0,1fr);grid-auto-flow:row}}
 footer{font-size:13px;color:var(--mut)}
-.tabs{position:sticky;top:0;z-index:20;background:var(--head);border-bottom:1px solid rgba(255,255,255,.15);padding:0 max(4vw,16px)}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--head);border-bottom:1px solid rgba(255,255,255,.15);padding:0 max(4vw,16px)}
 .tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .tabs button{flex:none;font:700 17px "Barlow Condensed";color:#cfe3d6;background:none;border:0;border-bottom:3px solid transparent;padding:12px 12px 9px;min-height:44px;cursor:pointer;white-space:nowrap}
 .tabs button[aria-selected=true]{color:var(--chalk);border-bottom-color:var(--acc)}
@@ -147,7 +151,7 @@ footer a,.box a{color:inherit}
 .vsside{margin:0}.vsside h3{margin-bottom:8px}.vsside h4{font:700 16px "Barlow Condensed",sans-serif;margin:12px 0 2px;color:light-dark(var(--grass2),var(--acc))}.vsside p{margin:4px 0;font-size:14px}
 .oddbar{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:4px 0 8px}.odds{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.odds b{display:block;font:800 26px/1 "Barlow Condensed",sans-serif}.odds span{font-size:12px;color:var(--mut)}
 .why2{font-size:14px;line-height:1.45}.keyp{margin:4px 0;padding-left:18px;font-size:14px}
-@media(min-width:1640px){.vsgrid{grid-template-columns:300px minmax(0,1fr) 300px;width:min(calc(100vw - 40px),1900px);position:relative;left:50%;transform:translateX(-50%)}.vsgrid>.cmp{grid-column:2;grid-row:1}.vsside{position:sticky;top:64px}}
+@media(min-width:1640px){.vsgrid{grid-template-columns:300px minmax(0,1fr) 300px;width:min(calc(100vw - 40px),1900px);position:relative;left:50%;transform:translateX(-50%)}.vsgrid>.cmp{grid-column:2;grid-row:1}.vsside{position:sticky;top:calc(64px + env(safe-area-inset-top,0px))}}
 @media(max-width:700px){.vsgrid{grid-template-columns:minmax(0,1fr)}.vsgrid>.cmp{grid-row:auto}}
 .howto{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:8px 14px;font-size:14px}.howto summary{cursor:pointer;font:700 17px "Barlow Condensed",sans-serif;min-height:30px;display:flex;align-items:center}.howto ul{margin:6px 0 4px;padding-left:18px}.howto li{margin:3px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin:0 2px}
 header.band .wrap{position:relative}.thm{position:absolute;right:0;top:0;font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.2);color:var(--chalk);cursor:pointer} html{-webkit-tap-highlight-color:transparent}button:focus:not(:focus-visible),[role=button]:focus:not(:focus-visible),a:focus:not(:focus-visible){outline:none}
@@ -162,8 +166,8 @@ svg.hm{width:1em;height:1em;vertical-align:-.12em}
 .foot{background:transparent}.foot p{font-size:13px}
 #tab td:nth-child(2),#tab th:nth-child(2){position:sticky;left:0;background:var(--card);z-index:1}#tab td:nth-child(3){white-space:nowrap}
 @media(max-width:600px){
- header.band{padding-top:14px;padding-bottom:10px}header.band h1{font-size:26px}header.band .sub{font-size:13px}
- .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:60;padding:0 0 env(safe-area-inset-bottom);border-top:1px solid rgba(255,255,255,.18);border-bottom:0;box-shadow:0 -6px 18px rgba(0,0,0,.35)}
+ header.band{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:10px}header.band h1{font-size:26px}header.band .sub{font-size:13px}
+ .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:60;padding:0 env(safe-area-inset-right,0px) env(safe-area-inset-bottom) env(safe-area-inset-left,0px);border-top:1px solid rgba(255,255,255,.18);border-bottom:0;box-shadow:0 -6px 18px rgba(0,0,0,.35)}
  .tabs .wrap{gap:0;overflow:visible;padding:0;max-width:none;width:100%}.tabs .ts{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.tabs button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:1px;padding:7px 0 6px;min-height:56px;border-bottom:0;border-top:3px solid transparent;font-size:12px}
  .tabs button[aria-selected=true]{border-top-color:var(--acc);border-bottom-color:transparent}.tabs i{display:block;font-size:19px;line-height:1}.tabs .tl{display:none}.tabs .ts{display:block}
  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
@@ -180,7 +184,7 @@ svg.hm{width:1em;height:1em;vertical-align:-.12em}
 .trw{display:flex;align-items:center;gap:6px;margin-bottom:6px}.trc{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}.trs{display:flex;flex-direction:column;gap:4px}.trs>small{color:var(--mut);display:flex;align-items:center;gap:4px}.trr{display:flex;gap:6px}.trr .card.mini{flex:0 0 96px}.tra{font-size:26px;color:var(--acc);padding-top:14px}.tsf{width:30px;height:44px;object-fit:cover;object-position:top;border-radius:4px;vertical-align:middle;margin-right:4px}span.tsf{display:inline-grid}@media(max-width:600px){.trr .card.mini{flex-basis:76px}.trc{gap:6px;flex-wrap:nowrap}.tra{font-size:20px}.trs>small{font-size:11px}}
 .trade{padding:8px 0;border-top:1px solid var(--line);font-size:14px}.trade.me{background:rgba(255,210,63,.07)}
 .wa{white-space:pre-wrap;font:13px/1.45 Barlow,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:10px}
-.asg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px}.asg h4{font:700 18px "Barlow Condensed";margin:8px 0;display:flex;justify-content:space-between;align-items:center}.asr{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:14px;min-height:44px}.asr input[type=checkbox]{width:20px;height:20px;flex:none}.asr input[type=number]{margin-left:auto;width:64px;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right;padding:0 8px;font:600 15px Barlow}.asr small{flex:1}
+.asg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px}.asg h4{font:700 18px "Barlow Condensed";margin:8px 0;display:flex;justify-content:space-between;align-items:center}.asr{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:14px;min-height:44px}.asr input[type=checkbox]{width:20px;height:20px;flex:none}.asr input[type=number]{margin-left:auto;width:64px;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right;padding:0 8px;font:600 16px Barlow}.asr small{flex:1}
 .act.sm{min-height:34px;font-size:14px;padding:0 12px}
 @media(max-width:700px){.asg{grid-template-columns:minmax(0,1fr)}}
 .totop{position:fixed;right:16px;bottom:20px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--acc);color:#13261c;font:800 22px Barlow;box-shadow:0 6px 16px rgba(0,0,0,.35);cursor:pointer}@media(max-width:600px){.totop{bottom:calc(76px + env(safe-area-inset-bottom))}}
@@ -188,7 +192,7 @@ svg.hm{width:1em;height:1em;vertical-align:-.12em}
 .brand{font-weight:800;letter-spacing:.04em;font-size:.85rem;opacity:.75;margin:0 0 2px}
 .segoff{display:none!important}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chip,.btn{font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.chip.on{background:var(--acc);color:#13261c;border-color:var(--acc)}.btn{line-height:36px}#ctxb{margin-left:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:inherit;border-radius:14px;padding:2px 10px;font:700 14px "Barlow Condensed",sans-serif;cursor:pointer;vertical-align:middle}#dlg form{display:grid;gap:10px;max-width:560px}
-.segbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:4px 0 14px;padding:2px 0;position:sticky;top:0;z-index:20;background:var(--bg);}
+.segbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:4px 0 14px;padding:2px 0;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);}
 .segbar::-webkit-scrollbar{display:none}
 .segbar button{flex:none;font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;white-space:nowrap}
 .segbar button[aria-selected=true]{background:var(--acc);color:#13261c;border-color:var(--acc)}
@@ -264,6 +268,9 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 .tscols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}@media(max-width:700px){.tscols{grid-template-columns:1fr}}.tscols h4{display:flex;align-items:center;gap:6px;margin:6px 0}
 .tsr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}.tsp{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:10px;padding:4px 8px;font-size:14px;cursor:pointer}.tsp input{margin:0;accent-color:var(--acc)}.tsp small{color:var(--mut)}.tsp.on{border-color:var(--acc);background:rgba(232,195,90,.12)}
 .tsres{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.tsv{display:inline-block;font:800 20px "Barlow Condensed",sans-serif;padding:2px 12px;border-radius:10px;margin-bottom:6px}.tsv.ok{background:rgba(70,180,110,.2);color:#6fd394}.tsv.mid{background:rgba(232,195,90,.18);color:var(--acc)}.tsv.no{background:rgba(224,82,74,.18);color:#ff8a7a}
+/* App a schermo intero (iPhone da Home, barra di stato trasparente): l'intestazione scende sotto l'ora, una striscia copre la barra quando scorri. Altrove env() vale 0. */
+body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--head);z-index:90;pointer-events:none}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -279,8 +286,51 @@ window.claude={use:async function(k){return k==='desktop'?D:k==='db'?DB:null}};d
 var DB={doc:function(path){return {update:async function(){},onSnapshot:function(cb){var lastT='';async function pull(){if(document.hidden)return;try{var r=await fetch(path+'.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;var t=await r.text();if(t===lastT)return;lastT=t;var o=JSON.parse(t);cb({exists:true,data:function(){return o}})}catch(e){}}
 pull();setInterval(pull,120000);document.addEventListener('visibilitychange',pull)}}}};
 window.claude={use:async function(k){return k==='db'?DB:null}};
-var v0=null;async function chk(){try{var r=await fetch('app.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;var v=(await r.json()).v;if(v0==null){v0=v;return}if(v!==v0){if(document.hidden)location.reload();else if(!document.getElementById('newver')){var b=document.createElement('button');b.id='newver';b.textContent='Nuova versione: tocca per aggiornare';b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:99;padding:10px 16px;border-radius:999px;border:0;background:#ffd23f;color:#111;font-weight:700';b.onclick=function(){location.reload()};document.body.appendChild(b)}}}catch(e){}}
-chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk)})();</script>
+/* Su iPhone i timer si fermano quando l'app è in background: se torni dopo più di 10 minuti e c'è una versione nuova, ricarico subito. */
+var v0=null,hidAt=0;document.addEventListener('visibilitychange',function(){if(document.hidden)hidAt=Date.now()});
+async function chk(){try{var r=await fetch('app.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;var v=(await r.json()).v;if(v0==null){v0=v;return}if(v!==v0){if(document.hidden||(hidAt&&Date.now()-hidAt>6e5))location.reload();else if(!document.getElementById('newver')){var b=document.createElement('button');b.id='newver';b.textContent='Nuova versione: tocca per aggiornare';b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:99;padding:10px 16px;border-radius:999px;border:0;background:#ffd23f;color:#111;font-weight:700';b.onclick=function(){location.reload()};document.body.appendChild(b)}}}catch(e){}}
+chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk);
+/* Web app installabile (iPhone "Aggiungi a Home", Chrome, Edge): sw.js per l'avvio senza rete e per le notifiche.
+   Le notifiche arrivano dal mittente su Cloudflare (cartella push/ della repo), con gli stessi testi dell'APK e dell'app PC.
+   Gli manda la squadra scelta con lo stesso formato di B11Native.setCtx (window.__b11ctx, da ctx.js).
+   Futura app iOS nativa: deve iniettare window.B11Native prima della pagina (WKUserScript .atDocumentStart), così questo script non parte. */
+var PUSH='';
+function lg(k){try{return localStorage.getItem(k)}catch(e){return null}}function ls(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
+var ua=navigator.userAgent||'',IOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var STAND=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;
+var CAN=!!PUSH&&'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window,OLDIOS=!!PUSH&&IOS&&STAND&&!('PushManager' in window);
+var REG=null,ST='';
+function b64(a){return btoa(String.fromCharCode.apply(null,new Uint8Array(a))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function k8(b){b=b.replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';var r=atob(b),o=new Uint8Array(r.length);for(var i=0;i<r.length;i++)o[i]=r.charCodeAt(i);return o}
+function rd(){if(window.B11Redraw)B11Redraw()}
+async function reg(){return REG||(REG=await navigator.serviceWorker.ready)}
+async function post(sub,key){var c=window.__b11ctx||'';var r=await fetch(PUSH+'/sub',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sub:sub.toJSON(),ctx:c})});
+  if(!r.ok)throw new Error('mittente '+r.status);ls('b11push',JSON.stringify({e:sub.endpoint,c:c,k:key,t:Date.now()}))}
+async function on(){ST='busy';rd();
+  try{var p=await Notification.requestPermission();if(p!=='granted'){ST=p==='denied'?'denied':'';return}
+    var r=await reg(),key=(await (await fetch(PUSH+'/vapid')).json()).key,s=await r.pushManager.getSubscription();
+    if(s){var old=s.options&&s.options.applicationServerKey;if(old&&b64(old)!==key){await s.unsubscribe();s=null}}
+    if(!s)s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k8(key)});
+    await post(s,key);ST=''}catch(e){ST='err'}finally{rd()}}
+async function off(){ST='busy';rd();try{var r=await reg(),s=await r.pushManager.getSubscription();if(s){fetch(PUSH+'/unsub',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({endpoint:s.endpoint})}).catch(function(){});await s.unsubscribe()}}catch(e){}ls('b11push',null);ST='';rd()}
+/* All'apertura: se la squadra è cambiata ripasso l'iscrizione al mittente; ogni 7 giorni ricontrollo anche le sue chiavi. */
+async function sync(){if(!CAN||!lg('b11push'))return;try{if(Notification.permission!=='granted'){ls('b11push',null);return}var o=JSON.parse(lg('b11push')),r=await reg(),s=await r.pushManager.getSubscription();
+  if(!s){ls('b11push',null);rd();return}
+  if(Date.now()-o.t>7*864e5){var key=(await (await fetch(PUSH+'/vapid')).json()).key;if(key!==o.k){await s.unsubscribe();s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k8(key)})}await post(s,key)}
+  else if(s.endpoint!==o.e||(window.__b11ctx||'')!==o.c)await post(s,o.k)}catch(e){}}
+window.B11Push={on:function(){return !!lg('b11push')},act:function(v){return v==='off'?off():on()},
+  box:function(){var t;
+    if(IOS&&!STAND)return '<div class="box"><h3>Installa sul telefono</h3><p>Mettila sulla schermata Home: si apre a schermo intero come un\'app'+(PUSH?' e ti manda le notifiche delle partite':'')+'.</p><p><a class="lk" href="scarica.html#s-ios">Come fare</a></p></div>';
+    if(OLDIOS)return '<div class="box"><h3>Notifiche</h3><p>Per le notifiche serve iOS 16.4 o più recente: aggiorna l\'iPhone da <b>Impostazioni</b>, <b>Generali</b>, <b>Aggiornamento Software</b>.</p></div>';
+    if(!CAN)return '';
+    if(ST==='busy')t='<p>Un momento…</p>';
+    else if(ST==='denied'||Notification.permission==='denied')t='<p>Le notifiche sono bloccate. '+(IOS?'Riattivale da <b>Impostazioni</b> dell\'iPhone, <b>Notifiche</b>, <b>FantaAI</b>.':'Riattivale dalle impostazioni del sito nel browser (icona accanto all\'indirizzo).')+'</p>';
+    else if(lg('b11push'))t='<p>Attive su questo dispositivo.</p><div class="chips"><button type="button" data-set="push" data-v="off">Disattiva</button></div>';
+    else t=(ST==='err'?'<p class="note">Non siamo riusciti ad attivarle: controlla la connessione e riprova.</p>':'')+'<p>Come nell\'app Android e su PC: gol, rigori, espulsioni e infortuni di tutte le partite, assist e ammonizioni dei tuoi giocatori e di quelli del tuo avversario, e il risultato finale delle loro partite.</p><div class="chips"><button type="button" data-set="push" data-v="on">Attiva le notifiche</button></div>';
+    return '<div class="box"><h3>Notifiche</h3>'+t+'</div>'}};
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sync);else sync()}).catch(function(){});
+  navigator.serviceWorker.addEventListener('message',function(e){var g=e.data&&e.data.go,b=g&&document.querySelector('[data-tab="'+g+'"]');if(b)b.click()})}
+})();</script>
 <script>(function(){var t="dark",p="ardesia";try{t=localStorage.getItem("b11theme")||"dark";p=localStorage.getItem("b11pal")||"ardesia"}catch(e){}document.documentElement.dataset.theme=t;if(p!=="verde")document.documentElement.dataset.pal=p;try{var z=+localStorage.getItem("b11zoom");if(z&&z!==100)document.documentElement.style.zoom=z/100;if(localStorage.getItem("b11anim")==="off")document.documentElement.dataset.anim="off"}catch(e){}})();</script>
 </head>
 <body>
@@ -981,8 +1031,8 @@ function drawCronaca(){const E=(DATA.feedEventi&&DATA.feedEventi.length)?DATA.fe
     return `<button type="button" class="crb${s===0?' live':''}" data-crm="${esc(k)}" aria-pressed="${k===CRSEL}">${m?`${crest(m.casa)} <b>${esc(CODE[m.casa])}</b> ${res?esc(String(res).split(' · ')[0]):'-'} <b>${esc(CODE[m.trasf])}</b> ${crest(m.trasf)}`:'Altri'}${s===0?' <span class="dot"></span>':''}<small>${ev.length} event${ev.length===1?'o':'i'}${tuoi?' · '+tuoi+' tuoi':''}</small></button>`};
   const GS=grp.find(x=>(x.m?x.m.id:'_')===CRSEL);const m=GS&&GS.m;const s=stOf(m);const res=m?(DATA.risultati||{})[m.id]:null;
   el.innerHTML=`<h3>Cronaca live</h3><div class="crbs">${grp.map(btn).join('')}</div>`+(GS?`<div class="crsel"><div class="crh">${m?`${crest(m.casa)} ${esc(CLN[m.casa]||m.casa)} <b>${res?esc(String(res).split(' · ')[0]):'-'}</b> ${esc(CLN[m.trasf]||m.trasf)} ${crest(m.trasf)} ${s===0?'<span class="st l">In corso</span>':s===1?'<span class="st f">Finita</span>':''}`:'Altri eventi'}</div>${GS.ev.slice().sort((x,y)=>mn(y)-mn(x)||(y.t||0)-(x.t||0)).map(row).join('')}</div>`:'')}
-/* Barre di sistema del telefono dello stesso colore dell'intestazione (APK 1.9+: B11Native.setBars) */
-(()=>{const R=document.documentElement;const go=()=>{try{if(window.B11Native&&typeof B11Native.setBars==='function'){const c=getComputedStyle(R).getPropertyValue('--head').trim();if(/^#[0-9a-f]{6}$/i.test(c))B11Native.setBars(c)}}catch(e){}};go();new MutationObserver(go).observe(R,{attributes:true,attributeFilter:['data-theme','data-pal']})})();
+/* Barre di sistema del telefono dello stesso colore dell'intestazione (APK 1.9+: B11Native.setBars; web: meta theme-color) */
+(()=>{const R=document.documentElement;const go=()=>{try{const c=getComputedStyle(R).getPropertyValue('--head').trim();if(!/^#[0-9a-f]{6}$/i.test(c))return;const tm=document.querySelector('meta[name=theme-color]');if(tm)tm.content=c;if(window.B11Native&&typeof B11Native.setBars==='function')B11Native.setBars(c)}catch(e){}};go();new MutationObserver(go).observe(R,{attributes:true,attributeFilter:['data-theme','data-pal']})})();
 let CRSEL=null;document.addEventListener('click',e=>{const b=e.target.closest('[data-crm]');if(!b)return;CRSEL=b.dataset.crm;drawCronaca()});
 (async()=>{try{if(!window.claude||!window.claude.use)return;const db=await window.claude.use("db");if(!db)return;
   db.doc("live/g"+DATA.giornata).onSnapshot(sn=>{if(!sn.exists)return;const d=JSON.parse(JSON.stringify(sn.data()));
@@ -1164,6 +1214,7 @@ function hsInit(){const narrow=innerWidth<=900;
 /* --- Impostazioni: tutto salvato solo su questo dispositivo (localStorage) --- */
 const SET_TABS=[['','Automatica (Live durante le partite)'],['live','Live'],['formazione','Formazione'],['rosa','Rosa'],['notizie','Notizie'],['mercato','Mercato'],['lega','Lega']];
 const lsG=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},lsS=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+window.B11Redraw=()=>drawSettings();
 function drawSettings(){const el=document.getElementById('setbox');if(!el)return;const H=document.documentElement;
   const z=+lsG('b11zoom',100),th=H.dataset.theme||'dark',pal=lsG('b11pal','ardesia'),an=lsG('b11anim','on'),st=lsG('b11start','');
   const ch=(k,opts,cur)=>`<div class="chips" role="group">${opts.map(([v,l,c])=>`<button type="button" data-set="${k}" data-v="${v}" aria-pressed="${String(v)===String(cur)}">${c?`<i style="background:${c}"></i>`:''}${l}</button>`).join('')}</div>`;
@@ -1174,7 +1225,8 @@ function drawSettings(){const el=document.getElementById('setbox');if(!el)return
    <div class="box"><h3>Animazioni</h3>${ch('anim',[['on','Sì'],['off','No']],an)}<p class="note">Le piccole animazioni quando tocchi i pulsanti.</p></div>
    <div class="box"><h3>Pagina all'apertura</h3><select data-set="start" aria-label="Pagina all'apertura">${SET_TABS.map(([v,l])=>`<option value="${v}"${v===st?' selected':''}>${l}</option>`).join('')}</select></div>
    <div class="box"><h3>Lega e squadra</h3><p>Ora segui <b>${esc(DATA.lega.mia)}</b> · ${esc(DATA.lega.nome)}.</p><div class="chips"><button type="button" data-set="ctx" data-v="1">Cambia lega o squadra</button></div></div>
-   <div class="box"><h3>Dati e privacy</h3><p>Queste impostazioni restano solo su questo dispositivo, nella memoria dell'app o del browser. Non usiamo cookie di profilazione né statistiche, e non mandiamo le tue scelte a nessuno. Per questo non serve un banner dei cookie.</p><p class="note">Per funzionare l'app scarica i dati da GitHub e i caratteri da Google Fonts. Il player di YouTube si carica solo quando tocchi un video degli highlights.</p><div class="chips"><button type="button" data-set="reset" data-v="1">Cancella le mie impostazioni</button></div></div>
+   ${window.B11Push?B11Push.box():''}
+   <div class="box"><h3>Dati e privacy</h3><p>Queste impostazioni restano solo su questo dispositivo, nella memoria dell'app o del browser. Non usiamo cookie di profilazione né statistiche, e non mandiamo le tue scelte a nessuno${window.B11Push&&B11Push.on()?", tranne che per le notifiche: in quel caso il nostro servizio di notifiche (su Cloudflare) riceve un codice anonimo di questo dispositivo e la squadra che segui con il suo avversario":""}. Per questo non serve un banner dei cookie.</p><p class="note">Per funzionare l'app scarica i dati da GitHub e i caratteri da Google Fonts. Il player di YouTube si carica solo quando tocchi un video degli highlights.</p><div class="chips"><button type="button" data-set="reset" data-v="1">Cancella le mie impostazioni</button></div></div>
   </div>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(!b||b.tagName==='SELECT')return;const k=b.dataset.set,v=b.dataset.v,H=document.documentElement;
   if(k==='zoom'){lsS('b11zoom',v==='100'?null:v);H.style.zoom=v==='100'?'':(+v/100)}
@@ -1182,7 +1234,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(
   else if(k==='pal'){lsS('b11pal',v);if(v==='verde')delete H.dataset.pal;else H.dataset.pal=v}
   else if(k==='anim'){lsS('b11anim',v==='off'?'off':null);if(v==='off')H.dataset.anim='off';else delete H.dataset.anim}
   else if(k==='ctx'){if(typeof ctxDialog==='function')ctxDialog();return}
-  else if(k==='reset'){if(!confirm('Cancello tema, colori, zoom, pagina iniziale e squadra scelta su questo dispositivo?'))return;try{Object.keys(localStorage).filter(x=>x.startsWith('b11')).forEach(x=>localStorage.removeItem(x))}catch(x){}location.reload();return}
+  else if(k==='push'){B11Push.act(v);return}
+  else if(k==='reset'){if(!confirm('Cancello tema, colori, zoom, pagina iniziale, squadra scelta'+(window.B11Push&&B11Push.on()?' e notifiche':'')+' su questo dispositivo?'))return;const clr=()=>{try{Object.keys(localStorage).filter(x=>x.startsWith('b11')).forEach(x=>localStorage.removeItem(x))}catch(x){}location.reload()};if(window.B11Push&&B11Push.on())B11Push.act('off').finally(clr);else clr();return}
   drawSettings()});
 document.addEventListener('change',e=>{const s=e.target.closest('select[data-set=start]');if(s)lsS('b11start',s.value||null)});
 
