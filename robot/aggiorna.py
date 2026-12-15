@@ -465,6 +465,76 @@ def applica_probabili(d, pr, iniziate):
     log('probabili applicate: %d cambi' % cambi)
 
 
+def punti_lega(d, live):
+    """Fantapunti stimati di ogni squadra della lega dai voti live (live['fc']): titolari, poi cambi dalla
+    panchina pari ruolo nell'ordine della panchina (massimo 5), senza modificatori. Stessa logica della pagina
+    (legaTot / subTot in src/template.html). None se manca la formazione di qualche squadra."""
+    L = d.get('lega') or {}
+    fc = live.get('fc') or {}
+    F = dict(L.get('formazioni') or {})
+    F.update((live.get('lega') or {}).get('formazioni') or {})
+    sv = d.get('salvata') or {}
+    by = {p['id']: p for p in d.get('giocatori', [])}
+    if L.get('mia') and sv.get('titolari') and all(i in by for i in sv['titolari'] + sv.get('panchina', [])):
+        mk = lambda i: [by[i]['r'], by[i]['nome'], by[i]['club']]
+        F[L['mia']] = {'tit': [mk(i) for i in sv['titolari']], 'pan': [mk(i) for i in sv.get('panchina', [])]}
+    def voto(x):  # come legaForm della pagina: prima il voto scritto nella formazione, poi il live
+        if len(x) > 3 and (x[3] is not None or (len(x) > 4 and x[4] is not None) or (len(x) > 6 and x[6])):
+            return None if len(x) > 6 and x[6] else (x[4] if len(x) > 4 else None)
+        return (fc.get(x[2] + '|' + pnrm(x[1])) or {}).get('fv')
+    out = {}
+    for s in L.get('squadre', []):
+        f = F.get(s['nome'])
+        if not f or not f.get('tit'):
+            return None
+        tot, usati, cambi = 0.0, set(), 0
+        for p in f['tit']:
+            v = voto(p)
+            if v is None and cambi < 5:
+                j = next((j for j, q in enumerate(f.get('pan') or []) if j not in usati and q[0] == p[0] and voto(q) is not None), None)
+                if j is not None:
+                    usati.add(j); cambi += 1; v = voto(f['pan'][j])
+            tot += v or 0
+        out[s['nome']] = round(tot, 1)
+    return out
+
+
+def chiudi_giornata_lega(d, live):
+    """A giornata finita: aggiunge alla classifica di lega i risultati stimati (Leghe non viene letto)
+    e scrive i fantapunti nel calendario. Segna la giornata in lega.stimate: chi poi scrive la classifica
+    ufficiale di Leghe deve togliere quella giornata da lega.stimate (la pagina mostra "non ancora ufficiale")."""
+    L = d.get('lega') or {}
+    gl = L.get('giornata_lega')
+    cal = (L.get('calendario') or {}).get(str(gl))
+    cl = L.get('classifica') or []
+    if not gl or not cal or not cl or any(c.get('g', 0) >= gl for c in cl):
+        return False
+    ids = {m['id'] for m in d.get('partite', [])}
+    if not live.get('fc') or not ids <= set((live.get('risultati') or {}).keys()):
+        log('classifica lega %s non chiusa: risultati o voti non completi' % gl)
+        return False
+    pt = punti_lega(d, live)
+    by = {c['nome']: c for c in cl}
+    if not pt or any(t not in pt or t not in by for m in cal for t in m[:2]):
+        log('classifica lega %s non chiusa: mancano formazioni o squadre' % gl)
+        return False
+    S = (d.get('regole') or {}).get('soglie') or {'primo': 66, 'passo': 6}
+    gol = lambda t: 0 if t < S['primo'] else 1 + int((t - S['primo']) // S['passo'])
+    for m in cal:
+        a, b = m[0], m[1]
+        del m[2:]
+        m += [pt[a], pt[b]]
+        for t, o in ((a, b), (b, a)):
+            c, gf, gs = by[t], gol(pt[t]), gol(pt[o])
+            c['g'] += 1; c['gf'] += gf; c['gs'] += gs; c['tot'] = round(c['tot'] + pt[t], 1)
+            k = 'v' if gf > gs else 'n' if gf == gs else 'p'
+            c[k] += 1; c['pt'] += 3 if k == 'v' else 1 if k == 'n' else 0
+    cl.sort(key=lambda c: (-c['pt'], -c['tot']))
+    L['stimate'] = sorted(set(L.get('stimate') or []) | {gl})
+    log('classifica lega: chiusa la giornata %s (stimata) %s' % (gl, pt))
+    return True
+
+
 def nuova_giornata(d, pr, ev):
     """Crea gW.json partendo dall'ultima giornata: partite nuove, live azzerato, abbinamenti di lega."""
     W = pr['giornata']
@@ -547,6 +617,12 @@ def main():
 
     nuovo = False
     if pr and pr['giornata'] and pr['giornata'] > G and finite:
+        try:
+            lp0 = os.path.join(ROOT, 'live', 'g%d.json' % G)
+            if os.path.exists(lp0):
+                chiudi_giornata_lega(d, json.load(open(lp0, encoding='utf-8')))
+        except Exception as e:
+            log('classifica lega non chiusa:', e)
         n = nuova_giornata(d, pr, ev)
         if n:
             # la giornata vecchia resta com'è, con i risultati finali

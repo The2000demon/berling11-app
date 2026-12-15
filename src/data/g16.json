@@ -1474,91 +1474,91 @@
   "classifica": [
    {
     "nome": "AC Mandas",
-    "g": 12,
-    "v": 9,
+    "g": 13,
+    "v": 10,
     "n": 2,
     "p": 1,
-    "gf": 25,
+    "gf": 27,
     "gs": 14,
-    "pt": 29,
-    "tot": 906
+    "pt": 32,
+    "tot": 979.5
    },
    {
     "nome": "negrito fc",
-    "g": 12,
+    "g": 13,
     "v": 7,
     "n": 3,
-    "p": 2,
+    "p": 3,
     "gf": 28,
-    "gs": 15,
+    "gs": 17,
     "pt": 24,
-    "tot": 919
+    "tot": 983.5
    },
    {
     "nome": "Tottinham",
-    "g": 12,
+    "g": 13,
     "v": 5,
     "n": 4,
-    "p": 3,
+    "p": 4,
     "gf": 16,
-    "gs": 16,
+    "gs": 18,
     "pt": 19,
-    "tot": 831.5
+    "tot": 891.5
    },
    {
     "nome": "BERLING-11",
-    "g": 12,
-    "v": 3,
+    "g": 13,
+    "v": 4,
     "n": 6,
     "p": 3,
-    "gf": 19,
+    "gf": 21,
     "gs": 17,
-    "pt": 15,
-    "tot": 866.5
+    "pt": 18,
+    "tot": 939.5
    },
    {
     "nome": "SangareSquad",
-    "g": 12,
+    "g": 13,
     "v": 4,
     "n": 2,
-    "p": 6,
-    "gf": 10,
-    "gs": 15,
+    "p": 7,
+    "gf": 11,
+    "gs": 17,
     "pt": 14,
-    "tot": 806.5
-   },
-   {
-    "nome": "Bette Macchinone Fc",
-    "g": 12,
-    "v": 3,
-    "n": 3,
-    "p": 6,
-    "gf": 13,
-    "gs": 20,
-    "pt": 12,
-    "tot": 838
+    "tot": 876.5
    },
    {
     "nome": "Inter Pauli",
-    "g": 12,
-    "v": 3,
+    "g": 13,
+    "v": 4,
     "n": 1,
     "p": 8,
-    "gf": 16,
-    "gs": 26,
-    "pt": 10,
-    "tot": 839
+    "gf": 18,
+    "gs": 27,
+    "pt": 13,
+    "tot": 913.5
+   },
+   {
+    "nome": "Bette Macchinone Fc",
+    "g": 13,
+    "v": 3,
+    "n": 3,
+    "p": 7,
+    "gf": 13,
+    "gs": 22,
+    "pt": 12,
+    "tot": 903.0
    },
    {
     "nome": "AS Réal Cagata",
-    "g": 12,
-    "v": 2,
+    "g": 13,
+    "v": 3,
     "n": 3,
     "p": 7,
-    "gf": 10,
+    "gf": 12,
     "gs": 14,
-    "pt": 9,
-    "tot": 822
+    "pt": 12,
+    "tot": 894.0
    }
   ],
   "formazioni": {},
@@ -2424,19 +2424,27 @@
    "13": [
     [
      "BERLING-11",
-     "Tottinham"
+     "Tottinham",
+     73.0,
+     60.0
     ],
     [
      "negrito fc",
-     "AS Réal Cagata"
+     "AS Réal Cagata",
+     64.5,
+     72.0
     ],
     [
      "Inter Pauli",
-     "SangareSquad"
+     "SangareSquad",
+     74.5,
+     70.0
     ],
     [
      "AC Mandas",
-     "Bette Macchinone Fc"
+     "Bette Macchinone Fc",
+     73.5,
+     65.0
     ]
    ],
    "14": [
@@ -5663,7 +5671,10 @@
    }
   },
   "schede_nota": "Schede Fantacalcio.it lette l'11/12 (media voto, fantamedia, quotazione, statistiche, ultime 5, descrizione) e rigoristi Fantacalcio.it.",
-  "costi_letti": "2026-12-11"
+  "costi_letti": "2026-12-11",
+  "stimate": [
+   13
+  ]
  },
  "squadra": "BERLING-11",
  "aggiornato": "2026-12-15T09:47:01+01:00",
