@@ -1764,9 +1764,9 @@
    "5504": "s90",
    "7322": "s90",
    "5457": "s80",
-   "7001": "s80",
+   "7001": "s60",
    "5029": "s90",
-   "7619": "s80",
+   "7619": "s60",
    "4468": "r5",
    "6406": "r1",
    "6826": "r60",
@@ -1846,7 +1846,7 @@
    "6191": "s90",
    "6398": "s90",
    "6556": "s90",
-   "632": "s90",
+   "632": "s75",
    "7534": "r1",
    "6319": "s55",
    "2263": "r35",
@@ -2106,7 +2106,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-16 00:00",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-16 09:58",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-16T00:00:36+01:00",
+ "aggiornato": "2026-12-16T09:58:19+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -6089,7 +6089,7 @@
    "nome": "Zaccagni",
    "r": "C",
    "club": "lazio",
-   "p": 81,
+   "p": 68,
    "stato": "tit",
    "xfm": 7.11,
    "fm": 7.5,
@@ -6097,7 +6097,7 @@
    "rig": 1,
    "g": 3,
    "a": 7,
-   "news": "Titolare nelle probabili (90%).",
+   "news": "Titolare nelle probabili (75%).",
    "pg": 12,
    "min": 990,
    "xg": 4.3,
