@@ -1857,7 +1857,7 @@
    "7345": "r10",
    "5500": "r55",
    "5841": "s90",
-   "4807": "s90",
+   "4807": "s60",
    "7599": "s90",
    "5585": "s90",
    "610": "r5",
@@ -2106,7 +2106,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-17 17:40",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-17 18:07",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-17T17:40:15+01:00",
+ "aggiornato": "2026-12-17T18:07:06+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5913,15 +5913,15 @@
    "nome": "Hermoso",
    "r": "D",
    "club": "roma",
-   "p": 81,
-   "stato": "tit",
+   "p": 66,
+   "stato": "bal",
    "xfm": 6.42,
    "fm": 6.8,
    "mv": 6.4,
    "rig": 0,
    "g": 2,
    "a": 0,
-   "news": "Titolare nelle probabili (90%).",
+   "news": "Ballottaggio (60%).",
    "pg": 12,
    "min": 886,
    "xg": 0.6,
