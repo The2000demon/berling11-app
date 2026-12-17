@@ -2023,7 +2023,7 @@
    "5831": "r50",
    "294": "r20",
    "5761": "r35",
-   "6822": "r40",
+   "6822": "r25",
    "4485": "s90",
    "7238": "r0",
    "7260": "s90",
@@ -2106,7 +2106,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-17 16:33",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-17 17:13",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-17T16:33:47+01:00",
+ "aggiornato": "2026-12-17T17:13:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
