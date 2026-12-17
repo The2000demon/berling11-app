@@ -1566,7 +1566,7 @@
   "nota": "Le formazioni delle altre squadre si vedono su Leghe quando inizia la giornata: le aggiorno a ogni aggiornamento live.",
   "probabili": {
    "133": "s90",
-   "184": "s90",
+   "184": "s55",
    "254": "s80",
    "309": "r60",
    "531": "r0",
@@ -2106,7 +2106,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-17 15:40",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-17 16:33",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-17T15:40:20+01:00",
+ "aggiornato": "2026-12-17T16:33:47+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
