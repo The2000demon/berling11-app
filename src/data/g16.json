@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T20:47:32+01:00",
+ "aggiornato": "2026-12-18T21:15:12+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7691,6 +7691,12 @@
    "s": "FantaMaster",
    "d": "2026-12-18T11:50+00:00"
   },
+  "raspadori|atalanta": {
+   "k": "ok",
+   "t": "Raspadori torna in gruppo, sabato il test decisivo per il Napoli",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T19:30+00:00"
+  },
   "rensch|roma": {
    "k": "ok",
    "t": "Roma-Juventus, ultime da Trigoria: Rensch recuperato ma c’è il ballottaggio con Ghilardi, le condizioni di Hermoso",
@@ -7746,10 +7752,10 @@
    "d": "2026-12-18T10:47+00:00"
   },
   "yildiz|juventus": {
-   "k": "out",
-   "t": "Juventus Yildiz non convocato | salta la sfida con la Roma",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T18:47+00:00"
+   "k": "dub",
+   "t": "Juventus, Yildiz influenzato: in dubbio per la Roma",
+   "s": "StadioSport.it",
+   "d": "2026-12-18T20:03+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
