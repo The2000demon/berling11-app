@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T21:29:04+01:00",
+ "aggiornato": "2026-12-18T21:42:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7523,6 +7523,12 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
+  "barella|inter": {
+   "k": "out",
+   "t": "Segna ancora Barella: è un gol che sa di ko, Lecce sotto 0-3 al 43'",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-18T20:29+00:00"
+  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
@@ -7587,7 +7593,7 @@
    "k": "dub",
    "t": "Bologna, Palladino: \"Infortunio per Dovbyk. Come stanno Orsolini e Bernardeschi\"",
    "s": "Pazzi di Fanta",
-   "d": "2026-12-18T18:11+00:00"
+   "d": "2026-12-18T18:26+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7753,9 +7759,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Juventus, Yildiz influenzato: in dubbio per la Roma",
-   "s": "StadioSport.it",
-   "d": "2026-12-18T20:03+00:00"
+   "t": "Juve allarme Yildiz | una Big di Premier League sta per offrire 100 milioni di euro!",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T20:37+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
