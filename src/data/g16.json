@@ -1653,7 +1653,7 @@
    "6151": "s80",
    "6164": "r60",
    "6217": "s55",
-   "6229": "r55",
+   "6229": "r60",
    "6274": "r0",
    "6344": "r5",
    "6372": "s90",
@@ -1924,7 +1924,7 @@
    "6207": "s55",
    "7536": "r15",
    "7213": "s60",
-   "7554": "r60",
+   "7554": "r55",
    "5365": "s85",
    "4378": "s60",
    "7175": "s90",
@@ -2106,7 +2106,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 10:37",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 11:31",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T11:17:39+01:00",
+ "aggiornato": "2026-12-18T11:31:49+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7522,12 +7522,6 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
-  "barella|inter": {
-   "k": "dub",
-   "t": "Napoli, infortunio per Giovane in Coppa Italia: fuori in barella. Problemi anche per Anguissa",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-17T00:38+00:00"
-  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
@@ -7576,12 +7570,6 @@
    "s": "DAZN",
    "d": "2026-12-17T15:16+00:00"
   },
-  "davis|udinese": {
-   "k": "out",
-   "t": "Fantacalcio, Cacciamani torna per il Cagliari: Davis fuori fino a febbraio, Romero recuperato",
-   "s": "Bottadiculo",
-   "d": "2026-12-16T22:28+00:00"
-  },
   "de bruyne|napoli": {
    "k": "dub",
    "t": "De Bruyne ancora infortunato, Napoli assente a Bergamo e PSV spinge per gennaio",
@@ -7617,12 +7605,6 @@
    "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
    "s": "Fantacalcio",
    "d": "2026-12-16T19:04+00:00"
-  },
-  "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Pedro Gonçalves in dubbio per Napoli-Fiorentina: affaticamento",
-   "s": "Tu Futbolero",
-   "d": "2026-12-16T12:03+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7662,15 +7644,15 @@
   },
   "mctominay|napoli": {
    "k": "out",
-   "t": "Rissa in Coppa Italia tre giornate di stop per McTominay e Viery",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T10:06+00:00"
+   "t": "McTominay squalificato tre giornate in Coppa Italia: disponibile per Bergamo",
+   "s": "Notizie Napoli Calcio",
+   "d": "2026-12-18T10:22+00:00"
   },
   "mina|cagliari": {
-   "k": "ok",
-   "t": "Cagliari, da Mina a Lieta: chi recupera e chi no contro il Torino",
-   "s": "Toro.it",
-   "d": "2026-12-18T09:23+00:00"
+   "k": "dub",
+   "t": "CAGLIARI - Contro il Torino ritorna Deiola, Mina in dubbio, ancora fuori lo squalificato Mendy",
+   "s": "Napoli Magazine",
+   "d": "2026-12-18T06:15+00:00"
   },
   "miranda|bologna": {
    "k": "dub",
@@ -7731,12 +7713,6 @@
    "t": "Roma, Molina si ferma per tre settimane: Rensch torna in gruppo",
    "s": "RadioRoma.it",
    "d": "2026-12-17T09:57+00:00"
-  },
-  "romano|cagliari": {
-   "k": "out",
-   "t": "Napoli, torna l'aria pesante anche in spogliatoio: le ultime da Fabrizio Romano sul futuro di Allegri dopo il KO di ieri",
-   "s": "SOS Fanta",
-   "d": "2026-12-17T07:10+00:00"
   },
   "rowe|atalanta": {
    "k": "dub",
