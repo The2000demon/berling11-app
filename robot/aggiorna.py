@@ -453,13 +453,17 @@ def highlights(partite, gia):
 
 # ---------------------------------------------------------------- notizie: infortuni e squalifiche
 # Stesse regole della pagina (src/template.html, newsKind): se cambiate qui, cambiate anche lì.
-N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo)|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
+N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|dalla|dall|disponibile)|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
 N_NEG = re.compile(r'\b(non (e |sara |ce la fa|recupera|e recuperato|convocat|disponibil|a disposizione|ci sara)|rientr\w* (tra|a (\d+ )?(gennaio|febbraio|marzo|aprile)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
 N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|saltera|fuori (per|fino)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
 N_DUB = re.compile(r'\b(infortun\w*|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b')
 
 
 N_SQ = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese|italia) (ko|k o)\b')  # "Lazio ko" = sconfitta della squadra, non un infortunio
+
+
+N_CLUB = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)\b')
+N_ALIAS = {'juve': 'juventus', 'hellas': 'verona'}
 
 
 def news_match(t):
@@ -497,16 +501,21 @@ def news_assegna(titolo, gioc, sa=None):
     parole chiave: niente. Se il titolo nomina solo lui tra i giocatori di Serie A, conta tutto il titolo. Un cognome che c'è in più
     squadre conta solo se nel titolo c'è anche il club."""
     sa = sa or {}
+    titolo = re.sub(r'\([^)]*\)', ' ', titolo or '')  # "(squalificato)" accanto a un altro nome
     t = ' ' + nrm(titolo) + ' '
     if not news_match(t):
         return []
+    maiusc = {nrm(w) for w in re.split(r'[^\w]+', titolo) if w[:1].isupper()}
+    club_t = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)}
     chi = []
     for key, cn, club in gioc:
         i = t.find(' ' + cn + ' ')
-        if i < 0:
+        if i < 0 or cn.split(' ')[-1] not in maiusc:  # "i piccoli pazienti", "calo delle commesse"
+            continue
+        if len(cn) <= 5 and club_t and club not in club_t:  # cognome corto (Mora, Calo) e parla di un'altra squadra
             continue
         doppio = len(sa.get(cn, ())) > 1 or sum(1 for _, c2, _ in gioc if c2 == cn) > 1
-        if doppio and ' ' + club + ' ' not in t:
+        if doppio and club not in club_t:
             continue
         chi.append((key, cn, i))
     nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t} | {cn for _, cn, _ in chi}

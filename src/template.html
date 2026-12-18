@@ -421,7 +421,7 @@ const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<60?m+' min':m<1440
    e l'app sul telefono/PC ogni 10' (NINJ, salvate sul dispositivo per 48 ore). Per ogni giocatore conta la notizia più recente:
    out = mai consigliato, dub = a rischio (in panchina se c'è un'alternativa), ok = recuperato (annulla le precedenti).
    Stesse regole del robot (robot/aggiorna.py, news_match/news_assegna): se cambiate qui, cambiate anche lì. */
-const N_OK=/\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo)|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b/g;
+const N_OK=/\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|dalla|dall|disponibile)|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b/g;
 const N_NEG=/\b(non (e |sara |ce la fa|recupera|e recuperato|convocat|disponibil|a disposizione|ci sara)|rientr\w* (tra|a (\d+ )?(gennaio|febbraio|marzo|aprile)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))/g;
 const N_OUT=/\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|saltera|fuori (per|fino)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b/g;
 const N_DUB=/\b(infortun\w*|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b/g;
@@ -431,8 +431,10 @@ const N_SQ=/\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|j
 function newsMatch(t){t=t.replace(N_SQ,(m,a,b)=>a+' '+'x'.repeat(b.length));const neg=[...t.matchAll(N_NEG)].map(m=>[m.index,m.index+m[0].length]);const M=neg.map(x=>[x[0],'neg']);
   for(const [rx,k] of [[N_OK,'ok'],[N_OUT,'out'],[N_DUB,'dub']])for(const m of t.matchAll(rx))if(!neg.some(([a,b])=>a<=m.index&&m.index<b))M.push([m.index,k]);return M}
 let SAC=null;function seriaCognomi(){if(SAC)return SAC;SAC={};for(const r of ((DATA.seriea||{}).p||[])){const cn=nrmN(surnameOf(r[1]));(SAC[cn]=SAC[cn]||new Set()).add(r[3])}return SAC}
-function newsAssegna(ti,gioc,sa){sa=sa||{};const t=' '+nrmN(ti)+' ';if(!newsMatch(t).length)return [];
-  const chi=[];for(const g of gioc){const i=t.indexOf(' '+g.cn+' ');if(i<0)continue;const doppio=(sa[g.cn]&&sa[g.cn].size>1)||gioc.filter(x=>x.cn===g.cn).length>1;if(doppio&&!t.includes(' '+g.club+' '))continue;chi.push([g.key,g.cn,i])}
+const N_CLUB=/\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)\b/g,N_ALIAS={juve:'juventus',hellas:'verona'};
+function newsAssegna(ti,gioc,sa){sa=sa||{};ti=String(ti||'').replace(/\([^)]*\)/g,' ');const t=' '+nrmN(ti)+' ';if(!newsMatch(t).length)return [];
+  const maiusc=new Set(ti.split(/[^\p{L}\p{N}_]+/u).filter(w=>w&&w[0]!==w[0].toLowerCase()).map(nrmN));const clubT=new Set([...t.matchAll(N_CLUB)].map(m=>N_ALIAS[m[1]]||m[1]));
+  const chi=[];for(const g of gioc){const i=t.indexOf(' '+g.cn+' ');if(i<0||!maiusc.has(g.cn.split(' ').pop()))continue;if(g.cn.length<=5&&clubT.size&&!clubT.has(g.club))continue;const doppio=(sa[g.cn]&&sa[g.cn].size>1)||gioc.filter(x=>x.cn===g.cn).length>1;if(doppio&&!clubT.has(g.club))continue;chi.push([g.key,g.cn,i])}
   const nomi=new Set(Object.keys(sa).filter(cn=>cn.length>=4&&t.includes(' '+cn+' ')));chi.forEach(c=>nomi.add(c[1]));
   const parti=(' '+ti+' ').split(/[,:;!?]|\.\s|\s-\s|\s–\s/).map(nrmN);
   const parte=i=>{let n=t.slice(0,i).split(' ').filter(Boolean).length;for(const ps of parti){const w=ps.split(' ').filter(Boolean).length;if(n<w)return ps;n-=w}return ''};
