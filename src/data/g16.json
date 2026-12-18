@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T17:47:02+01:00",
+ "aggiornato": "2026-12-18T18:00:53+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7537,9 +7537,9 @@
   },
   "bisseck|inter": {
    "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-17T12:45+00:00"
+   "t": "Live - Inter | Inter, Bisseck ad Appiano anche nel giorno di riposo assieme a Diouf che sta bene, Bastoni ci prova per il Lecce",
+   "s": "Barzacom",
+   "d": "2026-12-17T14:36+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
@@ -7578,10 +7578,10 @@
    "d": "2026-12-16T20:33+00:00"
   },
   "diouf|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
-   "s": "Spot and Web",
-   "d": "2026-12-18T05:37+00:00"
+   "k": "out",
+   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
+   "s": "V-news.it",
+   "d": "2026-12-17T23:01+00:00"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -7641,7 +7641,7 @@
    "k": "out",
    "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
    "s": "Zazoom Social News",
-   "d": "2026-12-18T10:47+00:00"
+   "d": "2026-12-18T11:01+00:00"
   },
   "mancini|roma": {
    "k": "out",
@@ -7658,7 +7658,7 @@
   "mina|cagliari": {
    "k": "dub",
    "t": "Torino-Cagliari, le possibili scelte di Pisacane: Mina in dubbio, due ballottaggi aperti",
-   "s": "www.cagliaricalcio-news.it",
+   "s": "https://www.cagliaricalcio-news.it/",
    "d": "2026-12-18T16:24+00:00"
   },
   "miranda|bologna": {
@@ -7755,7 +7755,7 @@
    "k": "out",
    "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
    "s": "Zazoom Social News",
-   "d": "2026-12-18T10:47+00:00"
+   "d": "2026-12-18T11:01+00:00"
   },
   "yildiz|juventus": {
    "k": "dub",
