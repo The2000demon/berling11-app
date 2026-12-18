@@ -1566,7 +1566,7 @@
   "nota": "Le formazioni delle altre squadre si vedono su Leghe quando inizia la giornata: le aggiorno a ogni aggiornamento live.",
   "probabili": {
    "133": "s90",
-   "184": "s55",
+   "184": "r50",
    "254": "s80",
    "309": "r60",
    "531": "r0",
@@ -1676,7 +1676,7 @@
    "6675": "r30",
    "6684": "s90",
    "6752": "s90",
-   "6833": "r60",
+   "6833": "s60",
    "6844": "r60",
    "6869": "s90",
    "6875": "s90",
@@ -1829,11 +1829,11 @@
    "7212": "r55",
    "487": "r20",
    "7068": "r0",
-   "7326": "r50",
+   "7326": "r55",
    "6054": "s90",
    "7528": "s85",
    "7629": "r40",
-   "6225": "r35",
+   "6225": "r50",
    "2765": "s55",
    "7412": "r60",
    "7129": "r0",
@@ -2106,7 +2106,7 @@
    "7272": "r0",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 09:56",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 10:10",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T09:56:41+01:00",
+ "aggiornato": "2026-12-18T10:10:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
