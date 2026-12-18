@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T12:27:00+01:00",
+ "aggiornato": "2026-12-18T12:41:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7530,9 +7530,9 @@
   },
   "bernardeschi|bologna": {
    "k": "dub",
-   "t": "Bologna, Bernardeschi e Miranda in dubbio per la Fiorentina: le loro condizioni. Quando torna Orsolini",
-   "s": "SOS Fanta",
-   "d": "2026-12-18T10:00+00:00"
+   "t": "Corriere di Bologna - Bernardeschi e Miranda in dubbio, Orsolini fuori: la situazione",
+   "s": "LaViola.it",
+   "d": "2026-12-18T11:27+00:00"
   },
   "bisseck|inter": {
    "k": "ok",
@@ -7631,28 +7631,28 @@
    "d": "2026-12-18T10:47+00:00"
   },
   "mctominay|napoli": {
-   "k": "ok",
-   "t": "McTominay squalificato tre giornate in Coppa Italia: disponibile per Bergamo",
-   "s": "Notizie Napoli Calcio",
-   "d": "2026-12-18T10:22+00:00"
+   "k": "out",
+   "t": "Coppa Italia, maxi squalifica per McTominay e Viery | Tre giornate a testa dopo la rissa (18 dicembre 2026)",
+   "s": "IlSussidiario.net",
+   "d": "2026-12-18T11:17+00:00"
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "CAGLIARI - Contro il Torino ritorna Deiola, Mina in dubbio, ancora fuori lo squalificato Mendy",
-   "s": "Napoli Magazine",
-   "d": "2026-12-18T06:15+00:00"
+   "k": "ok",
+   "t": "Cagliari, da Mina a Lieta: chi recupera e chi no contro il Torino",
+   "s": "Toro.it",
+   "d": "2026-12-18T09:23+00:00"
   },
   "miranda|bologna": {
    "k": "dub",
-   "t": "Bologna, Bernardeschi e Miranda in dubbio per la Fiorentina: le loro condizioni. Quando torna Orsolini",
-   "s": "SOS Fanta",
-   "d": "2026-12-18T10:00+00:00"
+   "t": "Corriere di Bologna - Bernardeschi e Miranda in dubbio, Orsolini fuori: la situazione",
+   "s": "LaViola.it",
+   "d": "2026-12-18T11:27+00:00"
   },
   "molina|roma": {
    "k": "out",
-   "t": "Molina verso lo stop: oggi la risonanza. Ma contro la Juventus tornerà Rensch",
-   "s": "IlRomanista.eu",
-   "d": "2026-12-18T00:06+00:00"
+   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
+   "s": "Corriere Giallorosso",
+   "d": "2026-12-18T10:02+00:00"
   },
   "neres|napoli": {
    "k": "dub",
