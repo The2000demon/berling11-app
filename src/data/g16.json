@@ -1568,7 +1568,7 @@
    "133": "s90",
    "184": "r50",
    "254": "s80",
-   "309": "r60",
+   "309": "s55",
    "531": "r0",
    "536": "s90",
    "554": "s85",
@@ -1704,7 +1704,7 @@
    "7472": "s90",
    "7529": "r40",
    "7547": "r55",
-   "7556": "s55",
+   "7556": "r60",
    "7623": "r55",
    "4360": "s90",
    "7274": "s90",
@@ -1857,7 +1857,7 @@
    "7345": "r10",
    "5500": "r55",
    "5841": "s90",
-   "4807": "s60",
+   "4807": "s55",
    "7599": "s90",
    "5585": "s90",
    "610": "r5",
@@ -1868,7 +1868,7 @@
    "2188": "r25",
    "7580": "r0",
    "2296": "r0",
-   "6986": "r55",
+   "6986": "r60",
    "7181": "r0",
    "530": "r0",
    "6629": "r60",
@@ -2106,7 +2106,7 @@
    "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:08",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:22",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T16:09:04+01:00",
+ "aggiornato": "2026-12-18T16:22:59+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5913,7 +5913,7 @@
    "nome": "Hermoso",
    "r": "D",
    "club": "roma",
-   "p": 66,
+   "p": 63,
    "stato": "bal",
    "xfm": 6.42,
    "fm": 6.8,
@@ -5921,7 +5921,7 @@
    "rig": 0,
    "g": 2,
    "a": 0,
-   "news": "Ballottaggio (60%).",
+   "news": "Ballottaggio (55%).",
    "pg": 12,
    "min": 886,
    "xg": 0.6,
@@ -7596,9 +7596,9 @@
   },
   "ferguson|bologna": {
    "k": "out",
-   "t": "Da Bologna: \"Emergenza per Palladino: Miranda e Bernardeschi a rischio, Orsolini e Ferguson out\"",
-   "s": "Labaro Viola",
-   "d": "2026-12-18T13:18+00:00"
+   "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
+   "s": "Fantacalcio",
+   "d": "2026-12-16T19:04+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7758,9 +7758,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Ultim'ora Juventus, Yildiz in dubbio contro la Roma: la situazione",
-   "s": "Gianluca Di Marzio",
-   "d": "2026-12-18T14:43+00:00"
+   "t": "Juventus, Yildiz salta l'allenamento causa febbre: le ultime news verso Roma",
+   "s": "Sky Sport",
+   "d": "2026-12-18T15:14+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
