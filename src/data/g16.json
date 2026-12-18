@@ -2027,7 +2027,7 @@
    "4485": "s90",
    "7238": "r0",
    "7260": "s90",
-   "4925": "s80",
+   "4925": "s60",
    "7146": "s90",
    "7477": "s80",
    "7485": "s90",
@@ -2051,7 +2051,7 @@
    "5562": "r0",
    "6434": "r60",
    "7603": "r0",
-   "6659": "r0",
+   "6659": "r40",
    "5838": "r0",
    "6145": "r0",
    "5951": "s80",
@@ -2106,7 +2106,7 @@
    "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 12:26",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 15:12",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T14:59:09+01:00",
+ "aggiornato": "2026-12-18T15:13:00+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7746,9 +7746,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Juventus, Yildiz ha l'influenza: il turco è in dubbio per la sfida contro la Roma",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-18T13:38+00:00"
+   "t": "Kenan Yildiz, influenza: è in dubbio per Juventus-Roma",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T13:56+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
