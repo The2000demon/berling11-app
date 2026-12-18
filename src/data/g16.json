@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T16:51:19+01:00",
+ "aggiornato": "2026-12-18T17:05:28+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7536,15 +7536,21 @@
   },
   "bisseck|inter": {
    "k": "ok",
-   "t": "Live - Inter | Inter, Bisseck ad Appiano anche nel giorno di riposo assieme a Diouf che sta bene, Bastoni ci prova per il Lecce",
-   "s": "Barzacom",
-   "d": "2026-12-17T14:36+00:00"
+   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
+   "s": "PianetaFanta.it",
+   "d": "2026-12-17T12:45+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
+  },
+  "colombo|genoa": {
+   "k": "out",
+   "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
+   "s": "DAZN",
+   "d": "2026-12-17T10:08+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7554,9 +7560,9 @@
   },
   "de bruyne|napoli": {
    "k": "out",
-   "t": "De Bruyne verso il forfait anche a Bergamo: ancora lavoro personalizzato",
-   "s": "MondoNapoli",
-   "d": "2026-12-18T15:38+00:00"
+   "t": "Napoli gli esami confermano la lesione per Giovane Aggiornamenti su Neres e De Bruyne",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T15:58+00:00"
   },
   "diego carlos|parma": {
    "k": "out",
@@ -7565,16 +7571,16 @@
    "d": "2026-12-16T20:33+00:00"
   },
   "diouf|inter": {
-   "k": "out",
-   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
-   "s": "V-news.it",
-   "d": "2026-12-17T23:01+00:00"
+   "k": "dub",
+   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
+   "s": "Spot and Web",
+   "d": "2026-12-18T05:37+00:00"
   },
   "dovbyk|bologna": {
-   "k": "out",
-   "t": "Dovbyk ko col Bologna: affaticamento al flessore sinistro",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T15:27+00:00"
+   "k": "dub",
+   "t": "Bologna, nuovo infortunio per Dovbyk: salta la Fiorentina, l’esito degli esami",
+   "s": "Calciomercato",
+   "d": "2026-12-18T15:47+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7631,10 +7637,10 @@
    "d": "2026-12-18T13:13+00:00"
   },
   "mctominay|napoli": {
-   "k": "ok",
-   "t": "McTominay squalificato tre giornate in Coppa Italia: disponibile per Bergamo",
-   "s": "Notizie Napoli Calcio",
-   "d": "2026-12-18T10:22+00:00"
+   "k": "out",
+   "t": "Coppa Italia, maxi squalifica per McTominay e Viery | Tre giornate a testa dopo la rissa (18 dicembre 2026)",
+   "s": "IlSussidiario.net",
+   "d": "2026-12-18T11:17+00:00"
   },
   "mina|cagliari": {
    "k": "ok",
@@ -7655,10 +7661,10 @@
    "d": "2026-12-18T10:02+00:00"
   },
   "neres|napoli": {
-   "k": "ok",
-   "t": "Napoli, Allegri recupera David Neres per l’Atalanta: novità per De Bruyne",
-   "s": "Videoinformazioni",
-   "d": "2026-12-18T15:38+00:00"
+   "k": "out",
+   "t": "Napoli gli esami confermano la lesione per Giovane Aggiornamenti su Neres e De Bruyne",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T15:58+00:00"
   },
   "orsolini|bologna": {
    "k": "ok",
@@ -7692,9 +7698,9 @@
   },
   "rensch|roma": {
    "k": "ok",
-   "t": "Roma, Molina si ferma per tre settimane: Rensch torna in gruppo",
-   "s": "RadioRoma.it",
-   "d": "2026-12-17T09:57+00:00"
+   "t": "Infortunio Rensch - L'olandese torna a disposizione per il match contro la Juventus: difficile la maglia da titolare",
+   "s": "Voce Giallorossa",
+   "d": "2026-12-17T07:07+00:00"
   },
   "romano|cagliari": {
    "k": "out",
@@ -7746,9 +7752,9 @@
   },
   "zaccagni|lazio": {
    "k": "dub",
-   "t": "Fantacalcio, Lazio: problema al ginocchio per Zaccagni. In dubbio per il Frosinone",
-   "s": "Chiamarsi Bomber",
-   "d": "2026-12-18T07:34+00:00"
+   "t": "Zaccagni in dubbio per Lazio-Frosinone: le scelte al fanta",
+   "s": "Fantamagazine",
+   "d": "2026-12-17T15:07+00:00"
   }
  }
 }
