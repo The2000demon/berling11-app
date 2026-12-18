@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T19:24:15+01:00",
+ "aggiornato": "2026-12-18T19:38:16+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7573,21 +7573,21 @@
   },
   "diego carlos|parma": {
    "k": "out",
-   "t": "Parma, out Diego Carlos: Romero scalpita. Le ultime in vista del Sassuolo",
-   "s": "Fantacalcio",
-   "d": "2026-12-16T20:33+00:00"
+   "t": "Parma, Gilardino: \"Diego Carlos e Fabbian non ci saranno. Su Romero e Bernabè...\"",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-18T09:50+00:00"
   },
   "diouf|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
-   "s": "Spot and Web",
-   "d": "2026-12-18T05:37+00:00"
+   "k": "out",
+   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
+   "s": "V-news.it",
+   "d": "2026-12-17T23:01+00:00"
   },
   "dovbyk|bologna": {
    "k": "dub",
-   "t": "Bologna, nuovo infortunio per Dovbyk: salta la Fiorentina, l’esito degli esami",
-   "s": "Eventi e News",
-   "d": "2026-12-18T16:30+00:00"
+   "t": "Bologna, Palladino: \"Infortunio per Dovbyk. Come stanno Orsolini e Bernardeschi\"",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-18T18:26+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7724,8 +7724,8 @@
   "rowe|atalanta": {
    "k": "dub",
    "t": "Atalanta-Mjällby, Rowe in dubbio: Sulemana verso la seconda da titolare",
-   "s": "Eventi e News",
-   "d": "2026-12-17T04:45+00:00"
+   "s": "Tutto Atalanta",
+   "d": "2026-12-17T00:00+00:00"
   },
   "scamacca|atalanta": {
    "k": "out",
