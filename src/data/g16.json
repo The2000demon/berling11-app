@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T13:08:39+01:00",
+ "aggiornato": "2026-12-18T13:22:25+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7644,15 +7644,15 @@
   },
   "molina|roma": {
    "k": "out",
-   "t": "Molina verso lo stop: oggi la risonanza. Ma contro la Juventus tornerà Rensch",
-   "s": "IlRomanista.eu",
-   "d": "2026-12-18T00:06+00:00"
+   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
+   "s": "Corriere Giallorosso",
+   "d": "2026-12-18T10:02+00:00"
   },
   "neres|napoli": {
    "k": "dub",
-   "t": "Infortunio Neres: consulto in Belgio dallo stesso fisioterapista di De Bruyne e Lukaku",
-   "s": "Tutto Napoli",
-   "d": "2026-12-17T19:00+00:00"
+   "t": "Napoli, David Neres da \"Move to Cure\" per curarsi l'infortunio: è lo stesso centro che seguì Lukaku",
+   "s": "Videoinformazioni",
+   "d": "2026-12-17T16:15+00:00"
   },
   "orsolini|bologna": {
    "k": "out",
@@ -7668,15 +7668,15 @@
   },
   "rabiot|milan": {
    "k": "out",
-   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T09:27+00:00"
+   "t": "Milan, infortunio Rabiot: cambiano i tempi di recupero!",
+   "s": "FantaMaster",
+   "d": "2026-12-18T11:50+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
-   "t": "Atalanta-Napoli, Raspadori domenica resta in dubbio",
-   "s": "Calcio Napoli 1926",
-   "d": "2026-12-17T13:56+00:00"
+   "t": "Atalanta, Sarri annuncia turnover col Mjällby: Gaetano recuperato, Raspadori in dubbio",
+   "s": "Bottadiculo",
+   "d": "2026-12-16T13:23+00:00"
   },
   "rensch|roma": {
    "k": "ok",
@@ -7693,14 +7693,8 @@
   "rowe|atalanta": {
    "k": "dub",
    "t": "Atalanta-Mjällby, Rowe in dubbio: Sulemana verso la seconda da titolare",
-   "s": "Eventi e News",
-   "d": "2026-12-17T04:45+00:00"
-  },
-  "scamacca|atalanta": {
-   "k": "out",
-   "t": "Atalanta Rowe è influenzato possibile forfait col Mjallby Torna Scamacca dal 1’",
-   "s": "Zazoom Social News",
-   "d": "2026-12-16T21:14+00:00"
+   "s": "Tutto Atalanta",
+   "d": "2026-12-17T00:00+00:00"
   },
   "tavares|lazio": {
    "k": "dub",
