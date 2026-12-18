@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T11:31:49+01:00",
+ "aggiornato": "2026-12-18T11:45:41+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7522,6 +7522,12 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
+  "barella|inter": {
+   "k": "dub",
+   "t": "Napoli, infortunio per Giovane in Coppa Italia: fuori in barella. Problemi anche per Anguissa",
+   "s": "La Gazzetta dello Sport",
+   "d": "2026-12-17T00:38+00:00"
+  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
@@ -7570,6 +7576,12 @@
    "s": "DAZN",
    "d": "2026-12-17T15:16+00:00"
   },
+  "davis|udinese": {
+   "k": "out",
+   "t": "Fantacalcio, Cacciamani torna per il Cagliari: Davis fuori fino a febbraio, Romero recuperato",
+   "s": "Bottadiculo",
+   "d": "2026-12-16T22:28+00:00"
+  },
   "de bruyne|napoli": {
    "k": "dub",
    "t": "De Bruyne ancora infortunato, Napoli assente a Bergamo e PSV spinge per gennaio",
@@ -7605,6 +7617,12 @@
    "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
    "s": "Fantacalcio",
    "d": "2026-12-16T19:04+00:00"
+  },
+  "goncalves|fiorentina": {
+   "k": "dub",
+   "t": "Pedro Gonçalves in dubbio per Napoli-Fiorentina: affaticamento",
+   "s": "Tu Futbolero",
+   "d": "2026-12-16T12:03+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7649,10 +7667,10 @@
    "d": "2026-12-18T10:22+00:00"
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "CAGLIARI - Contro il Torino ritorna Deiola, Mina in dubbio, ancora fuori lo squalificato Mendy",
-   "s": "Napoli Magazine",
-   "d": "2026-12-18T06:15+00:00"
+   "k": "ok",
+   "t": "Cagliari, da Mina a Lieta: chi recupera e chi no contro il Torino",
+   "s": "Toro.it",
+   "d": "2026-12-18T09:23+00:00"
   },
   "miranda|bologna": {
    "k": "dub",
@@ -7714,6 +7732,12 @@
    "s": "RadioRoma.it",
    "d": "2026-12-17T09:57+00:00"
   },
+  "romano|cagliari": {
+   "k": "out",
+   "t": "Napoli, torna l'aria pesante anche in spogliatoio: le ultime da Fabrizio Romano sul futuro di Allegri dopo il KO di ieri",
+   "s": "SOS Fanta",
+   "d": "2026-12-17T07:10+00:00"
+  },
   "rowe|atalanta": {
    "k": "dub",
    "t": "Atalanta-Mjällby, Rowe in dubbio: Sulemana verso la seconda da titolare",
@@ -7756,17 +7780,17 @@
    "s": "Tu Futbolero",
    "d": "2026-12-17T07:57+00:00"
   },
+  "yildiz|juventus": {
+   "k": "out",
+   "t": "Roma-Juventus, Yildiz si candida dal primo minuto: Gasperini squalificato",
+   "s": "Bottadiculo",
+   "d": "2026-12-18T10:28+00:00"
+  },
   "zaccagni|lazio": {
    "k": "dub",
    "t": "Fantacalcio, Lazio: problema al ginocchio per Zaccagni. In dubbio per il Frosinone",
    "s": "Chiamarsi Bomber",
    "d": "2026-12-18T07:34+00:00"
-  },
-  "zielinski|inter": {
-   "k": "out",
-   "t": "Qui Inter, Zielinski out contro il Lecce: le sue condizioni verso la Supercoppa",
-   "s": "Lazionews.eu",
-   "d": "2026-12-16T10:38+00:00"
   }
  }
 }
