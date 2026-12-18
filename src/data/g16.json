@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T00:01:37+01:00",
+ "aggiornato": "2026-12-19T00:15:29+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7559,6 +7559,12 @@
    "s": "Il Nerazzurro",
    "d": "2026-12-17T09:01+00:00"
   },
+  "colombo|genoa": {
+   "k": "out",
+   "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
+   "s": "DAZN",
+   "d": "2026-12-17T10:08+00:00"
+  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Squalificati e indisponibili Torino 2026/27: infortunati e tempi di recupero, Comuzzo squalificato",
@@ -7567,9 +7573,9 @@
   },
   "de bruyne|napoli": {
    "k": "out",
-   "t": "Napoli gli esami confermano la lesione per Giovane Aggiornamenti su Neres e De Bruyne",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T15:56+00:00"
+   "t": "Atalanta-Napoli, De Bruyne verso il forfait: ancora lavoro personalizzato, Neres torna in gruppo",
+   "s": "MondoNapoli",
+   "d": "2026-12-18T16:08+00:00"
   },
   "diego carlos|parma": {
    "k": "out",
@@ -7606,6 +7612,18 @@
    "t": "Mancini ko, Hermoso in dubbio: problemi in difesa per la Roma, chi schiererà Gasperini con la Juventus",
    "s": "Goal.com",
    "d": "2026-12-18T13:13+00:00"
+  },
+  "kean|como": {
+   "k": "out",
+   "t": "Clamoroso, Kean ha una prominenza ossea alla tibia che poco dopo si sarebbe fratturata",
+   "s": "FiorentinaUno",
+   "d": "2026-12-18T12:02+00:00"
+  },
+  "kessie|atalanta": {
+   "k": "ok",
+   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
+   "s": "PianetaFanta.it",
+   "d": "2026-12-17T12:45+00:00"
   },
   "kolo muani|juventus": {
    "k": "dub",
@@ -7680,10 +7698,10 @@
    "d": "2026-12-18T11:50+00:00"
   },
   "raspadori|atalanta": {
-   "k": "dub",
-   "t": "Infortunio Raspadori, si o no in Atalanta-Napoli 16^ giornata? Gli aggiornamenti",
-   "s": "FantaMaster",
-   "d": "2026-12-18T21:15+00:00"
+   "k": "ok",
+   "t": "Atalanta, le ultime dall'allenamento: Raspadori parzialmente recuperato",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-18T22:17+00:00"
   },
   "rensch|roma": {
    "k": "ok",
@@ -7696,6 +7714,12 @@
    "t": "Napoli, torna l'aria pesante anche in spogliatoio: le ultime da Fabrizio Romano sul futuro di Allegri dopo il KO di ieri",
    "s": "SOS Fanta",
    "d": "2026-12-17T07:10+00:00"
+  },
+  "rowe|atalanta": {
+   "k": "dub",
+   "t": "Atalanta-Mjällby, Rowe in dubbio: Sulemana verso la seconda da titolare",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-17T00:00+00:00"
   },
   "simeone|torino": {
    "k": "out",
