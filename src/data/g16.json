@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T18:28:51+01:00",
+ "aggiornato": "2026-12-18T18:42:44+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7675,9 +7675,9 @@
   },
   "neres|napoli": {
    "k": "ok",
-   "t": "Tegola Giovane, lesione di alto grado: Neres torna in gruppo",
-   "s": "Notizie Napoli Calcio",
-   "d": "2026-12-18T16:25+00:00"
+   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
+   "s": "Bottadiculo",
+   "d": "2026-12-18T17:23+00:00"
   },
   "orsolini|bologna": {
    "k": "ok",
@@ -7726,6 +7726,12 @@
    "t": "Atalanta Rowe è influenzato possibile forfait col Mjallby Torna Scamacca dal 1’",
    "s": "Zazoom Social News",
    "d": "2026-12-16T21:14+00:00"
+  },
+  "simeone|torino": {
+   "k": "out",
+   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
+   "s": "Bottadiculo",
+   "d": "2026-12-18T17:23+00:00"
   },
   "tavares|lazio": {
    "k": "dub",
