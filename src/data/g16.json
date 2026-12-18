@@ -1573,7 +1573,7 @@
    "536": "s90",
    "554": "s85",
    "779": "s90",
-   "1852": "s55",
+   "1852": "s60",
    "1870": "s60",
    "2038": "r60",
    "2061": "s80",
@@ -1585,7 +1585,7 @@
    "2170": "s90",
    "2423": "s90",
    "2514": "r35",
-   "2517": "s60",
+   "2517": "s55",
    "2521": "s90",
    "2606": "s90",
    "2741": "s90",
@@ -1610,7 +1610,7 @@
    "4465": "r35",
    "4657": "s90",
    "4705": "r0",
-   "4734": "s55",
+   "4734": "s60",
    "4777": "s90",
    "4887": "s90",
    "4896": "s90",
@@ -1820,7 +1820,7 @@
    "5036": "r60",
    "7127": "r0",
    "6678": "r55",
-   "2525": "s80",
+   "2525": "s85",
    "5498": "s80",
    "5298": "r0",
    "4359": "r60",
@@ -1831,7 +1831,7 @@
    "7068": "r0",
    "7326": "r55",
    "6054": "s90",
-   "7528": "s85",
+   "7528": "s80",
    "7629": "r40",
    "6225": "r50",
    "2765": "s55",
@@ -1945,11 +1945,11 @@
    "6202": "r0",
    "7120": "s90",
    "2845": "r5",
-   "6638": "r40",
+   "6638": "r35",
    "5840": "r55",
    "7563": "r60",
    "4664": "s60",
-   "6809": "r30",
+   "6809": "r25",
    "5131": "s80",
    "7162": "r0",
    "6215": "r50",
@@ -1966,7 +1966,7 @@
    "572": "r0",
    "2724": "r0",
    "7223": "r0",
-   "6831": "r0",
+   "6831": "r25",
    "2815": "r0",
    "4401": "r0",
    "5273": "r0",
@@ -2106,7 +2106,7 @@
    "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:37",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:50",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T16:37:28+01:00",
+ "aggiornato": "2026-12-18T16:51:19+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7529,10 +7529,10 @@
    "d": "2026-12-18T03:28+00:00"
   },
   "bernardeschi|bologna": {
-   "k": "dub",
-   "t": "Qui Bologna: emergenza per Palladino, otto gli indisponibili. Orsolini out, Bernardeschi in dubbio",
-   "s": "LaViola.it",
-   "d": "2026-12-18T15:02+00:00"
+   "k": "ok",
+   "t": "Palladino in conferenza stampa alla vigilia di Fiorentina Bologna | Miranda recuperato ecco come stanno Bernardeschi e Orsolini Poi promuove",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T15:47+00:00"
   },
   "bisseck|inter": {
    "k": "ok",
@@ -7546,12 +7546,6 @@
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
   },
-  "colombo|genoa": {
-   "k": "out",
-   "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
-   "s": "DAZN",
-   "d": "2026-12-17T10:08+00:00"
-  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Squalificati e indisponibili Torino 2026/27: infortunati e tempi di recupero, Comuzzo squalificato",
@@ -7559,10 +7553,10 @@
    "d": "2026-12-17T15:16+00:00"
   },
   "de bruyne|napoli": {
-   "k": "dub",
-   "t": "De Bruyne e Anguissa in dubbio per Atalanta-Napoli? Gli aggiornamenti",
-   "s": "CalcioNapoli24",
-   "d": "2026-12-18T12:45+00:00"
+   "k": "out",
+   "t": "De Bruyne verso il forfait anche a Bergamo: ancora lavoro personalizzato",
+   "s": "MondoNapoli",
+   "d": "2026-12-18T15:38+00:00"
   },
   "diego carlos|parma": {
    "k": "out",
@@ -7571,16 +7565,16 @@
    "d": "2026-12-16T20:33+00:00"
   },
   "diouf|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
-   "s": "Spot and Web",
-   "d": "2026-12-18T05:37+00:00"
+   "k": "out",
+   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
+   "s": "V-news.it",
+   "d": "2026-12-17T23:01+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
-   "t": "Bologna, Palladino: “Siamo in piena emergenza ma nessun alibi! Miranda recuperato, Dovbyk out”",
-   "s": "DirettaFanta",
-   "d": "2026-12-18T14:56+00:00"
+   "t": "Dovbyk ko col Bologna: affaticamento al flessore sinistro",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T15:27+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7596,9 +7590,9 @@
   },
   "ferguson|bologna": {
    "k": "out",
-   "t": "Da Bologna: \"Emergenza per Palladino: Miranda e Bernardeschi a rischio, Orsolini e Ferguson out\"",
-   "s": "Labaro Viola",
-   "d": "2026-12-18T13:18+00:00"
+   "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
+   "s": "Fantacalcio",
+   "d": "2026-12-16T19:04+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7637,10 +7631,10 @@
    "d": "2026-12-18T13:13+00:00"
   },
   "mctominay|napoli": {
-   "k": "out",
-   "t": "Coppa Italia, maxi squalifica per McTominay e Viery | Tre giornate a testa dopo la rissa (18 dicembre 2026)",
-   "s": "IlSussidiario.net",
-   "d": "2026-12-18T11:17+00:00"
+   "k": "ok",
+   "t": "McTominay squalificato tre giornate in Coppa Italia: disponibile per Bergamo",
+   "s": "Notizie Napoli Calcio",
+   "d": "2026-12-18T10:22+00:00"
   },
   "mina|cagliari": {
    "k": "ok",
@@ -7650,9 +7644,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "Bologna, Palladino: “Siamo in piena emergenza ma nessun alibi! Miranda recuperato, Dovbyk out”",
-   "s": "DirettaFanta",
-   "d": "2026-12-18T14:56+00:00"
+   "t": "Palladino in conferenza stampa alla vigilia di Fiorentina Bologna | Miranda recuperato ecco come stanno Bernardeschi e Orsolini Poi promuove",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T15:47+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7661,16 +7655,16 @@
    "d": "2026-12-18T10:02+00:00"
   },
   "neres|napoli": {
-   "k": "dub",
-   "t": "Infortunio Neres: consulto in Belgio dallo stesso fisioterapista di De Bruyne e Lukaku",
-   "s": "Tutto Napoli",
-   "d": "2026-12-17T19:00+00:00"
+   "k": "ok",
+   "t": "Napoli, Allegri recupera David Neres per l’Atalanta: novità per De Bruyne",
+   "s": "Videoinformazioni",
+   "d": "2026-12-18T15:38+00:00"
   },
   "orsolini|bologna": {
-   "k": "out",
-   "t": "Qui Bologna: emergenza per Palladino, otto gli indisponibili. Orsolini out, Bernardeschi in dubbio",
-   "s": "LaViola.it",
-   "d": "2026-12-18T15:02+00:00"
+   "k": "ok",
+   "t": "Palladino in conferenza stampa alla vigilia di Fiorentina Bologna | Miranda recuperato ecco come stanno Bernardeschi e Orsolini Poi promuove",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T15:47+00:00"
   },
   "ostigard|genoa": {
    "k": "ok",
@@ -7714,6 +7708,12 @@
    "s": "Eventi e News",
    "d": "2026-12-17T04:45+00:00"
   },
+  "scamacca|atalanta": {
+   "k": "out",
+   "t": "Atalanta Rowe è influenzato possibile forfait col Mjallby Torna Scamacca dal 1’",
+   "s": "Zazoom Social News",
+   "d": "2026-12-16T21:14+00:00"
+  },
   "tavares|lazio": {
    "k": "dub",
    "t": "Lazio, Zaccagni e Tavares in dubbio per il Frosinone: le alternative di Gattuso",
@@ -7740,9 +7740,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Roma-Juventus - Yildiz in dubbio per influenza: le ultime",
-   "s": "Voce Giallorossa",
-   "d": "2026-12-18T15:24+00:00"
+   "t": "Yildiz ha la febbre e rischia di saltare la Roma: convocazione in dubbio, cosa fare al Fantacalcio",
+   "s": "DAZN",
+   "d": "2026-12-18T15:34+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
