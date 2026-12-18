@@ -19,7 +19,7 @@ Cosa scrive:
   - manifest.json + manifest.sig (firma con la chiave nel segreto MANIFEST_KEY)
 Ogni passo è protetto: se una fonte non risponde o cambia forma, quella parte viene saltata e il resto va avanti.
 """
-import copy, datetime as dt, glob, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.request
+import copy, datetime as dt, glob, json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -451,6 +451,137 @@ def highlights(partite, gia):
     return out
 
 
+# ---------------------------------------------------------------- notizie: infortuni e squalifiche
+# Stesse regole della pagina (src/template.html, newsKind): se cambiate qui, cambiate anche lì.
+N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo)|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
+N_NEG = re.compile(r'\b(non (e |sara |ce la fa|recupera|e recuperato|convocat|disponibil|a disposizione|ci sara)|rientr\w* (tra|a (\d+ )?(gennaio|febbraio|marzo|aprile)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
+N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|saltera|fuori (per|fino)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
+N_DUB = re.compile(r'\b(infortun\w*|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b')
+
+
+N_SQ = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese|italia) (ko|k o)\b')  # "Lazio ko" = sconfitta della squadra, non un infortunio
+
+
+def news_match(t):
+    """Testo normalizzato -> [(inizio, tipo)] delle parole chiave. tipo: 'out' indisponibile, 'dub' a rischio,
+    'ok' recuperato. Le parole dentro una negazione ("non convocato") contano solo come negazione."""
+    t = N_SQ.sub(lambda m: m.group(1) + ' ' + 'x' * len(m.group(2)), t)
+    neg = [(m.start(), m.end()) for m in N_NEG.finditer(t)]
+    M = [(a, 'neg') for a, _ in neg]
+    for rx, k in ((N_OK, 'ok'), (N_OUT, 'out'), (N_DUB, 'dub')):
+        for m in rx.finditer(t):
+            if not any(a <= m.start() < b for a, b in neg):
+                M.append((m.start(), k))
+    return M
+
+
+def surname(nome):
+    return re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', nome or '').strip()
+
+
+def seriea_cognomi():
+    """Cognome normalizzato -> squadre di Serie A che hanno un giocatore con quel cognome (dal listone)."""
+    try:
+        s = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for row in s.get('p', []):
+        out.setdefault(nrm(surname(row[1])), set()).add(row[3])
+    return out
+
+
+def news_assegna(titolo, gioc, sa=None):
+    """gioc: [(chiave, cognome normalizzato, club)]; sa: seriea_cognomi(). Per ogni giocatore nominato conta la sua
+    parte di titolo (tra virgole, due punti, punti): negazione > recuperato > out > a rischio. Se la sua parte non ha
+    parole chiave: niente. Se il titolo nomina solo lui tra i giocatori di Serie A, conta tutto il titolo. Un cognome che c'è in più
+    squadre conta solo se nel titolo c'è anche il club."""
+    sa = sa or {}
+    t = ' ' + nrm(titolo) + ' '
+    if not news_match(t):
+        return []
+    chi = []
+    for key, cn, club in gioc:
+        i = t.find(' ' + cn + ' ')
+        if i < 0:
+            continue
+        doppio = len(sa.get(cn, ())) > 1 or sum(1 for _, c2, _ in gioc if c2 == cn) > 1
+        if doppio and ' ' + club + ' ' not in t:
+            continue
+        chi.append((key, cn, i))
+    nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t} | {cn for _, cn, _ in chi}
+    parti = [nrm(x) for x in re.split(r'[,:;!?]|\.\s|\s-\s|\s–\s', ' ' + (titolo or '') + ' ')]
+
+    def parte(i):
+        n = len(t[:i].split())
+        for ps in parti:
+            w = len(ps.split())
+            if n < w:
+                return ps
+            n -= w
+        return ''
+    out = []
+    for key, cn, i in chi:
+        L = [k for _, k in news_match(t if nomi <= {cn} else ' ' + parte(i) + ' ')]
+        if L:
+            out.append((key, 'out' if 'neg' in L else min(L, key=lambda k: {'ok': 0, 'out': 1, 'dub': 2}[k])))
+    return out
+
+
+def rss_items(xml):
+    out = []
+    try:
+        root = ET.fromstring(xml)
+    except ET.ParseError:
+        return out
+    for it in root.iter('item'):
+        ti = it.findtext('title') or ''
+        src = it.findtext('source') or ''
+        if src and ti.endswith(' - ' + src):
+            ti = ti[:-(len(src) + 3)]
+        try:
+            when = dt.datetime.strptime(it.findtext('pubDate') or '', '%a, %d %b %Y %H:%M:%S %Z').replace(tzinfo=dt.timezone.utc)
+        except ValueError:
+            continue
+        out.append({'t': ti.strip(), 's': src.strip(), 'd': when})
+    return out
+
+
+def notizie(d, items=None):
+    """Google News (italiano, ultime 48 ore) per ogni club: infortuni, squalifiche e recuperi dei giocatori delle rose
+    della lega. Ritorna {"cognome|club": {k: out/dub, t: titolo, s: fonte, d: ora}}: per ogni giocatore conta la
+    notizia più recente (k: ok = ha recuperato, annulla le notizie precedenti anche nell'app)."""
+    gioc, seen = [], set()
+    rose = [p for p in d.get('giocatori', [])] + [{'nome': e[1], 'club': e[2]} for s in (d.get('lega') or {}).get('squadre', []) for e in s['rosa']]
+    for p in rose:
+        cn = nrm(surname(p['nome']))
+        key = cn + '|' + p['club']
+        if len(cn) >= 4 and key not in seen:
+            seen.add(key)
+            gioc.append((key, cn, p['club']))
+    if items is None:
+        items = []
+        parole = '(infortunio OR infortunato OR lesione OR ko OR stop OR squalificato OR squalifica OR "in dubbio" OR recuperato OR affaticamento OR "a parte")'
+        for club in sorted({g[2] for g in gioc}):
+            q = urllib.parse.quote('%s %s when:2d' % (club, parole))
+            try:
+                items += rss_items(get('https://news.google.com/rss/search?q=%s&hl=it&gl=IT&ceid=IT:it' % q))
+            except Exception as e:
+                log('notizie %s non lette: %s' % (club, e))
+            time.sleep(1)
+    lim = now() - dt.timedelta(hours=48)
+    sa = seriea_cognomi()
+    ultimo = {}
+    for it in sorted({(x['t'], x['s'], x['d']) for x in items}, key=lambda x: x[2]):
+        if it[2] < lim:
+            continue
+        for key, k in news_assegna(it[0], gioc, sa):
+            ultimo[key] = {'k': k, 't': it[0][:140], 's': it[1][:40], 'd': it[2].isoformat(timespec='minutes')}
+    out = dict(sorted(ultimo.items()))
+    log('notizie: %d titoli letti, %d giocatori segnalati' % (len(items), sum(v['k'] != 'ok' for v in out.values())))
+    return out, len(items)
+
+
 # ---------------------------------------------------------------- aggiornamento dati
 def stato_da(g):
     """Probabili Fantacalcio.it -> (stato, p, frase breve) nel formato della pagina."""
@@ -707,6 +838,18 @@ def main():
                     json.dump(st0, open(stato_p0, 'w'))
         except Exception as e:
             log('allenatori non letti:', e)
+    # notizie (infortuni/squalifiche da Google News), a ogni giro (20 richieste): la pagina non consiglia chi è
+    # dato out e mette in panchina chi è a rischio. Vanno anche nel live/gNN.json, così le app le vedono subito.
+    news_inf = None
+    try:
+        ni, n_tit = notizie(d)
+        if n_tit:
+            news_inf = ni
+            if ni != d.get('news_inf'):
+                log('notizie cambiate:', {k: v['k'] for k, v in ni.items() if v['k'] != 'ok'})
+                d['news_inf'] = ni
+    except Exception as e:
+        log('notizie non lette:', e)
     # listone con statistiche: ogni 6 ore (2 pagine); cambia DATA.seriea nella pagina, quindi conta come dato cambiato
     listone_cambiato = False
     if time.time() - st0.get('listone', 0) > 6 * 3600:
@@ -795,6 +938,8 @@ def main():
             live.setdefault('highlights', {}).update(hl)
     except Exception as e:
         log('highlights non letti:', e)
+    if news_inf is not None:
+        live['news_inf'] = news_inf
     live_cambiato = json.dumps(live, sort_keys=True) != live_prima
 
     dati_cambiati = json.dumps(d, sort_keys=True, ensure_ascii=False) != prima or listone_cambiato
