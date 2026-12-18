@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T13:36:12+01:00",
+ "aggiornato": "2026-12-18T13:49:59+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7554,9 +7554,9 @@
   },
   "de bruyne|napoli": {
    "k": "dub",
-   "t": "De Bruyne ancora infortunato, Napoli assente a Bergamo e PSV spinge per gennaio",
-   "s": "sportnapoli.news",
-   "d": "2026-12-18T10:10+00:00"
+   "t": "De Bruyne e Anguissa in dubbio per Atalanta-Napoli? Gli aggiornamenti",
+   "s": "CalcioNapoli24",
+   "d": "2026-12-18T12:45+00:00"
   },
   "diego carlos|parma": {
    "k": "out",
@@ -7565,10 +7565,10 @@
    "d": "2026-12-16T20:33+00:00"
   },
   "diouf|inter": {
-   "k": "out",
-   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
-   "s": "V-news.it",
-   "d": "2026-12-17T23:01+00:00"
+   "k": "dub",
+   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
+   "s": "Spot and Web",
+   "d": "2026-12-18T05:37+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7589,10 +7589,10 @@
    "d": "2026-12-16T21:06+00:00"
   },
   "hermoso|roma": {
-   "k": "dub",
-   "t": "Infortunio Hermoso, in dubbio per Roma-Juve: le condizioni del difensore",
-   "s": "SNAI sportnews",
-   "d": "2026-12-18T09:38+00:00"
+   "k": "out",
+   "t": "Roma-Juventus, Gasperini: \"Valuteremo Hermoso, accetto la squalifica\"",
+   "s": "Pagine Romaniste",
+   "d": "2026-12-18T12:37+00:00"
   },
   "kean|como": {
    "k": "out",
@@ -7605,6 +7605,12 @@
    "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
    "s": "PianetaFanta.it",
    "d": "2026-12-17T12:45+00:00"
+  },
+  "kolo muani|juventus": {
+   "k": "ok",
+   "t": "Probabili 16ª: rientrano Bastoni e Kolo Muani, out Orsolini",
+   "s": "Eurosport.it",
+   "d": "2026-12-17T15:52+00:00"
   },
   "locatelli|juventus": {
    "k": "dub",
@@ -7650,9 +7656,9 @@
   },
   "orsolini|bologna": {
    "k": "out",
-   "t": "Tegola Orsolini, trauma all’emitorace: salta la Fiorentina? Cosa filtra sui tempi di recupero",
-   "s": "1000 Cuori Rossoblu",
-   "d": "2026-12-16T20:39+00:00"
+   "t": "Probabili 16ª: rientrano Bastoni e Kolo Muani, out Orsolini",
+   "s": "Eurosport.it",
+   "d": "2026-12-17T15:52+00:00"
   },
   "perri|torino": {
    "k": "dub",
