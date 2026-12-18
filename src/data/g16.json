@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T13:22:25+01:00",
+ "aggiornato": "2026-12-18T13:36:12+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7565,10 +7565,10 @@
    "d": "2026-12-16T20:33+00:00"
   },
   "diouf|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
-   "s": "Spot and Web",
-   "d": "2026-12-18T05:37+00:00"
+   "k": "out",
+   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
+   "s": "V-news.it",
+   "d": "2026-12-17T23:01+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7584,9 +7584,9 @@
   },
   "ferguson|bologna": {
    "k": "out",
-   "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
-   "s": "Fantacalcio",
-   "d": "2026-12-16T19:04+00:00"
+   "t": "Fiorentina-Bologna, Pobega e Ferguson out: le idee di Palladino sui sostituti",
+   "s": "FantaMaster",
+   "d": "2026-12-16T21:06+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7605,12 +7605,6 @@
    "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
    "s": "PianetaFanta.it",
    "d": "2026-12-17T12:45+00:00"
-  },
-  "kolo muani|juventus": {
-   "k": "ok",
-   "t": "Probabili 16ª: rientrano Bastoni e Kolo Muani, out Orsolini",
-   "s": "Eurosport.it",
-   "d": "2026-12-17T15:52+00:00"
   },
   "locatelli|juventus": {
    "k": "dub",
@@ -7650,15 +7644,15 @@
   },
   "neres|napoli": {
    "k": "dub",
-   "t": "Napoli, David Neres da \"Move to Cure\" per curarsi l'infortunio: è lo stesso centro che seguì Lukaku",
-   "s": "Videoinformazioni",
-   "d": "2026-12-17T16:15+00:00"
+   "t": "Infortunio Neres: consulto in Belgio dallo stesso fisioterapista di De Bruyne e Lukaku",
+   "s": "Tutto Napoli",
+   "d": "2026-12-17T19:00+00:00"
   },
   "orsolini|bologna": {
    "k": "out",
-   "t": "Probabili 16ª: rientrano Bastoni e Kolo Muani, out Orsolini",
-   "s": "Eurosport.it",
-   "d": "2026-12-17T15:52+00:00"
+   "t": "Tegola Orsolini, trauma all’emitorace: salta la Fiorentina? Cosa filtra sui tempi di recupero",
+   "s": "1000 Cuori Rossoblu",
+   "d": "2026-12-16T20:39+00:00"
   },
   "perri|torino": {
    "k": "dub",
@@ -7674,9 +7668,9 @@
   },
   "raspadori|atalanta": {
    "k": "dub",
-   "t": "Atalanta, Sarri annuncia turnover col Mjällby: Gaetano recuperato, Raspadori in dubbio",
-   "s": "Bottadiculo",
-   "d": "2026-12-16T13:23+00:00"
+   "t": "Atalanta-Napoli, Raspadori domenica resta in dubbio",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-17T13:56+00:00"
   },
   "rensch|roma": {
    "k": "ok",
@@ -7693,8 +7687,14 @@
   "rowe|atalanta": {
    "k": "dub",
    "t": "Atalanta-Mjällby, Rowe in dubbio: Sulemana verso la seconda da titolare",
-   "s": "Tutto Atalanta",
-   "d": "2026-12-17T00:00+00:00"
+   "s": "Eventi e News",
+   "d": "2026-12-17T04:45+00:00"
+  },
+  "scamacca|atalanta": {
+   "k": "out",
+   "t": "Atalanta Rowe è influenzato possibile forfait col Mjallby Torna Scamacca dal 1’",
+   "s": "Zazoom Social News",
+   "d": "2026-12-16T21:14+00:00"
   },
   "tavares|lazio": {
    "k": "dub",
