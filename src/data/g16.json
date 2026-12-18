@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T15:41:02+01:00",
+ "aggiornato": "2026-12-18T15:54:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7536,15 +7536,21 @@
   },
   "bisseck|inter": {
    "k": "ok",
-   "t": "Live - Inter | Inter, Bisseck ad Appiano anche nel giorno di riposo assieme a Diouf che sta bene, Bastoni ci prova per il Lecce",
-   "s": "Barzacom",
-   "d": "2026-12-17T14:36+00:00"
+   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
+   "s": "PianetaFanta.it",
+   "d": "2026-12-17T12:45+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
+  },
+  "colombo|genoa": {
+   "k": "out",
+   "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
+   "s": "DAZN",
+   "d": "2026-12-17T10:08+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7726,12 +7732,6 @@
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
   },
-  "terracciano|milan": {
-   "k": "dub",
-   "t": "Milan, Estupinan, Terracciano e Loftus-Cheek in dubbio verso il Como",
-   "s": "Fantapazz News",
-   "d": "2026-12-16T14:43+00:00"
-  },
   "thuram|inter": {
    "k": "ok",
    "t": "Lecce-Inter, Chivu recupera Thuram e Bastoni: tre big restano fuori",
@@ -7752,9 +7752,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Juventus, nuovo allarme Yildiz in vista della Roma: il turco è in dubbio",
-   "s": "Siamo la Roma",
-   "d": "2026-12-18T14:20+00:00"
+   "t": "Ultim'ora Juventus, Yildiz in dubbio contro la Roma: la situazione",
+   "s": "Gianluca Di Marzio",
+   "d": "2026-12-18T14:43+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
