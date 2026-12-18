@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T18:14:42+01:00",
+ "aggiornato": "2026-12-18T18:28:51+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7578,10 +7578,10 @@
    "d": "2026-12-16T20:33+00:00"
   },
   "diouf|inter": {
-   "k": "out",
-   "t": "Diouf ko: salta Lecce e Supercoppa, Inter in ansia per il recupero.",
-   "s": "V-news.it",
-   "d": "2026-12-17T23:01+00:00"
+   "k": "dub",
+   "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
+   "s": "Spot and Web",
+   "d": "2026-12-18T05:37+00:00"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -7632,10 +7632,10 @@
    "d": "2026-12-18T16:38+00:00"
   },
   "locatelli|juventus": {
-   "k": "dub",
-   "t": "Juventus | Infortunio Locatelli: annunciati i nuovi tempi di recupero! Stop Ekhator, il motivo",
-   "s": "FantaMaster",
-   "d": "2026-12-17T17:27+00:00"
+   "k": "out",
+   "t": "Juve, Locatelli annuncia i tempi di recupero: \"Con la squadra farò tutto a fine febbraio, inizio marzo\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-17T15:15+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7703,17 +7703,11 @@
    "s": "FantaMaster",
    "d": "2026-12-18T11:50+00:00"
   },
-  "raspadori|atalanta": {
-   "k": "dub",
-   "t": "Atalanta-Napoli, Raspadori domenica resta in dubbio",
-   "s": "Calcio Napoli 1926",
-   "d": "2026-12-17T13:56+00:00"
-  },
   "rensch|roma": {
    "k": "ok",
-   "t": "Infortunio Rensch - L'olandese torna a disposizione per il match contro la Juventus: difficile la maglia da titolare",
-   "s": "Voce Giallorossa",
-   "d": "2026-12-17T07:07+00:00"
+   "t": "Roma-Juventus, ultime da Trigoria: Rensch recuperato ma c’è il ballottaggio con Ghilardi, le condizioni di Hermoso",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-17T06:14+00:00"
   },
   "romano|cagliari": {
    "k": "out",
@@ -7759,9 +7753,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Probabili formazioni Roma Juve | Yildiz in dubbio torna Kolo Muani Ma c’è un’altra sorpresa in attacco le ultime sulle possibili scelte di S",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T16:38+00:00"
+   "t": "Juventus, Yildiz in dubbio per la Roma: le ultime",
+   "s": "SetteCalcio",
+   "d": "2026-12-18T17:16+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
