@@ -1573,7 +1573,7 @@
    "536": "s90",
    "554": "s85",
    "779": "s90",
-   "1852": "r55",
+   "1852": "s55",
    "1870": "s60",
    "2038": "r60",
    "2061": "s80",
@@ -1585,7 +1585,7 @@
    "2170": "s90",
    "2423": "s90",
    "2514": "r35",
-   "2517": "r50",
+   "2517": "s60",
    "2521": "s90",
    "2606": "s90",
    "2741": "s90",
@@ -1598,9 +1598,9 @@
    "4137": "r0",
    "4159": "s70",
    "4179": "r60",
-   "4220": "r50",
+   "4220": "r55",
    "4236": "s90",
-   "4287": "s70",
+   "4287": "r60",
    "4312": "s90",
    "4317": "s90",
    "4409": "s90",
@@ -1946,13 +1946,13 @@
    "7120": "s90",
    "2845": "r5",
    "6638": "r40",
-   "5840": "s55",
+   "5840": "r55",
    "7563": "r60",
    "4664": "s60",
    "6809": "r30",
-   "5131": "s85",
+   "5131": "s80",
    "7162": "r0",
-   "6215": "r55",
+   "6215": "r50",
    "5739": "s90",
    "5295": "s90",
    "6618": "r60",
@@ -2079,12 +2079,12 @@
    "6238": "s90",
    "5757": "s90",
    "4952": "r0",
-   "7469": "s80",
+   "7469": "s90",
    "6917": "s90",
    "6530": "s90",
    "7551": "s90",
    "5998": "r60",
-   "7612": "s60",
+   "7612": "s75",
    "7463": "r5",
    "7560": "r1",
    "7553": "r30",
@@ -2098,7 +2098,7 @@
    "6903": "r50",
    "7550": "r40",
    "7456": "r10",
-   "6204": "s55",
+   "6204": "s75",
    "5820": "r35",
    "5527": "r0",
    "7198": "r55",
@@ -2106,7 +2106,7 @@
    "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:22",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:37",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T16:22:59+01:00",
+ "aggiornato": "2026-12-18T16:37:28+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -6287,15 +6287,15 @@
    "nome": "Kvernadze",
    "r": "A",
    "club": "frosinone",
-   "p": 63,
-   "stato": "bal",
+   "p": 68,
+   "stato": "tit",
    "xfm": 6.87,
    "fm": 7.5,
    "mv": 6.6,
    "rig": 0,
    "g": 3,
    "a": 4,
-   "news": "Ballottaggio (55%).",
+   "news": "Titolare nelle probabili (75%).",
    "pg": 13,
    "min": 1037,
    "xg": 2.8,
@@ -7532,13 +7532,13 @@
    "k": "dub",
    "t": "Qui Bologna: emergenza per Palladino, otto gli indisponibili. Orsolini out, Bernardeschi in dubbio",
    "s": "LaViola.it",
-   "d": "2026-12-18T15:03+00:00"
+   "d": "2026-12-18T15:02+00:00"
   },
   "bisseck|inter": {
    "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-17T12:45+00:00"
+   "t": "Live - Inter | Inter, Bisseck ad Appiano anche nel giorno di riposo assieme a Diouf che sta bene, Bastoni ci prova per il Lecce",
+   "s": "Barzacom",
+   "d": "2026-12-17T14:36+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
@@ -7596,9 +7596,9 @@
   },
   "ferguson|bologna": {
    "k": "out",
-   "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
-   "s": "Fantacalcio",
-   "d": "2026-12-16T19:04+00:00"
+   "t": "Da Bologna: \"Emergenza per Palladino: Miranda e Bernardeschi a rischio, Orsolini e Ferguson out\"",
+   "s": "Labaro Viola",
+   "d": "2026-12-18T13:18+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7617,12 +7617,6 @@
    "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
    "s": "PianetaFanta.it",
    "d": "2026-12-17T12:45+00:00"
-  },
-  "kolo muani|juventus": {
-   "k": "ok",
-   "t": "Probabili 16ª: rientrano Bastoni e Kolo Muani, out Orsolini",
-   "s": "Eurosport.it",
-   "d": "2026-12-17T15:52+00:00"
   },
   "locatelli|juventus": {
    "k": "dub",
@@ -7676,7 +7670,7 @@
    "k": "out",
    "t": "Qui Bologna: emergenza per Palladino, otto gli indisponibili. Orsolini out, Bernardeschi in dubbio",
    "s": "LaViola.it",
-   "d": "2026-12-18T15:03+00:00"
+   "d": "2026-12-18T15:02+00:00"
   },
   "ostigard|genoa": {
    "k": "ok",
@@ -7720,12 +7714,6 @@
    "s": "Eventi e News",
    "d": "2026-12-17T04:45+00:00"
   },
-  "scamacca|atalanta": {
-   "k": "out",
-   "t": "Atalanta Rowe è influenzato possibile forfait col Mjallby Torna Scamacca dal 1’",
-   "s": "Zazoom Social News",
-   "d": "2026-12-16T21:14+00:00"
-  },
   "tavares|lazio": {
    "k": "dub",
    "t": "Lazio, Zaccagni e Tavares in dubbio per il Frosinone: le alternative di Gattuso",
@@ -7737,12 +7725,6 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
-  },
-  "thuram|inter": {
-   "k": "ok",
-   "t": "Lecce-Inter, Chivu recupera Thuram e Bastoni: tre big restano fuori",
-   "s": "365Scores",
-   "d": "2026-12-16T15:30+00:00"
   },
   "wesley|roma": {
    "k": "dub",
@@ -7758,9 +7740,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Juventus, Yildiz salta l'allenamento causa febbre: le ultime news verso Roma",
-   "s": "Sky Sport",
-   "d": "2026-12-18T15:14+00:00"
+   "t": "Roma-Juventus - Yildiz in dubbio per influenza: le ultime",
+   "s": "Voce Giallorossa",
+   "d": "2026-12-18T15:24+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
