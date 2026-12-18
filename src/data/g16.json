@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T14:31:34+01:00",
+ "aggiornato": "2026-12-18T14:45:21+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7594,6 +7594,12 @@
    "s": "Goal.com",
    "d": "2026-12-18T13:13+00:00"
   },
+  "kean|como": {
+   "k": "out",
+   "t": "Clamoroso, Kean ha una prominenza ossea alla tibia che poco dopo si sarebbe fratturata",
+   "s": "FiorentinaUno",
+   "d": "2026-12-18T12:02+00:00"
+  },
   "kessie|atalanta": {
    "k": "ok",
    "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
@@ -7739,10 +7745,10 @@
    "d": "2026-12-18T10:47+00:00"
   },
   "yildiz|juventus": {
-   "k": "out",
-   "t": "Roma-Juventus, Yildiz si candida dal primo minuto: Gasperini squalificato",
-   "s": "Bottadiculo",
-   "d": "2026-12-18T10:28+00:00"
+   "k": "dub",
+   "t": "Juventus, Yildiz ha l'influenza: il turco è in dubbio per la sfida contro la Roma",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-18T13:38+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
