@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T19:52:04+01:00",
+ "aggiornato": "2026-12-18T20:05:56+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7601,12 +7601,6 @@
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
   },
-  "ferguson|bologna": {
-   "k": "out",
-   "t": "Bologna e Fantacalcio, lungo stop per Ferguson: la sua gestione",
-   "s": "Fantacalcio",
-   "d": "2026-12-16T19:04+00:00"
-  },
   "hermoso|roma": {
    "k": "dub",
    "t": "Mancini ko, Hermoso in dubbio: problemi in difesa per la Roma, chi schiererà Gasperini con la Juventus",
@@ -7668,10 +7662,10 @@
    "d": "2026-12-18T15:46+00:00"
   },
   "molina|roma": {
-   "k": "out",
-   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-18T10:02+00:00"
+   "k": "dub",
+   "t": "Roma, infortunio Molina: possibile rientro col Milan",
+   "s": "Fantapazz News",
+   "d": "2026-12-17T14:31+00:00"
   },
   "neres|napoli": {
    "k": "ok",
@@ -7759,9 +7753,9 @@
   },
   "zaccagni|lazio": {
    "k": "dub",
-   "t": "Fantacalcio, Lazio: problema al ginocchio per Zaccagni. In dubbio per il Frosinone",
-   "s": "Chiamarsi Bomber",
-   "d": "2026-12-18T07:34+00:00"
+   "t": "Zaccagni in dubbio per Lazio-Frosinone: le scelte al fanta",
+   "s": "Fantamagazine",
+   "d": "2026-12-17T15:07+00:00"
   }
  }
 }
