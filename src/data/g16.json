@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T12:54:58+01:00",
+ "aggiornato": "2026-12-18T13:08:39+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7588,12 +7588,6 @@
    "s": "Fantacalcio",
    "d": "2026-12-16T19:04+00:00"
   },
-  "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Pedro Gonçalves in dubbio per Napoli-Fiorentina: affaticamento",
-   "s": "Tu Futbolero",
-   "d": "2026-12-16T12:03+00:00"
-  },
   "hermoso|roma": {
    "k": "dub",
    "t": "Infortunio Hermoso, in dubbio per Roma-Juve: le condizioni del difensore",
@@ -7602,9 +7596,9 @@
   },
   "kean|como": {
    "k": "out",
-   "t": "Como, ancora lontano il rientro di Kean: i tempi di recupero",
-   "s": "DirettaFanta",
-   "d": "2026-12-17T09:19+00:00"
+   "t": "Clamoroso, Kean ha una prominenza ossea alla tibia che poco dopo si sarebbe fratturata",
+   "s": "FiorentinaUno",
+   "d": "2026-12-18T12:02+00:00"
   },
   "kessie|atalanta": {
    "k": "ok",
@@ -7638,9 +7632,9 @@
   },
   "mina|cagliari": {
    "k": "ok",
-   "t": "Cagliari, da Mina a Lieta: chi recupera e chi no contro il Torino",
-   "s": "Toro.it",
-   "d": "2026-12-18T09:23+00:00"
+   "t": "Ultimissime Cagliari LIVE: finisce l’era Giulini! Gupta al lavoro! Mina torna in gruppo e punta il Torino",
+   "s": "Cagliari News 24",
+   "d": "2026-12-18T11:25+00:00"
   },
   "miranda|bologna": {
    "k": "dub",
@@ -7650,9 +7644,9 @@
   },
   "molina|roma": {
    "k": "out",
-   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-18T10:02+00:00"
+   "t": "Molina verso lo stop: oggi la risonanza. Ma contro la Juventus tornerà Rensch",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-18T00:06+00:00"
   },
   "neres|napoli": {
    "k": "dub",
