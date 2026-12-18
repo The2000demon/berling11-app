@@ -1918,9 +1918,9 @@
    "6149": "r30",
    "7615": "r40",
    "7581": "r15",
-   "7276": "r55",
+   "7276": "r60",
    "7138": "r60",
-   "7628": "r40",
+   "7628": "r50",
    "6207": "s55",
    "7536": "r15",
    "7213": "s60",
@@ -1937,7 +1937,7 @@
    "7410": "r50",
    "6827": "r40",
    "5694": "r55",
-   "7255": "r60",
+   "7255": "r0",
    "5603": "r0",
    "7294": "r0",
    "5449": "r0",
@@ -2107,7 +2107,7 @@
    "7610": "r30",
    "7672": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 19:51",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 20:47",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T20:19:45+01:00",
+ "aggiornato": "2026-12-18T20:47:32+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7569,7 +7569,7 @@
    "k": "out",
    "t": "Napoli gli esami confermano la lesione per Giovane Aggiornamenti su Neres e De Bruyne",
    "s": "Zazoom Social News",
-   "d": "2026-12-18T15:58+00:00"
+   "d": "2026-12-18T15:56+00:00"
   },
   "diego carlos|parma": {
    "k": "out",
