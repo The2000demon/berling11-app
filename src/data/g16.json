@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T19:10:24+01:00",
+ "aggiornato": "2026-12-18T19:24:15+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7586,8 +7586,8 @@
   "dovbyk|bologna": {
    "k": "dub",
    "t": "Bologna, nuovo infortunio per Dovbyk: salta la Fiorentina, l’esito degli esami",
-   "s": "Calciomercato",
-   "d": "2026-12-18T15:47+00:00"
+   "s": "Eventi e News",
+   "d": "2026-12-18T16:30+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7612,6 +7612,12 @@
    "t": "Mancini ko, Hermoso in dubbio: problemi in difesa per la Roma, chi schiererà Gasperini con la Juventus",
    "s": "Goal.com",
    "d": "2026-12-18T13:13+00:00"
+  },
+  "kean|como": {
+   "k": "out",
+   "t": "Clamoroso, Kean ha una prominenza ossea alla tibia che poco dopo si sarebbe fratturata",
+   "s": "FiorentinaUno",
+   "d": "2026-12-18T12:02+00:00"
   },
   "kessie|atalanta": {
    "k": "ok",
@@ -7681,9 +7687,9 @@
   },
   "ostigard|genoa": {
    "k": "ok",
-   "t": "De Rossi fa il punto sul Genoa: Ostigard recuperato e novità sul mercato di gennaio",
-   "s": "SpazioCalcio.it",
-   "d": "2026-12-18T15:00+00:00"
+   "t": "Ostigard recuperato, De Rossi guarda al calendario: c'è anche il Cagliari",
+   "s": "Tutto Cagliari",
+   "d": "2026-12-18T14:15+00:00"
   },
   "perri|torino": {
    "k": "dub",
@@ -7696,6 +7702,12 @@
    "t": "Milan, infortunio Rabiot: cambiano i tempi di recupero!",
    "s": "FantaMaster",
    "d": "2026-12-18T11:50+00:00"
+  },
+  "raspadori|atalanta": {
+   "k": "dub",
+   "t": "Atalanta-Napoli, Raspadori domenica resta in dubbio",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-17T13:56+00:00"
   },
   "rensch|roma": {
    "k": "ok",
@@ -7753,9 +7765,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Juventus, Yildiz in dubbio per la Roma: le ultime",
-   "s": "SetteCalcio",
-   "d": "2026-12-18T17:16+00:00"
+   "t": "Verso Roma-Juventus, Yildiz in dubbio per il big match. Il motivo",
+   "s": "Romanews.eu",
+   "d": "2026-12-18T18:12+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
