@@ -1575,7 +1575,7 @@
    "779": "s90",
    "1852": "r55",
    "1870": "s60",
-   "2038": "r55",
+   "2038": "r60",
    "2061": "s80",
    "2077": "r60",
    "2134": "s90",
@@ -1594,7 +1594,7 @@
    "2814": "s70",
    "2816": "s80",
    "2832": "r55",
-   "2848": "s90",
+   "2848": "s55",
    "4137": "r0",
    "4159": "s70",
    "4179": "r60",
@@ -1673,7 +1673,7 @@
    "6664": "r0",
    "6669": "r50",
    "6672": "s90",
-   "6675": "r30",
+   "6675": "r0",
    "6684": "s90",
    "6752": "s90",
    "6833": "s60",
@@ -1841,19 +1841,19 @@
    "7533": "r1",
    "5678": "r0",
    "7627": "r0",
-   "6320": "s80",
+   "6320": "s90",
    "7012": "r0",
    "6191": "s80",
    "6398": "s90",
    "6556": "s90",
    "632": "s60",
    "7534": "r1",
-   "6319": "r55",
+   "6319": "r50",
    "2263": "r30",
-   "2728": "r50",
+   "2728": "r40",
    "4817": "r20",
-   "4459": "s60",
-   "333": "r40",
+   "4459": "s90",
+   "333": "r35",
    "7345": "r10",
    "5500": "r55",
    "5841": "s90",
@@ -2106,7 +2106,7 @@
    "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 15:26",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 16:08",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T15:54:54+01:00",
+ "aggiornato": "2026-12-18T16:09:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5957,7 +5957,7 @@
    "nome": "Doekhi",
    "r": "D",
    "club": "lazio",
-   "p": 72,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.18,
    "fm": 6.4,
@@ -5965,7 +5965,7 @@
    "rig": 0,
    "g": 0,
    "a": 1,
-   "news": "Titolare nelle probabili (80%).",
+   "news": "Titolare nelle probabili (90%).",
    "pg": 7,
    "min": 569,
    "xg": 1,
@@ -6089,15 +6089,15 @@
    "nome": "Zaccagni",
    "r": "C",
    "club": "lazio",
-   "p": 50,
-   "stato": "dub",
+   "p": 66,
+   "stato": "bal",
    "xfm": 7.11,
    "fm": 7.5,
    "mv": 6.5,
    "rig": 1,
    "g": 3,
    "a": 7,
-   "news": "In dubbio: contusione al collaterale del ginocchio, in dubbio dal 1' a Frosinone",
+   "news": "Ballottaggio (60%).",
    "pg": 12,
    "min": 990,
    "xg": 4.3,
@@ -7530,9 +7530,9 @@
   },
   "bernardeschi|bologna": {
    "k": "dub",
-   "t": "Da Bologna: \"Emergenza per Palladino: Miranda e Bernardeschi a rischio, Orsolini e Ferguson out\"",
-   "s": "Labaro Viola",
-   "d": "2026-12-18T13:18+00:00"
+   "t": "Qui Bologna: emergenza per Palladino, otto gli indisponibili. Orsolini out, Bernardeschi in dubbio",
+   "s": "LaViola.it",
+   "d": "2026-12-18T15:03+00:00"
   },
   "bisseck|inter": {
    "k": "ok",
@@ -7575,6 +7575,12 @@
    "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
    "s": "Spot and Web",
    "d": "2026-12-18T05:37+00:00"
+  },
+  "dovbyk|bologna": {
+   "k": "out",
+   "t": "Bologna, Palladino: “Siamo in piena emergenza ma nessun alibi! Miranda recuperato, Dovbyk out”",
+   "s": "DirettaFanta",
+   "d": "2026-12-18T14:56+00:00"
   },
   "dybala|roma": {
    "k": "dub",
@@ -7649,10 +7655,10 @@
    "d": "2026-12-18T11:25+00:00"
   },
   "miranda|bologna": {
-   "k": "dub",
-   "t": "Da Bologna: \"Emergenza per Palladino: Miranda e Bernardeschi a rischio, Orsolini e Ferguson out\"",
-   "s": "Labaro Viola",
-   "d": "2026-12-18T13:18+00:00"
+   "k": "ok",
+   "t": "Bologna, Palladino: “Siamo in piena emergenza ma nessun alibi! Miranda recuperato, Dovbyk out”",
+   "s": "DirettaFanta",
+   "d": "2026-12-18T14:56+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7668,9 +7674,9 @@
   },
   "orsolini|bologna": {
    "k": "out",
-   "t": "Da Bologna: \"Emergenza per Palladino: Miranda e Bernardeschi a rischio, Orsolini e Ferguson out\"",
-   "s": "Labaro Viola",
-   "d": "2026-12-18T13:18+00:00"
+   "t": "Qui Bologna: emergenza per Palladino, otto gli indisponibili. Orsolini out, Bernardeschi in dubbio",
+   "s": "LaViola.it",
+   "d": "2026-12-18T15:03+00:00"
   },
   "ostigard|genoa": {
    "k": "ok",
