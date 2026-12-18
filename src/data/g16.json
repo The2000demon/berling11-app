@@ -2074,7 +2074,7 @@
    "7092": "r30",
    "7208": "r40",
    "6783": "r55",
-   "7652": "r30",
+   "7652": "r15",
    "6415": "s90",
    "6238": "s90",
    "5757": "s90",
@@ -2103,10 +2103,10 @@
    "5527": "r0",
    "7198": "r55",
    "5637": "r0",
-   "7272": "r0",
+   "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 11:31",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 12:26",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T12:13:18+01:00",
+ "aggiornato": "2026-12-18T12:27:00+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7536,27 +7536,15 @@
   },
   "bisseck|inter": {
    "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-17T12:45+00:00"
+   "t": "Live - Inter | Inter, Bisseck ad Appiano anche nel giorno di riposo assieme a Diouf che sta bene, Bastoni ci prova per il Lecce",
+   "s": "Barzacom",
+   "d": "2026-12-17T14:36+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
-  },
-  "calhanoglu|inter": {
-   "k": "dub",
-   "t": "Inter, Bastoni, Calhanoglu e Carlos Augusto in dubbio per il Lecce",
-   "s": "Fantapazz News",
-   "d": "2026-12-16T11:20+00:00"
-  },
-  "carlos augusto|inter": {
-   "k": "dub",
-   "t": "Inter, Bastoni, Calhanoglu e Carlos Augusto in dubbio per il Lecce",
-   "s": "Fantapazz News",
-   "d": "2026-12-16T11:20+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7649,10 +7637,10 @@
    "d": "2026-12-18T10:22+00:00"
   },
   "mina|cagliari": {
-   "k": "ok",
-   "t": "Cagliari, da Mina a Lieta: chi recupera e chi no contro il Torino",
-   "s": "Toro.it",
-   "d": "2026-12-18T09:23+00:00"
+   "k": "dub",
+   "t": "CAGLIARI - Contro il Torino ritorna Deiola, Mina in dubbio, ancora fuori lo squalificato Mendy",
+   "s": "Napoli Magazine",
+   "d": "2026-12-18T06:15+00:00"
   },
   "miranda|bologna": {
    "k": "dub",
