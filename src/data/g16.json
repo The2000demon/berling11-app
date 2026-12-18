@@ -1632,7 +1632,7 @@
    "5620": "r0",
    "5641": "s60",
    "5675": "s80",
-   "5680": "r40",
+   "5680": "r50",
    "5687": "s60",
    "5695": "r60",
    "5701": "s90",
@@ -1700,7 +1700,7 @@
    "7337": "r5",
    "7351": "r60",
    "7414": "r60",
-   "7436": "r55",
+   "7436": "r60",
    "7472": "s90",
    "7529": "r40",
    "7547": "r55",
@@ -2049,7 +2049,7 @@
    "6039": "r0",
    "827": "r0",
    "5562": "r0",
-   "6434": "r60",
+   "6434": "r25",
    "7603": "r0",
    "6659": "r40",
    "5838": "r0",
@@ -2106,7 +2106,7 @@
    "7272": "r30",
    "7610": "r0"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 15:12",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 15:26",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T15:13:00+01:00",
+ "aggiornato": "2026-12-18T15:26:57+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7666,6 +7666,12 @@
    "s": "Labaro Viola",
    "d": "2026-12-18T13:18+00:00"
   },
+  "ostigard|genoa": {
+   "k": "ok",
+   "t": "Ostigard recuperato, De Rossi guarda al calendario: c'è anche il Cagliari",
+   "s": "Tutto Cagliari",
+   "d": "2026-12-18T14:15+00:00"
+  },
   "perri|torino": {
    "k": "dub",
    "t": "Torino, infortunio Perri: le sensazioni sul rientro nella 16^ giornata",
@@ -7746,9 +7752,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Kenan Yildiz, influenza: è in dubbio per Juventus-Roma",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T13:56+00:00"
+   "t": "Juventus, nuovo allarme Yildiz in vista della Roma: il turco è in dubbio",
+   "s": "Siamo la Roma",
+   "d": "2026-12-18T14:20+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
