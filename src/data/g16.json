@@ -5677,7 +5677,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-18T11:45:41+01:00",
+ "aggiornato": "2026-12-18T11:59:30+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7522,12 +7522,6 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
-  "barella|inter": {
-   "k": "dub",
-   "t": "Napoli, infortunio per Giovane in Coppa Italia: fuori in barella. Problemi anche per Anguissa",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-17T00:38+00:00"
-  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
@@ -7547,7 +7541,7 @@
    "d": "2026-12-17T14:36+00:00"
   },
   "bowie|sassuolo": {
-   "k": "out",
+   "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
@@ -7557,12 +7551,6 @@
    "t": "Inter, Bastoni, Calhanoglu e Carlos Augusto in dubbio per il Lecce",
    "s": "Fantapazz News",
    "d": "2026-12-16T11:20+00:00"
-  },
-  "calo|frosinone": {
-   "k": "out",
-   "t": "Stellantis, fornitori sotto pressione tra stop e calo delle commesse",
-   "s": "Studio90 Italia",
-   "d": "2026-12-16T22:48+00:00"
   },
   "carlos augusto|inter": {
    "k": "dub",
@@ -7575,12 +7563,6 @@
    "t": "Squalificati e indisponibili Torino 2026/27: infortunati e tempi di recupero, Comuzzo squalificato",
    "s": "DAZN",
    "d": "2026-12-17T15:16+00:00"
-  },
-  "davis|udinese": {
-   "k": "out",
-   "t": "Fantacalcio, Cacciamani torna per il Cagliari: Davis fuori fino a febbraio, Romero recuperato",
-   "s": "Bottadiculo",
-   "d": "2026-12-16T22:28+00:00"
   },
   "de bruyne|napoli": {
    "k": "dub",
@@ -7607,7 +7589,7 @@
    "d": "2026-12-17T08:11+00:00"
   },
   "esposito|sassuolo": {
-   "k": "out",
+   "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
@@ -7656,12 +7638,12 @@
   },
   "malen|roma": {
    "k": "out",
-   "t": "Roma-Juve, probabili formazioni e dove vederla. Gasp (squalificato) si affida a Malen, Spalletti punta su Woltemade",
-   "s": "Il Messaggero",
-   "d": "2026-12-18T08:47+00:00"
+   "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T10:47+00:00"
   },
   "mctominay|napoli": {
-   "k": "out",
+   "k": "ok",
    "t": "McTominay squalificato tre giornate in Coppa Italia: disponibile per Bergamo",
    "s": "Notizie Napoli Calcio",
    "d": "2026-12-18T10:22+00:00"
@@ -7684,17 +7666,11 @@
    "s": "IlRomanista.eu",
    "d": "2026-12-18T00:06+00:00"
   },
-  "mora|roma": {
-   "k": "out",
-   "t": "Hockey A1, Blue Factor Castiglione ko al Casa Mora: il Monza passa 2-1 tra le polemiche",
-   "s": "Maremma News",
-   "d": "2026-12-17T14:15+00:00"
-  },
   "neres|napoli": {
    "k": "dub",
-   "t": "Serie A, Mina recupera per il Torino: Neres si ferma ancora, Ekhator in dubbio",
-   "s": "Bottadiculo",
-   "d": "2026-12-17T19:23+00:00"
+   "t": "Infortunio Neres: consulto in Belgio dallo stesso fisioterapista di De Bruyne e Lukaku",
+   "s": "Tutto Napoli",
+   "d": "2026-12-17T19:00+00:00"
   },
   "orsolini|bologna": {
    "k": "out",
@@ -7707,12 +7683,6 @@
    "t": "Torino, infortunio Perri: le sensazioni sul rientro nella 16^ giornata",
    "s": "FantaMaster",
    "d": "2026-12-16T18:49+00:00"
-  },
-  "piccoli|bologna": {
-   "k": "out",
-   "t": "Bologna Kimi Antonelli visita i piccoli pazienti del Sant' Orsola L' ospedale | Un pit stop davvero speciale con una sola missione | portare",
-   "s": "Zazoom Social News",
-   "d": "2026-12-17T21:04+00:00"
   },
   "rabiot|milan": {
    "k": "out",
@@ -7779,6 +7749,12 @@
    "t": "Wesley punta al Milan del 9 gennaio dopo l'infortunio",
    "s": "Tu Futbolero",
    "d": "2026-12-17T07:57+00:00"
+  },
+  "woltemade|juventus": {
+   "k": "out",
+   "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T10:47+00:00"
   },
   "yildiz|juventus": {
    "k": "out",
