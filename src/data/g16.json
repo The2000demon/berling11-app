@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T17:35:51+01:00",
+ "aggiornato": "2026-12-19T17:49:41+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7551,10 +7551,10 @@
    "d": "2026-12-19T16:01+00:00"
   },
   "bernardeschi|bologna": {
-   "k": "dub",
-   "t": "Fiorentina-Bologna Orsolini dimesso: Miranda in gruppo, Bernardeschi in differenziato",
-   "s": "Vu Nere Bologna",
-   "d": "2026-12-18T16:08+00:00"
+   "k": "ok",
+   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
+   "s": "Labaro Viola",
+   "d": "2026-12-19T14:26+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
@@ -7678,9 +7678,15 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
-   "s": "SpazioCalcio.it",
-   "d": "2026-12-19T05:00+00:00"
+   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
+   "s": "Labaro Viola",
+   "d": "2026-12-19T14:26+00:00"
+  },
+  "molina|roma": {
+   "k": "out",
+   "t": "C’è lesione per Molina, out 3 settimane. Per Rensch lavoro parziale in gruppo",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-18T16:31+00:00"
   },
   "neres|napoli": {
    "k": "ok",
@@ -7735,6 +7741,12 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
    "k": "dub",
