@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T11:21:53+01:00",
+ "aggiornato": "2026-12-19T11:35:42+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7523,12 +7523,6 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
-  "barella|inter": {
-   "k": "out",
-   "t": "Segna ancora Barella: è un gol che sa di ko, Lecce sotto 0-3 al 43'",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-18T20:29+00:00"
-  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
@@ -7657,9 +7651,9 @@
   },
   "neres|napoli": {
    "k": "ok",
-   "t": "Neres recuperato per Atalanta-Napoli! E Allegri può ritrovare un altro big",
-   "s": "Tutto Napoli",
-   "d": "2026-12-19T09:50+00:00"
+   "t": "Neres recuperato: sarà a disposizione per Atalanta-Napoli",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T10:14+00:00"
   },
   "orsolini|bologna": {
    "k": "ok",
@@ -7675,9 +7669,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
-   "s": "Fantacalcio",
-   "d": "2026-12-19T08:08+00:00"
+   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T08:01+00:00"
   },
   "rabiot|milan": {
    "k": "out",
