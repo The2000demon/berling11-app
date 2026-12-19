@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T19:12:28+01:00",
+ "aggiornato": "2026-12-19T19:26:19+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7624,9 +7624,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan-Como | Gila fuori in barella e in lacrime; Chalobah mura Cisse in angolo Diretta 0-0",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T18:09+00:00"
+   "t": "Milan, Gila esce in barella contro il Como. Probabile stop lungo per il centrale",
+   "s": "Firenze Viola",
+   "d": "2026-12-19T18:20+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7678,9 +7678,9 @@
   },
   "mina|cagliari": {
    "k": "ok",
-   "t": "Cagliari, Pisacane: \"Mina è recuperato. Giulini è speciale per me...\"",
-   "s": "Fantacalcio",
-   "d": "2026-12-19T11:40+00:00"
+   "t": "Pisacane: \"Mina è recuperato. Giulini sarà sempre un punto di riferimento. C'è feeling con la nuova proprietà\"",
+   "s": "Tutto Cagliari",
+   "d": "2026-12-19T11:45+00:00"
   },
   "miranda|bologna": {
    "k": "out",
@@ -7745,7 +7745,7 @@
   "rrahmani|napoli": {
    "k": "out",
    "t": "Napoli, non è un infortunio: il vero motivo dell’assenza di Rrahmani",
-   "s": "www.chiamarsibomber.com",
+   "s": "Chiamarsi Bomber",
    "d": "2026-12-19T17:51+00:00"
   },
   "simeone|torino": {
@@ -7759,6 +7759,12 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
    "k": "dub",
