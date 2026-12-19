@@ -2106,9 +2106,10 @@
    "7272": "r30",
    "7610": "r30",
    "7672": "r15",
-   "6125": "r5"
+   "6125": "r5",
+   "7635": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 16:53",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 17:07",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5679,7 +5680,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T16:54:23+01:00",
+ "aggiornato": "2026-12-19T17:08:13+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5804,11 +5805,11 @@
   "cagliari",
   "torino",
   "monza",
+  "sassuolo",
   "lecce",
   "fiorentina",
-  "sassuolo",
-  "parma",
   "venezia",
+  "parma",
   "udinese"
  ],
  "salvata": {
@@ -7544,9 +7545,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Sassuolo-Parma, Berardi squalificato e Almqvist in dubbio Per il 17º turno",
-   "s": "Fantapazz News",
-   "d": "2026-12-19T15:44+00:00"
+   "t": "Sassuolo, Berardi salterà l'Inter per squalifica. Ecco cos'è successo",
+   "s": "Calciomercato",
+   "d": "2026-12-19T15:58+00:00"
   },
   "bernardeschi|bologna": {
    "k": "dub",
@@ -7662,6 +7663,12 @@
    "s": "SpazioCalcio.it",
    "d": "2026-12-19T05:00+00:00"
   },
+  "molina|roma": {
+   "k": "out",
+   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
+   "s": "Corriere Giallorosso",
+   "d": "2026-12-18T10:02+00:00"
+  },
   "neres|napoli": {
    "k": "ok",
    "t": "Atalanta-Napoli, Neres torna in gruppo ed è a disposizione. De Bruyne a parte, e c’è l’infortunio di Giovane",
@@ -7715,6 +7722,12 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
    "k": "dub",
