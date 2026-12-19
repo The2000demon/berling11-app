@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T19:54:31+01:00",
+ "aggiornato": "2026-12-19T20:08:21+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7546,9 +7546,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Berardi salta l’Inter: quinto giallo e squalifica per l’attaccante del Sassuolo",
-   "s": "Bottadiculo",
-   "d": "2026-12-19T17:23+00:00"
+   "t": "L'Inter U20 pareggia contro il Milan. Berardi salterà l'Inter per squalifica: le top news delle 20",
+   "s": "L'Interista",
+   "d": "2026-12-19T19:00+00:00"
   },
   "bernardeschi|bologna": {
    "k": "out",
@@ -7595,7 +7595,7 @@
   "diouf|inter": {
    "k": "dub",
    "t": "Inter, infortunio per Diouf: salta il Lecce, Supercoppa a rischio. Come sta e quando torna",
-   "s": "Spot and Web",
+   "s": "ilQuaderno",
    "d": "2026-12-18T05:37+00:00"
   },
   "dovbyk|bologna": {
@@ -7760,12 +7760,6 @@
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
   },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
-  },
   "wesley|roma": {
    "k": "dub",
    "t": "Infortunati Roma | Wesley, Mancini, Pellegrini, Molina: i tempi di recupero",
@@ -7779,10 +7773,10 @@
    "d": "2026-12-18T11:01+00:00"
   },
   "yildiz|juventus": {
-   "k": "ok",
-   "t": "Juventus, Yildiz torna in gruppo. Turnover con il Monza",
-   "s": "IlRomanista.eu",
-   "d": "2026-12-19T16:32+00:00"
+   "k": "out",
+   "t": "Roma-Juventus, formazioni ufficiali: Dybala titolare, Yildiz out",
+   "s": "StadioSport.it",
+   "d": "2026-12-19T18:55+00:00"
   }
  }
 }
