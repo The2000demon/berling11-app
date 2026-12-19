@@ -1662,7 +1662,7 @@
    "6462": "s90",
    "6482": "s100",
    "6495": "r0",
-   "6496": "r60",
+   "6496": "s80",
    "6519": "r50",
    "6531": "s80",
    "6534": "s75",
@@ -1681,7 +1681,7 @@
    "6869": "s90",
    "6875": "s90",
    "6884": "s55",
-   "6893": "r40",
+   "6893": "r55",
    "6908": "s60",
    "6956": "s65",
    "6966": "s80",
@@ -1819,7 +1819,7 @@
    "7669": "r25",
    "5036": "s60",
    "7127": "r0",
-   "6678": "r55",
+   "6678": "r50",
    "2525": "s85",
    "5498": "s80",
    "5298": "r0",
@@ -1955,14 +1955,14 @@
    "6215": "r25",
    "5739": "s90",
    "5295": "s90",
-   "6618": "r60",
+   "6618": "s55",
    "6813": "r5",
-   "4751": "s55",
+   "4751": "r55",
    "7525": "r55",
    "5812": "r30",
    "7203": "r60",
    "7572": "r25",
-   "7618": "s90",
+   "7618": "r60",
    "572": "r0",
    "2724": "r0",
    "7223": "r0",
@@ -2108,7 +2108,7 @@
    "7672": "r15",
    "6125": "r5"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 14:07",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 14:21",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5679,7 +5679,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T14:07:52+01:00",
+ "aggiornato": "2026-12-19T14:21:41+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7616,9 +7616,9 @@
   },
   "kevin carlos|cagliari": {
    "k": "out",
-   "t": "Kevin Carlos non convocato: problema al ginocchio per il Cagliari",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T12:42+00:00"
+   "t": "Si ferma Kevin Carlos! Nuovo guaio per il Cagliari, l’attaccante salta la sfida di Torino",
+   "s": "Cagliari News 24",
+   "d": "2026-12-19T13:10+00:00"
   },
   "kolo muani|juventus": {
    "k": "out",
@@ -7645,10 +7645,10 @@
    "d": "2026-12-19T04:04+00:00"
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "Torino-Cagliari, le possibili scelte di Pisacane: Mina in dubbio, due ballottaggi aperti",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-18T16:24+00:00"
+   "k": "ok",
+   "t": "Cagliari, Pisacane: \"Mina è recuperato. Giulini è speciale per me...\"",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T11:40+00:00"
   },
   "miranda|bologna": {
    "k": "ok",
@@ -7696,7 +7696,7 @@
    "k": "dub",
    "t": "CDS - Atalanta, Raspadori in dubbio per il match con il Napoli, ecco la situazione",
    "s": "Napoli Magazine",
-   "d": "2026-12-19T03:00+00:00"
+   "d": "2026-12-19T12:54+00:00"
   },
   "rensch|roma": {
    "k": "ok",
