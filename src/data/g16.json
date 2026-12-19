@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T00:32:20+01:00",
+ "aggiornato": "2026-12-20T00:46:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7568,6 +7568,12 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
+  "chalobah|como": {
+   "k": "dub",
+   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-19T20:23+00:00"
+  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
@@ -7618,9 +7624,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila, il match analyst attacca gli staff di Lazio e Milan: \"Devono averlo sulla coscienza!\" E cita 4 episodi",
-   "s": "Tribuna.com",
-   "d": "2026-12-19T23:19+00:00"
+   "t": "Milan-Como, grave infortunio e lacrime per Gila: il difensore rossonero lascia il campo in barella",
+   "s": "Terzo Tempo Sport Magazine",
+   "d": "2026-12-19T23:22+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7654,9 +7660,9 @@
   },
   "maignan|milan": {
    "k": "dub",
-   "t": "Maignan punta il dito contro Marinelli per l'infortunio di Gila: \"Non sarebbe successo se...\"",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-19T19:45+00:00"
+   "t": "Perché lo sfogo di Maignan sull'infortunio di Gila? Prima del dramma, calcioni e botte da orbi del Como impuniti!",
+   "s": "Tribuna.com",
+   "d": "2026-12-19T22:31+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7718,6 +7724,12 @@
    "s": "Fantacalcio",
    "d": "2026-12-19T08:08+00:00"
   },
+  "pulisic|milan": {
+   "k": "dub",
+   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic fa 5️⃣0️⃣!",
+   "s": "OneFootball",
+   "d": "2026-12-19T18:25+00:00"
+  },
   "rabiot|milan": {
    "k": "dub",
    "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
@@ -7759,6 +7771,12 @@
    "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
    "s": "www.egnews.it",
    "d": "2026-12-19T09:38+00:00"
+  },
+  "wesley|roma": {
+   "k": "out",
+   "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
+   "s": "RTN Web Radio-TV",
+   "d": "2026-12-19T21:13+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
