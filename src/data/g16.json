@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T11:08:03+01:00",
+ "aggiornato": "2026-12-19T11:21:53+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7559,12 +7559,6 @@
    "s": "Modena Noi",
    "d": "2026-12-19T09:12+00:00"
   },
-  "colombo|genoa": {
-   "k": "out",
-   "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
-   "s": "DAZN",
-   "d": "2026-12-17T10:08+00:00"
-  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Squalificati e indisponibili Torino 2026/27: infortunati e tempi di recupero, Comuzzo squalificato",
@@ -7595,6 +7589,12 @@
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
   },
+  "ferguson|bologna": {
+   "k": "out",
+   "t": "Fiorentina-Bologna, Pobega squalificato e Ferguson in dubbio",
+   "s": "365Scores",
+   "d": "2026-12-19T09:41+00:00"
+  },
   "hermoso|roma": {
    "k": "out",
    "t": "Roma-Juve, Hermoso in dubbio: per Gasperini non è un dettaglio",
@@ -7612,6 +7612,12 @@
    "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
    "s": "PianetaFanta.it",
    "d": "2026-12-17T12:45+00:00"
+  },
+  "kolo muani|juventus": {
+   "k": "out",
+   "t": "Roma-Juve, i convocati di Spalletti: out Yildiz, torna Kolo Muani dopo la squalifica",
+   "s": "Forzaroma.info",
+   "d": "2026-12-19T09:21+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7669,9 +7675,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T08:01+00:00"
+   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T08:08+00:00"
   },
   "rabiot|milan": {
    "k": "out",
