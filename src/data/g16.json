@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T23:37:10+01:00",
+ "aggiornato": "2026-12-19T23:50:59+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7623,10 +7623,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Calcio, per Gila rotula e tendine ko. Amorim: “Senza di lui siamo una squadra diversa”",
-   "s": "RaiNews",
-   "d": "2026-12-19T22:10+00:00"
+   "k": "dub",
+   "t": "FLASH | Milan-Como, allarme Gila: esce in barella, brutto infortunio al ginocchio",
+   "s": "FantaMaster",
+   "d": "2026-12-19T22:28+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7635,10 +7635,10 @@
    "d": "2026-12-19T11:06+00:00"
   },
   "hermoso|roma": {
-   "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
+   "k": "dub",
+   "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
+   "s": "FantaMaster",
+   "d": "2026-12-19T20:49+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7663,12 +7663,6 @@
    "t": "Perché lo sfogo di Maignan sull'infortunio di Gila? Prima del dramma, calcioni e botte da orbi del Como impuniti!",
    "s": "Tribuna.com",
    "d": "2026-12-19T22:31+00:00"
-  },
-  "malen|roma": {
-   "k": "out",
-   "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T11:01+00:00"
   },
   "mancini|roma": {
    "k": "out",
@@ -7738,9 +7732,9 @@
   },
   "raspadori|atalanta": {
    "k": "dub",
-   "t": "CDS - Atalanta, Raspadori in dubbio per il match con il Napoli, ecco la situazione",
-   "s": "Napoli Magazine",
-   "d": "2026-12-19T12:54+00:00"
+   "t": "Atalanta, le ultime da Zingonia: Raspadori parzialmente in gruppo, due giocatori a parte",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-19T22:22+00:00"
   },
   "rensch|roma": {
    "k": "ok",
@@ -7765,12 +7759,6 @@
    "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
    "s": "Forzaroma.info",
    "d": "2026-12-19T19:35+00:00"
-  },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
