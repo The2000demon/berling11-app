@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T08:21:51+01:00",
+ "aggiornato": "2026-12-19T08:49:31+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7663,9 +7663,9 @@
   },
   "neres|napoli": {
    "k": "ok",
-   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
-   "s": "Bottadiculo",
-   "d": "2026-12-18T17:23+00:00"
+   "t": "IL MATTINO - Napoli, recuperato Neres: sarà a disposizione per il match contro l'Atalanta",
+   "s": "Napoli Magazine",
+   "d": "2026-12-19T07:37+00:00"
   },
   "orsolini|bologna": {
    "k": "ok",
@@ -7678,6 +7678,12 @@
    "t": "Ostigard recuperato, De Rossi guarda al calendario: c'è anche il Cagliari",
    "s": "Tutto Cagliari",
    "d": "2026-12-18T14:15+00:00"
+  },
+  "perri|torino": {
+   "k": "ok",
+   "t": "Torino-Cagliari, Perri recuperato. Rebus in attacco per Abate: Pellegri in ascesa, Simeone scalpita",
+   "s": "Tutto Cagliari",
+   "d": "2026-12-19T07:15+00:00"
   },
   "rabiot|milan": {
    "k": "out",
