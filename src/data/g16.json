@@ -5679,7 +5679,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T15:31:05+01:00",
+ "aggiornato": "2026-12-19T15:44:53+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7549,16 +7549,10 @@
    "d": "2026-12-19T11:06+00:00"
   },
   "bernardeschi|bologna": {
-   "k": "dub",
-   "t": "Fiorentina-Bologna Orsolini dimesso: Miranda in gruppo, Bernardeschi in differenziato",
-   "s": "Vu Nere Bologna",
-   "d": "2026-12-18T16:08+00:00"
-  },
-  "bisseck|inter": {
    "k": "ok",
-   "t": "Live - Inter | Inter, Bisseck ad Appiano anche nel giorno di riposo assieme a Diouf che sta bene, Bastoni ci prova per il Lecce",
-   "s": "Barzacom",
-   "d": "2026-12-17T14:36+00:00"
+   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
+   "s": "Labaro Viola",
+   "d": "2026-12-19T14:26+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
@@ -7670,9 +7664,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
-   "s": "SpazioCalcio.it",
-   "d": "2026-12-19T05:00+00:00"
+   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
+   "s": "Labaro Viola",
+   "d": "2026-12-19T14:26+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7721,12 +7715,6 @@
    "t": "Rensch recuperato: contro la Juve ci sarà -",
    "s": "Corriere Giallorosso",
    "d": "2026-12-19T10:51+00:00"
-  },
-  "rrahmani|napoli": {
-   "k": "out",
-   "t": "Napoli, dopo il ko con i viola scoppia il caso Rrahmani-Lucca. Entrambi assenti in ritiro",
-   "s": "Viola News",
-   "d": "2026-12-19T13:44+00:00"
   },
   "simeone|torino": {
    "k": "out",
