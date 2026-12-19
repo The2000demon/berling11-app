@@ -1603,7 +1603,7 @@
    "4287": "r60",
    "4312": "s90",
    "4317": "s90",
-   "4409": "s90",
+   "4409": "r15",
    "4433": "s90",
    "4436": "s90",
    "4463": "s60",
@@ -1945,14 +1945,14 @@
    "6202": "r0",
    "7120": "s90",
    "2845": "r5",
-   "6638": "r35",
+   "6638": "s60",
    "5840": "r55",
    "7563": "r60",
-   "4664": "s60",
-   "6809": "r25",
+   "4664": "s85",
+   "6809": "r40",
    "5131": "s80",
    "7162": "r0",
-   "6215": "r55",
+   "6215": "r25",
    "5739": "s90",
    "5295": "s90",
    "6618": "r60",
@@ -1966,7 +1966,7 @@
    "572": "r0",
    "2724": "r0",
    "7223": "r0",
-   "6831": "r25",
+   "6831": "r30",
    "2815": "r0",
    "4401": "r0",
    "5273": "r0",
@@ -2107,7 +2107,7 @@
    "7610": "r30",
    "7672": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-18 20:47",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 01:10",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T00:57:18+01:00",
+ "aggiornato": "2026-12-19T01:11:15+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7635,7 +7635,7 @@
    "k": "out",
    "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
    "s": "Zazoom Social News",
-   "d": "2026-12-18T11:01+00:00"
+   "d": "2026-12-18T10:47+00:00"
   },
   "mancini|roma": {
    "k": "out",
@@ -7709,12 +7709,6 @@
    "s": "SOS Fanta",
    "d": "2026-12-17T07:10+00:00"
   },
-  "rowe|atalanta": {
-   "k": "dub",
-   "t": "Atalanta-Mjällby, Rowe in dubbio: Sulemana verso la seconda da titolare",
-   "s": "Tutto Atalanta",
-   "d": "2026-12-17T00:00+00:00"
-  },
   "simeone|torino": {
    "k": "out",
    "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
@@ -7743,7 +7737,7 @@
    "k": "out",
    "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
    "s": "Zazoom Social News",
-   "d": "2026-12-18T11:01+00:00"
+   "d": "2026-12-18T10:47+00:00"
   },
   "yildiz|juventus": {
    "k": "dub",
