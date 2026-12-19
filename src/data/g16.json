@@ -5679,7 +5679,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T16:12:48+01:00",
+ "aggiornato": "2026-12-19T16:26:37+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7544,27 +7544,21 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Diffidati Sassuolo: occhio al giallo, Berardi a rischio squalifica per l'Inter",
-   "s": "Sassuolo News",
-   "d": "2026-12-19T11:06+00:00"
+   "t": "Sassuolo, brutte notizie per D’Aversa: Berardi non ci sarà contro l’Inter! Ecco perché",
+   "s": "DirettaFanta",
+   "d": "2026-12-19T15:22+00:00"
   },
   "bernardeschi|bologna": {
-   "k": "ok",
-   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
-   "s": "Labaro Viola",
-   "d": "2026-12-19T14:26+00:00"
+   "k": "dub",
+   "t": "Fiorentina-Bologna Orsolini dimesso: Miranda in gruppo, Bernardeschi in differenziato",
+   "s": "Vu Nere Bologna",
+   "d": "2026-12-18T16:08+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
-  },
-  "cambiaso|juventus": {
-   "k": "out",
-   "t": "Juventus senza Cambiaso dopo il ko per 3-0 contro il Como: il video",
-   "s": "Modena Noi",
-   "d": "2026-12-19T09:12+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7664,9 +7658,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
-   "s": "Labaro Viola",
-   "d": "2026-12-19T14:26+00:00"
+   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
+   "s": "SpazioCalcio.it",
+   "d": "2026-12-19T05:00+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7727,12 +7721,6 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
-  },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
    "k": "dub",
