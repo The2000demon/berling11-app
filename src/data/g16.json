@@ -2023,7 +2023,7 @@
    "5831": "r50",
    "294": "r20",
    "5761": "r35",
-   "6822": "r25",
+   "6822": "r35",
    "4485": "s90",
    "7238": "r0",
    "7260": "s90",
@@ -2049,7 +2049,7 @@
    "6039": "r0",
    "827": "r0",
    "5562": "r0",
-   "6434": "r25",
+   "6434": "r0",
    "7603": "r0",
    "6659": "r40",
    "5838": "r0",
@@ -2107,7 +2107,7 @@
    "7610": "r30",
    "7672": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 09:02",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 10:26",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T10:12:42+01:00",
+ "aggiornato": "2026-12-19T10:26:31+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7553,6 +7553,12 @@
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
   },
+  "cambiaso|juventus": {
+   "k": "out",
+   "t": "Juventus senza Cambiaso dopo il ko per 3-0 contro il Como: il video",
+   "s": "Modena Noi",
+   "d": "2026-12-19T09:12+00:00"
+  },
   "colombo|genoa": {
    "k": "out",
    "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
@@ -7680,22 +7686,16 @@
    "d": "2026-12-18T11:50+00:00"
   },
   "raspadori|atalanta": {
-   "k": "dub",
-   "t": "Infortunio Raspadori, si o no in Atalanta-Napoli 16^ giornata? Gli aggiornamenti",
-   "s": "FantaMaster",
-   "d": "2026-12-18T21:15+00:00"
+   "k": "ok",
+   "t": "Atalanta, le ultime dall'allenamento: Raspadori parzialmente recuperato",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-18T22:17+00:00"
   },
   "simeone|torino": {
    "k": "out",
    "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
    "s": "Bottadiculo",
    "d": "2026-12-18T17:23+00:00"
-  },
-  "tavares|lazio": {
-   "k": "dub",
-   "t": "Lazio, Zaccagni e Tavares in dubbio per il Frosinone: le alternative di Gattuso",
-   "s": "Bottadiculo",
-   "d": "2026-12-17T09:23+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
@@ -7710,10 +7710,10 @@
    "d": "2026-12-18T11:01+00:00"
   },
   "yildiz|juventus": {
-   "k": "out",
-   "t": "Juventus, nuovo stop per Yildiz",
-   "s": "LaRoma24",
-   "d": "2026-12-19T08:02+00:00"
+   "k": "dub",
+   "t": "Juve: Yildiz fermato dall'influenza, salta la Roma",
+   "s": "Il Mattino di Padova",
+   "d": "2026-12-19T09:13+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
