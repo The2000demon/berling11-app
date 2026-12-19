@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T12:44:51+01:00",
+ "aggiornato": "2026-12-19T12:58:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7702,6 +7702,12 @@
    "t": "Atalanta, le ultime dall'allenamento: Raspadori parzialmente recuperato",
    "s": "Calcio Napoli 1926",
    "d": "2026-12-18T22:17+00:00"
+  },
+  "rensch|roma": {
+   "k": "ok",
+   "t": "Rensch recuperato: contro la Juve ci sarà -",
+   "s": "Corriere Giallorosso",
+   "d": "2026-12-19T10:51+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
