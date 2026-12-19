@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T20:49:55+01:00",
+ "aggiornato": "2026-12-19T21:04:07+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7604,6 +7604,12 @@
    "s": "Zazoom Social News",
    "d": "2026-12-19T07:15+00:00"
   },
+  "dybala|roma": {
+   "k": "ok",
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:21+00:00"
+  },
   "esposito|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
@@ -7618,9 +7624,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, rabbia Maignan: \"Infortunio Gila evitabile se l'arbitro fosse intervenuto prima\"",
-   "s": "Sportmediaset",
-   "d": "2026-12-19T19:46+00:00"
+   "t": "Milan rabbia Maignan | Infortunio Gila evitabile se l' arbitro fosse intervenuto prima",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T19:58+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7630,9 +7636,9 @@
   },
   "hermoso|roma": {
    "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:21+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7654,9 +7660,9 @@
   },
   "maignan|milan": {
    "k": "dub",
-   "t": "Milan, Maignan polemico per l'infortunio di Gila: \"Non voglio dire caz*ate, ma se l'arbitro avesse fatto il suo lavoro prima non sarebbe suc",
-   "s": "Calciomercato",
-   "d": "2026-12-19T19:37+00:00"
+   "t": "Milan rabbia Maignan | Infortunio Gila evitabile se l' arbitro fosse intervenuto prima",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T19:58+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7725,10 +7731,10 @@
    "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
-   "k": "dub",
-   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
-   "s": "eg news",
-   "d": "2026-12-19T17:07+00:00"
+   "k": "out",
+   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T09:27+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7738,9 +7744,9 @@
   },
   "rensch|roma": {
    "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:21+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
@@ -7754,23 +7760,17 @@
    "s": "Bottadiculo",
    "d": "2026-12-18T17:23+00:00"
   },
+  "soule|roma": {
+   "k": "out",
+   "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
+   "s": "Forzaroma.info",
+   "d": "2026-12-19T19:35+00:00"
+  },
   "taylor|lazio": {
    "k": "dub",
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
-  },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
-  },
-  "wesley|roma": {
-   "k": "dub",
-   "t": "Infortunati Roma | Wesley, Mancini, Pellegrini, Molina: i tempi di recupero",
-   "s": "Football Addict",
-   "d": "2026-12-18T23:31+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
@@ -7780,9 +7780,9 @@
   },
   "yildiz|juventus": {
    "k": "out",
-   "t": "Roma-Juventus, formazioni ufficiali: Dybala titolare, Yildiz out",
-   "s": "StadioSport.it",
-   "d": "2026-12-19T18:55+00:00"
+   "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
+   "s": "Goal.com",
+   "d": "2026-12-19T19:54+00:00"
   }
  }
 }
