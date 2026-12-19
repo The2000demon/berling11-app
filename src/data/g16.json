@@ -5679,7 +5679,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T14:35:31+01:00",
+ "aggiornato": "2026-12-19T14:49:24+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7536,6 +7536,12 @@
    "s": "Notizie Inter",
    "d": "2026-12-18T03:28+00:00"
   },
+  "belghali|torino": {
+   "k": "out",
+   "t": "Torino, Abate valuta Vlasic a destra: Belghali out contro il Cagliari",
+   "s": "Bottadiculo",
+   "d": "2026-12-19T13:28+00:00"
+  },
   "berardi|sassuolo": {
    "k": "out",
    "t": "Diffidati Sassuolo: occhio al giallo, Berardi a rischio squalifica per l'Inter",
@@ -7577,6 +7583,12 @@
    "t": "Napoli, il punto sull'infermeria: dalla lesione per Giovane ai problemi di De Bruyne, passando per il recupero di Neres",
    "s": "NapoliToday",
    "d": "2026-12-18T22:45+00:00"
+  },
+  "diao|como": {
+   "k": "ok",
+   "t": "Como, Diao torna in gruppo: punta il Milan dopo l’infortunio",
+   "s": "Bottadiculo",
+   "d": "2026-12-19T13:23+00:00"
   },
   "diouf|inter": {
    "k": "dub",
@@ -7703,6 +7715,12 @@
    "t": "Rensch recuperato: contro la Juve ci sarà -",
    "s": "Corriere Giallorosso",
    "d": "2026-12-19T10:51+00:00"
+  },
+  "rrahmani|napoli": {
+   "k": "out",
+   "t": "Napoli, dopo il ko con i viola scoppia il caso Rrahmani-Lucca. Entrambi assenti in ritiro",
+   "s": "Viola News",
+   "d": "2026-12-19T13:44+00:00"
   },
   "simeone|torino": {
    "k": "out",
