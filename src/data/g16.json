@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T22:55:18+01:00",
+ "aggiornato": "2026-12-19T23:09:12+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7618,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, grave infortunio per Mario Gila: rottura del tendine rotuleo. Le lacrime e l'uscita dal campo in barella",
-   "s": "Open",
-   "d": "2026-12-19T21:29+00:00"
+   "t": "Milan, grave infortunio per Gila: rotula lussata e tendine rotuleo rotto",
+   "s": "Gazzetta del Sud",
+   "d": "2026-12-19T22:04+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7759,6 +7759,12 @@
    "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
    "s": "Forzaroma.info",
    "d": "2026-12-19T19:35+00:00"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
