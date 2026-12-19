@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T09:03:19+01:00",
+ "aggiornato": "2026-12-19T09:17:11+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7589,12 +7589,6 @@
    "s": "FantaMaster",
    "d": "2026-12-18T21:15+00:00"
   },
-  "dybala|roma": {
-   "k": "dub",
-   "t": "Dybala accelera il ritorno dopo l'infortunio al polpaccio",
-   "s": "Tu Futbolero",
-   "d": "2026-12-17T08:11+00:00"
-  },
   "esposito|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
@@ -7651,9 +7645,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "Palladino: “Miranda recuperato, come stanno Orsolini e Bernardeschi! Dovbyk out, Skorupski, Libra e il mercato…”",
-   "s": "SOS Fanta",
-   "d": "2026-12-18T16:15+00:00"
+   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
+   "s": "SpazioCalcio.it",
+   "d": "2026-12-19T08:03+00:00"
   },
   "molina|roma": {
    "k": "dub",
@@ -7681,9 +7675,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Torino-Cagliari, Perri recuperato. Rebus in attacco per Abate: Pellegri in ascesa, Simeone scalpita",
-   "s": "Tutto Cagliari",
-   "d": "2026-12-19T07:15+00:00"
+   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T08:01+00:00"
   },
   "rabiot|milan": {
    "k": "out",
@@ -7722,10 +7716,10 @@
    "d": "2026-12-18T11:01+00:00"
   },
   "yildiz|juventus": {
-   "k": "dub",
-   "t": "Juventus, Yildiz in dubbio per la gara contro la Roma: Spalletti prepara la formazione, le ultime sul turco",
-   "s": "Tutto Juve",
-   "d": "2026-12-19T07:55+00:00"
+   "k": "out",
+   "t": "Juventus, nuovo stop per Yildiz",
+   "s": "LaRoma24",
+   "d": "2026-12-19T08:02+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
