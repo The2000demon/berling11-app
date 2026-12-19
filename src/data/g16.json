@@ -1585,7 +1585,7 @@
    "2170": "s90",
    "2423": "s90",
    "2514": "r35",
-   "2517": "r30",
+   "2517": "r0",
    "2521": "s90",
    "2606": "s90",
    "2741": "s90",
@@ -1966,7 +1966,7 @@
    "572": "r0",
    "2724": "r0",
    "7223": "r0",
-   "6831": "r30",
+   "6831": "r50",
    "2815": "r0",
    "4401": "r0",
    "5273": "r0",
@@ -2107,7 +2107,7 @@
    "7610": "r30",
    "7672": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 01:10",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 09:02",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T08:49:31+01:00",
+ "aggiornato": "2026-12-19T09:03:19+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7715,12 +7715,6 @@
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
   },
-  "wesley|roma": {
-   "k": "dub",
-   "t": "Wesley punta al Milan del 9 gennaio dopo l'infortunio",
-   "s": "Tu Futbolero",
-   "d": "2026-12-17T07:57+00:00"
-  },
   "woltemade|juventus": {
    "k": "out",
    "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
@@ -7728,10 +7722,10 @@
    "d": "2026-12-18T11:01+00:00"
   },
   "yildiz|juventus": {
-   "k": "out",
-   "t": "Juventus, nuovo stop per Yildiz. Ma in attacco c'è abbondanza",
-   "s": "IlRomanista.eu",
-   "d": "2026-12-19T06:00+00:00"
+   "k": "dub",
+   "t": "Juventus, Yildiz in dubbio per la gara contro la Roma: Spalletti prepara la formazione, le ultime sul turco",
+   "s": "Tutto Juve",
+   "d": "2026-12-19T07:55+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
