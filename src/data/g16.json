@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T21:46:03+01:00",
+ "aggiornato": "2026-12-19T21:59:50+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7618,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Maignan dopo Milan-Como | Infortunio Gila? Se l’arbitro avesse fatto il suo lavoro…",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T20:38+00:00"
+   "t": "Milan-Como, Amorim: \"L'infortunio di Gila è la cosa peggiore della serata\"",
+   "s": "Sky Sport",
+   "d": "2026-12-19T20:53+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7725,10 +7725,10 @@
    "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
-   "k": "dub",
-   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
-   "s": "eg news",
-   "d": "2026-12-19T17:07+00:00"
+   "k": "out",
+   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T09:27+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7765,6 +7765,12 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
