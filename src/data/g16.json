@@ -1568,7 +1568,7 @@
    "133": "s90",
    "184": "r50",
    "254": "s100",
-   "309": "s55",
+   "309": "s80",
    "531": "r0",
    "536": "s90",
    "554": "s85",
@@ -1628,7 +1628,7 @@
    "5526": "s90",
    "5555": "s90",
    "5559": "s100",
-   "5589": "s70",
+   "5589": "r60",
    "5620": "r0",
    "5641": "s100",
    "5675": "s65",
@@ -1857,18 +1857,18 @@
    "7345": "r10",
    "5500": "r55",
    "5841": "s90",
-   "4807": "s60",
+   "4807": "s80",
    "7599": "s90",
    "5585": "s90",
    "610": "r5",
    "7048": "r1",
    "6631": "r60",
    "6190": "r60",
-   "22": "r55",
+   "22": "s80",
    "2188": "r25",
    "7580": "r0",
    "2296": "r0",
-   "6986": "s60",
+   "6986": "s90",
    "7181": "r0",
    "530": "r0",
    "6629": "s100",
@@ -2110,7 +2110,7 @@
    "7635": "r15",
    "7657": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 17:21",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 17:35",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T17:22:01+01:00",
+ "aggiornato": "2026-12-19T17:35:51+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5917,15 +5917,15 @@
    "nome": "Hermoso",
    "r": "D",
    "club": "roma",
-   "p": 66,
-   "stato": "bal",
+   "p": 72,
+   "stato": "tit",
    "xfm": 6.42,
    "fm": 6.8,
    "mv": 6.4,
    "rig": 0,
    "g": 2,
    "a": 0,
-   "news": "Ballottaggio (60%).",
+   "news": "Titolare nelle probabili (80%).",
    "pg": 12,
    "min": 886,
    "xg": 0.6,
@@ -7604,6 +7604,12 @@
    "s": "FantaMaster",
    "d": "2026-12-18T21:15+00:00"
   },
+  "dybala|roma": {
+   "k": "ok",
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:21+00:00"
+  },
   "esposito|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
@@ -7618,9 +7624,9 @@
   },
   "hermoso|roma": {
    "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:21+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7676,15 +7682,9 @@
    "s": "SpazioCalcio.it",
    "d": "2026-12-19T05:00+00:00"
   },
-  "molina|roma": {
-   "k": "out",
-   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-18T10:02+00:00"
-  },
   "neres|napoli": {
    "k": "ok",
-   "t": "Atalanta-Napoli, Neres torna in gruppo ed è a disposizione. De Bruyne a parte, e c’è l’infortunio di Giovane",
+   "t": "Neres torna in gruppo per Atalanta-Napoli, De Bruyne si allena a parte",
    "s": "MondoNapoli",
    "d": "2026-12-19T15:04+00:00"
   },
@@ -7720,9 +7720,9 @@
   },
   "rensch|roma": {
    "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:21+00:00"
   },
   "simeone|torino": {
    "k": "out",
