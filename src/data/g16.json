@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T18:31:03+01:00",
+ "aggiornato": "2026-12-19T18:44:52+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7551,10 +7551,10 @@
    "d": "2026-12-19T17:23+00:00"
   },
   "bernardeschi|bologna": {
-   "k": "ok",
-   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
-   "s": "Labaro Viola",
-   "d": "2026-12-19T14:26+00:00"
+   "k": "dub",
+   "t": "Fiorentina-Bologna Orsolini dimesso: Miranda in gruppo, Bernardeschi in differenziato",
+   "s": "Vu Nere Bologna",
+   "d": "2026-12-18T16:08+00:00"
   },
   "bowie|sassuolo": {
    "k": "ok",
@@ -7622,6 +7622,12 @@
    "s": "365Scores",
    "d": "2026-12-19T09:41+00:00"
   },
+  "gila|milan": {
+   "k": "dub",
+   "t": "Milan, brutto infortunio per Gila: il difensore esce in barella nel match col Como",
+   "s": "La Gazzetta dello Sport",
+   "d": "2026-12-19T17:43+00:00"
+  },
   "gollini|roma": {
    "k": "out",
    "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
@@ -7684,9 +7690,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "I convocati di Palladino per la Fiorentina: l'ex tecnico Viola recupera Miranda e Bernardeschi",
-   "s": "Labaro Viola",
-   "d": "2026-12-19T14:26+00:00"
+   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
+   "s": "SpazioCalcio.it",
+   "d": "2026-12-19T05:00+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7767,10 +7773,10 @@
    "d": "2026-12-18T11:01+00:00"
   },
   "yildiz|juventus": {
-   "k": "out",
-   "t": "Roma-Juventus: dove vederla (Dazn, Sky), orario, probabili formazioni e classifica Serie A. Yildiz non convocato",
-   "s": "Il Messaggero",
-   "d": "2026-12-19T15:18+00:00"
+   "k": "ok",
+   "t": "Juventus, Yildiz torna in gruppo. Turnover con il Monza",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-19T16:32+00:00"
   }
  }
 }
