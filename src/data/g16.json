@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T18:17:19+01:00",
+ "aggiornato": "2026-12-19T18:31:03+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7546,9 +7546,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Berardi non potrà giocare contro l’Inter in campionato: salterà la prima partita dell’anno",
-   "s": "Fanpage",
-   "d": "2026-12-19T16:47+00:00"
+   "t": "Berardi salta l’Inter: quinto giallo e squalifica per l’attaccante del Sassuolo",
+   "s": "Bottadiculo",
+   "d": "2026-12-19T17:23+00:00"
   },
   "bernardeschi|bologna": {
    "k": "ok",
@@ -7621,6 +7621,12 @@
    "t": "Fiorentina-Bologna, Pobega squalificato e Ferguson in dubbio",
    "s": "365Scores",
    "d": "2026-12-19T09:41+00:00"
+  },
+  "gollini|roma": {
+   "k": "out",
+   "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-19T11:06+00:00"
   },
   "hermoso|roma": {
    "k": "ok",
@@ -7714,9 +7720,9 @@
   },
   "rabiot|milan": {
    "k": "out",
-   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T09:27+00:00"
+   "t": "Milan, infortunio Rabiot: cambiano i tempi di recupero!",
+   "s": "FantaMaster",
+   "d": "2026-12-18T11:50+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7762,9 +7768,9 @@
   },
   "yildiz|juventus": {
    "k": "out",
-   "t": "Roma-Juventus sabato 19 dicembre 2026 ore 20 | 45 | formazioni convocati quote pronostici Olimpico sold out Kenan Yildiz non convocato",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T12:59+00:00"
+   "t": "Roma-Juventus: dove vederla (Dazn, Sky), orario, probabili formazioni e classifica Serie A. Yildiz non convocato",
+   "s": "Il Messaggero",
+   "d": "2026-12-19T15:18+00:00"
   }
  }
 }
