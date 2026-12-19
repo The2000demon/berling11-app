@@ -2107,9 +2107,10 @@
    "7610": "r30",
    "7672": "r15",
    "6125": "r5",
-   "7635": "r15"
+   "7635": "r15",
+   "7657": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 17:07",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 17:21",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5680,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T17:08:13+01:00",
+ "aggiornato": "2026-12-19T17:22:01+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7545,9 +7546,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Sassuolo, Berardi salterà l'Inter per squalifica. Ecco cos'è successo",
-   "s": "Calciomercato",
-   "d": "2026-12-19T15:58+00:00"
+   "t": "Sassuolo batte Parma 4-1: Berardi squalificato per la partita a San Siro",
+   "s": "Passione Inter",
+   "d": "2026-12-19T16:01+00:00"
   },
   "bernardeschi|bologna": {
    "k": "dub",
@@ -7560,6 +7561,12 @@
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
+  },
+  "carnesecchi|atalanta": {
+   "k": "dub",
+   "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-19T16:17+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7611,9 +7618,15 @@
   },
   "hermoso|roma": {
    "k": "ok",
-   "t": "Hermoso recuperato in extremis: convocato contro la Juve",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T11:56+00:00"
+   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
+   "s": "SoloLaRoma",
+   "d": "2026-12-19T16:02+00:00"
+  },
+  "hien|atalanta": {
+   "k": "dub",
+   "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-19T16:17+00:00"
   },
   "kean|como": {
    "k": "out",
@@ -7623,9 +7636,9 @@
   },
   "kevin carlos|cagliari": {
    "k": "out",
-   "t": "Kevin Carlos out col Torino: Cagliari in allarme",
-   "s": "Fantapazz News",
-   "d": "2026-12-19T14:29+00:00"
+   "t": "Cagliari, i convocati di Pisacane per il Torino: c’è Mina, out Kevin Carlos",
+   "s": "Centotrentuno",
+   "d": "2026-12-19T15:38+00:00"
   },
   "kolo muani|juventus": {
    "k": "out",
@@ -7707,9 +7720,9 @@
   },
   "rensch|roma": {
    "k": "ok",
-   "t": "Rensch recuperato: contro la Juve ci sarà -",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-19T10:51+00:00"
+   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
+   "s": "SoloLaRoma",
+   "d": "2026-12-19T16:02+00:00"
   },
   "simeone|torino": {
    "k": "out",
@@ -7722,12 +7735,6 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
-  },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
    "k": "dub",
