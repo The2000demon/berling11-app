@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T20:22:08+01:00",
+ "aggiornato": "2026-12-19T20:36:01+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7624,9 +7624,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, Cardinale: \"Persi due punti. Infortunio Gila cambia le valutazioni per il mercato\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-19T19:12+00:00"
+   "t": "Milan, quando torna Gila dopo l’infortunio: urla di dolore, le sue condizioni",
+   "s": "Sportal.it",
+   "d": "2026-12-19T19:25+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7648,15 +7648,21 @@
   },
   "kevin carlos|cagliari": {
    "k": "out",
-   "t": "Kevin Carlos out col Torino: Cagliari in allarme",
-   "s": "Fantapazz News",
-   "d": "2026-12-19T14:29+00:00"
+   "t": "Cagliari, i convocati di Pisacane per il Torino: c’è Mina, out Kevin Carlos",
+   "s": "Centotrentuno",
+   "d": "2026-12-19T15:38+00:00"
   },
   "kolo muani|juventus": {
    "k": "out",
    "t": "Roma-Juve, i convocati di Spalletti: out Yildiz, torna Kolo Muani dopo la squalifica",
    "s": "Forzaroma.info",
    "d": "2026-12-19T09:21+00:00"
+  },
+  "maignan|milan": {
+   "k": "out",
+   "t": "Maignan a DAZN: «Non voglio dire ca**ate perché poi vengo squalificato… ma se l’arbitro faceva il suo lavoro un po’ prima magari non succede",
+   "s": "Milan News 24",
+   "d": "2026-12-19T19:26+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7694,6 +7700,12 @@
    "s": "IlRomanista.eu",
    "d": "2026-12-18T16:31+00:00"
   },
+  "moreira|milan": {
+   "k": "dub",
+   "t": "Milan-Como | Nico Paz risponde a Pulisic pari a San Siro Palo di Moreira infortunio per Gila Finale",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T19:24+00:00"
+  },
   "neres|napoli": {
    "k": "ok",
    "t": "Neres torna in gruppo per Atalanta-Napoli, De Bruyne si allena a parte",
@@ -7720,15 +7732,15 @@
   },
   "pulisic|milan": {
    "k": "dub",
-   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic fa 5️⃣0️⃣!",
-   "s": "OneFootball",
-   "d": "2026-12-19T18:25+00:00"
+   "t": "Milan-Como | Nico Paz risponde a Pulisic pari a San Siro Palo di Moreira infortunio per Gila Finale",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T19:24+00:00"
   },
   "rabiot|milan": {
    "k": "out",
-   "t": "Milan, infortunio Rabiot: cambiano i tempi di recupero!",
-   "s": "FantaMaster",
-   "d": "2026-12-18T11:50+00:00"
+   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T09:27+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7759,12 +7771,6 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
-  },
-  "wesley|roma": {
-   "k": "dub",
-   "t": "Infortunati Roma | Wesley, Mancini, Pellegrini, Molina: i tempi di recupero",
-   "s": "Football Addict",
-   "d": "2026-12-18T23:31+00:00"
   },
   "woltemade|juventus": {
    "k": "out",

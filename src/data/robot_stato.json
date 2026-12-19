@@ -1,1 +1,1 @@
-{"build": 1797705635, "giornata": 16, "allenatori": 1797690636, "listone": 1797696492, "leghe_prova": {"v": 2, "t": "2026-12-15T11:09:18+01:00", "giornata_lega": 13, "errore": "RuntimeError: accesso a Leghe non riuscito: risposta login nessuna "}, "in_sospeso": true}
+{"build": 1797708961, "giornata": 16, "allenatori": 1797690636, "listone": 1797696492, "leghe_prova": {"v": 2, "t": "2026-12-15T11:09:18+01:00", "giornata_lega": 13, "errore": "RuntimeError: accesso a Leghe non riuscito: risposta login nessuna "}}
