@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T09:17:11+01:00",
+ "aggiornato": "2026-12-19T10:12:42+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7553,12 +7553,6 @@
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
   },
-  "carlos augusto|inter": {
-   "k": "out",
-   "t": "Carlos Augusto, stop più lungo del previsto: torna nel 2027?",
-   "s": "Il Nerazzurro",
-   "d": "2026-12-17T09:01+00:00"
-  },
   "colombo|genoa": {
    "k": "out",
    "t": "Squalificati e indisponibili Genoa 2026/27 per la prossima partita, gli infortunati: stagione finita per Colombo",
@@ -7675,9 +7669,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T08:01+00:00"
+   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T08:08+00:00"
   },
   "rabiot|milan": {
    "k": "out",
@@ -7686,10 +7680,10 @@
    "d": "2026-12-18T11:50+00:00"
   },
   "raspadori|atalanta": {
-   "k": "ok",
-   "t": "Atalanta, le ultime dall'allenamento: Raspadori parzialmente recuperato",
-   "s": "Calcio Napoli 1926",
-   "d": "2026-12-18T22:17+00:00"
+   "k": "dub",
+   "t": "Infortunio Raspadori, si o no in Atalanta-Napoli 16^ giornata? Gli aggiornamenti",
+   "s": "FantaMaster",
+   "d": "2026-12-18T21:15+00:00"
   },
   "simeone|torino": {
    "k": "out",
