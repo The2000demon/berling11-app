@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T12:03:17+01:00",
+ "aggiornato": "2026-12-19T12:17:03+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7535,6 +7535,12 @@
    "s": "Notizie Inter",
    "d": "2026-12-18T03:28+00:00"
   },
+  "berardi|sassuolo": {
+   "k": "out",
+   "t": "Diffidati Sassuolo: occhio al giallo, Berardi a rischio squalifica per l'Inter",
+   "s": "Sassuolo News",
+   "d": "2026-12-19T11:06+00:00"
+  },
   "bernardeschi|bologna": {
    "k": "dub",
    "t": "Fiorentina-Bologna Orsolini dimesso: Miranda in gruppo, Bernardeschi in differenziato",
@@ -7618,6 +7624,12 @@
    "t": "Roma-Juve, i convocati di Spalletti: out Yildiz, torna Kolo Muani dopo la squalifica",
    "s": "Forzaroma.info",
    "d": "2026-12-19T09:21+00:00"
+  },
+  "locatelli|juventus": {
+   "k": "out",
+   "t": "Juve, Locatelli annuncia i tempi di recupero: \"Con la squadra farò tutto a fine febbraio, inizio marzo\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-17T15:15+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7717,9 +7729,9 @@
   },
   "yildiz|juventus": {
    "k": "out",
-   "t": "Fantacalcio Juve, forfait Yildiz: non convocato contro la Roma",
-   "s": "Lottomatica.Sport",
-   "d": "2026-12-19T10:29+00:00"
+   "t": "Roma-Juventus i convocati di Spalletti | Yildiz non ci sarà recuperato Ekhator",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T09:48+00:00"
   },
   "zaccagni|lazio": {
    "k": "dub",
