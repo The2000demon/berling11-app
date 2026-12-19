@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T21:18:10+01:00",
+ "aggiornato": "2026-12-19T21:31:58+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7568,6 +7568,12 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
+  "chalobah|como": {
+   "k": "dub",
+   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-19T20:22+00:00"
+  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
@@ -7612,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila: diagnosi terribile. La nota del Milan conferma le pessime sensazioni",
-   "s": "Milan News",
-   "d": "2026-12-19T20:13+00:00"
+   "t": "Milan, Maignan furioso: \"Infortunio Gila evitabile se l'arbitro fosse intervenuto prima\"",
+   "s": "CalcioNapoli24",
+   "d": "2026-12-19T20:30+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7688,6 +7694,12 @@
    "s": "IlRomanista.eu",
    "d": "2026-12-18T16:31+00:00"
   },
+  "moreira|milan": {
+   "k": "dub",
+   "t": "Milan-Como | Nico Paz risponde a Pulisic pari a San Siro Palo di Moreira infortunio per Gila Finale",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T19:24+00:00"
+  },
   "neres|napoli": {
    "k": "ok",
    "t": "Neres torna in gruppo per Atalanta-Napoli, De Bruyne si allena a parte",
@@ -7719,10 +7731,10 @@
    "d": "2026-12-19T19:57+00:00"
   },
   "rabiot|milan": {
-   "k": "dub",
-   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
-   "s": "eg news",
-   "d": "2026-12-19T17:07+00:00"
+   "k": "out",
+   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
+   "s": "Tu Futbolero",
+   "d": "2026-12-18T09:27+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
