@@ -1721,7 +1721,7 @@
    "7662": "r60",
    "801": "r40",
    "6815": "s55",
-   "7579": "r50",
+   "7579": "r55",
    "5462": "r20",
    "7634": "r10",
    "7317": "r60",
@@ -2108,7 +2108,7 @@
    "7672": "r15",
    "6125": "r5"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 15:58",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 16:39",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5679,7 +5679,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T16:26:37+01:00",
+ "aggiornato": "2026-12-19T16:40:22+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7544,9 +7544,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Sassuolo, brutte notizie per D’Aversa: Berardi non ci sarà contro l’Inter! Ecco perché",
-   "s": "DirettaFanta",
-   "d": "2026-12-19T15:22+00:00"
+   "t": "Inter Sassuolo, regalo di Natale per Chivu: Berardi salterà la sfida di San Siro. I numeri della bestia nera dei nerazzurri",
+   "s": "Inter News 24",
+   "d": "2026-12-19T15:25+00:00"
   },
   "bernardeschi|bologna": {
    "k": "dub",
@@ -7662,12 +7662,6 @@
    "s": "SpazioCalcio.it",
    "d": "2026-12-19T05:00+00:00"
   },
-  "molina|roma": {
-   "k": "out",
-   "t": "Roma, emergenza sulle fasce: Molina out, Rensch prova a recuperare -",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-18T10:02+00:00"
-  },
   "neres|napoli": {
    "k": "ok",
    "t": "Neres torna in gruppo per Atalanta-Napoli, De Bruyne si allena a parte",
@@ -7722,6 +7716,12 @@
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
   },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
+  },
   "wesley|roma": {
    "k": "dub",
    "t": "Infortunati Roma | Wesley, Mancini, Pellegrini, Molina: i tempi di recupero",
@@ -7736,9 +7736,9 @@
   },
   "yildiz|juventus": {
    "k": "out",
-   "t": "Probabili formazioni Roma Juve: Yildiz out, torna Kolo Muani. Ma c'è un'altra sorpresa in attacco, le ultime sulle possibili scelte di Spall",
-   "s": "Juventus News 24",
-   "d": "2026-12-19T11:35+00:00"
+   "t": "Roma-Juventus sabato 19 dicembre 2026 ore 20 | 45 | formazioni convocati quote pronostici Olimpico sold out Kenan Yildiz non convocato",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T12:59+00:00"
   }
  }
 }
