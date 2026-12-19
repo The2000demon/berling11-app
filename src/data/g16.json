@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T19:26:19+01:00",
+ "aggiornato": "2026-12-19T19:40:35+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7623,10 +7623,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Milan, Gila esce in barella contro il Como. Probabile stop lungo per il centrale",
-   "s": "Firenze Viola",
-   "d": "2026-12-19T18:20+00:00"
+   "k": "out",
+   "t": "Ansia Milan per Gila | brutto trauma al ginocchio si teme un lungo stop",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T18:37+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7657,12 +7657,6 @@
    "t": "Roma-Juve, i convocati di Spalletti: out Yildiz, torna Kolo Muani dopo la squalifica",
    "s": "Forzaroma.info",
    "d": "2026-12-19T09:21+00:00"
-  },
-  "malen|roma": {
-   "k": "out",
-   "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T11:01+00:00"
   },
   "mancini|roma": {
    "k": "out",
@@ -7720,9 +7714,9 @@
   },
   "pulisic|milan": {
    "k": "dub",
-   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic LETALE 🔥",
+   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic fa 5️⃣0️⃣!",
    "s": "OneFootball",
-   "d": "2026-12-19T17:53+00:00"
+   "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
    "k": "out",
@@ -7760,29 +7754,11 @@
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
   },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
-  },
-  "wesley|roma": {
-   "k": "dub",
-   "t": "Infortunati Roma | Wesley, Mancini, Pellegrini, Molina: i tempi di recupero",
-   "s": "Football Addict",
-   "d": "2026-12-18T23:31+00:00"
-  },
-  "woltemade|juventus": {
-   "k": "out",
-   "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T11:01+00:00"
-  },
   "yildiz|juventus": {
-   "k": "ok",
-   "t": "Juventus, Yildiz torna in gruppo. Turnover con il Monza",
-   "s": "IlRomanista.eu",
-   "d": "2026-12-19T16:32+00:00"
+   "k": "out",
+   "t": "Roma-Juventus: dove vederla (Dazn, Sky), orario, probabili formazioni e classifica Serie A. Yildiz non convocato",
+   "s": "Il Messaggero",
+   "d": "2026-12-19T15:19+00:00"
   }
  }
 }
