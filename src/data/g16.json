@@ -5678,7 +5678,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T11:35:42+01:00",
+ "aggiornato": "2026-12-19T11:49:32+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7523,6 +7523,12 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
+  "barella|inter": {
+   "k": "out",
+   "t": "Segna ancora Barella: è un gol che sa di ko, Lecce sotto 0-3 al 43'",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-18T20:29+00:00"
+  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
@@ -7669,9 +7675,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T08:01+00:00"
+   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T08:08+00:00"
   },
   "rabiot|milan": {
    "k": "out",
@@ -7684,6 +7690,12 @@
    "t": "Atalanta, le ultime dall'allenamento: Raspadori parzialmente recuperato",
    "s": "Calcio Napoli 1926",
    "d": "2026-12-18T22:17+00:00"
+  },
+  "rrahmani|napoli": {
+   "k": "out",
+   "t": "Napoli, dopo il ko con i viola scoppia il caso Rrahmani-Lucca. Entrambi assenti in ritiro",
+   "s": "Viola News",
+   "d": "2026-12-19T09:50+00:00"
   },
   "simeone|torino": {
    "k": "out",
