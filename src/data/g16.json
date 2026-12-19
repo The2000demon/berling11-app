@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T20:36:01+01:00",
+ "aggiornato": "2026-12-19T20:49:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7604,12 +7604,6 @@
    "s": "Zazoom Social News",
    "d": "2026-12-19T07:15+00:00"
   },
-  "dybala|roma": {
-   "k": "ok",
-   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T16:21+00:00"
-  },
   "esposito|sassuolo": {
    "k": "ok",
    "t": "Bowie torna dalla squalifica e insidia Esposito al Sassuolo",
@@ -7624,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, quando torna Gila dopo l’infortunio: urla di dolore, le sue condizioni",
-   "s": "Sportal.it",
-   "d": "2026-12-19T19:25+00:00"
+   "t": "Milan, rabbia Maignan: \"Infortunio Gila evitabile se l'arbitro fosse intervenuto prima\"",
+   "s": "Sportmediaset",
+   "d": "2026-12-19T19:46+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7636,9 +7630,9 @@
   },
   "hermoso|roma": {
    "k": "ok",
-   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T16:21+00:00"
+   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
+   "s": "SoloLaRoma",
+   "d": "2026-12-19T16:02+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7653,16 +7647,16 @@
    "d": "2026-12-19T15:38+00:00"
   },
   "kolo muani|juventus": {
-   "k": "out",
-   "t": "Roma-Juve, i convocati di Spalletti: out Yildiz, torna Kolo Muani dopo la squalifica",
-   "s": "Forzaroma.info",
-   "d": "2026-12-19T09:21+00:00"
+   "k": "ok",
+   "t": "SKY - Juventus, la probabile formazione contro la Roma, recuperato Kolo Muani, in mezzo in vantaggio Koopmeiners",
+   "s": "Napoli Magazine",
+   "d": "2026-12-19T10:00+00:00"
   },
   "maignan|milan": {
-   "k": "out",
-   "t": "Maignan a DAZN: «Non voglio dire ca**ate perché poi vengo squalificato… ma se l’arbitro faceva il suo lavoro un po’ prima magari non succede",
-   "s": "Milan News 24",
-   "d": "2026-12-19T19:26+00:00"
+   "k": "dub",
+   "t": "Milan, Maignan polemico per l'infortunio di Gila: \"Non voglio dire caz*ate, ma se l'arbitro avesse fatto il suo lavoro prima non sarebbe suc",
+   "s": "Calciomercato",
+   "d": "2026-12-19T19:37+00:00"
   },
   "malen|roma": {
    "k": "out",
@@ -7684,9 +7678,9 @@
   },
   "mina|cagliari": {
    "k": "ok",
-   "t": "Pisacane: \"Mina è recuperato. Giulini sarà sempre un punto di riferimento. C'è feeling con la nuova proprietà\"",
-   "s": "Tutto Cagliari",
-   "d": "2026-12-19T11:45+00:00"
+   "t": "Yerry Mina recuperato: può tornare titolare col Cagliari",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T19:17+00:00"
   },
   "miranda|bologna": {
    "k": "out",
@@ -7699,12 +7693,6 @@
    "t": "C’è lesione per Molina, out 3 settimane. Per Rensch lavoro parziale in gruppo",
    "s": "IlRomanista.eu",
    "d": "2026-12-18T16:31+00:00"
-  },
-  "moreira|milan": {
-   "k": "dub",
-   "t": "Milan-Como | Nico Paz risponde a Pulisic pari a San Siro Palo di Moreira infortunio per Gila Finale",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T19:24+00:00"
   },
   "neres|napoli": {
    "k": "ok",
@@ -7732,15 +7720,15 @@
   },
   "pulisic|milan": {
    "k": "dub",
-   "t": "Milan-Como | Nico Paz risponde a Pulisic pari a San Siro Palo di Moreira infortunio per Gila Finale",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T19:24+00:00"
+   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic fa 5️⃣0️⃣!",
+   "s": "OneFootball",
+   "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
-   "k": "out",
-   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T09:27+00:00"
+   "k": "dub",
+   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
+   "s": "eg news",
+   "d": "2026-12-19T17:07+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7750,9 +7738,9 @@
   },
   "rensch|roma": {
    "k": "ok",
-   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T16:21+00:00"
+   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
+   "s": "SoloLaRoma",
+   "d": "2026-12-19T16:02+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
@@ -7771,6 +7759,18 @@
    "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
    "s": "Lazio News 24",
    "d": "2026-12-17T21:01+00:00"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
+  },
+  "wesley|roma": {
+   "k": "dub",
+   "t": "Infortunati Roma | Wesley, Mancini, Pellegrini, Molina: i tempi di recupero",
+   "s": "Football Addict",
+   "d": "2026-12-18T23:31+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
