@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T22:27:39+01:00",
+ "aggiornato": "2026-12-19T22:41:28+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5797,8 +5797,8 @@
   "milan",
   "roma",
   "como",
-  "frosinone",
   "juventus",
+  "frosinone",
   "bologna",
   "atalanta",
   "napoli",
@@ -7588,9 +7588,9 @@
   },
   "de bruyne|napoli": {
    "k": "dub",
-   "t": "Napoli, allenamento di rifinitura a Castel Volturno: De Bruyne ancora a parte",
-   "s": "Il Mio Napoli",
-   "d": "2026-12-19T15:36+00:00"
+   "t": "Atalanta-Napoli, rifinitura: De Bruyne ancora a parte, Allegri verso il ballottaggio Lang-Santos",
+   "s": "MondoNapoli",
+   "d": "2026-12-19T16:50+00:00"
   },
   "diouf|inter": {
    "k": "dub",
@@ -7617,10 +7617,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Milan-Como, rottura completa del tendine rotuleo per Gila: lungo stop per il difensore rossonero",
-   "s": "lacronaca24.it",
-   "d": "2026-12-19T21:12+00:00"
+   "k": "dub",
+   "t": "Milan, grave infortunio per Mario Gila: rottura del tendine rotuleo. Le lacrime e l'uscita dal campo in barella",
+   "s": "Open",
+   "d": "2026-12-19T21:29+00:00"
   },
   "gollini|roma": {
    "k": "out",
