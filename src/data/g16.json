@@ -2105,9 +2105,10 @@
    "5637": "r0",
    "7272": "r30",
    "7610": "r30",
-   "7672": "r15"
+   "7672": "r15",
+   "6125": "r5"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 10:26",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-19 13:25",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5678,7 +5679,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T13:12:40+01:00",
+ "aggiornato": "2026-12-19T13:26:28+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5892,15 +5893,15 @@
    "nome": "Gollini",
    "r": "P",
    "club": "roma",
-   "p": 18,
-   "stato": "pan",
+   "p": 0,
+   "stato": "out",
    "xfm": 5.06,
    "fm": 5.0,
    "mv": 6.4,
    "rig": 0,
    "g": 0,
    "a": 0,
-   "news": "Parte dalla panchina.",
+   "news": "Non nelle probabili di Fantacalcio.it.",
    "pg": 5,
    "min": 450,
    "xg": 0,
@@ -7625,6 +7626,12 @@
    "s": "Forzaroma.info",
    "d": "2026-12-19T09:21+00:00"
   },
+  "locatelli|juventus": {
+   "k": "out",
+   "t": "Juve, Locatelli annuncia i tempi di recupero: \"Con la squadra farò tutto a fine febbraio, inizio marzo\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-17T15:15+00:00"
+  },
   "malen|roma": {
    "k": "out",
    "t": "Roma-Juve probabili formazioni e dove vederla Gasp squalificato si affida a Malen Spalletti punta su Woltemade",
@@ -7696,12 +7703,6 @@
    "t": "Atalanta, le ultime dall'allenamento: Raspadori parzialmente recuperato",
    "s": "Calcio Napoli 1926",
    "d": "2026-12-18T22:17+00:00"
-  },
-  "rensch|roma": {
-   "k": "ok",
-   "t": "Rensch recuperato: contro la Juve ci sarà -",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-19T10:51+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
