@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-19T21:59:50+01:00",
+ "aggiornato": "2026-12-19T22:13:47+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7617,10 +7617,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Milan-Como, Amorim: \"L'infortunio di Gila è la cosa peggiore della serata\"",
-   "s": "Sky Sport",
-   "d": "2026-12-19T20:53+00:00"
+   "k": "out",
+   "t": "Milan-Como, rottura completa del tendine rotuleo per Gila: lungo stop per il difensore rossonero",
+   "s": "lacronaca24.it",
+   "d": "2026-12-19T21:12+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7695,10 +7695,10 @@
    "d": "2026-12-18T16:31+00:00"
   },
   "neres|napoli": {
-   "k": "ok",
-   "t": "Neres torna in gruppo per Atalanta-Napoli, De Bruyne si allena a parte",
-   "s": "MondoNapoli",
-   "d": "2026-12-19T15:04+00:00"
+   "k": "out",
+   "t": "Napoli, Allegri verso Bergamo con 8 indisponibili: Anguissa e Neres ci sono!",
+   "s": "DirettaFanta",
+   "d": "2026-12-19T12:37+00:00"
   },
   "orsolini|bologna": {
    "k": "out",
@@ -7725,10 +7725,10 @@
    "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
-   "k": "out",
-   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T09:27+00:00"
+   "k": "dub",
+   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
+   "s": "eg news",
+   "d": "2026-12-19T17:07+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7759,18 +7759,6 @@
    "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
    "s": "Forzaroma.info",
    "d": "2026-12-19T19:35+00:00"
-  },
-  "taylor|lazio": {
-   "k": "dub",
-   "t": "Rovella scalpita per una maglia da titolare contro il Frosinone: Gattuso studia la soluzione da mezzala, Taylor in dubbio",
-   "s": "Lazio News 24",
-   "d": "2026-12-17T21:01+00:00"
-  },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
