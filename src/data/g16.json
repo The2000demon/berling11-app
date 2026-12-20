@@ -1634,7 +1634,7 @@
    "5675": "s100",
    "5680": "r50",
    "5687": "s60",
-   "5695": "r60",
+   "5695": "s100",
    "5701": "s90",
    "5734": "s100",
    "5735": "r50",
@@ -1726,27 +1726,27 @@
    "7634": "r10",
    "7317": "r60",
    "7630": "r60",
-   "6248": "s90",
-   "7538": "s90",
+   "6248": "s100",
+   "7538": "s100",
    "6890": "r0",
    "256": "r0",
-   "6821": "s90",
+   "6821": "s100",
    "5319": "r0",
-   "5507": "s90",
+   "5507": "s100",
    "6994": "r0",
-   "6904": "s80",
-   "7484": "s60",
+   "6904": "r60",
+   "7484": "s100",
    "4957": "r5",
    "6892": "r30",
    "7454": "r15",
-   "5481": "s60",
-   "7253": "s70",
+   "5481": "r60",
+   "7253": "r45",
    "6681": "r40",
    "4845": "r55",
    "5872": "r40",
-   "7481": "r55",
-   "7232": "r35",
-   "5674": "s60",
+   "7481": "s100",
+   "7232": "s100",
+   "5674": "s100",
    "7482": "r25",
    "7408": "r20",
    "4387": "r60",
@@ -2110,7 +2110,7 @@
    "7635": "r15",
    "7657": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-20 11:56",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-20 14:00",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T13:47:17+01:00",
+ "aggiornato": "2026-12-20T14:01:24+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -6379,15 +6379,15 @@
    "nome": "Adams A.",
    "r": "A",
    "club": "venezia",
-   "p": 66,
-   "stato": "bal",
+   "p": 90,
+   "stato": "tit",
    "xfm": 6.33,
    "fm": 6.1,
    "mv": 5.7,
    "rig": 3,
    "g": 2,
    "a": 0,
-   "news": "Ballottaggio (60%).",
+   "news": "Titolare nelle probabili (100%).",
    "pg": 14,
    "min": 1186,
    "xg": 4.6,
@@ -7599,16 +7599,16 @@
    "d": "2026-12-19T16:50+00:00"
   },
   "dovbyk|bologna": {
-   "k": "out",
-   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
-   "s": "DiariodelWeb.it",
-   "d": "2026-12-19T23:35+00:00"
+   "k": "dub",
+   "t": "Infortunio Dovbyk: salta Fiorentina-Bologna, le novità su Orsolini, Bernardeschi e Miranda",
+   "s": "FantaMaster",
+   "d": "2026-12-18T21:15+00:00"
   },
   "dybala|roma": {
    "k": "out",
-   "t": "Roma, il gesto da leader di Dybala dopo il ko con la Juve: “Non possiamo prenderci solo gli applausi”",
-   "s": "Rivista LA ROMA",
-   "d": "2026-12-20T11:00+00:00"
+   "t": "Roma fischiata dai tifosi dopo il ko con la Juventus: Dybala richiama la squadra sotto la curva",
+   "s": "Fanpage",
+   "d": "2026-12-19T22:19+00:00"
   },
   "ferguson|bologna": {
    "k": "out",
@@ -7618,27 +7618,21 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila anche l’Inter si stringe attorno al difensore del Milan | il messaggio dei nerazzurri – FOTO",
-   "s": "Zazoom Social News",
-   "d": "2026-12-20T12:27+00:00"
-  },
-  "gollini|roma": {
-   "k": "out",
-   "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
-   "s": "Pazzi di Fanta",
-   "d": "2026-12-19T11:06+00:00"
+   "t": "Infortunio Gila, arriva anche il messaggio di Caqueret: \"Tutti i miei pensieri sono per te\"",
+   "s": "Tuttosport",
+   "d": "2026-12-20T12:23+00:00"
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Fiorentina-Bologna, infortunio per Goncalves: la decisione per il Fantapazz",
-   "s": "Fantapazz News",
-   "d": "2026-12-20T12:21+00:00"
+   "t": "Fiorentina, allarme per Pedro Goncalves: a rischio per la Lazio",
+   "s": "Lazionews.eu",
+   "d": "2026-12-20T12:56+00:00"
   },
   "hermoso|roma": {
-   "k": "dub",
-   "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
-   "s": "FantaMaster",
-   "d": "2026-12-19T20:49+00:00"
+   "k": "ok",
+   "t": "Hermoso recuperato in extremis: convocato contro la Juve",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T11:56+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7684,9 +7678,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
-   "s": "SpazioCalcio.it",
-   "d": "2026-12-19T08:03+00:00"
+   "t": "Palladino: “Miranda recuperato, come stanno Orsolini e Bernardeschi! Dovbyk out, Skorupski, Libra e il mercato…”",
+   "s": "SOS Fanta",
+   "d": "2026-12-18T16:15+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7701,16 +7695,10 @@
    "d": "2026-12-19T12:37+00:00"
   },
   "orsolini|bologna": {
-   "k": "out",
-   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
-   "s": "DiariodelWeb.it",
-   "d": "2026-12-19T23:35+00:00"
-  },
-  "ostigard|genoa": {
    "k": "ok",
-   "t": "Ostigard recuperato, De Rossi guarda al calendario: c'è anche il Cagliari",
-   "s": "Tutto Cagliari",
-   "d": "2026-12-18T14:15+00:00"
+   "t": "Palladino in conferenza stampa alla vigilia di Fiorentina Bologna | Miranda recuperato ecco come stanno Bernardeschi e Orsolini Poi promuove",
+   "s": "Zazoom Social News",
+   "d": "2026-12-18T15:46+00:00"
   },
   "perri|torino": {
    "k": "ok",
@@ -7732,27 +7720,15 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "MN24 - Mercato Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
-   "s": "Milan News 24",
-   "d": "2026-12-20T08:21+00:00"
-  },
-  "simeone|torino": {
-   "k": "out",
-   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
-   "s": "Bottadiculo",
-   "d": "2026-12-18T17:23+00:00"
+   "t": "Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
+   "s": "Calciomercato",
+   "d": "2026-12-20T11:01+00:00"
   },
   "soule|roma": {
    "k": "out",
    "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
    "s": "Forzaroma.info",
    "d": "2026-12-19T19:35+00:00"
-  },
-  "thuram|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
-   "s": "www.egnews.it",
-   "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
    "k": "out",
