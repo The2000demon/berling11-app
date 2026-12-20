@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T16:06:09+01:00",
+ "aggiornato": "2026-12-20T16:45:57+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7604,6 +7604,12 @@
    "s": "MondoNapoli",
    "d": "2026-12-19T16:50+00:00"
   },
+  "diouf|inter": {
+   "k": "ok",
+   "t": "Sky- Inter, Diouf recuperato per la Supercoppa: un solo indisponibile",
+   "s": "L'Interista",
+   "d": "2026-12-20T15:30+00:00"
+  },
   "dovbyk|bologna": {
    "k": "out",
    "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
@@ -7623,10 +7629,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Fantacalcio, lungo stop per Gila: Zapata in dubbio, Berardi salta l’Inter",
-   "s": "Bottadiculo",
-   "d": "2026-12-20T14:23+00:00"
+   "k": "dub",
+   "t": "Calciomercato Milan, Simakan e difensori in lista rossonera a gennaio dopo il grave infortunio a Mario Gila - Rumor",
+   "s": "Il Giornale d'Italia",
+   "d": "2026-12-20T15:33+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7677,10 +7683,10 @@
    "d": "2026-12-19T04:04+00:00"
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "Yerry Mina esce infortunato nel Torino-Cagliari dopo 40 minuti",
-   "s": "Tu Futbolero",
-   "d": "2026-12-20T14:56+00:00"
+   "k": "out",
+   "t": "Mina ko per infortunio muscolare in Torino-Cagliari",
+   "s": "www.cagliaricalcio-news.it",
+   "d": "2026-12-20T15:25+00:00"
   },
   "miranda|bologna": {
    "k": "ok",
@@ -7708,9 +7714,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
-   "s": "Fantacalcio",
-   "d": "2026-12-19T08:08+00:00"
+   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T08:01+00:00"
   },
   "rabiot|milan": {
    "k": "dub",
@@ -7723,12 +7729,6 @@
    "t": "Atalanta, le ultime da Zingonia: Raspadori parzialmente in gruppo, due giocatori a parte",
    "s": "Calcio Napoli 1926",
    "d": "2026-12-19T22:22+00:00"
-  },
-  "rensch|roma": {
-   "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
