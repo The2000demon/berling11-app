@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T19:14:16+01:00",
+ "aggiornato": "2026-12-20T19:28:18+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7623,10 +7623,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Mario Gila operato al tendine, l'analisi del medico Rossoni",
-   "s": "Atalanta Oggi",
-   "d": "2026-12-20T17:52+00:00"
+   "k": "dub",
+   "t": "Maignan dopo Milan-Como: “Infortunio Gila? Se l’arbitro avesse fatto il suo lavoro…”",
+   "s": "Padova24Ore",
+   "d": "2026-12-20T18:13+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7718,6 +7718,12 @@
    "s": "Fantacalcio",
    "d": "2026-12-19T08:08+00:00"
   },
+  "rabiot|milan": {
+   "k": "dub",
+   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
+   "s": "eg news",
+   "d": "2026-12-19T17:07+00:00"
+  },
   "raspadori|atalanta": {
    "k": "dub",
    "t": "Atalanta, le ultime da Zingonia: Raspadori parzialmente in gruppo, due giocatori a parte",
@@ -7770,7 +7776,7 @@
    "k": "out",
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
-   "d": "2026-12-20T16:54+00:00"
+   "d": "2026-12-20T18:24+00:00"
   }
  }
 }
