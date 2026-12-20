@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T17:13:31+01:00",
+ "aggiornato": "2026-12-20T17:44:06+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7552,9 +7552,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Berardi squalificato: ammonito contro il Parma, salterà Inter-Sassuolo",
-   "s": "Sassuolo News",
-   "d": "2026-12-20T09:14+00:00"
+   "t": "Berardi squalificato con l'Inter: D'Aversa punta su Volpato",
+   "s": "Tu Futbolero",
+   "d": "2026-12-20T16:31+00:00"
   },
   "bernardeschi|bologna": {
    "k": "ok",
@@ -7629,10 +7629,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Gila, come si svolgerà la riabilitazione? Tempi di recupero e rischi secondo il medico",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-20T15:56+00:00"
+   "k": "dub",
+   "t": "Il messaggio di Mario Gila ai tifosi del Milan dopo l'infortunio",
+   "s": "DAZN",
+   "d": "2026-12-20T16:33+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7729,6 +7729,12 @@
    "t": "Atalanta, le ultime da Zingonia: Raspadori parzialmente in gruppo, due giocatori a parte",
    "s": "Calcio Napoli 1926",
    "d": "2026-12-19T22:22+00:00"
+  },
+  "rensch|roma": {
+   "k": "ok",
+   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
+   "s": "SoloLaRoma",
+   "d": "2026-12-19T16:02+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
