@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T10:47:20+01:00",
+ "aggiornato": "2026-12-20T11:01:14+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7532,6 +7532,12 @@
    "s": "TUTTOmercatoWEB",
    "d": "2026-12-18T20:29+00:00"
   },
+  "bastoni|inter": {
+   "k": "ok",
+   "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T09:48+00:00"
+  },
   "belghali|torino": {
    "k": "out",
    "t": "Torino, Abate valuta Vlasic a destra: Belghali out contro il Cagliari",
@@ -7552,9 +7558,9 @@
   },
   "calhanoglu|inter": {
    "k": "ok",
-   "t": "Inter, il punto sugli infortunati: Bastoni dal 1' in Supercoppa, Calhanoglu recuperato",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-20T09:35+00:00"
+   "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T09:48+00:00"
   },
   "carnesecchi|atalanta": {
    "k": "dub",
@@ -7605,16 +7611,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Milan, grave infortunio per Gila: lussazione della rotula e rottura del tendine rotuleo",
-   "s": "Calcio e Finanza",
-   "d": "2026-12-20T09:33+00:00"
-  },
-  "gollini|roma": {
    "k": "out",
-   "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
-   "s": "Pazzi di Fanta",
-   "d": "2026-12-19T11:06+00:00"
+   "t": "Infortunio Gila, operato oggi al ginocchio: news dal Milan e tempi di recupero",
+   "s": "Sky Sport",
+   "d": "2026-12-20T09:49+00:00"
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -7623,10 +7623,10 @@
    "d": "2026-12-20T08:11+00:00"
   },
   "hermoso|roma": {
-   "k": "dub",
-   "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
-   "s": "FantaMaster",
-   "d": "2026-12-19T20:49+00:00"
+   "k": "ok",
+   "t": "Hermoso recuperato in extremis: convocato contro la Juve",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T11:56+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7702,9 +7702,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
-   "s": "Fantacalcio",
-   "d": "2026-12-19T08:08+00:00"
+   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T08:01+00:00"
   },
   "pulisic|milan": {
    "k": "dub",
@@ -7726,9 +7726,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "MN24 - Mercato Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
-   "s": "Milan News 24",
-   "d": "2026-12-20T08:21+00:00"
+   "t": "Napoli, non è un infortunio: il vero motivo dell’assenza di Rrahmani",
+   "s": "Chiamarsi Bomber",
+   "d": "2026-12-19T17:51+00:00"
   },
   "simeone|torino": {
    "k": "out",
@@ -7753,6 +7753,12 @@
    "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
    "s": "www.egnews.it",
    "d": "2026-12-19T09:38+00:00"
+  },
+  "wesley|roma": {
+   "k": "out",
+   "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
+   "s": "RTN Web Radio-TV",
+   "d": "2026-12-19T21:13+00:00"
   },
   "yildiz|juventus": {
    "k": "out",
