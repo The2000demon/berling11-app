@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T05:24:17+01:00",
+ "aggiornato": "2026-12-20T05:38:02+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7562,12 +7562,6 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
-  "chalobah|como": {
-   "k": "dub",
-   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-19T20:23+00:00"
-  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
@@ -7719,10 +7713,10 @@
    "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
-   "k": "out",
-   "t": "Rabiot, lesione muscolare: rientro tra la 17ª e la 18ª giornata",
-   "s": "Tu Futbolero",
-   "d": "2026-12-18T09:27+00:00"
+   "k": "dub",
+   "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
+   "s": "eg news",
+   "d": "2026-12-19T17:07+00:00"
   },
   "raspadori|atalanta": {
    "k": "dub",
@@ -7753,6 +7747,12 @@
    "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
    "s": "www.egnews.it",
    "d": "2026-12-19T09:38+00:00"
+  },
+  "wesley|roma": {
+   "k": "out",
+   "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
+   "s": "RTN Web Radio-TV",
+   "d": "2026-12-19T21:13+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
