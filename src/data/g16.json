@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T12:52:02+01:00",
+ "aggiornato": "2026-12-20T13:05:50+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7617,10 +7617,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Milan | Gila, infortunio shock: out 9-10 mesi, si opera subito",
-   "s": "La Lazio Siamo Noi",
-   "d": "2026-12-20T11:45+00:00"
+   "k": "dub",
+   "t": "MN24 - Infortunio Gila, oggi l’intervento chirurgico: inizia la lunga battaglia del difensore del Milan",
+   "s": "Milan News 24",
+   "d": "2026-12-20T12:02+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7630,9 +7630,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Fiorentina-Bologna 0-0, infortunio per Pedro Gonçalves: al suo posto entra Joao Mario",
-   "s": "Firenze Viola",
-   "d": "2026-12-20T11:40+00:00"
+   "t": "Infortunio durante Fiorentina-Bologna: le condizioni di Gonçalves",
+   "s": "FiorentinaUno",
+   "d": "2026-12-20T12:00+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7732,9 +7732,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "MN24 - Mercato Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
-   "s": "Milan News 24",
-   "d": "2026-12-20T08:21+00:00"
+   "t": "Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
+   "s": "Calciomercato",
+   "d": "2026-12-20T11:01+00:00"
   },
   "simeone|torino": {
    "k": "out",
