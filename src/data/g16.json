@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T08:40:22+01:00",
+ "aggiornato": "2026-12-20T09:10:30+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7556,6 +7556,12 @@
    "s": "Tu Futbolero",
    "d": "2026-12-18T08:56+00:00"
   },
+  "calhanoglu|inter": {
+   "k": "out",
+   "t": "Verso Roma-Inter: Calhanoglu out, Stones a rischio",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-19T05:31+00:00"
+  },
   "carnesecchi|atalanta": {
    "k": "dub",
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
@@ -7605,16 +7611,22 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Stagione finita per Gila, l'ex medico del Milan: \"Infortunio simile a quello di Ronaldo nel 2000\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-20T07:26+00:00"
+   "k": "dub",
+   "t": "⚽ Mario Gila, grave infortunio: cosa è successo al difensore del Milan 🛑 Calcio 📆 domenica 20 dicembre 2026",
+   "s": "Musicletter.it",
+   "d": "2026-12-20T07:53+00:00"
   },
   "gollini|roma": {
    "k": "out",
    "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
    "s": "Pazzi di Fanta",
    "d": "2026-12-19T11:06+00:00"
+  },
+  "goncalves|fiorentina": {
+   "k": "dub",
+   "t": "Lavoro a parte per Njie, Gonçalves non al meglio ma uno dei due dovrebbe giocare. E la gestione di Mastantuono contro il Bologna...",
+   "s": "FiorentinaNews.com",
+   "d": "2026-12-20T07:34+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7736,17 +7748,29 @@
    "s": "Forzaroma.info",
    "d": "2026-12-19T19:35+00:00"
   },
+  "stones|inter": {
+   "k": "dub",
+   "t": "Verso Roma-Inter: Calhanoglu out, Stones a rischio",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-19T05:31+00:00"
+  },
   "thuram|inter": {
    "k": "dub",
    "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
    "s": "www.egnews.it",
    "d": "2026-12-19T09:38+00:00"
   },
+  "wesley|roma": {
+   "k": "out",
+   "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
+   "s": "RTN Web Radio-TV",
+   "d": "2026-12-19T21:13+00:00"
+  },
   "yildiz|juventus": {
    "k": "out",
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
-   "d": "2026-12-20T06:24+00:00"
+   "d": "2026-12-20T07:54+00:00"
   }
  }
 }
