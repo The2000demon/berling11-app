@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T11:01:14+01:00",
+ "aggiornato": "2026-12-20T11:15:08+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7612,9 +7612,15 @@
   },
   "gila|milan": {
    "k": "out",
-   "t": "Infortunio Gila, operato oggi al ginocchio: news dal Milan e tempi di recupero",
-   "s": "Sky Sport",
-   "d": "2026-12-20T09:49+00:00"
+   "t": "Infortunio Gila, il dottor Tavana svela i tempi di recupero: «Minimo sei mesi. Può tornare al 100%»",
+   "s": "Milan News 24",
+   "d": "2026-12-20T10:02+00:00"
+  },
+  "gollini|roma": {
+   "k": "out",
+   "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-19T11:06+00:00"
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -7623,10 +7629,10 @@
    "d": "2026-12-20T08:11+00:00"
   },
   "hermoso|roma": {
-   "k": "ok",
-   "t": "Hermoso recuperato in extremis: convocato contro la Juve",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T11:56+00:00"
+   "k": "dub",
+   "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
+   "s": "FantaMaster",
+   "d": "2026-12-19T20:49+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7636,9 +7642,9 @@
   },
   "kevin carlos|cagliari": {
    "k": "out",
-   "t": "Kevin Carlos out col Torino: Cagliari in allarme",
-   "s": "Fantapazz News",
-   "d": "2026-12-19T14:29+00:00"
+   "t": "Cagliari, i convocati di Pisacane per il Torino: c’è Mina, out Kevin Carlos",
+   "s": "Centotrentuno",
+   "d": "2026-12-19T15:38+00:00"
   },
   "kolo muani|juventus": {
    "k": "ok",
@@ -7648,9 +7654,9 @@
   },
   "maignan|milan": {
    "k": "dub",
-   "t": "Maignan attacca l'arbitro dopo l'infortunio di Gila",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T23:41+00:00"
+   "t": "TRIBUNA.COM * SERIE A: «PERCHÉ LO SFOGO DI MAIGNAN SULL'INFORTUNIO DI GILA? PRIMA DEL DRAMMA, CALCIONI E BOTTE DA ORBI DEL COMO IMPUNITI!",
+   "s": "agenzia giornalistica opinione",
+   "d": "2026-12-20T09:55+00:00"
   },
   "mancini|roma": {
    "k": "out",
@@ -7702,9 +7708,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T08:01+00:00"
+   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T08:08+00:00"
   },
   "pulisic|milan": {
    "k": "dub",
@@ -7726,9 +7732,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "Napoli, non è un infortunio: il vero motivo dell’assenza di Rrahmani",
-   "s": "Chiamarsi Bomber",
-   "d": "2026-12-19T17:51+00:00"
+   "t": "MN24 - Mercato Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
+   "s": "Milan News 24",
+   "d": "2026-12-20T08:21+00:00"
   },
   "simeone|torino": {
    "k": "out",
