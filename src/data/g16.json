@@ -1576,7 +1576,7 @@
    "1852": "r60",
    "1870": "s100",
    "2038": "r60",
-   "2061": "s90",
+   "2061": "s100",
    "2077": "r60",
    "2134": "s100",
    "2137": "r60",
@@ -1588,7 +1588,7 @@
    "2517": "r0",
    "2521": "s100",
    "2606": "s100",
-   "2741": "s90",
+   "2741": "s100",
    "2764": "s100",
    "2788": "s100",
    "2814": "s100",
@@ -1613,7 +1613,7 @@
    "4734": "s100",
    "4777": "s90",
    "4887": "s90",
-   "4896": "s90",
+   "4896": "s100",
    "4964": "s100",
    "4976": "s100",
    "4998": "r0",
@@ -1621,7 +1621,7 @@
    "5116": "r5",
    "5119": "r50",
    "5172": "r60",
-   "5336": "s60",
+   "5336": "s100",
    "5436": "r60",
    "5514": "s90",
    "5520": "s100",
@@ -1633,9 +1633,9 @@
    "5641": "s100",
    "5675": "s100",
    "5680": "r50",
-   "5687": "s60",
+   "5687": "r60",
    "5695": "s100",
-   "5701": "s90",
+   "5701": "s100",
    "5734": "s100",
    "5735": "r50",
    "5792": "s55",
@@ -1665,10 +1665,10 @@
    "6496": "s100",
    "6519": "r50",
    "6531": "s100",
-   "6534": "s75",
+   "6534": "s100",
    "6572": "r55",
-   "6642": "s90",
-   "6646": "s90",
+   "6642": "s100",
+   "6646": "s100",
    "6662": "r5",
    "6664": "r0",
    "6669": "r50",
@@ -1694,7 +1694,7 @@
    "7126": "r60",
    "7131": "s100",
    "7219": "r40",
-   "7311": "s90",
+   "7311": "r60",
    "7314": "r60",
    "7332": "s90",
    "7337": "r5",
@@ -1706,21 +1706,21 @@
    "7547": "r55",
    "7556": "r60",
    "7623": "s100",
-   "4360": "s90",
-   "7274": "s90",
+   "4360": "s100",
+   "7274": "s100",
    "7532": "r0",
-   "7268": "s90",
-   "4870": "s90",
-   "4260": "s90",
+   "7268": "s100",
+   "4870": "s100",
+   "4260": "s100",
    "6010": "r60",
    "3": "r5",
    "6650": "r1",
-   "7621": "r40",
+   "7621": "s100",
    "7125": "r25",
    "7548": "r20",
    "7662": "r60",
    "801": "r40",
-   "6815": "s55",
+   "6815": "r55",
    "7579": "r55",
    "5462": "r20",
    "7634": "r10",
@@ -1751,13 +1751,13 @@
    "7408": "r20",
    "4387": "r60",
    "7449": "r40",
-   "4210": "r55",
+   "4210": "s100",
    "7165": "r0",
    "6640": "r0",
    "6673": "r0",
    "7478": "r0",
    "7374": "r0",
-   "1871": "s90",
+   "1871": "s100",
    "6990": "s100",
    "7240": "r0",
    "4502": "s100",
@@ -1880,22 +1880,22 @@
    "5301": "r60",
    "7307": "r10",
    "4871": "r60",
-   "5010": "s90",
-   "5751": "s80",
-   "1933": "s90",
-   "5888": "s80",
-   "7069": "s60",
+   "5010": "s100",
+   "5751": "s100",
+   "1933": "s100",
+   "5888": "s100",
+   "7069": "r60",
    "7457": "r5",
    "7363": "r1",
    "7526": "r35",
    "252": "r10",
-   "6170": "s65",
+   "6170": "s100",
    "7535": "r55",
    "7183": "r40",
-   "7624": "r60",
+   "7624": "s100",
    "7060": "r60",
    "6005": "r30",
-   "6218": "r60",
+   "6218": "s100",
    "2103": "r55",
    "7349": "r40",
    "608": "r0",
@@ -2024,16 +2024,16 @@
    "294": "r20",
    "5761": "r35",
    "6822": "r35",
-   "4485": "s90",
+   "4485": "s100",
    "7238": "r0",
-   "7260": "s90",
-   "4925": "s60",
-   "7146": "s90",
-   "7477": "s80",
-   "7485": "s90",
-   "7546": "s90",
-   "5882": "s60",
-   "7523": "s90",
+   "7260": "s100",
+   "4925": "s100",
+   "7146": "s100",
+   "7477": "s100",
+   "7485": "s100",
+   "7546": "s100",
+   "5882": "r60",
+   "7523": "s100",
    "7301": "r5",
    "7475": "r1",
    "6537": "r60",
@@ -2043,7 +2043,7 @@
    "7574": "r55",
    "7575": "r25",
    "6252": "r40",
-   "6593": "r60",
+   "6593": "s100",
    "6592": "r10",
    "7620": "r60",
    "6039": "r0",
@@ -2110,7 +2110,7 @@
    "7635": "r15",
    "7657": "r15"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-20 14:00",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-20 14:14",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T14:01:24+01:00",
+ "aggiornato": "2026-12-20T14:15:14+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5873,7 +5873,7 @@
    "nome": "Caprile",
    "r": "P",
    "club": "cagliari",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 4.88,
    "fm": 4.9,
@@ -5881,7 +5881,7 @@
    "rig": 0,
    "g": 0,
    "a": 0,
-   "news": "Titolare nelle probabili (90%).",
+   "news": "Titolare nelle probabili (100%).",
    "pg": 14,
    "min": 1260,
    "xg": 0,
@@ -7564,9 +7564,9 @@
   },
   "calhanoglu|inter": {
    "k": "ok",
-   "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
-   "s": "Zazoom Social News",
-   "d": "2026-12-20T09:48+00:00"
+   "t": "Inter, il punto sugli infortunati: Bastoni dal 1' in Supercoppa, Calhanoglu recuperato",
+   "s": "Eventi e News",
+   "d": "2026-12-20T10:50+00:00"
   },
   "carnesecchi|atalanta": {
    "k": "dub",
@@ -7599,10 +7599,10 @@
    "d": "2026-12-19T16:50+00:00"
   },
   "dovbyk|bologna": {
-   "k": "dub",
-   "t": "Infortunio Dovbyk: salta Fiorentina-Bologna, le novità su Orsolini, Bernardeschi e Miranda",
-   "s": "FantaMaster",
-   "d": "2026-12-18T21:15+00:00"
+   "k": "out",
+   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
+   "s": "DiariodelWeb.it",
+   "d": "2026-12-19T23:35+00:00"
   },
   "dybala|roma": {
    "k": "out",
@@ -7618,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila, arriva anche il messaggio di Caqueret: \"Tutti i miei pensieri sono per te\"",
-   "s": "Tuttosport",
-   "d": "2026-12-20T12:23+00:00"
+   "t": "Milan vs Como : infortunio di Gila – Le foto",
+   "s": "www.lapresse.it",
+   "d": "2026-12-20T12:59+00:00"
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -7658,12 +7658,6 @@
    "s": "DAZN",
    "d": "2026-12-20T10:47+00:00"
   },
-  "mancini|roma": {
-   "k": "out",
-   "t": "Mancini ko, Hermoso in dubbio: problemi in difesa per la Roma, chi schiererà Gasperini con la Juventus",
-   "s": "Goal.com",
-   "d": "2026-12-18T13:13+00:00"
-  },
   "mctominay|napoli": {
    "k": "out",
    "t": "Napoli-Fiorentina, rissa in Coppa Italia: tre giornate di stop per McTominay e Viery",
@@ -7678,9 +7672,9 @@
   },
   "miranda|bologna": {
    "k": "ok",
-   "t": "Palladino: “Miranda recuperato, come stanno Orsolini e Bernardeschi! Dovbyk out, Skorupski, Libra e il mercato…”",
-   "s": "SOS Fanta",
-   "d": "2026-12-18T16:15+00:00"
+   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
+   "s": "SpazioCalcio.it",
+   "d": "2026-12-19T08:03+00:00"
   },
   "molina|roma": {
    "k": "out",
@@ -7695,10 +7689,16 @@
    "d": "2026-12-19T12:37+00:00"
   },
   "orsolini|bologna": {
+   "k": "out",
+   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
+   "s": "DiariodelWeb.it",
+   "d": "2026-12-19T23:35+00:00"
+  },
+  "ostigard|genoa": {
    "k": "ok",
-   "t": "Palladino in conferenza stampa alla vigilia di Fiorentina Bologna | Miranda recuperato ecco come stanno Bernardeschi e Orsolini Poi promuove",
-   "s": "Zazoom Social News",
-   "d": "2026-12-18T15:46+00:00"
+   "t": "Ostigard recuperato, De Rossi guarda al calendario: c'è anche il Cagliari",
+   "s": "Tutto Cagliari",
+   "d": "2026-12-18T14:15+00:00"
   },
   "perri|torino": {
    "k": "ok",
@@ -7724,17 +7724,35 @@
    "s": "Calciomercato",
    "d": "2026-12-20T11:01+00:00"
   },
+  "simeone|torino": {
+   "k": "out",
+   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
+   "s": "Bottadiculo",
+   "d": "2026-12-18T17:23+00:00"
+  },
   "soule|roma": {
    "k": "out",
    "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
    "s": "Forzaroma.info",
    "d": "2026-12-19T19:35+00:00"
   },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
+  },
   "wesley|roma": {
    "k": "out",
    "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
    "s": "RTN Web Radio-TV",
    "d": "2026-12-19T21:13+00:00"
+  },
+  "woltemade|juventus": {
+   "k": "out",
+   "t": "Woltemade convince la Juventus: stop al nuovo centravanti",
+   "s": "SpazioJ",
+   "d": "2026-12-19T08:41+00:00"
   },
   "yildiz|juventus": {
    "k": "out",
