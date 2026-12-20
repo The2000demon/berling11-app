@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T13:19:38+01:00",
+ "aggiornato": "2026-12-20T13:33:27+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7618,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila, insulti e minacce a Caqueret: lui risponde così",
-   "s": "www.chiamarsibomber.com",
-   "d": "2026-12-20T12:11+00:00"
+   "t": "Infortunio Gila anche l’Inter si stringe attorno al difensore del Milan | il messaggio dei nerazzurri – FOTO",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T12:27+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7629,10 +7629,10 @@
    "d": "2026-12-19T11:06+00:00"
   },
   "goncalves|fiorentina": {
-   "k": "out",
-   "t": "Fiorentina-Bologna | Pellegrino gol; Gonçalves ko c' è Joao Mario; giallo per Dragusin Diretta 1-0",
-   "s": "Zazoom Social News",
-   "d": "2026-12-20T12:08+00:00"
+   "k": "dub",
+   "t": "Fiorentina-Bologna, infortunio per Goncalves: la decisione per il Fantapazz",
+   "s": "Fantapazz News",
+   "d": "2026-12-20T12:21+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7648,9 +7648,9 @@
   },
   "kevin carlos|cagliari": {
    "k": "out",
-   "t": "Kevin Carlos out col Torino: Cagliari in allarme",
-   "s": "Fantapazz News",
-   "d": "2026-12-19T14:29+00:00"
+   "t": "Cagliari, i convocati di Pisacane per il Torino: c’è Mina, out Kevin Carlos",
+   "s": "Centotrentuno",
+   "d": "2026-12-19T15:40+00:00"
   },
   "kolo muani|juventus": {
    "k": "ok",
@@ -7732,9 +7732,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
-   "s": "Calciomercato",
-   "d": "2026-12-20T11:01+00:00"
+   "t": "MN24 - Mercato Milan, spunta l’idea Rrahmani dopo il ko di Gila: previsti oggi i primi contatti con il Napoli",
+   "s": "Milan News 24",
+   "d": "2026-12-20T08:21+00:00"
   },
   "simeone|torino": {
    "k": "out",
@@ -7754,6 +7754,12 @@
    "s": "IlRomanista.eu",
    "d": "2026-12-19T05:31+00:00"
   },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "www.egnews.it",
+   "d": "2026-12-19T09:38+00:00"
+  },
   "wesley|roma": {
    "k": "out",
    "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
@@ -7764,7 +7770,7 @@
    "k": "out",
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
-   "d": "2026-12-20T10:54+00:00"
+   "d": "2026-12-20T12:24+00:00"
   }
  }
 }
