@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T02:23:21+01:00",
+ "aggiornato": "2026-12-20T02:51:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7526,23 +7526,11 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
-  "barella|inter": {
-   "k": "out",
-   "t": "Segna ancora Barella: è un gol che sa di ko, Lecce sotto 0-3 al 43'",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-18T20:29+00:00"
-  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
    "s": "Notizie Inter",
    "d": "2026-12-18T03:28+00:00"
-  },
-  "belghali|torino": {
-   "k": "out",
-   "t": "Torino, Abate valuta Vlasic a destra: Belghali out contro il Cagliari",
-   "s": "Bottadiculo",
-   "d": "2026-12-19T13:28+00:00"
   },
   "berardi|sassuolo": {
    "k": "out",
@@ -7656,7 +7644,7 @@
    "k": "ok",
    "t": "SKY - Juventus, la probabile formazione contro la Roma, recuperato Kolo Muani, in mezzo in vantaggio Koopmeiners",
    "s": "Napoli Magazine",
-   "d": "2026-12-19T13:35+00:00"
+   "d": "2026-12-19T16:00+00:00"
   },
   "maignan|milan": {
    "k": "dub",
@@ -7714,9 +7702,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
-   "s": "Fantacalcio",
-   "d": "2026-12-19T08:08+00:00"
+   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
+   "s": "Tu Futbolero",
+   "d": "2026-12-19T08:01+00:00"
   },
   "pulisic|milan": {
    "k": "dub",
@@ -7736,23 +7724,11 @@
    "s": "Calcio Napoli 1926",
    "d": "2026-12-19T22:22+00:00"
   },
-  "rensch|roma": {
-   "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
-  },
   "rrahmani|napoli": {
    "k": "out",
    "t": "Napoli, non è un infortunio: il vero motivo dell’assenza di Rrahmani",
    "s": "Chiamarsi Bomber",
    "d": "2026-12-19T17:51+00:00"
-  },
-  "simeone|torino": {
-   "k": "out",
-   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
-   "s": "Bottadiculo",
-   "d": "2026-12-18T17:23+00:00"
   },
   "soule|roma": {
    "k": "out",
