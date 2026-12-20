@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T02:51:10+01:00",
+ "aggiornato": "2026-12-20T03:05:17+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7526,11 +7526,23 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
+  "barella|inter": {
+   "k": "out",
+   "t": "Segna ancora Barella: è un gol che sa di ko, Lecce sotto 0-3 al 43'",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-18T20:29+00:00"
+  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Chivu: «A Lecce dobbiamo vincere». Bastoni recuperato, fiducia in Bisseck",
    "s": "Notizie Inter",
    "d": "2026-12-18T03:28+00:00"
+  },
+  "belghali|torino": {
+   "k": "out",
+   "t": "Torino, Abate valuta Vlasic a destra: Belghali out contro il Cagliari",
+   "s": "Bottadiculo",
+   "d": "2026-12-19T13:28+00:00"
   },
   "berardi|sassuolo": {
    "k": "out",
@@ -7612,9 +7624,9 @@
   },
   "gila|milan": {
    "k": "out",
-   "t": "Ex medico Milan: \"Gila out minimo 6 mesi. Successe lo stesso infortunio anche a Ronaldo il Fenomeno\"",
-   "s": "Calciomercato",
-   "d": "2026-12-20T00:04+00:00"
+   "t": "Milan, pari con il Como: Mario Gila va ko",
+   "s": "Sportitalia",
+   "d": "2026-12-20T00:57+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7702,9 +7714,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T08:01+00:00"
+   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T08:08+00:00"
   },
   "pulisic|milan": {
    "k": "dub",
@@ -7730,6 +7742,12 @@
    "s": "Chiamarsi Bomber",
    "d": "2026-12-19T17:51+00:00"
   },
+  "simeone|torino": {
+   "k": "out",
+   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
+   "s": "Bottadiculo",
+   "d": "2026-12-18T17:23+00:00"
+  },
   "soule|roma": {
    "k": "out",
    "t": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
@@ -7752,7 +7770,7 @@
    "k": "out",
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
-   "d": "2026-12-20T00:24+00:00"
+   "d": "2026-12-20T01:54+00:00"
   }
  }
 }
