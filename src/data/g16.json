@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T18:11:48+01:00",
+ "aggiornato": "2026-12-20T18:46:22+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7684,9 +7684,9 @@
   },
   "mina|cagliari": {
    "k": "out",
-   "t": "Mina ko per infortunio muscolare in Torino-Cagliari",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-20T15:25+00:00"
+   "t": "FLASH - Cagliari, stop e cambio obbligato per Mina: cos'è successo e le sue condizioni",
+   "s": "SOS Fanta",
+   "d": "2026-12-20T15:45+00:00"
   },
   "miranda|bologna": {
    "k": "ok",
@@ -7698,7 +7698,7 @@
    "k": "out",
    "t": "C’è lesione per Molina, out 3 settimane. Per Rensch lavoro parziale in gruppo",
    "s": "IlRomanista.eu",
-   "d": "2026-12-20T10:20+00:00"
+   "d": "2026-12-19T16:15+00:00"
   },
   "neres|napoli": {
    "k": "out",
@@ -7711,6 +7711,12 @@
    "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
    "s": "DiariodelWeb.it",
    "d": "2026-12-19T23:35+00:00"
+  },
+  "pellegrini|roma": {
+   "k": "out",
+   "t": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
+   "s": "Rivista LA ROMA",
+   "d": "2026-12-19T08:00+00:00"
   },
   "perri|torino": {
    "k": "ok",
@@ -7741,12 +7747,6 @@
    "t": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
    "s": "Zazoom Social News",
    "d": "2026-12-20T17:00+00:00"
-  },
-  "simeone|torino": {
-   "k": "out",
-   "t": "Napoli, lesione per Simeone: stop di 2-3 mesi. Neres torna in gruppo",
-   "s": "Bottadiculo",
-   "d": "2026-12-18T17:23+00:00"
   },
   "soule|roma": {
    "k": "out",
