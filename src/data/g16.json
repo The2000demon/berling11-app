@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T15:10:36+01:00",
+ "aggiornato": "2026-12-20T15:24:27+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7618,9 +7618,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "\"Gila, infortunio come Ronaldo Il Fenomeno\": le parole dell'ex medico del Milan",
-   "s": "La Lazio Siamo Noi",
-   "d": "2026-12-20T13:30+00:00"
+   "t": "Milan, l'infortunio di Gila cambia il mercato: serve un difensore, tutti i nomi di Cardinale",
+   "s": "La Gazzetta dello Sport",
+   "d": "2026-12-20T14:15+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7700,12 +7700,6 @@
    "s": "DiariodelWeb.it",
    "d": "2026-12-19T23:35+00:00"
   },
-  "ostigard|genoa": {
-   "k": "ok",
-   "t": "Ostigard recuperato, De Rossi guarda al calendario: c'è anche il Cagliari",
-   "s": "Tutto Cagliari",
-   "d": "2026-12-18T14:15+00:00"
-  },
   "perri|torino": {
    "k": "ok",
    "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
@@ -7723,12 +7717,6 @@
    "t": "Atalanta, le ultime da Zingonia: Raspadori parzialmente in gruppo, due giocatori a parte",
    "s": "Calcio Napoli 1926",
    "d": "2026-12-19T22:22+00:00"
-  },
-  "rensch|roma": {
-   "k": "ok",
-   "t": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
-   "s": "SoloLaRoma",
-   "d": "2026-12-19T16:02+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
