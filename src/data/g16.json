@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T21:49:25+01:00",
+ "aggiornato": "2026-12-20T22:03:12+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7598,6 +7598,12 @@
    "s": "Napoli ZON",
    "d": "2026-12-20T14:38+00:00"
   },
+  "di lorenzo|napoli": {
+   "k": "dub",
+   "t": "Atalanta-Napoli, nuovo infortunio per gli azzurri: Di Lorenzo esce all’intervallo",
+   "s": "Spazio Napoli",
+   "d": "2026-12-20T20:59+00:00"
+  },
   "diouf|inter": {
    "k": "ok",
    "t": "FLASH - Diouf recuperato! L'Inter lo ritrova per la Supercoppa contro la Lazio. Cosa filtra su Carlos Augusto",
@@ -7684,9 +7690,9 @@
   },
   "mina|cagliari": {
    "k": "dub",
-   "t": "Cagliari, la follia di Mina costa il rigore: poi l'infortunio. VIDEO",
-   "s": "Sky Sport",
-   "d": "2026-12-20T19:01+00:00"
+   "t": "FLASH | Torino-Cagliari, nuovo infortunio per Mina: le sue condizioni",
+   "s": "FantaMaster",
+   "d": "2026-12-20T19:44+00:00"
   },
   "miranda|bologna": {
    "k": "ok",
@@ -7783,6 +7789,12 @@
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
    "d": "2026-12-20T18:24+00:00"
+  },
+  "zaniolo|udinese": {
+   "k": "out",
+   "t": "SERIE A : Genoa-Udinese 0-2: Zaniolo trascina i friulani, rossoblù ancora ko",
+   "s": "SportPress24",
+   "d": "2026-12-20T19:05+00:00"
   }
  }
 }
