@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T12:38:08+01:00",
+ "aggiornato": "2026-12-20T12:52:02+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7617,10 +7617,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Milan-Como, grave infortunio e lacrime per Gila: il difensore rossonero lascia il campo in barella",
-   "s": "ilQuaderno",
-   "d": "2026-12-20T11:33+00:00"
+   "k": "out",
+   "t": "Milan | Gila, infortunio shock: out 9-10 mesi, si opera subito",
+   "s": "La Lazio Siamo Noi",
+   "d": "2026-12-20T11:45+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7630,9 +7630,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Fiorentina-Bologna presa la decisione su Mastantuono, Njie lavora a parte, Gonçalves in dubbio",
-   "s": "FiorentinaUno",
-   "d": "2026-12-20T08:11+00:00"
+   "t": "Fiorentina-Bologna 0-0, infortunio per Pedro Gonçalves: al suo posto entra Joao Mario",
+   "s": "Firenze Viola",
+   "d": "2026-12-20T11:40+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7714,9 +7714,9 @@
   },
   "perri|torino": {
    "k": "ok",
-   "t": "Perri recuperato per Torino-Cagliari, dubbi d'attacco per Abate",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T08:01+00:00"
+   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+   "s": "Fantacalcio",
+   "d": "2026-12-19T08:08+00:00"
   },
   "rabiot|milan": {
    "k": "dub",
