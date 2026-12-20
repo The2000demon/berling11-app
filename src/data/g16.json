@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T17:44:06+01:00",
+ "aggiornato": "2026-12-20T17:57:59+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7630,9 +7630,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Il messaggio di Mario Gila ai tifosi del Milan dopo l'infortunio",
-   "s": "DAZN",
-   "d": "2026-12-20T16:33+00:00"
+   "t": "Milan, Gila sui social dopo l'infortunio: «Mi dispiace non poter essere vicino alla squadra». E Lautaro commenta: «Fuerza hermano»",
+   "s": "Corriere della Sera",
+   "d": "2026-12-20T16:39+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7712,6 +7712,12 @@
    "s": "DiariodelWeb.it",
    "d": "2026-12-19T23:35+00:00"
   },
+  "pellegrini|roma": {
+   "k": "out",
+   "t": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
+   "s": "Rivista LA ROMA",
+   "d": "2026-12-19T08:00+00:00"
+  },
   "perri|torino": {
    "k": "ok",
    "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
@@ -7782,7 +7788,7 @@
    "k": "out",
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
-   "d": "2026-12-20T13:54+00:00"
+   "d": "2026-12-20T16:54+00:00"
   }
  }
 }
