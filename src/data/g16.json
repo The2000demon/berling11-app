@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-20T19:28:18+01:00",
+ "aggiornato": "2026-12-20T19:42:08+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7568,6 +7568,12 @@
    "s": "TUTTOmercatoWEB",
    "d": "2026-12-20T14:39+00:00"
   },
+  "carlos augusto|inter": {
+   "k": "dub",
+   "t": "SKY - Inter, Diouf si allena in gruppo, Carlos Augusto a parte: il brasiliano salterà la Supercoppa",
+   "s": "Napoli Magazine",
+   "d": "2026-12-20T17:25+00:00"
+  },
   "carnesecchi|atalanta": {
    "k": "dub",
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
@@ -7624,9 +7630,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Maignan dopo Milan-Como: “Infortunio Gila? Se l’arbitro avesse fatto il suo lavoro…”",
-   "s": "Padova24Ore",
-   "d": "2026-12-20T18:13+00:00"
+   "t": "Il messaggio di Lautaro Martinez per Mario Gila dopo il brutto infortunio",
+   "s": "FC Inter 1908",
+   "d": "2026-12-20T18:15+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7635,10 +7641,10 @@
    "d": "2026-12-19T11:06+00:00"
   },
   "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Fiorentina-Bologna, Goncalves esce per infortunio: Pellegrino firma l’1-0",
-   "s": "Bottadiculo",
-   "d": "2026-12-20T13:23+00:00"
+   "k": "out",
+   "t": "Un tiro da palla medica e poi il k.o. inatteso: la sosta di Capodanno può aiutare Pedro Gonçalves",
+   "s": "FiorentinaNews.com",
+   "d": "2026-12-20T17:59+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -7669,6 +7675,12 @@
    "t": "Maignan furibondo dopo l'infortunio di Gila: l'accusa diretta all'arbitro a DAZN: \"A costo di prendere la squalifica\"",
    "s": "DAZN",
    "d": "2026-12-20T10:47+00:00"
+  },
+  "martinez|inter": {
+   "k": "dub",
+   "t": "Il messaggio di Lautaro Martinez per Mario Gila dopo il brutto infortunio",
+   "s": "FC Inter 1908",
+   "d": "2026-12-20T18:15+00:00"
   },
   "mctominay|napoli": {
    "k": "out",
