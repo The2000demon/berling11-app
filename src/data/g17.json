@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T16:21:34+01:00",
+ "aggiornato": "2026-12-21T16:35:26+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7485,6 +7485,12 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
+  "atta|fiorentina": {
+   "k": "out",
+   "t": "Atta, dallo stop alla rinascita. Il Corriere dello Sport: \"Il francese cerca il primo gol in viola\"",
+   "s": "Firenze Viola",
+   "d": "2026-12-20T10:00+00:00"
+  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7496,6 +7502,12 @@
    "t": "Berardi squalificato con l'Inter: D'Aversa punta su Volpato",
    "s": "Tu Futbolero",
    "d": "2026-12-20T16:31+00:00"
+  },
+  "bernardeschi|bologna": {
+   "k": "ok",
+   "t": "Fiorentina-Bologna, Njie in dubbio e Bernardeschi recuperato: Odgaard insidia Piccoli",
+   "s": "Bottadiculo",
+   "d": "2026-12-20T10:23+00:00"
   },
   "bisseck|inter": {
    "k": "dub",
@@ -7527,6 +7539,12 @@
    "s": "TUTTOmercatoWEB",
    "d": "2026-12-21T10:40+00:00"
   },
+  "carnesecchi|atalanta": {
+   "k": "dub",
+   "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-19T16:17+00:00"
+  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Torino-Venezia, chi salta la partita? Comuzzo torna; un assente per gli ospiti",
@@ -7538,6 +7556,12 @@
    "t": "Davis infortunio Udinese: l’allarme di De Canio",
    "s": "Fantapazz News",
    "d": "2026-12-20T09:22+00:00"
+  },
+  "de bruyne|napoli": {
+   "k": "out",
+   "t": "Atalanta-Napoli probabili formazioni: De Bruyne e Rrahmani out, Allegri torna al 4-3-3",
+   "s": "Napoli ZON",
+   "d": "2026-12-20T14:38+00:00"
   },
   "di lorenzo|napoli": {
    "k": "dub",
@@ -7552,10 +7576,16 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
+   "k": "dub",
+   "t": "Petrucci: \"Ecco chi giocherà in difesa dopo infortunio Doekhi\"",
+   "s": "Lazionews.eu",
+   "d": "2026-12-21T15:26+00:00"
+  },
+  "dovbyk|bologna": {
    "k": "out",
-   "t": "Lazio, stop per Doekhi a poche ore dalla Supercoppa: le condizioni del difensore",
-   "s": "Pazzi di Fanta",
-   "d": "2026-12-21T12:00+00:00"
+   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
+   "s": "DiariodelWeb.it",
+   "d": "2026-12-19T23:35+00:00"
   },
   "dybala|roma": {
    "k": "out",
@@ -7570,16 +7600,22 @@
    "d": "2026-12-21T14:33+00:00"
   },
   "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Fiorentina, allarme per Pedro Goncalves: a rischio per la Lazio",
-   "s": "Lazionews.eu",
-   "d": "2026-12-20T12:58+00:00"
+   "k": "out",
+   "t": "Un tiro da palla medica e poi il k.o. inatteso: la sosta di Capodanno può aiutare Pedro Gonçalves",
+   "s": "FiorentinaNews.com",
+   "d": "2026-12-20T17:59+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
    "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
    "s": "FantaMaster",
    "d": "2026-12-19T20:49+00:00"
+  },
+  "hien|atalanta": {
+   "k": "dub",
+   "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-19T16:17+00:00"
   },
   "kolo muani|juventus": {
    "k": "ok",
@@ -7605,6 +7641,18 @@
    "s": "Tutto Cagliari",
    "d": "2026-12-21T07:30+00:00"
   },
+  "miranda|bologna": {
+   "k": "ok",
+   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
+   "s": "SpazioCalcio.it",
+   "d": "2026-12-20T08:55+00:00"
+  },
+  "orsolini|bologna": {
+   "k": "out",
+   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
+   "s": "DiariodelWeb.it",
+   "d": "2026-12-19T23:35+00:00"
+  },
   "pellegrini|roma": {
    "k": "out",
    "t": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
@@ -7616,6 +7664,12 @@
    "t": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
    "s": "eg news",
    "d": "2026-12-19T17:07+00:00"
+  },
+  "raspadori|atalanta": {
+   "k": "out",
+   "t": "Atalanta Raspadori non ce la fa | Sarri con la formazione tipo contro il Napoli",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T19:19+00:00"
   },
   "rensch|roma": {
    "k": "ok",
