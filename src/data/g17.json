@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T09:10:58+01:00",
+ "aggiornato": "2026-12-21T09:24:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7508,6 +7508,12 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7563,10 +7569,10 @@
    "d": "2026-12-20T14:38+00:00"
   },
   "di lorenzo|napoli": {
-   "k": "dub",
-   "t": "Napoli, quando torna Di Lorenzo: nuovo infortunio, le sue condizioni",
-   "s": "Eventi e News",
-   "d": "2026-12-21T02:20+00:00"
+   "k": "out",
+   "t": "TRIBUNA.COM * SERIE A: «FLASH| UN ALTRO STOP PER IL NAPOLI: DI LORENZO FUORI ALL'INTERVALLO CONTRO L'ATALANTA, LE CONDIZIONI",
+   "s": "agenzia giornalistica opinione",
+   "d": "2026-12-21T08:10+00:00"
   },
   "diouf|inter": {
    "k": "ok",
@@ -7593,10 +7599,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "TRIBUNA.COM * SERIE A: «GABBIA CAPITANO ANCHE SENZA FASCIA: IL GESTO SPECIALE PER GILA DOPO L'INFORTUNIO IN MILAN-COMO",
-   "s": "agenzia giornalistica opinione",
-   "d": "2026-12-21T07:35+00:00"
+   "k": "out",
+   "t": "Calciomercato Milan, svolta per Tomori dopo il ko di Gila: cambia tutto anche sul rinnovo",
+   "s": "Milan News 24",
+   "d": "2026-12-21T08:11+00:00"
   },
   "gollini|roma": {
    "k": "out",
