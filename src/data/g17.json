@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T19:10:57+01:00",
+ "aggiornato": "2026-12-21T19:24:44+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7535,9 +7535,9 @@
   },
   "carlos augusto|inter": {
    "k": "dub",
-   "t": "Inter, allenamento pre Supercoppa: a parte solo Carlos Augusto",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-21T12:03+00:00"
+   "t": "Inter, solo Carlos Augusto a parte alla vigilia della Supercoppa. Chivu col dubbio in porta",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-21T10:40+00:00"
   },
   "chalobah|como": {
    "k": "dub",
@@ -7582,10 +7582,10 @@
    "d": "2026-12-21T16:35+00:00"
   },
   "dovbyk|bologna": {
-   "k": "out",
-   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
-   "s": "DiariodelWeb.it",
-   "d": "2026-12-19T23:35+00:00"
+   "k": "dub",
+   "t": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
+   "s": "Fantapazz News",
+   "d": "2026-12-21T18:22+00:00"
   },
   "dybala|roma": {
    "k": "out",
@@ -7636,10 +7636,10 @@
    "d": "2026-12-20T08:55+00:00"
   },
   "orsolini|bologna": {
-   "k": "out",
-   "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
-   "s": "DiariodelWeb.it",
-   "d": "2026-12-19T23:35+00:00"
+   "k": "dub",
+   "t": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
+   "s": "Fantapazz News",
+   "d": "2026-12-21T18:22+00:00"
   },
   "pellegrini|roma": {
    "k": "out",
