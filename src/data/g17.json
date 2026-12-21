@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T13:35:02+01:00",
+ "aggiornato": "2026-12-21T13:49:12+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7510,10 +7510,10 @@
    "d": "2026-12-20T10:23+00:00"
   },
   "calhanoglu|inter": {
-   "k": "ok",
-   "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
-   "s": "Zazoom Social News",
-   "d": "2026-12-20T10:26+00:00"
+   "k": "dub",
+   "t": "Supercoppa: Calhanoglu in dubbio, la probabile di Inter-Laz…",
+   "s": "Passione Inter",
+   "d": "2026-12-21T12:32+00:00"
   },
   "cambiaghi|bologna": {
    "k": "out",
@@ -7538,6 +7538,12 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
+  },
+  "chalobah|como": {
+   "k": "dub",
+   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-19T20:23+00:00"
   },
   "davis|udinese": {
    "k": "dub",
@@ -7564,9 +7570,9 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "dub",
-   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
-   "s": "TUTTOmercatoWEB",
+   "k": "out",
+   "t": "Lazio, stop per Doekhi a poche ore dalla Supercoppa: le condizioni del difensore",
+   "s": "Pazzi di Fanta",
    "d": "2026-12-21T12:00+00:00"
   },
   "dovbyk|bologna": {
@@ -7604,12 +7610,6 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
-  },
-  "kevin carlos|cagliari": {
-   "k": "out",
-   "t": "Kevin Carlos non convocato: problema al ginocchio per il Cagliari",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T12:42+00:00"
   },
   "kolo muani|juventus": {
    "k": "ok",
