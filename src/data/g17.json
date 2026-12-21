@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T16:49:29+01:00",
+ "aggiornato": "2026-12-21T17:03:20+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7517,9 +7517,9 @@
   },
   "calhanoglu|inter": {
    "k": "ok",
-   "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
-   "s": "Zazoom Social News",
-   "d": "2026-12-20T10:26+00:00"
+   "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
+   "s": "Napoli Magazine",
+   "d": "2026-12-21T07:00+00:00"
   },
   "cambiaghi|bologna": {
    "k": "out",
@@ -7544,12 +7544,6 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
-  },
-  "chalobah|como": {
-   "k": "dub",
-   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-19T20:23+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7583,9 +7577,9 @@
   },
   "doekhi|lazio": {
    "k": "dub",
-   "t": "Petrucci: \"Ecco chi giocherà in difesa dopo infortunio Doekhi\"",
-   "s": "Lazionews.eu",
-   "d": "2026-12-21T15:26+00:00"
+   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-21T12:00+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
@@ -7622,12 +7616,6 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
-  },
-  "kolo muani|juventus": {
-   "k": "ok",
-   "t": "SKY - Juventus, la probabile formazione contro la Roma, recuperato Kolo Muani, in mezzo in vantaggio Koopmeiners",
-   "s": "Napoli Magazine",
-   "d": "2026-12-19T16:00+00:00"
   },
   "maignan|milan": {
    "k": "dub",
@@ -7706,6 +7694,12 @@
    "t": "Milan, con Gila ko torna di Moda Tiago Gabriel?",
    "s": "Calcio Lecce",
    "d": "2026-12-21T09:28+00:00"
+  },
+  "vergara|napoli": {
+   "k": "ok",
+   "t": "Vergara, l'agente annuncia: \"Ecco quando rientra dall'infortunio\"",
+   "s": "CalcioNapoli24",
+   "d": "2026-12-21T15:45+00:00"
   },
   "wesley|roma": {
    "k": "dub",
