@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T12:53:23+01:00",
+ "aggiornato": "2026-12-21T13:07:16+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7539,6 +7539,12 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
+  "chalobah|como": {
+   "k": "dub",
+   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-19T20:23+00:00"
+  },
   "davis|udinese": {
    "k": "dub",
    "t": "Davis infortunio Udinese: l’allarme di De Canio",
@@ -7564,10 +7570,10 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Formello: stop Doekhi nella rifinitura pre-Inter",
-   "s": "Lazio Family",
-   "d": "2026-12-21T10:57+00:00"
+   "k": "dub",
+   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-21T12:00+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
@@ -7582,10 +7588,10 @@
    "d": "2026-12-20T11:00+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Rrahmani, primi contatti con il Milan dopo l'infortunio di Gila: la situazione",
-   "s": "Calcio Napoli 1926",
-   "d": "2026-12-21T11:05+00:00"
+   "k": "out",
+   "t": "Infortunio Mario Gila: stagione finita, il Milan deve comprare due difensori?",
+   "s": "Virgilio",
+   "d": "2026-12-21T11:52+00:00"
   },
   "goncalves|fiorentina": {
    "k": "out",
