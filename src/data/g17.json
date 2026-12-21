@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T17:17:11+01:00",
+ "aggiornato": "2026-12-21T17:30:57+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7509,6 +7509,12 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
@@ -7529,9 +7535,9 @@
   },
   "carlos augusto|inter": {
    "k": "dub",
-   "t": "Inter, solo Carlos Augusto a parte alla vigilia della Supercoppa. Chivu col dubbio in porta",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-21T10:40+00:00"
+   "t": "Inter, allenamento pre Supercoppa: a parte solo Carlos Augusto",
+   "s": "Corriere dello Sport",
+   "d": "2026-12-21T12:03+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7565,9 +7571,9 @@
   },
   "doekhi|lazio": {
    "k": "dub",
-   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-21T12:00+00:00"
+   "t": "Petrucci: \"Ecco chi giocherà in difesa dopo infortunio Doekhi\"",
+   "s": "Lazionews.eu",
+   "d": "2026-12-21T15:26+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
@@ -7678,10 +7684,10 @@
    "d": "2026-12-21T09:28+00:00"
   },
   "vergara|napoli": {
-   "k": "ok",
-   "t": "Vergara, l'agente annuncia: \"Ecco quando rientra dall'infortunio\"",
-   "s": "CalcioNapoli24",
-   "d": "2026-12-21T15:45+00:00"
+   "k": "out",
+   "t": "Napoli, Vergara torna a fine gennaio: stop di due mesi secondo l’agente",
+   "s": "sportnapoli.news",
+   "d": "2026-12-21T16:23+00:00"
   },
   "wesley|roma": {
    "k": "dub",
