@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T01:44:40+01:00",
+ "aggiornato": "2026-12-21T02:41:00+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7550,6 +7550,12 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7579,6 +7585,12 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
+  },
+  "chalobah|como": {
+   "k": "dub",
+   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-19T20:23+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7629,10 +7641,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Rrahmani, il Besiktas sarebbe avanti con 7/8 milioni: il Milan lo valuterebbe dopo il ko di Gila",
-   "s": "MondoNapoli",
-   "d": "2026-12-21T00:37+00:00"
+   "k": "dub",
+   "t": "Pressing: Pellegatti: \"Milan, ecco quali mosse sul mercato dopo l'infortunio di Gila Video",
+   "s": "Mediaset Infinity",
+   "d": "2026-12-21T01:03+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7678,9 +7690,9 @@
   },
   "martinez|inter": {
    "k": "dub",
-   "t": "INTER - Lautaro Martinez scrive a Gila dopo l'infortunio: \"Forza fratello\"",
-   "s": "Napoli Magazine",
-   "d": "2026-12-20T18:48+00:00"
+   "t": "Il messaggio di Lautaro Martinez per Mario Gila dopo il brutto infortunio",
+   "s": "FC Inter 1908",
+   "d": "2026-12-20T18:15+00:00"
   },
   "mctominay|napoli": {
    "k": "out",
@@ -7729,12 +7741,6 @@
    "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
    "s": "Fantacalcio",
    "d": "2026-12-19T08:08+00:00"
-  },
-  "pulisic|milan": {
-   "k": "dub",
-   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic fa 5️⃣0️⃣!",
-   "s": "OneFootball",
-   "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
    "k": "dub",
