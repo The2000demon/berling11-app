@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T08:15:43+01:00",
+ "aggiornato": "2026-12-21T08:29:33+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7484,12 +7484,6 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
-  "atta|fiorentina": {
-   "k": "out",
-   "t": "Atta, dallo stop alla rinascita. Il Corriere dello Sport: \"Il francese cerca il primo gol in viola\"",
-   "s": "Firenze Viola",
-   "d": "2026-12-20T10:00+00:00"
-  },
   "bastoni|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7611,10 +7605,10 @@
    "d": "2026-12-19T11:06+00:00"
   },
   "goncalves|fiorentina": {
-   "k": "out",
-   "t": "Un tiro da palla medica e poi il k.o. inatteso: la sosta di Capodanno può aiutare Pedro Gonçalves",
-   "s": "FiorentinaNews.com",
-   "d": "2026-12-20T17:59+00:00"
+   "k": "dub",
+   "t": "Fiorentina-Bologna, Goncalves esce per infortunio: Pellegrino firma l’1-0",
+   "s": "Bottadiculo",
+   "d": "2026-12-20T13:23+00:00"
   },
   "hermoso|roma": {
    "k": "dub",
