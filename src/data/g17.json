@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T11:02:26+01:00",
+ "aggiornato": "2026-12-21T11:16:15+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7545,12 +7545,6 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
-  "chalobah|como": {
-   "k": "dub",
-   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-19T20:23+00:00"
-  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
@@ -7570,10 +7564,10 @@
    "d": "2026-12-20T14:38+00:00"
   },
   "di lorenzo|napoli": {
-   "k": "out",
-   "t": "Infortunio Di Lorenzo, cosa è successo? Le condizioni e i tempi di recupero del capitano del Napoli",
-   "s": "bet365 - Scommesse sportive online",
-   "d": "2026-12-21T08:37+00:00"
+   "k": "ok",
+   "t": "Infortunio Di Lorenzo, come sta e quando rientra il capitano del Napoli",
+   "s": "SNAI sportnews",
+   "d": "2026-12-21T10:11+00:00"
   },
   "diouf|inter": {
    "k": "ok",
@@ -7595,9 +7589,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, infortunio shock per Gila: si poteva evitare? Ecco come sta e quando torna lo spagnolo",
-   "s": "Sisal",
-   "d": "2026-12-21T09:32+00:00"
+   "t": "Infortunio Gila, il Milan torna sul mercato: i nomi per la difesa",
+   "s": "SNAI sportnews",
+   "d": "2026-12-21T10:11+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7658,12 +7652,6 @@
    "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
    "s": "SpazioCalcio.it",
    "d": "2026-12-20T08:55+00:00"
-  },
-  "neres|napoli": {
-   "k": "ok",
-   "t": "Neres recuperato: sarà a disposizione per Atalanta-Napoli",
-   "s": "Tu Futbolero",
-   "d": "2026-12-19T10:14+00:00"
   },
   "orsolini|bologna": {
    "k": "out",
@@ -7729,7 +7717,7 @@
    "k": "out",
    "t": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
    "s": "Goal.com",
-   "d": "2026-12-20T18:24+00:00"
+   "d": "2026-12-19T19:45+00:00"
   }
  }
 }
