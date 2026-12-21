@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T13:49:12+01:00",
+ "aggiornato": "2026-12-21T14:03:05+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7509,6 +7509,12 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "dub",
    "t": "Supercoppa: Calhanoglu in dubbio, la probabile di Inter-Laz…",
@@ -7570,9 +7576,9 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Lazio, stop per Doekhi a poche ore dalla Supercoppa: le condizioni del difensore",
-   "s": "Pazzi di Fanta",
+   "k": "dub",
+   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
+   "s": "TUTTOmercatoWEB",
    "d": "2026-12-21T12:00+00:00"
   },
   "dovbyk|bologna": {
