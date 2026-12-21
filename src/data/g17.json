@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T14:16:59+01:00",
+ "aggiornato": "2026-12-21T14:30:47+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7535,9 +7535,9 @@
   },
   "carlos augusto|inter": {
    "k": "dub",
-   "t": "Inter, solo Carlos Augusto a parte alla vigilia della Supercoppa. Chivu col dubbio in porta",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-21T10:40+00:00"
+   "t": "Inter, allenamento pre Supercoppa: a parte solo Carlos Augusto",
+   "s": "Corriere dello Sport",
+   "d": "2026-12-21T12:03+00:00"
   },
   "carnesecchi|atalanta": {
    "k": "dub",
@@ -7549,7 +7549,7 @@
    "k": "out",
    "t": "Torino-Venezia, chi salta la partita? Comuzzo torna; un assente per gli ospiti",
    "s": "Cuore Toro",
-   "d": "2026-12-20T13:06+00:00"
+   "d": "2026-12-20T13:11+00:00"
   },
   "davis|udinese": {
    "k": "dub",
@@ -7565,9 +7565,9 @@
   },
   "di lorenzo|napoli": {
    "k": "dub",
-   "t": "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio",
-   "s": "AreaNapoli",
-   "d": "2026-12-21T13:06+00:00"
+   "t": "Di Lorenzo infortunio all’intervallo: Napoli non fornisce aggiornamenti, tifosi in attesa",
+   "s": "Sport Napoli News",
+   "d": "2026-12-21T13:17+00:00"
   },
   "diouf|inter": {
    "k": "ok",
@@ -7606,10 +7606,10 @@
    "d": "2026-12-20T17:59+00:00"
   },
   "hermoso|roma": {
-   "k": "ok",
-   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
-   "s": "Zazoom Social News",
-   "d": "2026-12-19T16:50+00:00"
+   "k": "dub",
+   "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
+   "s": "FantaMaster",
+   "d": "2026-12-19T20:49+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7694,6 +7694,12 @@
    "t": "Infortunio Taylor, il verdetto per Inter-Lazio di Supercoppa",
    "s": "FantaMaster",
    "d": "2026-12-21T09:17+00:00"
+  },
+  "tiago gabriel|lecce": {
+   "k": "out",
+   "t": "Milan, con Gila ko torna di Moda Tiago Gabriel?",
+   "s": "Calcio Lecce",
+   "d": "2026-12-21T09:28+00:00"
   },
   "wesley|roma": {
    "k": "dub",
