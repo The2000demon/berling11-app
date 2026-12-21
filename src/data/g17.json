@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T20:49:24+01:00",
+ "aggiornato": "2026-12-21T21:30:57+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7516,10 +7516,10 @@
    "d": "2026-12-20T19:00+00:00"
   },
   "calhanoglu|inter": {
-   "k": "ok",
-   "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
-   "s": "Napoli Magazine",
-   "d": "2026-12-21T07:00+00:00"
+   "k": "dub",
+   "t": "Inter-Lazio, Calhanoglu in dubbio dal primo minuto: «Giochi?» e lui risponde così! La probabile formazione di Chivu",
+   "s": "Inter News 24",
+   "d": "2026-12-21T14:14+00:00"
   },
   "cambiaghi|bologna": {
    "k": "out",
@@ -7538,12 +7538,6 @@
    "t": "Inter, solo Carlos Augusto a parte alla vigilia della Supercoppa. Chivu col dubbio in porta",
    "s": "TUTTOmercatoWEB",
    "d": "2026-12-21T10:40+00:00"
-  },
-  "chalobah|como": {
-   "k": "dub",
-   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-19T20:23+00:00"
   },
   "comuzzo|torino": {
    "k": "out",
@@ -7595,9 +7589,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila, in casa Milan c’è ancora tantissima rabbia: nel mirino la gestione degli arbitri",
-   "s": "Milan News 24",
-   "d": "2026-12-21T18:28+00:00"
+   "t": "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila",
+   "s": "Tu Futbolero",
+   "d": "2026-12-21T20:12+00:00"
   },
   "goncalves|fiorentina": {
    "k": "out",
@@ -7672,10 +7666,10 @@
    "d": "2026-12-21T09:17+00:00"
   },
   "tiago gabriel|lecce": {
-   "k": "out",
-   "t": "Milan, con Gila ko torna di Moda Tiago Gabriel?",
-   "s": "Calcio Lecce",
-   "d": "2026-12-21T09:28+00:00"
+   "k": "dub",
+   "t": "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila",
+   "s": "Tu Futbolero",
+   "d": "2026-12-21T20:12+00:00"
   },
   "vergara|napoli": {
    "k": "out",
