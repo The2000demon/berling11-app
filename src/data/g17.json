@@ -1830,7 +1830,7 @@
    "487": "r20",
    "7068": "r30",
    "7326": "r40",
-   "6054": "s80",
+   "6054": "s65",
    "7528": "r40",
    "7629": "r30",
    "6225": "r60",
@@ -2111,7 +2111,7 @@
    "7657": "r15",
    "7609": "r10"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-21 11:01",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-21 11:29",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T11:16:15+01:00",
+ "aggiornato": "2026-12-21T11:30:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7545,6 +7545,12 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
+  "chalobah|como": {
+   "k": "dub",
+   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-19T20:23+00:00"
+  },
   "comuzzo|torino": {
    "k": "out",
    "t": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
@@ -7567,7 +7573,7 @@
    "k": "ok",
    "t": "Infortunio Di Lorenzo, come sta e quando rientra il capitano del Napoli",
    "s": "SNAI sportnews",
-   "d": "2026-12-21T10:11+00:00"
+   "d": "2026-12-21T10:10+00:00"
   },
   "diouf|inter": {
    "k": "ok",
@@ -7592,12 +7598,6 @@
    "t": "Infortunio Gila, il Milan torna sul mercato: i nomi per la difesa",
    "s": "SNAI sportnews",
    "d": "2026-12-21T10:11+00:00"
-  },
-  "gollini|roma": {
-   "k": "out",
-   "t": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
-   "s": "Pazzi di Fanta",
-   "d": "2026-12-19T11:06+00:00"
   },
   "goncalves|fiorentina": {
    "k": "out",
