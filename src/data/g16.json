@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T01:17:04+01:00",
+ "aggiornato": "2026-12-21T01:44:40+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7550,12 +7550,6 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
-  "bisseck|inter": {
-   "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-19T08:00+00:00"
-  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7635,10 +7629,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Dottor Tavana: \"Infortunio Gila identico a quello di Ronaldo il Fenomeno. Al 100%...\"",
-   "s": "FC Inter 1908",
-   "d": "2026-12-20T22:00+00:00"
+   "k": "out",
+   "t": "Rrahmani, il Besiktas sarebbe avanti con 7/8 milioni: il Milan lo valuterebbe dopo il ko di Gila",
+   "s": "MondoNapoli",
+   "d": "2026-12-21T00:37+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7663,12 +7657,6 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
-  },
-  "kessie|atalanta": {
-   "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-19T08:00+00:00"
   },
   "kevin carlos|cagliari": {
    "k": "out",
@@ -7734,13 +7722,19 @@
    "k": "out",
    "t": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
    "s": "Rivista LA ROMA",
-   "d": "2026-12-19T08:00+00:00"
+   "d": "2026-12-20T12:42+00:00"
   },
   "perri|torino": {
    "k": "ok",
    "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
    "s": "Fantacalcio",
    "d": "2026-12-19T08:08+00:00"
+  },
+  "pulisic|milan": {
+   "k": "dub",
+   "t": "Milan-Como 1-0 | Paura Gila, infortunio SHOCK 😱 Pulisic fa 5️⃣0️⃣!",
+   "s": "OneFootball",
+   "d": "2026-12-19T18:25+00:00"
   },
   "rabiot|milan": {
    "k": "dub",
@@ -7785,10 +7779,10 @@
    "d": "2026-12-19T09:38+00:00"
   },
   "wesley|roma": {
-   "k": "out",
-   "t": "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna",
-   "s": "RTN Web Radio-TV",
-   "d": "2026-12-19T21:13+00:00"
+   "k": "dub",
+   "t": "Roma, infortunio per Wesley: si ferma con il Bologna e derby a rischio. Come sta e quando torna",
+   "s": "Spot and Web",
+   "d": "2026-12-20T14:44+00:00"
   },
   "woltemade|juventus": {
    "k": "out",
