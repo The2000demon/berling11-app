@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T11:57:51+01:00",
+ "aggiornato": "2026-12-21T12:11:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7509,6 +7509,12 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7564,10 +7570,10 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "dub",
-   "t": "Supercoppa, rifinitura anti-Inter con infortunio: si ferma Doekhi. Pedraza e Dele…(VD)",
-   "s": "Radiosei",
-   "d": "2026-12-21T10:42+00:00"
+   "k": "out",
+   "t": "Formello: stop Doekhi nella rifinitura pre-Inter",
+   "s": "Lazio Family",
+   "d": "2026-12-21T10:57+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
@@ -7684,10 +7690,10 @@
    "d": "2026-12-19T19:35+00:00"
   },
   "taylor|lazio": {
-   "k": "ok",
-   "t": "Taylor recuperato: titolare nella Supercoppa contro l'Inter",
-   "s": "Tu Futbolero",
-   "d": "2026-12-21T09:11+00:00"
+   "k": "dub",
+   "t": "Infortunio Taylor, il verdetto per Inter-Lazio di Supercoppa",
+   "s": "FantaMaster",
+   "d": "2026-12-21T09:17+00:00"
   },
   "tiago gabriel|lecce": {
    "k": "out",
