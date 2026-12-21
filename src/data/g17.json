@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T14:58:20+01:00",
+ "aggiornato": "2026-12-21T15:12:11+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7509,6 +7509,12 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7570,9 +7576,9 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Lazio, stop per Doekhi a poche ore dalla Supercoppa: le condizioni del difensore",
-   "s": "Pazzi di Fanta",
+   "k": "dub",
+   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
+   "s": "TUTTOmercatoWEB",
    "d": "2026-12-21T12:00+00:00"
   },
   "dovbyk|bologna": {
@@ -7673,9 +7679,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
-   "s": "Zazoom Social News",
-   "d": "2026-12-20T16:59+00:00"
+   "t": "Atalanta-Napoli probabili formazioni: De Bruyne e Rrahmani out, Allegri torna al 4-3-3",
+   "s": "Napoli ZON",
+   "d": "2026-12-20T14:38+00:00"
   },
   "soule|roma": {
    "k": "out",
