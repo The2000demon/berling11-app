@@ -6870,7 +6870,18 @@
   }
  ],
  "ult5_nota": "Giornate 10-14 da Fantacalcio.it: T=titolare (minuti), E=entrato (minuti); voti5 = voto/fantavoto per giornata, trattino = senza voto, S2=infortunato, S4=non entrato",
- "risultati": {},
+ "risultati": {
+  "FRO-LAZ": "2-6",
+  "LEC-INT": "1-5",
+  "SAS-PAR": "4-1",
+  "MIL-COM": "1-1",
+  "ROM-JUV": "0-3",
+  "FIO-BOL": "1-3",
+  "TOR-CAG": "1-0",
+  "VEN-MON": "1-2",
+  "GEN-UDI": "0-2",
+  "ATA-NAP": "2-2"
+ },
  "mercato_date": "Mercato: 2 gen – 1 feb",
  "radiomercato": [
   {
