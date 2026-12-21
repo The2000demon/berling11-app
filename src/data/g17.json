@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T11:30:04+01:00",
+ "aggiornato": "2026-12-21T11:43:56+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7551,12 +7551,6 @@
    "s": "TUTTOmercatoWEB",
    "d": "2026-12-19T20:23+00:00"
   },
-  "comuzzo|torino": {
-   "k": "out",
-   "t": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
-   "s": "365Scores",
-   "d": "2026-12-19T10:40+00:00"
-  },
   "davis|udinese": {
    "k": "dub",
    "t": "Davis infortunio Udinese: l’allarme di De Canio",
@@ -7581,6 +7575,12 @@
    "s": "L'Interista",
    "d": "2026-12-20T23:30+00:00"
   },
+  "doekhi|lazio": {
+   "k": "dub",
+   "t": "Supercoppa, rifinitura anti-Inter con infortunio: si ferma Doekhi. Pedraza e Dele…(VD)",
+   "s": "Radiosei",
+   "d": "2026-12-21T10:42+00:00"
+  },
   "dovbyk|bologna": {
    "k": "out",
    "t": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
@@ -7595,9 +7595,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila, il Milan torna sul mercato: i nomi per la difesa",
-   "s": "SNAI sportnews",
-   "d": "2026-12-21T10:11+00:00"
+   "t": "Milan-Como finisce 1-1: Nico Paz risponde a Pulisic, Gila esce per infortunio",
+   "s": "Abruzzo24ore",
+   "d": "2026-12-21T10:14+00:00"
   },
   "goncalves|fiorentina": {
    "k": "out",
