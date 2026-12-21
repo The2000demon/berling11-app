@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T14:03:05+01:00",
+ "aggiornato": "2026-12-21T14:16:59+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7516,10 +7516,10 @@
    "d": "2026-12-20T19:00+00:00"
   },
   "calhanoglu|inter": {
-   "k": "dub",
-   "t": "Supercoppa: Calhanoglu in dubbio, la probabile di Inter-Laz…",
-   "s": "Passione Inter",
-   "d": "2026-12-21T12:32+00:00"
+   "k": "ok",
+   "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T10:26+00:00"
   },
   "cambiaghi|bologna": {
    "k": "out",
@@ -7545,11 +7545,11 @@
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
   },
-  "chalobah|como": {
-   "k": "dub",
-   "t": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-19T20:23+00:00"
+  "comuzzo|torino": {
+   "k": "out",
+   "t": "Torino-Venezia, chi salta la partita? Comuzzo torna; un assente per gli ospiti",
+   "s": "Cuore Toro",
+   "d": "2026-12-20T13:06+00:00"
   },
   "davis|udinese": {
    "k": "dub",
@@ -7564,10 +7564,10 @@
    "d": "2026-12-20T14:38+00:00"
   },
   "di lorenzo|napoli": {
-   "k": "out",
-   "t": "Di Lorenzo ko a Bergamo: esami per tornare col Parma",
-   "s": "Notizie Napoli Calcio",
-   "d": "2026-12-21T12:22+00:00"
+   "k": "dub",
+   "t": "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio",
+   "s": "AreaNapoli",
+   "d": "2026-12-21T13:06+00:00"
   },
   "diouf|inter": {
    "k": "ok",
@@ -7576,9 +7576,9 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "dub",
-   "t": "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13",
-   "s": "TUTTOmercatoWEB",
+   "k": "out",
+   "t": "Lazio, stop per Doekhi a poche ore dalla Supercoppa: le condizioni del difensore",
+   "s": "Pazzi di Fanta",
    "d": "2026-12-21T12:00+00:00"
   },
   "dovbyk|bologna": {
@@ -7606,10 +7606,10 @@
    "d": "2026-12-20T17:59+00:00"
   },
   "hermoso|roma": {
-   "k": "dub",
-   "t": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
-   "s": "FantaMaster",
-   "d": "2026-12-19T20:49+00:00"
+   "k": "ok",
+   "t": "Roma-Juventus probabili formazioni | Dybala verso il sì Rensch recuperato e Hermoso stringe i denti",
+   "s": "Zazoom Social News",
+   "d": "2026-12-19T16:50+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7694,12 +7694,6 @@
    "t": "Infortunio Taylor, il verdetto per Inter-Lazio di Supercoppa",
    "s": "FantaMaster",
    "d": "2026-12-21T09:17+00:00"
-  },
-  "tiago gabriel|lecce": {
-   "k": "out",
-   "t": "Milan, con Gila ko torna di Moda Tiago Gabriel?",
-   "s": "Calcio Lecce",
-   "d": "2026-12-21T09:28+00:00"
   },
   "wesley|roma": {
    "k": "dub",
