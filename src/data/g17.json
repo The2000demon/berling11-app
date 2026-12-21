@@ -5681,7 +5681,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-21T08:57:08+01:00",
+ "aggiornato": "2026-12-21T09:10:58+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7508,12 +7508,6 @@
    "s": "Bottadiculo",
    "d": "2026-12-20T10:23+00:00"
   },
-  "bisseck|inter": {
-   "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-19T08:00+00:00"
-  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
@@ -7563,10 +7557,10 @@
    "d": "2026-12-20T09:22+00:00"
   },
   "de bruyne|napoli": {
-   "k": "dub",
-   "t": "Atalanta-Napoli, rifinitura: De Bruyne ancora a parte, Allegri verso il ballottaggio Lang-Santos",
-   "s": "MondoNapoli",
-   "d": "2026-12-19T16:50+00:00"
+   "k": "out",
+   "t": "Atalanta-Napoli probabili formazioni: De Bruyne e Rrahmani out, Allegri torna al 4-3-3",
+   "s": "Napoli ZON",
+   "d": "2026-12-20T14:38+00:00"
   },
   "di lorenzo|napoli": {
    "k": "dub",
@@ -7599,10 +7593,10 @@
    "d": "2026-12-19T09:41+00:00"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Milan ancora furioso con gli arbitri: il ko di Gila e non solo, tutti gli episodi nel mirino",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-21T06:38+00:00"
+   "k": "dub",
+   "t": "TRIBUNA.COM * SERIE A: «GABBIA CAPITANO ANCHE SENZA FASCIA: IL GESTO SPECIALE PER GILA DOPO L'INFORTUNIO IN MILAN-COMO",
+   "s": "agenzia giornalistica opinione",
+   "d": "2026-12-21T07:35+00:00"
   },
   "gollini|roma": {
    "k": "out",
@@ -7627,12 +7621,6 @@
    "t": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
    "s": "Tutto Atalanta",
    "d": "2026-12-19T16:17+00:00"
-  },
-  "kessie|atalanta": {
-   "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-19T08:00+00:00"
   },
   "kevin carlos|cagliari": {
    "k": "out",
@@ -7668,13 +7656,7 @@
    "k": "ok",
    "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
    "s": "SpazioCalcio.it",
-   "d": "2026-12-19T08:03+00:00"
-  },
-  "molina|roma": {
-   "k": "ok",
-   "t": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
-   "s": "PianetaFanta.it",
-   "d": "2026-12-19T08:00+00:00"
+   "d": "2026-12-20T08:55+00:00"
   },
   "neres|napoli": {
    "k": "ok",
@@ -7693,12 +7675,6 @@
    "t": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
    "s": "Rivista LA ROMA",
    "d": "2026-12-20T12:42+00:00"
-  },
-  "perri|torino": {
-   "k": "ok",
-   "t": "Torino, Perri recuperato. In attacco scalpita Pellegri",
-   "s": "Fantacalcio",
-   "d": "2026-12-19T08:08+00:00"
   },
   "rabiot|milan": {
    "k": "dub",
