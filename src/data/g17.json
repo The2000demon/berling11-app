@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T05:09:54+01:00",
+ "aggiornato": "2026-12-22T05:51:27+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7587,6 +7587,12 @@
    "s": "Rivista LA ROMA",
    "d": "2026-12-20T11:00+00:00"
   },
+  "gabbia|milan": {
+   "k": "dub",
+   "t": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-20T10:45+00:00"
+  },
   "gila|milan": {
    "k": "dub",
    "t": "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan",
@@ -7635,12 +7641,6 @@
    "s": "Fantapazz News",
    "d": "2026-12-21T20:54+00:00"
   },
-  "miranda|bologna": {
-   "k": "ok",
-   "t": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
-   "s": "SpazioCalcio.it",
-   "d": "2026-12-20T08:55+00:00"
-  },
   "orsolini|bologna": {
    "k": "dub",
    "t": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
@@ -7664,6 +7664,12 @@
    "t": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
    "s": "Zazoom Social News",
    "d": "2026-12-20T16:59+00:00"
+  },
+  "saelemaekers|milan": {
+   "k": "dub",
+   "t": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-20T10:45+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
