@@ -22,7 +22,7 @@ namespace FantaAI
                 var j = Json.Parse(Encoding.UTF8.GetString(Store.FetchVerified("exe.json", 65536)));
                 long code = Json.L(j, "code"); if (code <= Program.CODE) return null;
                 string exe = Regex.Replace(Json.S(j, "exe", "FantaAI.exe"), "[^A-Za-z0-9_.-]", "");
-                return new Info { code = code, exe = exe, note = Json.S(j, "note", "Nuova versione di FantaAI per PC") };
+                return new Info { code = code, exe = exe, note = Json.S(j, "note", "Nuova versione di FantaBussola per PC") };
             }
             catch { return null; }
         }
@@ -33,11 +33,11 @@ namespace FantaAI
             if (asking) return; asking = true;
             try
             {
-                if (MessageBox.Show(u.note + "\n\nVuoi aggiornare adesso? Ci vuole un attimo, poi FantaAI si riapre da sola.", "Aggiornamento FantaAI",
+                if (MessageBox.Show(u.note + "\n\nVuoi aggiornare adesso? Ci vuole un attimo, poi FantaBussola si riapre da sola.", "Aggiornamento FantaBussola",
                     MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes) return;
                 Install(u); quit();
             }
-            catch (Exception e) { MessageBox.Show("Aggiornamento non riuscito: " + e.Message, "FantaAI"); }
+            catch (Exception e) { MessageBox.Show("Aggiornamento non riuscito: " + e.Message, "FantaBussola"); }
             finally { asking = false; }
         }
 

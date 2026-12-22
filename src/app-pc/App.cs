@@ -25,9 +25,9 @@ namespace FantaAI
         public App(bool background, bool first, bool updated)
         {
             invoker.CreateControl(); ui = SynchronizationContext.Current;
-            tray.Icon = AppIcon; tray.Text = "FantaAI"; tray.Visible = true;
+            tray.Icon = AppIcon; tray.Text = "FantaBussola"; tray.Visible = true;
             var menu = new ContextMenuStrip();
-            menu.Items.Add("Apri FantaAI", null, (s, e) => ShowWin()).Font = new Font(menu.Font, FontStyle.Bold);
+            menu.Items.Add("Apri FantaBussola", null, (s, e) => ShowWin()).Font = new Font(menu.Font, FontStyle.Bold);
             miNotif = new ToolStripMenuItem("Notifiche live delle partite", null, (s, e) => { Store.Write("notifiche.txt", Encoding.ASCII.GetBytes(NotifOn ? "no" : "si")); miNotif.Checked = NotifOn; }) { Checked = NotifOn };
             miAuto = new ToolStripMenuItem("Avvia con Windows", null, (s, e) => { try { Program.SetAutostart(!Program.Autostart); } catch { } miAuto.Checked = Program.Autostart; }) { Checked = Program.Autostart };
             menu.Items.Add(miNotif); menu.Items.Add(miAuto);
@@ -50,13 +50,13 @@ namespace FantaAI
                     if (toasts && Toast.Show(t, b, tag, upd)) return;
                     if (!upd) tray.ShowBalloonTip(15000, t, b, mine ? ToolTipIcon.Warning : ToolTipIcon.Info); // il fumetto non si aggiorna
                 }),
-                Status = s => Ui(() => tray.Text = Trim63(s == "" ? "FantaAI" : "FantaAI · " + s)),
+                Status = s => Ui(() => tray.Text = Trim63(s == "" ? "FantaBussola" : "FantaBussola · " + s)),
             };
             new Thread(() => live.Run(cts.Token, () => Ui(() => { if (win != null) win.Reload(); }))) { IsBackground = true, Name = "live" }.Start();
 
             if (!background) ShowWin();
-            if (first) tray.ShowBalloonTip(8000, "FantaAI è installata", "La trovi sul Desktop e nel menu Start. Quando chiudi la finestra resta qui vicino all'orologio per le notifiche live.", ToolTipIcon.Info);
-            if (updated) tray.ShowBalloonTip(5000, "FantaAI aggiornata", "Versione " + Program.VERSION, ToolTipIcon.Info);
+            if (first) tray.ShowBalloonTip(8000, "FantaBussola è installata", "La trovi sul Desktop e nel menu Start. Quando chiudi la finestra resta qui vicino all'orologio per le notifiche live.", ToolTipIcon.Info);
+            if (updated) tray.ShowBalloonTip(5000, "FantaBussola aggiornata", "Versione " + Program.VERSION, ToolTipIcon.Info);
             Task.Run(() => { Thread.Sleep(4000); CheckAll(false); });
         }
 
@@ -75,7 +75,7 @@ namespace FantaAI
                     if (Store.Read("avviso_chiusura.txt") == null)
                     {
                         Store.Write("avviso_chiusura.txt", new byte[] { 49 });
-                        tray.ShowBalloonTip(8000, "FantaAI resta attiva", "È qui vicino all'orologio per le notifiche live. Per chiuderla del tutto: tasto destro sull'icona → Esci.", ToolTipIcon.Info);
+                        tray.ShowBalloonTip(8000, "FantaBussola resta attiva", "È qui vicino all'orologio per le notifiche live. Per chiuderla del tutto: tasto destro sull'icona → Esci.", ToolTipIcon.Info);
                     }
                 };
                 win.Activated += (s, e) => { if ((DateTime.Now - lastCheck).TotalMinutes > 20) Task.Run(() => CheckAll(false)); };
@@ -90,9 +90,9 @@ namespace FantaAI
         {
             if (Store.Read("avvio_chiesto.txt") != null) return;
             Store.Write("avvio_chiesto.txt", new byte[] { 49 });
-            bool si = MessageBox.Show(win, "Vuoi che FantaAI si avvii da sola quando accendi il PC?\n\nCosì ricevi le notifiche live delle partite anche senza aprirla. "
-                + "Puoi cambiare idea quando vuoi: tasto destro sull'icona di FantaAI vicino all'orologio → Avvia con Windows.",
-                "FantaAI", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+            bool si = MessageBox.Show(win, "Vuoi che FantaBussola si avvii da sola quando accendi il PC?\n\nCosì ricevi le notifiche live delle partite anche senza aprirla. "
+                + "Puoi cambiare idea quando vuoi: tasto destro sull'icona di FantaBussola vicino all'orologio → Avvia con Windows.",
+                "FantaBussola", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
             try { Program.SetAutostart(si); } catch { }
             miAuto.Checked = Program.Autostart;
         }
@@ -105,7 +105,7 @@ namespace FantaAI
             if (data) Ui(() => { if (win != null) win.Reload(); });
             var u = Updater.Check();
             if (u != null) Ui(() => Updater.Ask(u, Quit));
-            else if (manual) Ui(() => tray.ShowBalloonTip(4000, "FantaAI", data ? "Dati aggiornati." : "Hai già l'ultima versione.", ToolTipIcon.Info));
+            else if (manual) Ui(() => tray.ShowBalloonTip(4000, "FantaBussola", data ? "Dati aggiornati." : "Hai già l'ultima versione.", ToolTipIcon.Info));
         }
 
         public void Quit()

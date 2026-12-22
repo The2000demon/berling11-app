@@ -592,6 +592,44 @@ def rss_items(xml):
     return out
 
 
+N_UFF = re.compile(r'\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|bollettino medico|nota ufficiale|(?<!attende l )(?<!attesa per l )(?<!in attesa dell )esito degli esami|esami strumentali hanno evidenziato)\b')
+
+
+def news_conferma(ultimo, storia, prima, ind):
+    """Una notizia è certa solo se la confermano almeno 2 fonti indipendenti (siti e titoli diversi), una fonte
+    ufficiale (giudice sportivo, comunicato, bollettino medico) o le probabili di Fantacalcio.it (lista indisponibili).
+    Altrimenti: infortunio/squalifica -> "a rischio" (k dub, dc = da confermare); un "recuperato" non confermato dopo
+    un infortunio -> resta a rischio, così un infortunato vero non torna disponibile per un sito solo.
+    Ogni voce tiene le fonti già contate (f), così una conferma arrivata giorni dopo vale lo stesso."""
+    for key, v in ultimo.items():
+        k = v['k']
+        old = prima.get(key) or {}
+        f = [tuple(x) for x in old.get('f', []) if old.get('k0', old.get('k')) == k]
+        f += [(sito, tit[:100]) for sito, tit, kk in storia.get(key, []) if kk == k]
+        f = list(dict.fromkeys(f))[-6:]
+        v['f'] = [list(x) for x in f]
+        v['nf'] = fonti_indipendenti([(a, b, k) for a, b in f])
+        v['k0'] = k
+        certa = v['nf'] >= 2 or N_UFF.search(nrm(v['t'])) or any(N_UFF.search(nrm(b)) for _, b in f)
+        # infortunio già confermato (prima o in questa lettura) + "recuperato"/"in dubbio" non confermato: resta fuori
+        out_f = [(a, b, 'out') for a, b, kk in storia.get(key, []) if kk == 'out']
+        out_ok = (fonti_indipendenti(out_f) >= 2 or any(N_UFF.search(nrm(b)) for a, b, _ in out_f)) if out_f else False
+        if k in ('ok', 'dub') and not certa and (out_ok or (old.get('k') == 'out' and not old.get('dc'))):
+            if old.get('k') == 'out' and not old.get('dc'):
+                ultimo[key] = dict(old)
+            else:
+                last = [x for x in storia.get(key, []) if x[2] == 'out'][-1]
+                v.update({'k': 'out', 'k0': 'out', 't': last[1][:140], 's': last[0][:40], 'nf': fonti_indipendenti(out_f),
+                          'f': [[a, b[:100]] for a, b, _ in out_f][-6:]})
+            continue
+        if k == 'out' and not certa and key not in ind:
+            v['k'], v['dc'] = 'dub', 1
+        elif k == 'ok' and not certa:
+            prima_out = any(kk == 'out' for _, _, kk in storia.get(key, [])) or old.get('k0', old.get('k')) == 'out'
+            if prima_out or key in ind:
+                v['k'], v['dc'] = 'dub', 1  # "recuperato" detto da un sito solo: resta a rischio
+
+
 def notizie(d, items=None, prima=None):
     """Google News (italiano, ultime 48 ore) per ogni club: infortuni, squalifiche e recuperi dei giocatori delle rose
     della lega. Ritorna {"cognome|club": {k: out/dub, t: titolo, s: fonte, d: ora}}: per ogni giocatore conta la
@@ -616,27 +654,32 @@ def notizie(d, items=None, prima=None):
             time.sleep(1)
     lim = now() - dt.timedelta(hours=48)
     sa = seriea_cognomi()
-    ultimo = {}
+    ultimo, storia = {}, {}
     for it in sorted({(x['t'], x['s'], x['d']) for x in items}, key=lambda x: x[2]):
         if it[2] < lim:
             continue
         for key, k in news_assegna(it[0], gioc, sa):
             ultimo[key] = {'k': k, 't': it[0][:140], 's': it[1][:40], 'd': it[2].isoformat(timespec='minutes')}
+            storia.setdefault(key, []).append((it[1], it[0], k))
+    news_conferma(ultimo, storia, prima or {}, set(d.get('ind_prob') or []))
     # un infortunio lungo non deve sparire se nessuno ne riscrive: le notizie "out" restano 7 giorni, le altre 48 ore
     lim7 = now() - dt.timedelta(days=7)
     for key, v in (prima or {}).items():
-        if key in ultimo or v.get('k') != 'out':
+        if key in ultimo or v.get('k0', v.get('k')) != 'out':
             continue
         try:
             quando = dt.datetime.fromisoformat(v['d'])
         except (KeyError, ValueError):
             continue
         if quando > lim7:
+            v = dict(v)
+            if 'nf' not in v:  # notizia salvata prima della regola delle fonti: la ricontrollo
+                news_conferma({key: v}, {key: [(v.get('s', ''), v.get('t', ''), 'out')]}, {}, set(d.get('ind_prob') or []))
             ultimo[key] = v
     # una squalifica vale per una giornata: conta solo se è uscita dopo la partita precedente del club
     # (d['ko_prec'] = {club: orario}, salvato al cambio giornata: vale anche con soste e turni infrasettimanali)
     kp = d.get('ko_prec') or {}
-    for key in [k for k, v in ultimo.items() if v['k'] == 'out' and N_SQUAL.search(nrm(v['t']))]:
+    for key in [k for k, v in ultimo.items() if v.get('k0', v['k']) == 'out' and N_SQUAL.search(nrm(v['t']))]:
         lim = kp.get(key.split('|')[-1])
         if lim and dt.datetime.fromisoformat(ultimo[key]['d']) < parse_ko(lim):
             del ultimo[key]
@@ -720,7 +763,7 @@ M_STATI = [
     ('trattativa', re.compile(r'\b(visite mediche|accordo (raggiunto|totale|trovato|vicino)|affare fatto|fatta per|e fatta|a un passo|ad un passo|chiusura vicina|si chiude|stretta finale|ai dettagli|ultimi dettagli|c e l accordo|verso (il|la|l|lo) (' + _CL + r')|(?<!possibile )(?<!super )offert\w*|propost\w*|trattativ\w*|contatt\w*|incontro|in pole|si avvicina|accelera|rilancia|bozza|cifre)\b')),
     ('voce', re.compile(r'\b((possibile|super) offert\w*|interess\w*|obiettiv\w*|piace|pista|sondaggi\w*|nel mirino|mirino|pensa (a|al|alla)|ci pensa|sirene|tentazione|idea|occhi su|valuta|osserva|in lista|vuole|cerca|caccia|su di lui|torna di moda|nome nuovo|spunta|ipotesi|chiede|richiest\w*)\b')),
 ]
-M_MKT = re.compile(r'\b(calciomercato|mercato|acquist\w*|cession\w*|trasferiment\w*|prestito|titolo definitivo|riscatto|visite mediche|ingaggi\w*|contratto|nuovo giocatore|accordo|affare|colpo|firma|benvenuto|gennaio|offert\w*|trattativ\w*|rinnov\w*|interess\w*|obiettiv\w*|sondaggi\w*|pista|nel mirino|sirene|in pole|addio|lascia|milioni|agente|procurator\w*|passaggio|a un passo|ad un passo|pretendent\w*)\b')
+M_MKT = re.compile(r'\b(ufficiale|calciomercato|mercato|acquist\w*|cession\w*|trasferiment\w*|prestito|titolo definitivo|riscatto|visite mediche|ingaggi\w*|contratto|nuovo giocatore|accordo|affare|colpo|firma|benvenuto|gennaio|offert\w*|trattativ\w*|rinnov\w*|interess\w*|obiettiv\w*|sondaggi\w*|pista|nel mirino|sirene|in pole|addio|lascia|milioni|agente|procurator\w*|passaggio|a un passo|ad un passo|pretendent\w*)\b')
 M_PARTITA = re.compile(r'\b(gol|formazion\w*|sfida|vittoria|sconfitta|pareggio|partita|probabili|in campo|giornata|risultato|highlights|pagelle|voti|ammonit\w*|espuls\w*|infortun\w*)\b')
 M_DA = re.compile(r'(?<!passo )(?<!vicino )\b(ex|dal|dalla|dall|dallo|lascia( la| il| l| lo)?|via (dal|dalla|dall)) (' + _CL + r')\b')
 M_VIA = re.compile(r'\b(lascia|addio|ceduto|saluta|passaggio (al|alla|all)|cession\w*|va in|vola in|all estero|in premier|in liga|in bundesliga|in ligue 1|in arabia|in mls|in turchia)\b')
@@ -754,6 +797,8 @@ M_VENDE = re.compile(r'\b(il |la |l )?(' + _CL + '|' + '|'.join(re.escape(nrm(c)
 
 M_VENDE2 = re.compile(r'\b(al|il|la|alla|all) (' + _CL + '|' + '|'.join(re.escape(nrm(c)) for c in ESTERE + ALTRE_IT) + r') (conviene )?(vender\w*|vende|cedere|cederlo)')
 M_SU = re.compile(r'\b(' + _CL + r'|united|' + '|'.join(re.escape(nrm(c)) for c in ESTERE) + r') su [a-z]')
+M_GIOV = re.compile(r'\b(under ?\d\d|primavera|giovanili|allievi|classe 20[01]\d|20(0[5-9]|1\d))\b')
+M_ATTESA = re.compile(r'\b(attes[ao] (per )?(la |l |una )?(prima )?offert\w*|in attesa (della|di una|dell) offert\w*|si attende (la |l |una )?offert\w*|potrebbe|potrebbero|possibile trattativa)\b')
 M_FRENA = re.compile(r'\b(non lo (cede|vende|libera)|non vorrebbe ceder\w*|salvo offert\w*|incedibil\w*|fuori mercato)\b')
 M_RANGO = {'voce': 1, 'trattativa': 2, 'ufficiale': 3}
 
@@ -801,6 +846,11 @@ def mercato_assegna(titolo, rows, escl=()):
         return None
     t = M_NONINC.sub(' ', t)
     st = mercato_stato(t)
+    if M_GIOV.search(t):
+        return None  # "il bomber 2010 dell'Under 17": un omonimo delle giovanili, non il giocatore del listone
+    domanda = any(mercato_stato(' ' + nrm(x) + ' ') in ('trattativa', 'ufficiale') for x in re.split(r'[:|–—,]', titolo) if '?' in x)
+    if st in ('trattativa', 'ufficiale') and (domanda or M_ATTESA.search(t)):
+        st = 'voce'  # "Rrahmani verso il Milan?", "attesa la prima offerta": non è ancora una trattativa
     if st == 'trattativa' and M_FRENA.search(t):
         st = 'voce'  # "il Torino non lo cede, salvo offerte fuori mercato": non è una trattativa
     if not st and M_SU.search(t):
@@ -878,6 +928,53 @@ def mercato_scadute(RM):
     return out
 
 
+def fonti_indipendenti(grp):
+    """Quante fonti indipendenti dicono la stessa cosa: siti diversi con titoli diversi (due siti che riprendono lo
+    stesso articolo, con quasi le stesse parole, contano una volta sola). grp = [(sito, titolo, stato)]."""
+    scelti = []
+    for sito, tit, _ in grp:
+        w = set(nrm(tit).split())
+        sito = nrm(sito or '')
+        if any(sito == s0 or len(w & w0) / max(1, len(w | w0)) > 0.6 for s0, w0 in scelti):
+            continue
+        scelti.append((sito, w))
+    return len(scelti)
+
+
+M_CONF = {'ufficiale': ('ufficiale',), 'trattativa': ('trattativa', 'ufficiale'), 'rinnovo': ('rinnovo',),
+          'sfumata': ('sfumata', 'smentita'), 'smentita': ('sfumata', 'smentita')}
+M_NEG = ('sfumata', 'smentita')
+SITI_UFF = {'as roma', 'ac milan', 'inter', 'fc internazionale milano', 'juventus', 'juventus fc', 'ssc napoli', 'ss lazio',
+            'atalanta', 'acf fiorentina', 'bologna fc 1909', 'torino fc', 'genoa cfc', 'udinese calcio', 'cagliari calcio',
+            'us lecce', 'parma calcio 1913', 'como 1907', 'hellas verona', 'us sassuolo', 'us cremonese', 'pisa sporting club',
+            'venezia fc', 'frosinone calcio', 'ac monza', 'monza', 'lega serie a'}
+
+
+def mercato_stato_certo(F):
+    """Fonti [(sito, titolo, stato, iso)] della stessa voce (giocatore + squadra) -> (stato, n. fonti che lo confermano,
+    fonte da mostrare) oppure None. Uno stato è certo con almeno 2 fonti indipendenti o con il sito ufficiale di un club
+    (sfumata e smentita si sommano). Se l'ultima notizia è una sfumata/smentita certa vince quella; una negazione non
+    confermata non si mostra (sarebbe il contrario della notizia): vale ciò che dicono le altre fonti, o niente."""
+    def nf(stati):
+        g = [(a, b, c) for a, b, c, _ in F if c in stati]
+        n = fonti_indipendenti(g)
+        return n + 1 if n and any(nrm(a) in SITI_UFF for a, _, _ in g) else n
+    def ultima(stati):
+        return next(f for f in reversed(F) if f[2] in stati)
+    if F[-1][2] in M_NEG and nf(M_NEG) >= 2:
+        return F[-1][2], nf(M_NEG), F[-1]
+    for st in ('ufficiale', 'trattativa', 'rinnovo'):
+        if st == 'rinnovo' and not any(f[2] == 'rinnovo' for f in F[-1:]):
+            continue
+        n = nf(M_CONF[st])
+        if n >= 2:
+            return st, n, ultima(M_CONF[st])
+    pos = [f for f in F if f[2] not in M_NEG]
+    if not pos:
+        return None
+    return 'voce', len({nrm(a) for a, _, _, _ in pos}), pos[-1]
+
+
 def mercato(d, L, items=None):
     """Colpi di mercato di Serie A da Google News (ultimi 3 giorni): li aggiunge a d['radiomercato'] (voci con
     "auto": true e "fid"), che la pagina mostra in Mercato > Radiomercato e come etichetta nel Listone.
@@ -907,21 +1004,56 @@ def mercato(d, L, items=None):
             c = byn.get((nrm(surname(x['chi'])), x.get('club')), [])
             if len(c) == 1:
                 x['fid'] = c[0][0]
-    nuove = 0
+    # Regola delle fonti (vale per tutte le voci, anche quelle scritte a mano): uno stato certo (ufficiale, trattativa,
+    # rinnovo, sfumata, smentita) serve che lo dicano almeno 2 fonti indipendenti, cioè siti diversi con titoli diversi,
+    # oppure il sito ufficiale del club. Con una fonte sola resta SOLO VOCE.
+    for x in list(RM):
+        if x.get('auto') and x.get('f'):
+            res = mercato_stato_certo([tuple(f) for f in x['f']])
+            if not res:
+                RM.remove(x)
+            elif res[0] != x['stato']:
+                x['stato'], x['nf'] = res[0], res[1]
+        elif x.get('stato') != 'voce' and (x.get('nf') or 0) < 2:
+            if x.get('stato') in M_NEG:
+                RM.remove(x)  # negazione con una fonte sola: non la mostro come voce (sarebbe il contrario)
+            else:
+                x['stato'] = 'voce'
+    escl = {nrm(a) for a in (d.get('allenatori') or {}).values()}
+    gruppi = {}
     for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
-        res = mercato_assegna(it[0], rows, {nrm(a) for a in (d.get('allenatori') or {}).values()})
-        if not res:
+        res = mercato_assegna(it[0], rows, escl)
+        if res:
+            r, dest, st = res
+            gruppi.setdefault((r[0], dest), []).append((it, r, st))
+    nuove = 0
+    lim_f = (now() - dt.timedelta(days=7)).isoformat(timespec='minutes')
+    for (fid, dest), L2 in gruppi.items():
+        it, r, _ = L2[-1]  # il titolo più recente
+        old = next((x for x in RM if x.get('fid') == fid and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
+        F = [tuple(f) for f in (old or {}).get('f', [])] if old else []
+        if old and not old.get('f'):
+            F = [(old.get('sito', ''), old.get('testo', ''), old.get('stato'), old.get('iso', ''))]
+        F += [(x[0][1][:40], x[0][0][:120], x[2], x[0][2].isoformat(timespec='minutes')) for x in L2]
+        F = sorted({f[:2]: f for f in F if f[3] >= lim_f}.values(), key=lambda f: f[3])  # fonti degli ultimi 7 giorni
+        # si tengono prima le fonti che confermano uno stato (non le voci): 8 al massimo
+        tieni = {f[:2] for f in ([f for f in F if f[2] != 'voce'][-8:] + [f for f in F if f[2] == 'voce'])[:8]}
+        F = [f for f in F if f[:2] in tieni]
+        if not F:
             continue
-        r, dest, st = res
-        voce = {'chi': r[1], 'club': inv.get(r[3]), 'verso': dest, 'stato': st, 'testo': it[0][:160], 'fonte': it[3], 'sito': it[1][:40],
-                'data': it[2].strftime('%d/%m'), 'iso': it[2].isoformat(timespec='minutes'), 'fid': r[0], 'auto': True}
-        old = next((x for x in RM if x.get('fid') == r[0] and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
+        res = mercato_stato_certo(F)
+        if not res:
+            if old:
+                RM.remove(old)
+            continue
+        st, nf, mostra = res
+        it = next((x[0] for x in reversed(L2) if x[0][0][:120] == mostra[1] and x[0][1][:40] == mostra[0]), None)
+        when = dt.datetime.fromisoformat(mostra[3])
+        voce = {'chi': r[1], 'club': inv.get(r[3]), 'verso': dest, 'stato': st, 'testo': (it[0] if it else mostra[1])[:160],
+                'fonte': it[3] if it else (old or {}).get('fonte', ''), 'sito': mostra[0][:40], 'data': when.strftime('%d/%m'),
+                'iso': mostra[3], 'fid': fid, 'nf': nf, 'f': [list(f) for f in F], 'auto': True}
         if old:
-            if old.get('iso', '') > voce['iso'] or old.get('iso', '') == voce['iso'] and M_RANGO.get(st, 0) <= M_RANGO.get(old['stato'], 0):
-                continue
-            # per 7 giorni resta lo stato più avanzato: una voce debole non cancella una trattativa (solo sfumata/smentita)
-            q = mercato_quando(old)
-            if st not in ('sfumata', 'smentita') and M_RANGO.get(old['stato'], 0) > M_RANGO.get(st, 0) and q and now() - q < dt.timedelta(days=7):
+            if old == voce:
                 continue
             RM.remove(old)
         RM.append(voce)
@@ -997,6 +1129,10 @@ def applica_probabili(d, pr, iniziate):
         else:
             continue
         lp[str(fid)] = v
+    ind = sorted({nrm(surname(g['nome'])) + '|' + g['club'] for g in pr['giocatori'].values() if g.get('flag') in ('out', 'squal')})
+    if pr['partite'] and ind != d.get('ind_prob'):
+        d['ind_prob'] = ind  # indisponibili secondo le probabili: confermano infortuni e squalifiche delle notizie
+        cambi += 1
     if 'lega' in d and lp != d['lega'].get('probabili'):
         d['lega']['probabili'] = lp
         d['lega']['probabili_fonte'] = 'Fantacalcio.it, robot ' + it_time(now())[:16].replace('T', ' ')

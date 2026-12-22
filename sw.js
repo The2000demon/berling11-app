@@ -1,4 +1,4 @@
-/* FantaAI web (iPhone "Aggiungi a Home", Chrome, Edge): funziona anche senza rete e riceve le notifiche.
+/* FantaBussola web (iPhone "Aggiungi a Home", Chrome, Edge): funziona anche senza rete e riceve le notifiche.
    La pagina si prende fresca quando c'è rete; se la rete non risponde entro 3 secondi (o manca) si apre l'ultima copia salvata,
    e intanto quella nuova si salva per la volta dopo. I dati live (.json) non passano da qui: li legge la pagina. */
 const C = 'fantaai-v1';
@@ -27,7 +27,7 @@ self.addEventListener('push', e => {
   let d = {}; try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data && e.data.text() }; }
   e.waitUntil((async () => {
     const open = d.tag ? (await self.registration.getNotifications({ tag: d.tag })).length > 0 : false;
-    await self.registration.showNotification(d.title || 'FantaAI', {
+    await self.registration.showNotification(d.title || 'FantaBussola', {
       body: d.body || '', tag: d.tag || undefined, icon: 'icone/icon-192.png', data: { url: './#live' }, renotify: false, silent: !!d.upd && !open });
   })());
 });

@@ -93,7 +93,7 @@ try{let cx='';if(CTX.custom){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nom
   let lg=null,tm=null;
   const draw=()=>{const L=CTX.leghe;const leghe=[{id:'zio',nome:CTX.orig.nome,n:CTX.orig.teams.length}].concat(Object.values(L).map(l=>({id:l.id,nome:l.nome,n:l.squadre.length})));
     const teams=!lg?[]:lg==='zio'?CTX.orig.teams:(L[lg]?L[lg].squadre.map(s=>s.nome):[]);
-    w.innerHTML=`<div class="wlin"><p class="wlb">⚽ FantaAI</p><h1>Benvenuto</h1><p class="wls">Formazione consigliata, live, mercato e asta per la tua squadra di fantacalcio.</p>
+    w.innerHTML=`<div class="wlin"><p class="wlb">⚽ FantaBussola</p><h1>Benvenuto</h1><p class="wls">Formazione consigliata, live, mercato e asta per la tua squadra di fantacalcio.</p>
       <h2><span>1</span> La tua lega</h2><div class="wll">${leghe.map(x=>`<button type="button" data-wlg="${esc(x.id)}" aria-pressed="${x.id===lg}"><b>${esc(x.nome)}</b><small>${x.n} squadre</small></button>`).join('')}
       <label class="wlimp"><b>+ Un'altra lega</b><small>Carica il file delle rose di Leghe Fantacalcio</small><input type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label></div>
       <p class="note" id="wlmsg">Il file si scarica da Leghe Fantacalcio: Rose, menu ⁝, Scarica XLSX. Resta solo sul tuo telefono.</p>

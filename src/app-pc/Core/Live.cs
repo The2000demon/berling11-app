@@ -79,8 +79,8 @@ namespace FantaAI
                         if (first || !Wanted()) continue;
                         bool mine = n.text.Contains("(tuo)") || (core.opp != "" && n.text.Contains("(" + core.opp + ")"));
                         int k = n.text.IndexOf(':');
-                        string title = k > 0 ? n.text.Substring(0, k) : "FantaAI";
-                        Notify(mine ? "FantaAI · " + title : title, k > 0 ? n.text.Substring(k + 1).Trim() : n.text, mine, Tag(n.key), upd);
+                        string title = k > 0 ? n.text.Substring(0, k) : "FantaBussola";
+                        Notify(mine ? "FantaBussola · " + title : title, k > 0 ? n.text.Substring(k + 1).Trim() : n.text, mine, Tag(n.key), upd);
                     }
                     init.Add(m.id);
                     if (st == "post")

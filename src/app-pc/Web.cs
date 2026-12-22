@@ -30,7 +30,7 @@ window.B11Desktop=true;})();";
 
         public Web()
         {
-            Text = "FantaAI"; Icon = App.AppIcon; BackColor = ColorTranslator.FromHtml("#0b1a12");
+            Text = "FantaBussola"; Icon = App.AppIcon; BackColor = ColorTranslator.FromHtml("#0b1a12");
             StartPosition = FormStartPosition.CenterScreen; MinimumSize = new Size(380, 560);
             var wa = Screen.PrimaryScreen.WorkingArea;
             Size = new Size(Math.Min(1100, wa.Width - 80), Math.Min(900, wa.Height - 60));
@@ -48,9 +48,9 @@ window.B11Desktop=true;})();";
             }
             catch (Exception ex)
             {
-                if (MessageBox.Show("Per funzionare FantaAI usa Microsoft Edge WebView2, che su questo PC manca o non parte.\n\n"
-                    + "Vuoi aprire la pagina di Microsoft per installarlo (gratis, 2 minuti)? Poi riapri FantaAI.\n\n(" + ex.Message + ")",
-                    "FantaAI", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
+                if (MessageBox.Show("Per funzionare FantaBussola usa Microsoft Edge WebView2, che su questo PC manca o non parte.\n\n"
+                    + "Vuoi aprire la pagina di Microsoft per installarlo (gratis, 2 minuti)? Poi riapri FantaBussola.\n\n(" + ex.Message + ")",
+                    "FantaBussola", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
                     Open("https://go.microsoft.com/fwlink/p/?LinkId=2124703");
                 return;
             }

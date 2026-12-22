@@ -1,1 +1,1 @@
-{"build": 1797967610, "giornata": 17, "allenatori": 1797952449, "listone": 1797959981, "mercato": 1797966754, "tpl": "26174009ab64", "leghe_prova": {"v": 2, "t": "2026-12-15T11:09:18+01:00", "giornata_lega": 13, "errore": "RuntimeError: accesso a Leghe non riuscito: risposta login nessuna "}}
+{"build": 1797968443, "giornata": 17, "allenatori": 1797952449, "listone": 1797959981, "mercato": 0, "tpl": "ae87c9afff21", "leghe_prova": {"v": 2, "t": "2026-12-15T11:09:18+01:00", "giornata_lega": 13, "errore": "RuntimeError: accesso a Leghe non riuscito: risposta login nessuna "}}

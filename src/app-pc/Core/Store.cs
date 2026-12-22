@@ -157,7 +157,7 @@ namespace FantaAI
         public static byte[] Page()
         {
             try { var f = P("index.html"); if (File.Exists(f)) return File.ReadAllBytes(f); } catch { }
-            return Bundled("index.html") ?? Encoding.UTF8.GetBytes("<meta charset=utf-8><body style='font-family:sans-serif;background:#0b1a12;color:#fff;padding:40px'>Serve la connessione a internet per il primo avvio di FantaAI.");
+            return Bundled("index.html") ?? Encoding.UTF8.GetBytes("<meta charset=utf-8><body style='font-family:sans-serif;background:#0b1a12;color:#fff;padding:40px'>Serve la connessione a internet per il primo avvio di FantaBussola.");
         }
 
         /// <summary>Scarica pagina e dati nuovi (verificati) se la versione online è più recente. true = aggiornato.</summary>
