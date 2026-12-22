@@ -1,2 +1,6 @@
 src/dist/
 __pycache__/
+src/app-pc/bin/
+src/app-pc/obj/
+src/app-pc/res/app.json
+src/app-pc/res/index.html
