@@ -1361,7 +1361,7 @@ async function newsTick(force){if(!feedDesk||!feedDesk.childProcess)return;if(!f
     try{newsInj(a)}catch(e){}
     NL.pl=dd(a.map(tag).filter(x=>x.who.length)).slice(0,40);NL.mk=dd(b.map(tag).filter(x=>x.k>=1||x.who.length)).slice(0,30);NL.err='';NL.ok=Date.now()}catch(e){NL.err='Notizie non raggiungibili.'}
   drawNewsLive();segApply()}
-const N_UFF=/\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|bollettino medico|nota ufficiale|esito degli esami|esami strumentali hanno evidenziato)\b/;
+const N_UFF=/\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|bollettino medico|nota ufficiale|(?<!attende l )(?<!attesa per l )(?<!in attesa dell )esito degli esami|esami strumentali hanno evidenziato)\b/;
 /* Fonti indipendenti: siti diversi con titoli diversi (lo stesso articolo ripreso da due siti conta una volta). Uguale a fonti_indipendenti del robot. */
 function fontiInd(f){const sc=[];for(const [sito,tit] of f){const w=new Set(nrmN(tit).split(' ').filter(Boolean)),s0=nrmN(sito||'');if(sc.some(([a,b])=>{if(a===s0)return true;let i=0;for(const x of w)if(b.has(x))i++;return i/Math.max(1,new Set([...w,...b]).size)>.6}))continue;sc.push([s0,w])}return sc.length}
 /* Notizie appena lette dall'app: aggiornano NINJ e, se cambia qualcosa per i tuoi giocatori, rifanno il consiglio. */
