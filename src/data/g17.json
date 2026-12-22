@@ -5704,10 +5704,11 @@
   "costi_letti": "2026-12-11",
   "stimate": [
    13
-  ]
+  ],
+  "probabili_ts": "2026-12-22T18:29+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T19:15:04+01:00",
+ "aggiornato": "2026-12-22T19:29:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5877,7 +5878,7 @@
    "nome": "Svilar",
    "r": "P",
    "club": "roma",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 5.51,
    "fm": 5.15,
@@ -5900,7 +5901,7 @@
    "nome": "Caprile",
    "r": "P",
    "club": "cagliari",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 4.88,
    "fm": 4.97,
@@ -5946,7 +5947,7 @@
    "nome": "Hermoso",
    "r": "D",
    "club": "roma",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.42,
    "fm": 6.54,
@@ -5969,7 +5970,7 @@
    "nome": "Couto",
    "r": "D",
    "club": "como",
-   "p": 72,
+   "p": 80,
    "stato": "tit",
    "xfm": 6.21,
    "fm": 6.3,
@@ -6015,7 +6016,7 @@
    "nome": "Valeri",
    "r": "D",
    "club": "parma",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.04,
    "fm": 5.97,
@@ -6038,7 +6039,7 @@
    "nome": "Lucumì",
    "r": "D",
    "club": "juventus",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 5.91,
    "fm": 5.77,
@@ -6084,7 +6085,7 @@
    "nome": "Kabasele",
    "r": "D",
    "club": "udinese",
-   "p": 72,
+   "p": 80,
    "stato": "tit",
    "xfm": 5.72,
    "fm": 5.36,
@@ -6153,7 +6154,7 @@
    "nome": "Zaniolo",
    "r": "C",
    "club": "udinese",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.87,
    "fm": 6.91,
@@ -6176,7 +6177,7 @@
    "nome": "Kessiè",
    "r": "C",
    "club": "atalanta",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.78,
    "fm": 6.94,
@@ -6268,7 +6269,7 @@
    "nome": "McKennie",
    "r": "C",
    "club": "juventus",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.44,
    "fm": 6.31,
@@ -6291,7 +6292,7 @@
    "nome": "Bernabè",
    "r": "C",
    "club": "parma",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.1,
    "fm": 5.35,
@@ -6314,7 +6315,7 @@
    "nome": "Malen",
    "r": "A",
    "club": "roma",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 8.54,
    "fm": 9.3,
@@ -6337,7 +6338,7 @@
    "nome": "Kvernadze",
    "r": "A",
    "club": "frosinone",
-   "p": 76,
+   "p": 85,
    "stato": "tit",
    "xfm": 6.87,
    "fm": 7.36,
@@ -6429,7 +6430,7 @@
    "nome": "Adams A.",
    "r": "A",
    "club": "venezia",
-   "p": 81,
+   "p": 90,
    "stato": "tit",
    "xfm": 6.33,
    "fm": 6.28,
@@ -6503,14 +6504,16 @@
    "mv": 6.87,
    "fm": 9.47,
    "qa": 25,
-   "p": 60,
+   "p": 90,
    "rig": 2,
    "nota": "12 gol, secondo marcatore della Serie A. Noie muscolari in settimana.",
    "top": 4,
    "merc": "Il più forte ma il più rischioso: il Monza valuta offerte da 25 milioni a gennaio. Su di lui ci sono Napoli e Juve, ma anche Tottenham e Brighton (Calcionews24 16/11, TMW 03/12).",
    "ult5": "T90 T90 T90 T70 T70",
    "voti5": "8/14 5,5/5,5 8/11 6/6 7/10,5",
-   "fid": 7523
+   "fid": 7523,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "noslin",
@@ -6533,7 +6536,9 @@
    "merc": "Resta: Lotito chiede 25-30 milioni a chi lo cerca dalla Premier, e a gennaio dalla Lazio dovrebbero partire Cataldi e Cancellieri, non lui (TMW 09/12).",
    "ult5": "T83 T70 T66 T90 T70",
    "voti5": "7,5/13,5 5/5 6,5/7,5 7/10 6/6",
-   "fid": 6556
+   "fid": 6556,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "osmajic",
@@ -6556,7 +6561,9 @@
    "merc": "Ha offerte da club più grandi ma decide il Genoa, che punta a tenerlo fino a fine stagione (TMW e FantaMaster 11/11).",
    "ult5": "T83 T66 T90 T90 T90",
    "voti5": "7,5/13,5 5,5/5,5 6/6 5/5 6/6",
-   "fid": 7600
+   "fid": 7600,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "ghedjemis",
@@ -6579,7 +6586,9 @@
    "merc": "Resta: il Frosinone chiede 25 milioni e lo darebbe solo a una squadra che gioca in Europa (TMW 06/11).",
    "ult5": "T90 T90 T90 T70 T70",
    "voti5": "5,5/5,5 7/7 7,5/10,5 7,5/11,5 5/5",
-   "fid": 6530
+   "fid": 6530,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "bobcek",
@@ -6595,12 +6604,14 @@
    "mv": 6.14,
    "fm": 7.93,
    "qa": 12,
-   "p": 90,
+   "p": 54,
    "rig": 3,
    "nota": "4 gol in 216 minuti, ora è la prima punta titolare.",
    "ult5": "S4 T82 T69 T70 T70",
    "voti5": "- 8/17 7,5/11,5 5,5/5,5 4,5/4",
-   "fid": 7612
+   "fid": 7612,
+   "stato": "bal",
+   "news": "Ballottaggio (40%)."
   },
   {
    "id": "robinson",
@@ -6623,7 +6634,9 @@
    "merc": "Nessuna voce di mercato, titolare nel Monza.",
    "ult5": "T67 T69 T74 T70 T70",
    "voti5": "7,5/10,5 5,5/5,5 7/7 5,5/5 6/6",
-   "fid": 7546
+   "fid": 7546,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "isaksen",
@@ -6646,7 +6659,9 @@
    "merc": "Resta: la Lazio lo considera incedibile a gennaio e tratta il rinnovo fino al 2031 (Affaritaliani 29/11).",
    "ult5": "T78 T82 T76 T70 T70",
    "voti5": "6,5/7,5 7/10 6,5/6,5 7/8 8/12",
-   "fid": 6398
+   "fid": 6398,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "cisse",
@@ -6662,12 +6677,14 @@
    "mv": 6.41,
    "fm": 7.95,
    "qa": 15,
-   "p": 55,
+   "p": 63,
    "rig": 0,
    "nota": "6 gol in 498 minuti, ma è in ballottaggio con Hutchinson.",
    "ult5": "E39 E17 E33 E25 T70",
    "voti5": "7/9,5 6/6 6,5/6,5 6/6 5,5/5,5",
-   "fid": 6618
+   "fid": 6618,
+   "stato": "bal",
+   "news": "Ballottaggio (55%)."
   },
   {
    "id": "schmid",
@@ -6690,7 +6707,9 @@
    "merc": "Appena riscattato dal Werder con un contratto di 4 anni, nessuna voce di cessione.",
    "ult5": "T74 T90 T78 T70 T90",
    "voti5": "5,5/5,5 6/6 6,5/6,5 6,5/9,5 6/9",
-   "fid": 7551
+   "fid": 7551,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "zalewski",
@@ -6706,12 +6725,14 @@
    "mv": 6.46,
    "fm": 7.31,
    "qa": 17,
-   "p": 60,
+   "p": 90,
    "rig": 0,
    "nota": "7 assist, primo in Serie A a pari merito.",
    "ult5": "T74 T82 T68 T90 T70",
    "voti5": "7/9 7/9 6,5/6,5 7/7 6,5/7,5",
-   "fid": 5422
+   "fid": 5422,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "njie",
@@ -6727,12 +6748,14 @@
    "mv": 6.11,
    "fm": 6.82,
    "qa": 15,
-   "p": 45,
+   "p": 51,
    "rig": 0,
    "nota": "Alterna titolarità e panchina.",
    "ult5": "E45 T90 E14 E25 S4",
    "voti5": "5,5/5,5 5,5/5,5 6/6 5,5/5,5 -",
-   "fid": 6827
+   "fid": 6827,
+   "stato": "pan",
+   "news": "Parte dalla panchina."
   },
   {
    "id": "elmas",
@@ -6748,12 +6771,14 @@
    "mv": 6.0,
    "fm": 6.96,
    "qa": 13,
-   "p": 85,
+   "p": 69,
    "rig": 0,
    "nota": "Titolare nell'Atalanta.",
    "ult5": "T68 T90 T83 T70 T70",
    "voti5": "6,5/9,5 6,5/9,5 6/6 7/10,5 5,5/5,5",
-   "fid": 4479
+   "fid": 4479,
+   "stato": "bal",
+   "news": "Ballottaggio (65%)."
   },
   {
    "id": "pobega",
@@ -6776,7 +6801,9 @@
    "merc": "Nessuna voce di mercato, titolare fisso con Palladino.",
    "ult5": "T90 T90 T90 T70 S4",
    "voti5": "5,5/5,5 6,5/6,5 7,5/10 7/6,5 -",
-   "fid": 5298
+   "fid": 5298,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "messias",
@@ -6797,7 +6824,9 @@
    "nota": "Titolare, secondo rigorista del Genoa.",
    "ult5": "T74 T56 T76 T70 T70",
    "voti5": "6,5/7,5 5/5 7,5/10,5 5/5 5,5/5,5",
-   "fid": 4970
+   "fid": 4970,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "hainaut",
@@ -6820,7 +6849,9 @@
    "merc": "Resta: ha appena rinnovato fino al 2030 (TMW 26/11).",
    "ult5": "T84 T90 T90 T70 T70",
    "voti5": "6/6 6,5/6 7,5/8 6/6 5/4,5",
-   "fid": 6821
+   "fid": 6821,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "mangas",
@@ -6843,7 +6874,9 @@
    "merc": "Nessuna voce di mercato, sempre titolare.",
    "ult5": "T90 T90 T90 T90 T90",
    "voti5": "6,5/6,5 5/5 7,5/11,5 5,5/5,5 6,5/6,5",
-   "fid": 7485
+   "fid": 7485,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   },
   {
    "id": "lulli",
@@ -6859,12 +6892,14 @@
    "mv": 6.32,
    "fm": 7.05,
    "qa": 12,
-   "p": 90,
+   "p": 80,
    "rig": 0,
    "nota": "Titolare a destra nella Roma di Gasperini.",
    "ult5": "T56 T90 E76 T70 T70",
    "voti5": "6,5/7,5 6,5/6,5 6,5/6,5 5,5/5,5 5/5",
-   "fid": 7599
+   "fid": 7599,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (80%)."
   },
   {
    "id": "provstgaard",
@@ -6880,12 +6915,14 @@
    "mv": 6.14,
    "fm": 6.43,
    "qa": 12,
-   "p": 90,
+   "p": 0,
    "rig": 0,
    "nota": "Centrale titolare della miglior difesa.",
    "ult5": "S4 T90 T90 T90 T90",
    "voti5": "- 7,5/10,5 6/6 6/5,5 6/6",
-   "fid": 7012
+   "fid": 7012,
+   "stato": "out",
+   "news": "Squalificato."
   },
   {
    "id": "oyono",
@@ -6906,7 +6943,9 @@
    "nota": "Terzino titolare.",
    "ult5": "T90 T90 T90 T90 T90",
    "voti5": "5/4,5 7/7 6,5/9,5 6,5/6,5 5/5",
-   "fid": 6238
+   "fid": 6238,
+   "stato": "tit",
+   "news": "Titolare nelle probabili (90%)."
   }
  ],
  "rimborso": 0.5,
@@ -7529,6 +7568,90 @@
     "venezia",
     "frosinone"
    ]
+  ],
+  "21": [
+   [
+    "bologna",
+    "atalanta"
+   ],
+   [
+    "fiorentina",
+    "sassuolo"
+   ],
+   [
+    "lecce",
+    "torino"
+   ],
+   [
+    "inter",
+    "venezia"
+   ],
+   [
+    "roma",
+    "udinese"
+   ],
+   [
+    "genoa",
+    "parma"
+   ],
+   [
+    "como",
+    "napoli"
+   ],
+   [
+    "frosinone",
+    "milan"
+   ],
+   [
+    "juventus",
+    "cagliari"
+   ],
+   [
+    "monza",
+    "lazio"
+   ]
+  ],
+  "22": [
+   [
+    "atalanta",
+    "fiorentina"
+   ],
+   [
+    "cagliari",
+    "parma"
+   ],
+   [
+    "genoa",
+    "lecce"
+   ],
+   [
+    "lazio",
+    "venezia"
+   ],
+   [
+    "milan",
+    "juventus"
+   ],
+   [
+    "monza",
+    "roma"
+   ],
+   [
+    "napoli",
+    "inter"
+   ],
+   [
+    "sassuolo",
+    "como"
+   ],
+   [
+    "torino",
+    "frosinone"
+   ],
+   [
+    "udinese",
+    "bologna"
+   ]
   ]
  },
  "allenatori": {
@@ -7585,16 +7708,10 @@
    "d": "2026-12-21T12:03+00:00"
   },
   "carnesecchi|atalanta": {
-   "k": "ok",
-   "t": "Atalanta, Carnesecchi disponibile: novità per l'Udinese",
-   "s": "Fantapazz News",
-   "d": "2026-12-21T20:58+00:00"
-  },
-  "castro|roma": {
    "k": "dub",
-   "t": "Castro non si ferma: l’attaccante della Roma al lavoro anche durante la sosta",
-   "s": "Siamo la Roma",
-   "d": "2026-12-22T10:26+00:00"
+   "t": "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione",
+   "s": "FantaMaster",
+   "d": "2026-12-22T18:02+00:00"
   },
   "chukwueze|milan": {
    "k": "dub",
@@ -7603,7 +7720,7 @@
    "d": "2026-12-22T15:31+00:00"
   },
   "comuzzo|torino": {
-   "k": "out",
+   "k": "ok",
    "t": "Torino-Venezia, chi salta la partita? Comuzzo torna; un assente per gli ospiti",
    "s": "Cuore Toro",
    "d": "2026-12-21T13:00+00:00"
@@ -7633,10 +7750,10 @@
    "d": "2026-12-22T09:00+00:00"
   },
   "dovbyk|bologna": {
-   "k": "out",
-   "t": "Udinese, Nani: “Bonazzoli e Dovbyk sono due giocatori forti. Non è il momento di vendere”",
-   "s": "DirettaFanta",
-   "d": "2026-12-21T20:35+00:00"
+   "k": "dub",
+   "t": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
+   "s": "Fantapazz News",
+   "d": "2026-12-21T18:22+00:00"
   },
   "esposito|sassuolo": {
    "k": "out",
@@ -7644,17 +7761,17 @@
    "s": "Tifo Juventus",
    "d": "2026-12-22T15:00+00:00"
   },
+  "gabbia|milan": {
+   "k": "out",
+   "t": "Milan, Rabiot punta al Monza e Gabbia torna a gennaio",
+   "s": "Tu Futbolero",
+   "d": "2026-12-21T08:40+00:00"
+  },
   "gila|milan": {
    "k": "dub",
    "t": "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUSIVA)",
    "s": "Radio Rossonera",
    "d": "2026-12-22T16:52+00:00"
-  },
-  "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "L'ex compagno allo Sporting si ritira per problemi fisici. Goncalves: \"Che dolore non poter essere lì, un abbraccio\"",
-   "s": "FiorentinaNews.com",
-   "d": "2026-12-21T16:50+00:00"
   },
   "hermoso|roma": {
    "k": "out",
@@ -7675,22 +7792,16 @@
    "d": "2026-12-22T11:31+00:00"
   },
   "kevin carlos|cagliari": {
-   "k": "out",
-   "t": "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report",
-   "s": "Alfredo Pedullà",
-   "d": "2026-12-22T17:55+00:00"
+   "k": "dub",
+   "t": "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-22T17:38+00:00"
   },
   "mancini|roma": {
    "k": "dub",
    "t": "Roma, Mancini e Wesley in dubbio per le probabili Fantapazz",
    "s": "Fantapazz News",
    "d": "2026-12-21T19:48+00:00"
-  },
-  "martinez|inter": {
-   "k": "dub",
-   "t": "INTER - Lautaro Martinez scrive a Gila dopo l'infortunio: \"Forza fratello\"",
-   "s": "Napoli Magazine",
-   "d": "2026-12-20T21:00+00:00"
   },
   "mina|cagliari": {
    "k": "out",
@@ -7735,16 +7846,10 @@
    "d": "2026-12-21T09:17+00:00"
   },
   "thuram|juventus": {
-   "k": "out",
+   "k": "ok",
    "t": "Riecco Thuram dopo il lungo stop: come cambia la Juve con lui in campo ma soprattutto il mercato di gennaio",
    "s": "Juventus News 24",
    "d": "2026-12-21T20:37+00:00"
-  },
-  "tiago gabriel|lecce": {
-   "k": "dub",
-   "t": "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila",
-   "s": "Tu Futbolero",
-   "d": "2026-12-21T20:12+00:00"
   },
   "vergara|napoli": {
    "k": "out",
@@ -7781,5 +7886,9 @@
   "atalanta": "2026-12-20T19:45+00:00",
   "napoli": "2026-12-20T19:45+00:00"
  },
- "ult5_g": 16
+ "ult5_g": 16,
+ "letture": {
+  "probabili": "2026-12-22",
+  "notizie": "2026-12-22"
+ }
 }
