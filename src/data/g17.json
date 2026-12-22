@@ -5708,7 +5708,7 @@
   "probabili_ts": "2026-12-22T18:29+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T19:29:45+01:00",
+ "aggiornato": "2026-12-22T20:13:01+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -6991,7 +6991,8 @@
    "fanta": "Se resta in prestito al Monza non cambia nulla, anzi è il miglior attaccante libero. Se va subito in una big rischia di partire dalla panchina.",
    "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
    "data": "07/12",
-   "sv": "varela"
+   "sv": "varela",
+   "fid": 7523
   },
   {
    "chi": "Endrick",
@@ -7068,7 +7069,8 @@
    "fanta": "È nella tua top 10: al Como avrebbe meno spazio, al Monza è titolare.",
    "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
    "data": "07/12",
-   "sv": "robinson"
+   "sv": "robinson",
+   "fid": 7546
   },
   {
    "chi": "Castellanos, Dia, Pedro",
@@ -7088,7 +7090,8 @@
    "testo": "Dopo il problema muscolare non è più considerato incedibile.",
    "fanta": "Può liberare un posto sulla fascia del Napoli.",
    "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
-   "data": "10/12"
+   "data": "10/12",
+   "fid": 6831
   },
   {
    "chi": "Retegui",
@@ -7121,7 +7124,8 @@
    "fanta": "Tuo giocatore: resta titolare alla Roma.",
    "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
    "data": "07/12",
-   "mio": "hermoso"
+   "mio": "hermoso",
+   "fid": 4807
   },
   {
    "chi": "Malen",
@@ -7132,7 +7136,8 @@
    "fanta": "Tuo giocatore: nessun rischio di cessione a gennaio.",
    "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
    "data": "07/12",
-   "mio": "malen"
+   "mio": "malen",
+   "fid": 5585
   },
   {
    "chi": "Thuram",
@@ -7142,7 +7147,8 @@
    "testo": "Passi avanti sul rinnovo con l'Inter (aumento tramite bonus).",
    "fanta": "Resta all'Inter.",
    "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
-   "data": "10/12"
+   "data": "10/12",
+   "fid": 4871
   },
   {
    "chi": "Rabiot",
@@ -7152,7 +7158,8 @@
    "testo": "Vicino al rinnovo con il Milan secondo Fabrizio Romano.",
    "fanta": "Resta al Milan.",
    "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
-   "data": "10/12"
+   "data": "10/12",
+   "fid": 2379
   },
   {
    "chi": "Noslin",
@@ -7163,7 +7170,8 @@
    "fanta": "1° della tua top 10: dovrebbe restare.",
    "fonte": "https://www.transfermarkt.it",
    "data": "09/12",
-   "sv": "noslin"
+   "sv": "noslin",
+   "fid": 6556
   },
   {
    "chi": "Isaksen",
@@ -7174,7 +7182,463 @@
    "fanta": "2° della tua top 10: resta.",
    "fonte": "https://www.affaritaliani.it",
    "data": "29/11",
-   "sv": "isaksen"
+   "sv": "isaksen",
+   "fid": 6398
+  },
+  {
+   "chi": "El Aynaoui",
+   "club": "roma",
+   "verso": "Lipsia",
+   "stato": "voce",
+   "testo": "Calciomercato Roma: il Lipsia vuole riscattare El Aynaoui per 25 milioni. Possibile accelerata già a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXZwemduR2JZNDg3U3VCeGQ5SG5Md0E5aTVwbm5VMzVwbWxIQ1NZa1JLaU5XS1pEdzZLcDhMVmJ6N0tmN1NmM0xQa2hUdThoLTJqR1JlLWNSV0w1RlZPNGRiQmpuMzJ6OEN6Q3ZDTm9mbjdHOFdZQ0Q1clFMWUlTTTN1SENSTjhlTGxwRUNHbGU1UTdfOER2azc1WXNZTkx3a1p3SUJmZUprR01WR2l5bmtjSUViNko4WFN6Y2o2MC1YSXRJZ3NRODZ6MWhNUUU?oc=5",
+   "sito": "LaRoma24",
+   "data": "20/12",
+   "iso": "2026-12-20T09:28+00:00",
+   "fid": 6271,
+   "auto": true
+  },
+  {
+   "chi": "Varela G.",
+   "club": "monza",
+   "verso": "inter",
+   "stato": "voce",
+   "testo": "Fabrizio Romano svela tutto su Varela: «La clausola da 10 milioni c'è. Oggi il Monza parte da 40, all'Inter piace per giugno»",
+   "fonte": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEpxeE85ckZHYVRyVnlIOVc3NVRjNmg4MG8yUXhyaHB3SU84SXNFdC1mWVN2NDdlNnVvODl3Smg0WTFRaEh4MGUwTkpLN0ZJSjNxSFNlM1Y1aDZZR2xVZS1qa0FRQ1dpbEl1SDczM2xOOFBnaUgwODFmMWo4eUdXMFIzSQ?oc=5",
+   "sito": "Inter News 24",
+   "data": "20/12",
+   "iso": "2026-12-20T18:34+00:00",
+   "fid": 7523,
+   "auto": true
+  },
+  {
+   "chi": "Malen",
+   "club": "roma",
+   "verso": "Manchester United",
+   "stato": "voce",
+   "testo": "Mercato Roma, lo United su Malen: servono 95 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW12Tk1nMXBtemNsTGFaLV9NTkJleTJsbjZ5WTRDY3lTaEVsMGpuc0piaHFDS0k2d1BRckd6S0lLaTZiTWZTSFNsQXlEQUdYSEpVcThMTktWSjZicV9adWVERU9zN2taRjJmZGZyN2x3ZUQyRWZlNGZuaC00WUlyam9lX3BMdw?oc=5",
+   "sito": "Pagine Romaniste",
+   "data": "20/12",
+   "iso": "2026-12-20T19:00+00:00",
+   "fid": 5585,
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "Real Sociedad",
+   "stato": "voce",
+   "testo": "Lucca verso l’addio in prestito: sondaggio della Real Sociedad",
+   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYktWRWpoZlFmbkdFSXNrLTdsSmtLeFF3ZnFJYXp5MENuM1g0RXdOeEdIOUFmMENCdW5JOVR0UjVVeWxWSl9JVG1PWXJ2cWlkMTFCeVVBMzhDMGNMRTZTT2loYmpUZDBVbUo1Y2xlLTRSRHdSYWE4YnpDb2FaYUpuQ2ZIQzZ3WVhhMmV5Q1dFZWg1MWk3TEJxRlJmcThQbXVr?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "20/12",
+   "iso": "2026-12-20T19:34+00:00",
+   "fid": 6215,
+   "auto": true
+  },
+  {
+   "chi": "Scamacca",
+   "club": "atalanta",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Milan, occasione Scamacca a gennaio! L'Atalanta apre all'addio: cifre e concorrenza",
+   "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUlpUW92ZTVySjB6MVY4bHREQkFZaGFxR0NUY2p1Z1RsRjFaVHJ3N3I4OWM0Sk9sVV8wZDBycHlpaGh4eGNKbkhvV0YxeWF1R0haSXJ0UVNwY3dEdF9BdDJSeWZUTUFIY3NLMU9sV1gtVjE0d2tvTWh1QTVXbnJUZHpkUUZqOG9qc1BHMG92UERnNUdqRGlBcVdGeGdCUnlWTHRpTXVfdEdPYl90dHJ0UEZrbHdyT0tUSWg5NC1FYjlteWNz0gHKAUFVX3lxTE55LS0zaFh5d1JTdVpNLVVhRW5odlNUajBLemZPQXVYZlVkTUlsbGJNb3RaWjBudWdaMlJIdjB5NjRJS2tYdU81bmtlX3dtV0JmTGlsOWY2RUFnWkhjUGQ4LTlEd1JtR3F1RHZFTmp2WEI4aVpndjZaSk96aWxIelcwZHJkNnFPY3dhb19pckdNZHFITldMY2swSExUR2JiQ2c3S0FQbVpVanZ0U1Q3elhCYXpHQi1WNHQteHZ1OUhqNUtMa1VQWUZXdXc?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "21/12",
+   "iso": "2026-12-21T06:30+00:00",
+   "fid": 2137,
+   "auto": true
+  },
+  {
+   "chi": "Vlasic",
+   "club": "torino",
+   "verso": "estero",
+   "stato": "trattativa",
+   "testo": "Vlasic a rischio cessione: offerte da Qatar e Arabia",
+   "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVdYSHlpTDB4WlByZ0VWNHNvZzNFYnlfcDRJaHI2aFc0aXZhY0cxaFdITmh0OEdtZzVaZGd5U0p1M2RONW9KWndHVHhZRUd4T1RBRm50Q2gwQ3MtQTFBVGpiVy15eHRUdURJUlZQdUdwTGhkSHJWOVEzYU40SWpRSmZsSDRnbElaRU0zR19pXzRuczZ6UmYtbkVMYmpYeUV0ZmRVckR1SmFodU4xOTZVZXYtYnFQNUNsZW5vYXpCTTBONkgt0gHHAUFVX3lxTE1RQ3o3RGY0VWRJc1J5OWM5dUxDbG1hNnYyLVRhZTJQbTY4bzlVcXhpQ3NBblNqbHM1SlVNTUZTaDBhemx0aWRyMm1vZzhVdGJ2Nm1iOEFLZ3dsTGE5XzY3Q2tzd050a1EtR25OMUlMbUtURnlFV1l5WXgxcnczQU9NWmNDRFV5UllBU2YwVm1kZTFHdTA4Y1lKbVQwWDcwVTVsSklFRkt1QlV1alIwRzUzT3MtbmFsSXdxUlNGYTI2Nm91Z3c4M1E?oc=5",
+   "sito": "Tuttosport",
+   "data": "21/12",
+   "iso": "2026-12-21T12:00+00:00",
+   "fid": 5687,
+   "auto": true
+  },
+  {
+   "chi": "Scalvini",
+   "club": "atalanta",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Scalvini nel mirino del Milan, ma la clausola blocca i piani",
+   "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSk03NWt4a1NWT1FzNTNkU1ExMXhBUVRXRWN3S3ZzTld0TC1PSWpweHNKV3p6dWhNZ0hKYkZINnd4UFBSd0tTclZlc3Q5MktCNFN5NDB3MlloWGZNbDZzd09yblpycFlBZjRpcmNhRXhRaVZEeloyM2NvSnM2ajVRVzlYT1pqa0tBY19oQW1YVExwbHYwSXk2bngyNWFPUTZILWJHcmRTaXd2WGJsb3dSeUQ0SHM0TXFyYi1DejNtUlV4U1hwSGlaTtIBzgFBVV95cUxPaGxwTHhUTVR1cHVwbDJQSXJyem5HR0N1VjJYZlh6XzY4MS1qc1pDbFg5eDdXTVRSRkw0U1Zyd3V0cGs2TXdCY3JnTkR2OHdiN00ybHdUUXlVMWdNdDFwY0dLSW1oRllUaHB6ZHdzRGhwYlNNZWt5M0Q1eDJjQ2xpZjkzT3ZQdUNhUXdEMmxCTWs3eXpha29tdmZuNjVJQllDaWxXVWJRYXV5YV9Qdjk1LTBDazVGZExoOERlaEVRXzdIOVBVclJUeU1xZzJfdw?oc=5",
+   "sito": "Atalanta Oggi",
+   "data": "21/12",
+   "iso": "2026-12-21T12:22+00:00",
+   "fid": 5526,
+   "auto": true
+  },
+  {
+   "chi": "Marcandalli",
+   "club": "genoa",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Marcandalli, il Milan pensa al difensore del Genoa per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNak5WNi1ZZV9pV1QxR0FiYUZBMmlOUUh6VHlSYVZLYmYxVnpfRWlobENkZDNoMTRCQjBST2pzaHVaSGpxUDhFOGN6S0hQTkNrOXp4NlFUbGlxOGxFR1dZUkhwSnZQUUxzdGpWU0s3NU84U09UU0dTYWhfdWdYWEl5dEFwOW1hU05CdU9mTHprempfcl9wMlpqeS11dHZmbmlGT0ZXMHdLNNIBrAFBVV95cUxPcXJic2xsS24zRWhoZE9ZOWxqdmVsbVJQNzdWZmhtV08wSDUzQTA2MGhaT1hMcGFEYjRBa1ZVQmZyLUdXbWVub2k5UUJUMVkzeEJTSWhhVFdYZDNjRHFPUzUyWS0yalpVN2huNGluajVDd1pOTE9kS3h1NFZzOFNjMzQ1RjlTTnlVcmhQTlB0Q1BDTTJRMUh5WWgxd3JIeG5pWUY3MW9pTm9oTGJJ?oc=5",
+   "sito": "Il Milanista",
+   "data": "21/12",
+   "iso": "2026-12-21T15:26+00:00",
+   "fid": 6660,
+   "auto": true
+  },
+  {
+   "chi": "Dodò",
+   "club": "fiorentina",
+   "verso": "Atletico Madrid",
+   "stato": "sfumata",
+   "testo": "Si raffredda la pista Dodô-Atletico Madrid 'dopo giorni di trattative'. La posizione della Fiorentina però non cambia",
+   "fonte": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQktqRFdWYW43UFNmeGYwTmJVLWUxT0VjTE5LSl91OEkydEUyS1VPejdXQ19TMjVfRkRfZkpWMlR2VC02NmV6UGJSUjIwTUQtNjQ2MVJFTHdHbWFpa1VrdXVBbG1nMGhqNWpXQU5LTldqRWRhOG9FR3BTMlBxa0tHQ3Z6NnpkUTVnbUN5TEw5NTl4aHcxamQ3T1dBWDNKRG1EX0hRdVZXeTlhb1M4QTZTT0N1MHowVEhXX21mRFN4cHNtUXdRcXRVblU1S3VGS1dnenpYdk05SWpWcThZTkI0MFNlRk41MjV3Y0cxMFZMZlozVnBU?oc=5",
+   "sito": "FiorentinaNews.com",
+   "data": "21/12",
+   "iso": "2026-12-21T18:39+00:00",
+   "fid": 5885,
+   "auto": true
+  },
+  {
+   "chi": "Castro S.",
+   "club": "roma",
+   "verso": "Fenerbahce",
+   "stato": "trattativa",
+   "testo": "Calciomercato Roma, il Fenerbahçe punta Castro: primi contatti con l’agente",
+   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNml1aDJpa2FLQmFyQ2lxYzZVU2plYXpTdHZEZFFMYWpIRkJ2cEstWXFFQnBpOEYzbF9XUHJpdTRCbEUyY2VSUGsteW1uLTZHUkg4cHF0UVZTSWZIaGx1azVCLXBoMEp2SVA5eklzTEc2SlpyTzI2TjJHcjZ6eDJmdkdQUlF1a2NoVm9HSVhlcjN1ZHAyYXhnY2xTcXA?oc=5",
+   "sito": "AllRoma",
+   "data": "21/12",
+   "iso": "2026-12-21T18:51+00:00",
+   "fid": 6572,
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
+   "fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmdNMVVfbWVKd1NqOTV3ZmJROHMweXF3SkRnQ2w4clJlREsxYmdwNmc1d1JCamNtSTN2UlYxS2xiaXpGTHdjQ29tbHVoSVR0dW8xRjV2VFo3czA5eU9OdEs5VFg0QkEtVWZ0dDdhM05PVG1lSmtVOEhNOHdGNkJreFJkVS1IdWp2bEhZbGUzZ19OMEtadFpSS2RWcw?oc=5",
+   "sito": "Il Mio Napoli",
+   "data": "21/12",
+   "iso": "2026-12-21T22:06+00:00",
+   "fid": 4409,
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "Valencia",
+   "stato": "trattativa",
+   "testo": "Dovbyk apre al ritorno in Liga: il Valencia in pole",
+   "fonte": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaZHAtWHZ6VDU3VV94cEJDaUJmZDVoa0lYdlNkbzlaOVNZc183dkliS1ViUmtMbnhyYnV0QjBTMk1aTUQwWUxDamxnZ3VxZi0yaUdGR3NtZ1loX2tzOXVmY1E4bFZlSzhPa3I3WHg4dUN5TEhlQUVRNV9MWU8ydw?oc=5",
+   "sito": "Romanews.eu",
+   "data": "21/12",
+   "iso": "2026-12-21T22:55+00:00",
+   "fid": 6675,
+   "auto": true
+  },
+  {
+   "chi": "Cacciamani",
+   "club": "torino",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Cacciamani, Napoli alla finestra: il Torino lo cede solo per una super offerta",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkJnX0l3RjRGNFV4X04zX0EyOWtHcy14UWloTVNfRmljYmU3cmIyU3laWUJQdkMtUTVuY0swcDJ0TnZQOENBT1MwamFQeF80VXRqdDdQNHQ2eXlILTExX0pDUHY4V2FybU8takp0YWlxaWJnTFNkX1BGSXg1RXRJR091TDJDdEFNdXA1U1ljS1VmMVk?oc=5",
+   "sito": "Cuore Toro",
+   "data": "22/12",
+   "iso": "2026-12-22T07:43+00:00",
+   "fid": 7060,
+   "auto": true
+  },
+  {
+   "chi": "Luis Henrique",
+   "club": "inter",
+   "verso": "roma",
+   "stato": "trattativa",
+   "testo": "Luis Henrique Roma: trattativa e aggiornamenti di mercato",
+   "fonte": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmMU1zRlhpUTFXUDVOSjJTbXNCQTkwQXhZS2ZfclBSTmpLZlRSa0UwcE5rODUtdHBZQnhtcHdKbDc4TkNvNm11M3hkYWIwSExUM2R4dVg5dlBRZ2pITnp6b09zQ0lBcndv?oc=5",
+   "sito": "Romanews.eu",
+   "data": "22/12",
+   "iso": "2026-12-22T08:21+00:00",
+   "fid": 5301,
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "udinese",
+   "stato": "voce",
+   "testo": "Dt Udinese: \"Dovbyk un fuoriclasse, è in lista per gennaio\"",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHY3UC11VjFMb0ZZb01XUkVJVzRReVR2aWxHOUNiNXFlNXFMRGxyeEhuX0hsS3k0elY4NlkxbWVQd1ZXcmNtRU50NzVCVkc5b3pMNTRCS3hhN01KNWZQSkh1V21xMTdNM0hYLTBlRWY5aTZ5MGhLMjlzOWZOeG44VE5Ma2RwRWN4dzlpZEtwb2FPQzg?oc=5",
+   "sito": "Calcio Bologna",
+   "data": "22/12",
+   "iso": "2026-12-22T08:45+00:00",
+   "fid": 6675,
+   "auto": true
+  },
+  {
+   "chi": "Varela G.",
+   "club": "monza",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Napoli, Varela nel mirino per gennaio: il possibile assist dal Monza",
+   "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUJndXJ4RldoTmFCR2JYYWdFZzNNS2FMd1pORUhVQXBQUHJRUktSclNBd0RpSlJsdkNyZTZmZU9zYVdqendGamRVcHlyWGR0Y2hDMUNaTUhqTlNzOVR4Uy1GX09vUmNhZ3hzblRyNUJDa29xMFRZRjZyZHRuUjJGUFZaN2EwY0txaUZlV1lpVElZZEU1M1FoQ3pBNkV6cmpDeXBfZ0UyZWhfcWs?oc=5",
+   "sito": "Siamo il Napoli",
+   "data": "22/12",
+   "iso": "2026-12-22T09:00+00:00",
+   "fid": 7523,
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "estero",
+   "stato": "trattativa",
+   "testo": "Zhegrova verso l'addio a gennaio: si aspetta l'offerta giusta. Il motivo per cui può essere sacrificato",
+   "fonte": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGE4bHFKOWdYY1NQV1NmS1I4bVVSdVJhUl9XdWtfeWktWlNWdkFDSTV1TmlwVTBqWE1POTVaMkh2RTgydTduU1dHYVdmb0g0Y1hVU2lxUUVLUlQyMGRabjNWdjRxRjNDY3YxYXVsYTdxU2xCYkRWdHVtdUgzTzBGZktpZFRXX3FCWEp3TQ?oc=5",
+   "sito": "Juventus News 24",
+   "data": "22/12",
+   "iso": "2026-12-22T09:20+00:00",
+   "fid": 5761,
+   "auto": true
+  },
+  {
+   "chi": "Gatti",
+   "club": "juventus",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Calciomercato Juve: il Napoli pensa a Gatti. Pazza idea scambio",
+   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdGs4OHNCNnRHaGVDLXI3RUYzenhHaEU3RnNiSjZac1dIYllyWVFsaEJyNGxHbk14a3U1UDBuMHFnOWNNVU1XMWptNEpBd0VIcGFmUUl0MWRZS1FUSGFQaXBlSnlGeGprU1BUcDRyeF9pVUdIZG5yQ0NVZE5LamttWll2cENaQQ?oc=5",
+   "sito": "Juventus News 24",
+   "data": "22/12",
+   "iso": "2026-12-22T10:20+00:00",
+   "fid": 5831,
+   "auto": true
+  },
+  {
+   "chi": "Rabiot",
+   "club": "milan",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Milan, vicinissimo il rinnovo di Rabiot: che cifre",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ1JJSFlyaGN1dkxyMHp6a2x0RkFRNng5UXpydFVIZTF6ZUZjajNLX1J4YXljS0dUbjBOQzJMOEJTUWFjTFJfcFlnVHhESGdob0VzbFVVeWJwNng4aHlfMWF5YWpjVTlkMlVkM015ak9fTDVVTGU3ZUlpLUxPTmxibm5nS2dNZzdWcTBLSVg1X21PZzTSAZgBQVVfeXFMTzBjRHYzRHRCZWxTaEFBUS1iOEpzdWxPR3dHUG9Ea1QtM1RiM1VqcDZjZTlrUUhlYmpwSVJqa2c3ZlBxcDdET25tbEFyQjJiUXZvUlZIS3hycndfWWRUNHJWWjVkZ005N09jOVV6MWRERkJLeXlTNEhMblVJbjlmc0sxcHJoQ1NUUVNiQ0ltUVBYbVBjSTVDQU8?oc=5",
+   "sito": "Calciomercato.it",
+   "data": "22/12",
+   "iso": "2026-12-22T10:56+00:00",
+   "fid": 2379,
+   "auto": true
+  },
+  {
+   "chi": "Turati",
+   "club": "sassuolo",
+   "verso": "genoa",
+   "stato": "voce",
+   "testo": "Il Genoa offrirebbe una giovane ala, ma a Turati interessa?",
+   "fonte": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmNRNUdQeWZZQm1idkhhSW0xMUw2dlZwWTZReEMwNlc4MnFPY3NKVFhjVFdnNWpfQk1uX3l4d3pKclJBd2hCRElzcFZTaGdUckMwX0ZvT2xCQ1RYM1pjMGhqVXNWLXRYY1BjWnljV1VGN3RBMERSb3psZ3hRVmk5Umw3NmdqUFBoTFVoUC15UnF5enJiOVJhWl8yWW9BZw?oc=5",
+   "sito": "Calcio Spezia",
+   "data": "22/12",
+   "iso": "2026-12-22T11:10+00:00",
+   "fid": 4867,
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
+   "fonte": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOanYzQzFFZHhJNFFfZTJTX00zOVZUOE1aMmFYYXdSdV9Kd21MSG9IakZEN2ZVUDFiUVllMjUycktScXg0amx6dlFVMmVOWVdWWm4zejFrbHdFcWY3am5PdndiNmh2TEo0NF9taG52SjNUNk12RHVBMWhUeHRIOFFaLWRDYTZyVDhhUVcwdE9BMDN6enBWUXp0d0dkdktNRTVrOXhSdUxsN1M0Nmc1Vkt6MnN3dGcyelNvOTAzX2RqR2ZOVnZ4N180a3RYREVhcG9UUjdHQ2hpQk5EclJTcEJmQWhpV3dyc0JPWTB5cQ?oc=5",
+   "sito": "Lottomatica.Sport",
+   "data": "22/12",
+   "iso": "2026-12-22T11:10+00:00",
+   "fid": 2194,
+   "auto": true
+  },
+  {
+   "chi": "Ghilardi",
+   "club": "roma",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Milan, derby di calciomercato con l’Inter per Ghilardi: spunta uno scambio che può indirizzare l'affare",
+   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDdSYUw1aUlpNlRGY3RNSjlDbXBPRDM4SDZIak9UaUc5ZjdLNnNYU3FpWlNDSW1YZXZTSnVxUlNnblVrTXRJR21XMThWZW5BeFFoTEQ4Y0NvZUtMcWt2UmlIWHlQMmZocmVnSFFoNXFHY0RRTFhrcmdqRjRMTjZ6dE01a0JUbnBhNHFkcGx2R1FaeV8zeDBYZ3ZLR1N5Nk0zck5vV05ZNmI3YWxpU1Z5SVlvR0JOUnF6cjNfTzREd2RYSkM2VWt3eU9R0gHPAUFVX3lxTE45RUttUjdfN1k1UmRidmFBNW40MjNCbzhKRUpkblgycGlSd3JpeUpVSVpINzhNYzVvQW5sR0VqVXNBejItQ3Nnc0J6YU1UUWdvc3duc2w3YUhTUndqWkp4WHl5VFNqSVZNeHVPbzZ3SjlidVZ1dGdOVC1fV0tpMlBhV0gtaVlMc0d5dHhOSVEwNVVRUC1sVWF4eld0N3lNZ3NXQUhSaEJkOW9CRmE1WjVWek91eDl3SFRoSGpuRzRsYWlycHI4YVh3VEJLd21EVQ?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "22/12",
+   "iso": "2026-12-22T11:30+00:00",
+   "fid": 6631,
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "sfumata",
+   "testo": "André-Napoli, cosa manca. No a Thorstvedt: l'identikit del secondo obiettivo di Manna",
+   "fonte": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUHRvVG1YdlFKamVpQmViY2dPeGhWSE5qVTVZSnpUdW9LZXFQZ1hOSHQ1ZlY1dExGOV9uVXZpem9rYnlTSzRDcGtoU0l2XzRkVG9DbW8wWmd6Vk52XzB0T2dGTkVhU29fYTI2a0R0SVVEWmZjTmJvbEc5RHRmVUxsWHB4eHhnc3R5cE1iSUlLY044Qjh1aHNVVkVvQ3Y1ZTVfUUozRFNDZkZ2MDZHTGNzdVZrRG9pT3EzZURvZFZKcjN4VVZCT1F0U2FoLXVNREs0WmUwZHRVX0FIVWhUOVRHU0VsaTVaZw?oc=5",
+   "sito": "AreaNapoli",
+   "data": "22/12",
+   "iso": "2026-12-22T11:36+00:00",
+   "fid": 5844,
+   "auto": true
+  },
+  {
+   "chi": "Vitinha O.",
+   "club": "genoa",
+   "verso": "cagliari",
+   "stato": "trattativa",
+   "testo": "Cagliari, Vitinha in pole per l’attacco: idea dal Genoa",
+   "fonte": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc1R5WW5oRDNTM0dnbmNyTHB5cmx4anlCcEVEVFEwM3dla05tYmwycDZPZ0lnV252Q2t0ZE54TmZTR1ZMcWwzVURpS2xTa2Z5enJWelBIUEVkS0twM3QxUkhkLWhHcVBVVGpqS2JXVXVueEZYTGREN3RwUzFuRzFMMG5B?oc=5",
+   "sito": "Europacalcio",
+   "data": "22/12",
+   "iso": "2026-12-22T12:25+00:00",
+   "fid": 6164,
+   "auto": true
+  },
+  {
+   "chi": "Tiago Gabriel",
+   "club": "lecce",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Milan, Tiago Gabriel torna di moda: contatto con il Lecce, ecco quanto costa",
+   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMUV0UXo3eEZrZGJETTJCMVFHLXVXOHVWYmpBREZLY2M5dnpEM0dRUEVZVFJaNGxlUHBLeWtlLWpMX05BMGdma0hsc0F3cTJDSEtMajVjM0pSbUh0NUs2UG13R0ZOZXFlZFk3YjJXVlF5eEw0LTVpbUh3XzJ0QVBWNXlvNE5hQTRLTTlpNy0xc3pZM3JQMjBULXloZnJFeDFrdWQtaktGVk9YM3JQclZna1AyMGdlaTcxMGVwWkhRclJtNUFDYlHSAcsBQVVfeXFMUHdQR3lkWlctQ2Q5N29xTjQzOE9LOVBHTmxkN3M2b29DSzRhU3M0UUhfTHJSc1FLSzlQcVZpU0FVLUNHakVRR3NVNGdfQUJQRHdmMF9NdjlnNEwwUG9VZllxOFlYN1R1QWlJekZSMm42YnRwVmpzak5NTnVneHdJOFJtWmp0ekd6UUdBLXBDLVluVkptZ19YUWx2X256eDJrUkowRDBoUnZyMVQxT2IwSDFoSVRBUWtOZklBQXdSQXlrTFV0VGMwUUF2Q00?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "22/12",
+   "iso": "2026-12-22T12:30+00:00",
+   "fid": 6989,
+   "auto": true
+  },
+  {
+   "chi": "Malen",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche Gasperini",
+   "fonte": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbHlaTmxnSWZZVWFyVmhYbnVHbElRVS04YTBNbnE4VmlJSFZBWV92V3VoaF9FZlhzZkF3TXQtV0lTYXc0NV9Qc2l1Qnh4Uk85TVFHU3NKN19obkR6eDRSVW9TdjV1N2NxYmxTQnJhR0xKcDdWbWRtOEYyWV9LWHRQT05henc3UjNJNFFTTmhoeXNGOE93ekVFelUyd0ptaWJ1aGtvYndDM2xoN2ZLekJycGtlYVRvZ2hkSDZ6MHNYaTFjYzBZQ2YwdmNubGpzeVg5bkNOMk9WeDRqOEFWRm54U0dsamZqLVMyWjBNeVRLN0NoaDExMFlYQzRDUTlVa3Y4RmRXa2ZCMHBYVHRWaDdReUhkUQ?oc=5",
+   "sito": "Calciomercato",
+   "data": "22/12",
+   "iso": "2026-12-22T12:40+00:00",
+   "fid": 5585,
+   "auto": true
+  },
+  {
+   "chi": "Palmisani",
+   "club": "frosinone",
+   "verso": "juventus",
+   "stato": "voce",
+   "testo": "Juventus, Palmisani resta un obiettivo: la situazione",
+   "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2JpV09UaXlUcTBNWWkyUnE1YUNTRUlZZ3ByR3JXck1LZWZyS2NzWlhONjJONDZzRW4wOVN5Z0tfVG52SmtwZ2pPa0dvZWRBbVN6Z1BabC13ZXVScnM3WTU4cktueDNXY0NXTE1NWnU2aWxKc2NudEIxNjVzSG5Ua2NWZS1rYU5TNlE?oc=5",
+   "sito": "Europacalcio",
+   "data": "22/12",
+   "iso": "2026-12-22T14:13+00:00",
+   "fid": 6415,
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
+   "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWFOZFZoS2piZVplZl9MYW5ZZlMxZ2Y4SWcycXdUYllOUEpUc3F6d1p1TFRBV1hWeS1CZUoxbmV0QWlmRXlxejF3RFk1cEpINWJDLW92MzJsNEpYQS1ERm1uNzFldVpyNE1YcWoxYTNnY2NhMWJoVUtEOFZPdGVseTlxYTBfRzg1LW5qR2ZDWmplS05acnhOcVRXYUh4bUFoeTR1SktOUWktLVhJQmU0XzdrX19MQm9DclFiYnlXVmJCTElCbnlQN1paSDRVZ1BpXy1RRkd30gHbAUFVX3lxTE9HUWtDTzFTZ2VRZkh6Q2xOa1NPSC1YOF90SDBaMTdQS2FIeURwNDBWVDdPRTVzV3hkWWpEalgybkxJZGI3Wml5OEl3ZkRGSTdaWFV6YWdFZ3FCNFBuZnQzbUdnRHVXTXJhdF9DRVoycUFpdDdCRldFTldNcklOdDhZWHRmRUZBc1J1MmxwVEFBYVV2T1h4bktFNEJrZkFfNFdJaFpZR1ZuUnltVFU0Z2ZaU2JYWWRGcENTMG10OXhjUjdSeF9GSDEyX1R5WmxXYWl5N1RoSFB3MnN0UQ?oc=5",
+   "sito": "IlSussidiario.net",
+   "data": "22/12",
+   "iso": "2026-12-22T14:15+00:00",
+   "fid": 6215,
+   "auto": true
+  },
+  {
+   "chi": "Esposito Se.",
+   "club": "sassuolo",
+   "verso": "juventus",
+   "stato": "smentita",
+   "testo": "Pista smentita, Sebastiano Esposito non è in lista Juventus",
+   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmFUYnQ3b0ZtNXN1alc3czBIb2V5R2tuVG84OHpUODlqa255LW53V2pzZUthVG9SOS0zYU5ONGRiN0xWYzZfM1VhMXlIbk5pOFJiZ0dGUldKM002eFVOamRQVUk0VUlSdDJjdTR2czJpQzY5SEhybl9xMkFEVkV1ZV84YXNEYmQxZUM5MmJIWnpPb3NYYzhtZ0dVLWRmdnAxbWh2ejlCY18ydzR5?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "22/12",
+   "iso": "2026-12-22T15:00+00:00",
+   "fid": 4463,
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXVmOE9kb01feDhEajB3T0R2bjI3Q2stOG51S2tfQ25xVUxGRTdxYjlDMUpjUTJEUV9IV2Rid1hzejFTclMzeEVRNzBrV1FfOVNTdUZiZHd5clBfTGJNYTQ2OV80RzYzSDJYLXdpSS1XUTc2R2xvalZNelBrY0tzWmN0XzFkN2pPeGs1T2tEbWljSnc5ZG1PdHJ2TEFUVmtp?oc=5",
+   "sito": "Bottadiculo",
+   "data": "22/12",
+   "iso": "2026-12-22T15:23+00:00",
+   "fid": 2517,
+   "auto": true
+  },
+  {
+   "chi": "Bernasconi",
+   "club": "atalanta",
+   "verso": "juventus",
+   "stato": "trattativa",
+   "testo": "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUFlalhBRy0wNTRVcDhZVXdmb0lwTmdxbmZMUkdLelFhUlBqV2w4a29pWVF1Xy1hWGJfeHBuZDlkVUJBMi14bkk4ZnNvY1BueEFHdzFsZG9SSU1CbElQdl8tSlQ1R0xsamxnRUVNWS1Ra2VUOW9LUGd6ZkFpTjF3Rlc2YzJMMzIzYUtfSnFDdlhobWN3NXg4cmpjOFFxNmNOdDVUT084cw?oc=5",
+   "sito": "Juventus News 24",
+   "data": "22/12",
+   "iso": "2026-12-22T15:24+00:00",
+   "fid": 7219,
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Napoli News | Cosa manca per chiudere André, Rrahmani verso il Milan?",
+   "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX2NWbE9RX1hqRmJGZFlWaU1ZLVJrMTFlOElWR0dzTDVLdG9DeVY3MzF0Z0pfN2hpNG1KRFJEMXA2bzhaUUdaZGlNeFV1SDFHV2RmZ2ZBckxmTnNqZmJBcWp6aURpVGt1cXlnbFA2VEgzb1VNeXhfYkRQUEpYVERUT3I0RFBsWjNlQmEzM0Z6ZjlDX2ROS2VURFczWmtLYVJiaVR4LVJPcmk4Vnd1OExPR2ZfZGZrZ3VxUVJLczh2THTSAcYBQVVfeXFMUHV5VjZjVmdjcERQVkd0MVpIWG5FcFpud25ST0RrV21rUWRNNFRYSW9MSUNRU2JPYldZZkNreWFVU1FDdGR1R2lUYl9OcC0wNHJGYmNmM2xfeWxwTDdYNzVVUVhidXdhdFVOUmVTUm56Y1VqRWlzTmFaWFhHS0RRWTZQbjNLa2F0YXBvSmVTekV5bFliTmd0RnBqMm83SkxpRlJLVEkydGQtbEZsbEJCUHV2Ml92T0JsT2VidWRQbE9wSW5TZWp3?oc=5",
+   "sito": "IlSussidiario.net",
+   "data": "22/12",
+   "iso": "2026-12-22T16:20+00:00",
+   "fid": 4409,
+   "auto": true
+  },
+  {
+   "chi": "Provstgaard",
+   "club": "lazio",
+   "verso": "inter",
+   "stato": "trattativa",
+   "testo": "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2ZRNmpIcTYzOTRpbWFneldMUWlqamZJVVNqT19QQWE3Vmw5endWWTdnNFNza2MyVUYzbWxUN2ZzTUViT2lsZUE0N19zdTd4SDFsTmtCaFUzZWtodXFkMUZ0MU5fWWExZUo5cXpjOHNfdFBmdGZaQk50VkZ1Y2NHTkJUOURRZFR1SUZsNnVZMGs0U2p6Z3BDbEs0V0pNNlk?oc=5",
+   "sito": "L'Interista",
+   "data": "22/12",
+   "iso": "2026-12-22T18:00+00:00",
+   "fid": 7012,
+   "auto": true
+  },
+  {
+   "chi": "Nkunku",
+   "club": "milan",
+   "verso": "Lipsia",
+   "stato": "trattativa",
+   "testo": "Milan, Nkunku ti fa ricco! Al Lipsia è tornato bomber, i tedeschi pensano al riscatto: la trattativa",
+   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2luT19kNmltM2RMQWFOMGdvNmg1Ny1jTnFLUmFmVllMTjYweWtWZDJjeUYtQUplemVYY2g0VzBuRE5CbHl5NFRZYlJLUEozNC1ZY2x5X0hiaThOc0F1WDc4V2N2WWptQ1JqVzZWV0M0YjdwUWFpRkpET2tHcUt6c0ViYjNWTU9jM0J2Nm1nYjktRFd0Y0xiY2lkVmLSAaIBQVVfeXFMUHRuSGZkemNXcnFIdk1qWkcwcTYxaGxDUk03VGpmQkVMNW5sckpjUmpuWDdRelFDWW1pOVYxeVlWem9QLWpDME1NMGRFakwyYVpMdlN6OENZN3RKRzhreGd3dkRjRGlPeXRkR3N5Z01hN2JGQWdGWTIyMUhiRy16OVNJODBtZGkwaU9vVlVOcHlRMlFpM3M5VlJwYzcwMmt1aEl3?oc=5",
+   "sito": "La Gazzetta dello Sport",
+   "data": "22/12",
+   "iso": "2026-12-22T18:27+00:00",
+   "fid": 4728,
+   "auto": true
+  },
+  {
+   "chi": "Zaniolo",
+   "club": "udinese",
+   "verso": "juventus",
+   "stato": "voce",
+   "testo": "Juventus, interesse per Zaniolo: il trequartista dell’Udinese nel mirino per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWXloVmE0SjNjeGhHSkU2djBPaHR5YWxWOEc2NDdJWkhjZzBKZWt2ZXloWDlxVjdXMzRlM2RSbFU2TFVFSm11XzNhMXJiNlhGM2J1MHRnYkZiS0UxUVRsQ25LMVRVaXh0cFVLUW5iTVp2S3BwZ25rMkhEcW82VUFJTUg3TGFvQWl4SjFILWVGankwQ0tSZHhGSGdxWUV1d2NMNnIycmNUMnJ5VlF5c3c?oc=5",
+   "sito": "Bottadiculo",
+   "data": "22/12",
+   "iso": "2026-12-22T18:48+00:00",
+   "fid": 2766,
+   "auto": true
   }
  ],
  "regole": {
@@ -7683,12 +8147,6 @@
    "s": "FC Inter 1908",
    "d": "2026-12-22T16:13+00:00"
   },
-  "bisseck|inter": {
-   "k": "dub",
-   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
-   "s": "www.viviwebtv.it",
-   "d": "2026-12-20T19:00+00:00"
-  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
@@ -7889,6 +8347,7 @@
  "ult5_g": 16,
  "letture": {
   "probabili": "2026-12-22",
-  "notizie": "2026-12-22"
+  "notizie": "2026-12-22",
+  "mercato": "2026-12-22"
  }
 }
