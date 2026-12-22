@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T23:42:10+01:00",
+ "aggiornato": "2026-12-22T23:57:22+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7959,128 +7959,6 @@
    "auto": true
   },
   {
-   "chi": "De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXVmOE9kb01feDhEajB3T0R2bjI3Q2stOG51S2tfQ25xVUxGRTdxYjlDMUpjUTJEUV9IV2Rid1hzejFTclMzeEVRNzBrV1FfOVNTdUZiZHd5clBfTGJNYTQ2OV80RzYzSDJYLXdpSS1XUTc2R2xvalZNelBrY0tzWmN0XzFkN2pPeGs1T2tEbWljSnc5ZG1PdHJ2TEFUVmtp?oc=5",
-   "sito": "Bottadiculo",
-   "data": "22/12",
-   "iso": "2026-12-22T15:23+00:00",
-   "fid": 2517,
-   "nf": 7,
-   "f": [
-    [
-     "CalcioNapoli24",
-     "Addio De Bruyne, Fabrizio Romano: \"Capitolo chiuso e via libera del Napoli, ai dettagli l'affare col PSV\"",
-     "trattativa",
-     "2026-12-21T07:45+00:00"
-    ],
-    [
-     "Videoinformazioni",
-     "Calciomercato Napoli, De Bruyne al PSV: trattativa ai dettagli",
-     "trattativa",
-     "2026-12-21T12:09+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Dall'Olanda: \"Il PSV vuole De Bruyne entro la fine del 2026\". L'offerta resta \"bassa\"",
-     "trattativa",
-     "2026-12-21T13:24+00:00"
-    ],
-    [
-     "News-Sports",
-     "Calciomercato Napoli, De Bruyne ai Saluti, è Fatta con il PSV! Ecco Quanto Incasseranno gli Azzurri",
-     "trattativa",
-     "2026-12-21T16:22+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli, De Bruyne verso il PSV: Romano parla di via libera a gennaio e accordo ai dettagli",
-     "trattativa",
-     "2026-12-21T18:41+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne-PSV, ci siamo! Dal Belgio: l'obiettivo è il ritiro di Marbella, le cifre dell'affare",
-     "trattativa",
-     "2026-12-22T14:10+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
-     "trattativa",
-     "2026-12-22T15:23+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-   "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObngzcU9TSGs4cTd2Ni1HOHEtMk5DLTBxWTA4cGc0dk9rRk1pdU9lRE5LVEZwU0FaMzBWdFA0Tm93ZnBJc01FRTFmRWV2VTFTRERZZFhuNC1kbTNrYncya1d4bnZ0bTlHcC1yMEJVeDlLVGVNY3BKZnpod05xWU05WVhOcjdzczh1bG5FVC1jUGtmanZSYWstTnFoNnpXZXcxdzJvMjhFVE13YmxJalctVDBoUHNDSTdJUk9MeWpnSQ?oc=5",
-   "sito": "AreaNapoli",
-   "data": "22/12",
-   "iso": "2026-12-22T19:40+00:00",
-   "fid": 5844,
-   "nf": 4,
-   "f": [
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
-     "voce",
-     "2026-12-21T16:35+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
-     "trattativa",
-     "2026-12-21T17:00+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
-     "trattativa",
-     "2026-12-21T17:09+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
-     "trattativa",
-     "2026-12-21T18:37+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
-     "trattativa",
-     "2026-12-21T18:57+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
-     "voce",
-     "2026-12-22T00:15+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "André-Napoli, cosa manca. No a Thorstvedt: l'identikit del secondo obiettivo di Manna",
-     "voce",
-     "2026-12-22T11:36+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-     "trattativa",
-     "2026-12-22T19:40+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Marin R.",
    "club": "napoli",
    "verso": "atalanta",
@@ -8363,98 +8241,6 @@
   {
    "chi": "Dovbyk",
    "club": "bologna",
-   "verso": "udinese",
-   "stato": "voce",
-   "testo": "Dt Udinese: \"Dovbyk un fuoriclasse, è in lista per gennaio\"",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHY3UC11VjFMb0ZZb01XUkVJVzRReVR2aWxHOUNiNXFlNXFMRGxyeEhuX0hsS3k0elY4NlkxbWVQd1ZXcmNtRU50NzVCVkc5b3pMNTRCS3hhN01KNWZQSkh1V21xMTdNM0hYLTBlRWY5aTZ5MGhLMjlzOWZOeG44VE5Ma2RwRWN4dzlpZEtwb2FPQzg?oc=5",
-   "sito": "Calcio Bologna",
-   "data": "22/12",
-   "iso": "2026-12-22T08:45+00:00",
-   "fid": 6675,
-   "nf": 2,
-   "f": [
-    [
-     "Bottadiculo",
-     "Udinese, Nani cerca una punta per gennaio: Bonazzoli e Dovbyk tra i profili seguiti",
-     "voce",
-     "2026-12-21T21:23+00:00"
-    ],
-    [
-     "Calcio Bologna",
-     "Dt Udinese: \"Dovbyk un fuoriclasse, è in lista per gennaio\"",
-     "voce",
-     "2026-12-22T08:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
-   "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWFOZFZoS2piZVplZl9MYW5ZZlMxZ2Y4SWcycXdUYllOUEpUc3F6d1p1TFRBV1hWeS1CZUoxbmV0QWlmRXlxejF3RFk1cEpINWJDLW92MzJsNEpYQS1ERm1uNzFldVpyNE1YcWoxYTNnY2NhMWJoVUtEOFZPdGVseTlxYTBfRzg1LW5qR2ZDWmplS05acnhOcVRXYUh4bUFoeTR1SktOUWktLVhJQmU0XzdrX19MQm9DclFiYnlXVmJCTElCbnlQN1paSDRVZ1BpXy1RRkd30gHbAUFVX3lxTE9HUWtDTzFTZ2VRZkh6Q2xOa1NPSC1YOF90SDBaMTdQS2FIeURwNDBWVDdPRTVzV3hkWWpEalgybkxJZGI3Wml5OEl3ZkRGSTdaWFV6YWdFZ3FCNFBuZnQzbUdnRHVXTXJhdF9DRVoycUFpdDdCRldFTldNcklOdDhZWHRmRUZBc1J1MmxwVEFBYVV2T1h4bktFNEJrZkFfNFdJaFpZR1ZuUnltVFU0Z2ZaU2JYWWRGcENTMG10OXhjUjdSeF9GSDEyX1R5WmxXYWl5N1RoSFB3MnN0UQ?oc=5",
-   "sito": "IlSussidiario.net",
-   "data": "22/12",
-   "iso": "2026-12-22T14:15+00:00",
-   "fid": 6215,
-   "nf": 6,
-   "f": [
-    [
-     "Il Mio Napoli",
-     "Calciomercato Napoli: Lucca interessa al Genoa",
-     "voce",
-     "2026-12-21T22:11+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, Lucca verso il Genoa: prestito con riscatto la formula più probabile",
-     "trattativa",
-     "2026-12-21T22:27+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Lucca lascia il Napoli: Genoa in pole, trattativa avanzata",
-     "trattativa",
-     "2026-12-22T07:20+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Napoli, il punto sulle uscite: Lucca si avvicina al Genoa",
-     "trattativa",
-     "2026-12-22T09:10+00:00"
-    ],
-    [
-     "Pianeta Genoa 1893",
-     "Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli",
-     "trattativa",
-     "2026-12-22T09:31+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Lucca verso il Genoa: prestito secco fino a giugno, senza riscatto",
-     "trattativa",
-     "2026-12-22T12:13+00:00"
-    ],
-    [
-     "365Scores",
-     "Lucca verso il Genoa: prestito secco dal Napoli fino a giugno",
-     "trattativa",
-     "2026-12-22T14:01+00:00"
-    ],
-    [
-     "IlSussidiario.net",
-     "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
-     "trattativa",
-     "2026-12-22T14:15+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Dovbyk",
-   "club": "bologna",
    "verso": "Valencia",
    "stato": "voce",
    "testo": "Dovbyk apre al ritorno in Liga: il Valencia in pole",
@@ -8470,70 +8256,6 @@
      "Dovbyk apre al ritorno in Liga: il Valencia in pole",
      "trattativa",
      "2026-12-21T22:55+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Malen",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche Gasperini",
-   "fonte": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbHlaTmxnSWZZVWFyVmhYbnVHbElRVS04YTBNbnE4VmlJSFZBWV92V3VoaF9FZlhzZkF3TXQtV0lTYXc0NV9Qc2l1Qnh4Uk85TVFHU3NKN19obkR6eDRSVW9TdjV1N2NxYmxTQnJhR0xKcDdWbWRtOEYyWV9LWHRQT05henc3UjNJNFFTTmhoeXNGOE93ekVFelUyd0ptaWJ1aGtvYndDM2xoN2ZLekJycGtlYVRvZ2hkSDZ6MHNYaTFjYzBZQ2YwdmNubGpzeVg5bkNOMk9WeDRqOEFWRm54U0dsamZqLVMyWjBNeVRLN0NoaDExMFlYQzRDUTlVa3Y4RmRXa2ZCMHBYVHRWaDdReUhkUQ?oc=5",
-   "sito": "Calciomercato",
-   "data": "22/12",
-   "iso": "2026-12-22T12:40+00:00",
-   "fid": 5585,
-   "nf": 7,
-   "f": [
-    [
-     "Roma Giallorossa",
-     "Calciomercato Roma, assalto del Manchester United a Malen: muro da 70 milioni, pronto il rinnovo da top player",
-     "rinnovo",
-     "2026-12-22T06:14+00:00"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma blinda Malen: rinnovo con ingaggio più alto per fare muro alla Premier",
-     "rinnovo",
-     "2026-12-22T07:24+00:00"
-    ],
-    [
-     "SNAI sportnews",
-     "Calciomercato, la Roma blinda Malen: dettagli e cifre del rinnovo",
-     "rinnovo",
-     "2026-12-22T08:57+00:00"
-    ],
-    [
-     "TeleRadioStereo",
-     "Roma, pronto il rinnovo per Malen: ingaggio da 4,5 milioni. Lo United resta alla finestra",
-     "rinnovo",
-     "2026-12-22T09:27+00:00"
-    ],
-    [
-     "LaRoma24",
-     "Calciomercato Roma: D'Amico al lavoro per il rinnovo di Malen con l'aumento dell'ingaggio. Pronto il muro in caso di off",
-     "rinnovo",
-     "2026-12-22T10:05+00:00"
-    ],
-    [
-     "AllRoma",
-     "Calciomercato Roma, D’Amico lavora al rinnovo di Malen. Le cifre",
-     "rinnovo",
-     "2026-12-22T10:50+00:00"
-    ],
-    [
-     "Calciomercato",
-     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche Gasperini",
-     "voce",
-     "2026-12-22T12:40+00:00"
-    ],
-    [
-     "Calciomercato",
-     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
-     "rinnovo",
-     "2026-12-22T12:40+00:00"
     ]
    ],
    "auto": true
@@ -8699,28 +8421,6 @@
    "auto": true
   },
   {
-   "chi": "Esposito Se.",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "voce",
-   "testo": "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
-   "fonte": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4UFRCc1FWZERNQ2lfeDhXYngxNWMxT09RN0pFVTV5XzJVN25va3Zlb29ZZ1IxeHYwM1dZTTJTTExQTDNSQ05MeTIxOUFMYXhSUjBvRjJRVUlFbm1NeDRXbXR5OEpiZy0zZUNHcWRmaXFPalXSAXhBVV95cUxNcks0T2VaZWFNMndNSXVsWVlVbzR1aUp2Yi1yNVNfUnUyU0Nwa3J3Wi1OOW9vZ3ZfODRCVzYyaTFPSHNfMmpnRjgzVDQ3NG5GUkdrbGFEMTNJRkdoQzNDSW4ybDF2aTlyTVhia3dvSFFvVTRna0E3NFg?oc=5",
-   "sito": "Mundo Napoli Sport 24",
-   "data": "22/12",
-   "iso": "2026-12-22T13:30+00:00",
-   "fid": 4463,
-   "nf": 1,
-   "f": [
-    [
-     "Mundo Napoli Sport 24",
-     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
-     "trattativa",
-     "2026-12-22T13:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Provstgaard",
    "club": "lazio",
    "verso": "inter",
@@ -8788,6 +8488,324 @@
      "Zaniolo alla Juve, si riapre la pista? Quell'annuncio sul talento dell'Udinese che può stravolgere i piani bianconeri",
      "voce",
      "2026-12-22T19:22+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
+   "fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXhMSkdkejF0R0JkZnBBbk5sSEU2bF9STHdmUUpPYloyYVBkQzhPRG9ud3g3em9QRUFuV3B3cjY1ZzlORE9BZk4xOFlGMWdhQWFZNjhuSk4yQkpUVEwtNTNfeGRyQzBVYVhPeDJobVlheFh3TUQycXBmd01UMXdKclRnWV9BZXJDZ002cTV6OGVTQQ?oc=5",
+   "sito": "MondoNapoli",
+   "data": "22/12",
+   "iso": "2026-12-22T20:51+00:00",
+   "fid": 2517,
+   "nf": 7,
+   "f": [
+    [
+     "CalcioNapoli24",
+     "Addio De Bruyne, Fabrizio Romano: \"Capitolo chiuso e via libera del Napoli, ai dettagli l'affare col PSV\"",
+     "trattativa",
+     "2026-12-21T07:45+00:00"
+    ],
+    [
+     "Videoinformazioni",
+     "Calciomercato Napoli, De Bruyne al PSV: trattativa ai dettagli",
+     "trattativa",
+     "2026-12-21T12:09+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Dall'Olanda: \"Il PSV vuole De Bruyne entro la fine del 2026\". L'offerta resta \"bassa\"",
+     "trattativa",
+     "2026-12-21T13:24+00:00"
+    ],
+    [
+     "News-Sports",
+     "Calciomercato Napoli, De Bruyne ai Saluti, è Fatta con il PSV! Ecco Quanto Incasseranno gli Azzurri",
+     "trattativa",
+     "2026-12-21T16:22+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Napoli, De Bruyne verso il PSV: Romano parla di via libera a gennaio e accordo ai dettagli",
+     "trattativa",
+     "2026-12-21T18:41+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, ci siamo! Dal Belgio: l'obiettivo è il ritiro di Marbella, le cifre dell'affare",
+     "trattativa",
+     "2026-12-22T14:10+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
+     "trattativa",
+     "2026-12-22T15:23+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
+     "trattativa",
+     "2026-12-22T20:51+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDB0UVc4eWJtY2RNcVM0THdfX25xNEJYWVJZRkx0ZDFQb01saUVoS0hMcjAxQW9aTWhqRGU3M2tSYm1DX09uZlBEdG12V0pWZUItSG9Dem5uNDVRZlpNN2xVQUs1YkNSWi0wRzJWeFZUSzhESWdLc2lRTFpQMk1GSnpkVXJPRFd6MGdWMjNUT3YycEt3eUU2WkV2YWlrS3h2ZVhCUjF3?oc=5",
+   "sito": "Bottadiculo",
+   "data": "22/12",
+   "iso": "2026-12-22T21:43+00:00",
+   "fid": 5844,
+   "nf": 5,
+   "f": [
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
+     "voce",
+     "2026-12-21T16:35+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
+     "trattativa",
+     "2026-12-21T17:00+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
+     "trattativa",
+     "2026-12-21T17:09+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
+     "trattativa",
+     "2026-12-21T18:37+00:00"
+    ],
+    [
+     "Tu Futbolero",
+     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
+     "trattativa",
+     "2026-12-21T18:57+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
+     "voce",
+     "2026-12-22T00:15+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
+     "trattativa",
+     "2026-12-22T19:40+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+     "trattativa",
+     "2026-12-22T21:43+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "udinese",
+   "stato": "voce",
+   "testo": "Udinese, non solo Dovbyk: Zanetti vuole un altro colpo dalla Roma",
+   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVNocW9aNWxHbWx3QXZuU3VGbjhGeGJYWHR4QzZaTnIzdnEya0FkU1ZoeGFjYkxLYWlYYk5reTc2WnNJOG0wVWFpbURZTVhiUDFlN3RmbENvN3FNNWFSaWdKUXpySmtMQUI0X0o2dzU2VjYwVjhYVGVIcUZpaXZ0b2x4azVtOGpDWElWTDlkVllReTFS?oc=5",
+   "sito": "FantaMaster",
+   "data": "22/12",
+   "iso": "2026-12-22T21:33+00:00",
+   "fid": 6675,
+   "nf": 3,
+   "f": [
+    [
+     "Bottadiculo",
+     "Udinese, Nani cerca una punta per gennaio: Bonazzoli e Dovbyk tra i profili seguiti",
+     "voce",
+     "2026-12-21T21:23+00:00"
+    ],
+    [
+     "Calcio Bologna",
+     "Dt Udinese: \"Dovbyk un fuoriclasse, è in lista per gennaio\"",
+     "voce",
+     "2026-12-22T08:45+00:00"
+    ],
+    [
+     "FantaMaster",
+     "Udinese, non solo Dovbyk: Zanetti vuole un altro colpo dalla Roma",
+     "voce",
+     "2026-12-22T21:33+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
+   "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWFOZFZoS2piZVplZl9MYW5ZZlMxZ2Y4SWcycXdUYllOUEpUc3F6d1p1TFRBV1hWeS1CZUoxbmV0QWlmRXlxejF3RFk1cEpINWJDLW92MzJsNEpYQS1ERm1uNzFldVpyNE1YcWoxYTNnY2NhMWJoVUtEOFZPdGVseTlxYTBfRzg1LW5qR2ZDWmplS05acnhOcVRXYUh4bUFoeTR1SktOUWktLVhJQmU0XzdrX19MQm9DclFiYnlXVmJCTElCbnlQN1paSDRVZ1BpXy1RRkd30gHbAUFVX3lxTE9HUWtDTzFTZ2VRZkh6Q2xOa1NPSC1YOF90SDBaMTdQS2FIeURwNDBWVDdPRTVzV3hkWWpEalgybkxJZGI3Wml5OEl3ZkRGSTdaWFV6YWdFZ3FCNFBuZnQzbUdnRHVXTXJhdF9DRVoycUFpdDdCRldFTldNcklOdDhZWHRmRUZBc1J1MmxwVEFBYVV2T1h4bktFNEJrZkFfNFdJaFpZR1ZuUnltVFU0Z2ZaU2JYWWRGcENTMG10OXhjUjdSeF9GSDEyX1R5WmxXYWl5N1RoSFB3MnN0UQ?oc=5",
+   "sito": "IlSussidiario.net",
+   "data": "22/12",
+   "iso": "2026-12-22T14:15+00:00",
+   "fid": 6215,
+   "nf": 7,
+   "f": [
+    [
+     "MondoNapoli",
+     "Calciomercato Napoli, Lucca verso il Genoa: prestito con riscatto la formula più probabile",
+     "trattativa",
+     "2026-12-21T22:27+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Lucca lascia il Napoli: Genoa in pole, trattativa avanzata",
+     "trattativa",
+     "2026-12-22T07:20+00:00"
+    ],
+    [
+     "Siamo il Napoli",
+     "Napoli, Lucca verso l’addio a gennaio: il Genoa accelera per il prestito",
+     "trattativa",
+     "2026-12-22T08:14+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Napoli, il punto sulle uscite: Lucca si avvicina al Genoa",
+     "trattativa",
+     "2026-12-22T09:10+00:00"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli",
+     "trattativa",
+     "2026-12-22T09:31+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Lucca verso il Genoa: prestito secco fino a giugno, senza riscatto",
+     "trattativa",
+     "2026-12-22T12:13+00:00"
+    ],
+    [
+     "365Scores",
+     "Lucca verso il Genoa: prestito secco dal Napoli fino a giugno",
+     "trattativa",
+     "2026-12-22T14:01+00:00"
+    ],
+    [
+     "IlSussidiario.net",
+     "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
+     "trattativa",
+     "2026-12-22T14:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Malen",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche Gasperini",
+   "fonte": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbHlaTmxnSWZZVWFyVmhYbnVHbElRVS04YTBNbnE4VmlJSFZBWV92V3VoaF9FZlhzZkF3TXQtV0lTYXc0NV9Qc2l1Qnh4Uk85TVFHU3NKN19obkR6eDRSVW9TdjV1N2NxYmxTQnJhR0xKcDdWbWRtOEYyWV9LWHRQT05henc3UjNJNFFTTmhoeXNGOE93ekVFelUyd0ptaWJ1aGtvYndDM2xoN2ZLekJycGtlYVRvZ2hkSDZ6MHNYaTFjYzBZQ2YwdmNubGpzeVg5bkNOMk9WeDRqOEFWRm54U0dsamZqLVMyWjBNeVRLN0NoaDExMFlYQzRDUTlVa3Y4RmRXa2ZCMHBYVHRWaDdReUhkUQ?oc=5",
+   "sito": "Calciomercato.com",
+   "data": "22/12",
+   "iso": "2026-12-22T12:40+00:00",
+   "fid": 5585,
+   "nf": 7,
+   "f": [
+    [
+     "Roma Giallorossa",
+     "Calciomercato Roma, assalto del Manchester United a Malen: muro da 70 milioni, pronto il rinnovo da top player",
+     "rinnovo",
+     "2026-12-22T06:14+00:00"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma blinda Malen: rinnovo con ingaggio più alto per fare muro alla Premier",
+     "rinnovo",
+     "2026-12-22T07:24+00:00"
+    ],
+    [
+     "SNAI sportnews",
+     "Calciomercato, la Roma blinda Malen: dettagli e cifre del rinnovo",
+     "rinnovo",
+     "2026-12-22T08:57+00:00"
+    ],
+    [
+     "TeleRadioStereo",
+     "Roma, pronto il rinnovo per Malen: ingaggio da 4,5 milioni. Lo United resta alla finestra",
+     "rinnovo",
+     "2026-12-22T09:27+00:00"
+    ],
+    [
+     "LaRoma24",
+     "Calciomercato Roma: D'Amico al lavoro per il rinnovo di Malen con l'aumento dell'ingaggio. Pronto il muro in caso di off",
+     "rinnovo",
+     "2026-12-22T10:05+00:00"
+    ],
+    [
+     "AllRoma",
+     "Calciomercato Roma, D’Amico lavora al rinnovo di Malen. Le cifre",
+     "rinnovo",
+     "2026-12-22T10:50+00:00"
+    ],
+    [
+     "Calciomercato",
+     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
+     "rinnovo",
+     "2026-12-22T12:40+00:00"
+    ],
+    [
+     "Calciomercato.com",
+     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
+     "rinnovo",
+     "2026-12-22T12:40+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Esposito Se.",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
+   "sito": "Tutto Cagliari",
+   "data": "22/12",
+   "iso": "2026-12-22T20:45+00:00",
+   "fid": 4463,
+   "nf": 2,
+   "f": [
+    [
+     "Mundo Napoli Sport 24",
+     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
+     "trattativa",
+     "2026-12-22T13:30+00:00"
+    ],
+    [
+     "Tutto Cagliari",
+     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+     "trattativa",
+     "2026-12-22T20:45+00:00"
     ]
    ],
    "auto": true
@@ -9453,14 +9471,6 @@
    "d": "2026-12-21T21:00+00:00",
    "f": [
     [
-     "bet365 - Scommesse sportive online",
-     "Infortunio Di Lorenzo, cosa è successo? Le condizioni e i tempi di recupero del capitano del Napoli"
-    ],
-    [
-     "SNAI sportnews",
-     "Infortunio Di Lorenzo, come sta e quando rientra il capitano del Napoli"
-    ],
-    [
      "Spazio Napoli",
      "Infortunio Di Lorenzo: ecco i tempi di recupero e la mossa di Allegri"
     ],
@@ -9475,9 +9485,17 @@
     [
      "FantaMaster",
      "Napoli, infortunio Di Lorenzo: è arrivato il primo verdetto"
+    ],
+    [
+     "AreaNapoli",
+     "Infortunio Di Lorenzo, l'agente fa chiarezza e svela: \"Tra 4 anni a fine corsa\""
+    ],
+    [
+     "CalcioNapoli24",
+     "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio dell"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "dimarco|inter": {
@@ -9486,10 +9504,6 @@
    "s": "365Scores",
    "d": "2026-12-22T22:02+00:00",
    "f": [
-    [
-     "Inter News 24",
-     "Infortunio per Dimarco durante Inter Lazio: stop dopo 45 minuti in Supercoppa Italiana, ecco cosa è "
-    ],
     [
      "Sky Sport",
      "Dimarco, infortunio in Inter-Lazio: fuori per un problema alla coscia"
@@ -9509,6 +9523,10 @@
     [
      "DAZN",
      "Infortunio Dimarco, cosa è successo in Inter-Lazio"
+    ],
+    [
+     "Goal.com",
+     "Infortunio Dimarco in Inter-Lazio di Supercoppa? Le ultime sulle sue condizioni e il motivo del camb"
     ]
    ],
    "nf": 6,
@@ -9530,9 +9548,9 @@
   },
   "doekhi|lazio": {
    "k": "out",
-   "t": "Lazio, Doekhi out in Supercoppa con l'Inter: le sue condizioni",
-   "s": "La Lazio Siamo Noi",
-   "d": "2026-12-22T09:00+00:00",
+   "t": "Lazio, stop per Doekhi: in Supercoppa gioca Leite",
+   "s": "La Gazzetta dello Sport",
+   "d": "2026-12-22T07:50+00:00",
    "f": [
     [
      "Lazio Family",
@@ -9616,31 +9634,31 @@
    "d": "2026-12-22T16:52+00:00",
    "f": [
     [
-     "Rivista LA ROMA",
-     "Calciomercato Roma, il Milan mette gli occhi su Ghilardi dopo il grave infortunio di Gila"
+     "Milan News 24",
+     "Infortunio Gila, in casa Milan c’è ancora tantissima rabbia: nel mirino la gestione degli arbitri"
     ],
     [
-     "Corriere dello Sport",
-     "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila"
+     "Milanisti Channel",
+     "Il Milan contro gli arbitri: tutti gli episodi fino al grave infortunio di Gila"
     ],
     [
-     "懂球帝",
-     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
+     "Tu Futbolero",
+     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
     ],
     [
-     "MilanPress.it",
-     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
+     "Pianeta Milan",
+     "\"Guarisci presto e torna più forte\": il bel messaggio del presidente Suwarso dopo l'infortunio di Gi"
     ],
     [
-     "MilanPress.it",
-     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
+     "Libero Quotidiano",
+     "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan"
     ],
     [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -9756,31 +9774,31 @@
    "d": "2026-12-22T21:30+00:00",
    "f": [
     [
-     "Tutto Juve",
-     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
+     "L'Unione Sarda",
+     "Cagliari, non c’è pace per Mina: ancora una lesione muscolare"
     ],
     [
-     "Bottadiculo",
-     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
+     "Cagliari News 24",
+     "Mina, arriva il verdetto: lesione al soleo per il difensore colombiano. Ecco i tempi di recupero"
     ],
     [
-     "Calcio Casteddu",
-     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
+     "Blasting News",
+     "Cagliari in emergenza difesa: lesione al soleo per Yerri Mina"
     ],
     [
-     "TUTTOmercatoWEB",
-     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
+     "Sportmediaset",
+     "Cagliari, lesione al soleo e Mina fuori per qualche settimana"
     ],
     [
-     "Alfredo Pedullà",
-     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
+     "La Gazzetta dello Sport",
+     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
     ],
     [
-     "Eventi e News",
-     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "CalcioNapoli24",
+     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
     ]
    ],
-   "nf": 4,
+   "nf": 6,
    "k0": "out"
   },
   "moreira|milan": {
