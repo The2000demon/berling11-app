@@ -1569,8 +1569,10 @@ def main():
     for k, v in ris.items():
         if r0.get(k, '').split(' · ')[0] != v:
             r0[k] = v
-    # solo nelle prime 3 ore dalla prima partita: dopo la pagina potrebbe già contenere notizie uscite durante la giornata
-    if iniziate and (d.get('consigliata') or {}).get('g') != G and min(parse_ko(m['ko']) for m in d['partite']) > now() - dt.timedelta(hours=3):
+    # consigliata salvata nei 20' prima della prima partita (pagina non ancora bloccata: stessa scelta che vede l'utente),
+    # o al più nelle prime 3 ore se il robot non è passato prima; dopo la pagina potrebbe già contenere notizie della giornata
+    ko1 = min(parse_ko(m['ko']) for m in d['partite']) if d.get('partite') else None
+    if ko1 and (d.get('consigliata') or {}).get('g') != G and now() - dt.timedelta(hours=3) < ko1 <= now() + dt.timedelta(minutes=20):
         try:
             riepilogo.snapshot(d, os.path.join(ROOT, 'index.html'), log)
         except Exception as e:
