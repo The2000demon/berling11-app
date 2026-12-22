@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T13:00:29+01:00",
+ "aggiornato": "2026-12-22T13:55:37+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7565,9 +7565,9 @@
   },
   "doekhi|lazio": {
    "k": "out",
-   "t": "Lazio, stop per Doekhi: in Supercoppa gioca Leite",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-22T07:50+00:00"
+   "t": "Lazio, Doekhi out in Supercoppa con l'Inter: le sue condizioni",
+   "s": "La Lazio Siamo Noi",
+   "d": "2026-12-22T09:00+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
@@ -7582,10 +7582,10 @@
    "d": "2026-12-22T11:30+00:00"
   },
   "goncalves|fiorentina": {
-   "k": "out",
-   "t": "Un tiro da palla medica e poi il k.o. inatteso: la sosta di Capodanno può aiutare Pedro Gonçalves",
-   "s": "FiorentinaNews.com",
-   "d": "2026-12-20T17:59+00:00"
+   "k": "dub",
+   "t": "Fiorentina-Bologna, Goncalves esce per infortunio: Pellegrino firma l’1-0",
+   "s": "Bottadiculo",
+   "d": "2026-12-20T13:23+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7635,12 +7635,6 @@
    "s": "Fantapazz News",
    "d": "2026-12-21T18:22+00:00"
   },
-  "pellegrini|roma": {
-   "k": "out",
-   "t": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
-   "s": "Rivista LA ROMA",
-   "d": "2026-12-20T12:42+00:00"
-  },
   "rabiot|milan": {
    "k": "dub",
    "t": "Rabiot fra infortunio e rinnovo: può esserci col Monza, la firma sul rinnovo col Milan è a un passo",
@@ -7655,9 +7649,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "Milan su Rrahmani dopo il ko di Gila: primi contatti con il Napoli, il Besiktas era avanti",
-   "s": "懂球帝",
-   "d": "2026-12-21T10:03+00:00"
+   "t": "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un preaccordo con Besiktas",
+   "s": "Sport Napoli News",
+   "d": "2026-12-21T12:23+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
