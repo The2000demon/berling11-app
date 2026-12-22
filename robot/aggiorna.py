@@ -797,10 +797,52 @@ M_VENDE = re.compile(r'\b(il |la |l )?(' + _CL + '|' + '|'.join(re.escape(nrm(c)
 
 M_VENDE2 = re.compile(r'\b(al|il|la|alla|all) (' + _CL + '|' + '|'.join(re.escape(nrm(c)) for c in ESTERE + ALTRE_IT) + r') (conviene )?(vender\w*|vende|cedere|cederlo)')
 M_SU = re.compile(r'\b(' + _CL + r'|united|' + '|'.join(re.escape(nrm(c)) for c in ESTERE) + r') su [a-z]')
+# prestito chiuso in anticipo / giocatore che torna alla squadra proprietaria (anche dalla Serie B o dall'estero)
+M_RIENTRO = re.compile(r'\b(rientr\w* (anticipat\w* )?(dal|al termine del) prestito|torna dal prestito|tornare dal prestito|'
+                       r'prestit[oi]( \w+){0,3} (interrott\w*|chius\w*|terminat\w*)|(interromp\w*|interrott\w*|chiud\w*|chiuso) (in anticipo )?(il )?prestito|'
+                       r'richiam\w*( \w+){0,2} dal prestito|torna(re)? alla base|riport\w* (a casa|alla base)|riport\w* \w+ (in|a) (azzurro|casa|nerazzurro|rossonero|bianconero|giallorosso|biancoceleste|viola|granata|rossoblu)|'
+                       r'(rientro|ritorno) (anticipato|dal prestito|alla base)|verso il (rientro|ritorno)|pronto il (rientro|ritorno))\b')
+_NOME = r"([A-Z][a-zA-Z'’]+(?: [A-Z][a-zA-Z'’]+)?)"
+M_RIENTRO_NOME = [re.compile(r'\b(?:riport\w*|richiam\w*|(?:rientro|ritorno) di|torna|rientra) ' + _NOME + r'\b'),
+                  re.compile(r'\b' + _NOME + r",? (?:torna|tornera|rientra|rientrera|verso il (?:rientro|ritorno)|pronto a tornare|rientro)\b")]
+NOMI_NO = {'torna', 'rientra', 'pronto', 'ufficiale', 'sky', 'video', 'calciomercato', 'mercato', 'napoli', 'il', 'la', 'lo', 'gli', 'in',
+           'news', 'ultime', 'ultim', 'dal', 'al', 'serie', 'gennaio', 'azzurri', 'ecco', 'anche', 'subito', 'ora', 'cosi', 'manna',
+           'ds', 'presidente', 'tecnico', 'allenatore', 'mister', 'societa', 'club', 'clamoroso', 'colpo', 'svolta', 'esclusiva'}
+
+
+def rientro_fuori(titolo, listone_cogn, escl=()):
+    """Rientro dal prestito di un giocatore che NON è nel listone (era in Serie B, C o all'estero): titolo ->
+    (nome, club di Serie A che lo riprende) o None. Il nome deve stare accanto alla parola del rientro."""
+    t = ' ' + nrm(titolo) + ' '
+    if not M_RIENTRO.search(t) or M_SOCIETA.search(t) or M_GIOV.search(t):
+        return None
+    via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)}
+    clubs = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)} - via
+    clubs &= set(CLUBS)  # chi lo riprende deve essere un club di questa Serie A
+    if len(clubs) != 1:
+        return None
+    pulito = unicodedata.normalize('NFKD', titolo).encode('ascii', 'ignore').decode()
+    nomi = set()
+    for rx in M_RIENTRO_NOME:
+        for m in rx.finditer(pulito):
+            n = m.group(1).strip()
+            w = [x for x in n.split() if nrm(x) not in NOMI_NO and nrm(x) not in N_CLUB_SET and nrm(x) not in ESTERE_N_LOW]
+            if w and len(nrm(w[-1])) >= 3 and nrm(w[-1]) not in GIORNALISTI and nrm(w[-1]) not in escl:
+                nomi.add(' '.join(w))
+    cogn = {nrm(n.split()[-1]) for n in nomi}
+    if len(cogn) != 1 or cogn & listone_cogn:
+        return None  # nessun nome, nomi diversi, o è un giocatore del listone (lo gestisce mercato_assegna)
+    return max(nomi, key=len), clubs.pop()
+
+
 M_GIOV = re.compile(r'\b(under ?\d\d|primavera|giovanili|allievi|classe 20[01]\d|20(0[5-9]|1\d))\b')
 M_ATTESA = re.compile(r'\b(attes[ao] (per )?(la |l |una )?(prima )?offert\w*|in attesa (della|di una|dell) offert\w*|si attende (la |l |una )?offert\w*|potrebbe|potrebbero|possibile trattativa)\b')
 M_FRENA = re.compile(r'\b(non lo (cede|vende|libera)|non vorrebbe ceder\w*|salvo offert\w*|incedibil\w*|fuori mercato)\b')
 M_RANGO = {'voce': 1, 'trattativa': 2, 'ufficiale': 3}
+
+
+N_CLUB_SET = set(_CL.split('|')) | {'hellas', 'verona', 'pisa'}
+ESTERE_N_LOW = {w for k in ESTERE_N for w in k.split()} | {nrm(c) for c in ALTRE_IT}
 
 
 def mercato_stato(t):
@@ -840,7 +882,7 @@ def mercato_assegna(titolo, rows, escl=()):
     (nome), 'estero' o, per i rinnovi, il club del giocatore. Conta solo se il titolo nomina un solo giocatore del
     listone e una sola squadra interessata diversa dalla sua; le cronache delle partite sono scartate."""
     t = ' ' + nrm(titolo) + ' '
-    if (M_PARTITA.search(t) and 'mercato' not in t) or M_PARTITA2.search(t) or M_SOCIETA.search(t):
+    if (M_PARTITA.search(t) and 'mercato' not in t) or (M_PARTITA2.search(t) and not M_RIENTRO.search(t)) or M_SOCIETA.search(t):
         return None
     if not M_MKT.search(t):
         return None
@@ -848,6 +890,9 @@ def mercato_assegna(titolo, rows, escl=()):
     st = mercato_stato(t)
     if M_GIOV.search(t):
         return None  # "il bomber 2010 dell'Under 17": un omonimo delle giovanili, non il giocatore del listone
+    rientro = st != 'smentita' and bool(M_RIENTRO.search(t))
+    if rientro:
+        st = 'rientro'
     domanda = any(mercato_stato(' ' + nrm(x) + ' ') in ('trattativa', 'ufficiale') for x in re.split(r'[:|–—,]', titolo) if '?' in x)
     if st in ('trattativa', 'ufficiale') and (domanda or M_ATTESA.search(t)):
         st = 'voce'  # "Rrahmani verso il Milan?", "attesa la prima offerta": non è ancora una trattativa
@@ -890,6 +935,13 @@ def mercato_assegna(titolo, rows, escl=()):
         return None  # cognome con omonimi (iniziale nel listone): serve il nome o il suo club nel titolo
     if st == 'rinnovo':
         return (r, 'rinnovo', st) if not (club_t - {mio}) else None
+    if st == 'rientro':
+        # il rientro vale solo se la frase del rientro parla di lui (non "un giovane torna alla base, Lucca verso il Genoa")
+        pezzo = next((x for x in re.split(r'[,:;|–—!?]', titolo) if ' ' + cn + ' ' in ' ' + nrm(x) + ' '), '')
+        if not M_RIENTRO.search(' ' + nrm(pezzo) + ' ') and not re.search(r'\b(torna|rientra)\b', nrm(pezzo)):
+            return None
+        dest = club_t - {mio}
+        return (r, dest.pop(), st) if len(dest) == 1 else None
     if mio in club_t and st == 'ufficiale' and len(club_t) == 1 and not est:
         return None  # già nel club nominato (il listone è già aggiornato)
     dest = (club_t - {mio}) | est
@@ -922,7 +974,7 @@ def mercato_scadute(RM):
     out = []
     for x in RM:
         q = mercato_quando(x)
-        gg = 45 if x.get('stato') in ('ufficiale', 'rinnovo') else 21
+        gg = 45 if x.get('stato') in ('ufficiale', 'rinnovo', 'rientro') else 21
         if q and now() - q <= dt.timedelta(days=gg):
             out.append(x)
     return out
@@ -941,7 +993,7 @@ def fonti_indipendenti(grp):
     return len(scelti)
 
 
-M_CONF = {'ufficiale': ('ufficiale',), 'trattativa': ('trattativa', 'ufficiale'), 'rinnovo': ('rinnovo',),
+M_CONF = {'ufficiale': ('ufficiale',), 'rientro': ('rientro',), 'trattativa': ('trattativa', 'ufficiale'), 'rinnovo': ('rinnovo',),
           'sfumata': ('sfumata', 'smentita'), 'smentita': ('sfumata', 'smentita')}
 M_NEG = ('sfumata', 'smentita')
 SITI_UFF = {'as roma', 'ac milan', 'inter', 'fc internazionale milano', 'juventus', 'juventus fc', 'ssc napoli', 'ss lazio',
@@ -963,7 +1015,7 @@ def mercato_stato_certo(F):
         return next(f for f in reversed(F) if f[2] in stati)
     if F[-1][2] in M_NEG and nf(M_NEG) >= 2:
         return F[-1][2], nf(M_NEG), F[-1]
-    for st in ('ufficiale', 'trattativa', 'rinnovo'):
+    for st in ('ufficiale', 'rientro', 'trattativa', 'rinnovo'):
         if st == 'rinnovo' and not any(f[2] == 'rinnovo' for f in F[-1:]):
             continue
         n = nf(M_CONF[st])
@@ -983,7 +1035,7 @@ def mercato(d, L, items=None):
     if items is None:
         items = []
         # due ricerche per club: affari chiusi o vicini, e voci/interessi/smentite (40 richieste ogni 3 ore)
-        parole = ['(ufficiale OR "visite mediche" OR "ha firmato" OR accordo OR "affare fatto" OR "a un passo" OR rinnovo)',
+        parole = ['(ufficiale OR "visite mediche" OR "ha firmato" OR accordo OR "affare fatto" OR "a un passo" OR rinnovo OR "dal prestito" OR rientro)',
                   '(trattativa OR offerta OR interessa OR obiettivo OR sondaggio OR pista OR smentisce OR sfuma OR "si raffredda")']
         for club in CLUBS:
             for pw in parole:
@@ -1021,16 +1073,23 @@ def mercato(d, L, items=None):
                 x['stato'] = 'voce'
     escl = {nrm(a) for a in (d.get('allenatori') or {}).values()}
     gruppi = {}
+    cogn_l = {nrm(surname(r[1])).split(' ')[-1] for r in rows}
     for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
         res = mercato_assegna(it[0], rows, escl)
         if res:
             r, dest, st = res
             gruppi.setdefault((r[0], dest), []).append((it, r, st))
+            continue
+        rf = rientro_fuori(it[0], cogn_l, escl)
+        if rf:  # rientro di un giocatore che non è ancora nel listone (es. dalla Serie B)
+            nome, dest = rf
+            gruppi.setdefault(('n:' + nrm(nome.split()[-1]), dest), []).append((it, [None, nome, None, None], 'rientro'))
     nuove = 0
     lim_f = (now() - dt.timedelta(days=7)).isoformat(timespec='minutes')
     for (fid, dest), L2 in gruppi.items():
         it, r, _ = L2[-1]  # il titolo più recente
-        old = next((x for x in RM if x.get('fid') == fid and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
+        chiave = lambda x: x.get('fid') if x.get('fid') is not None else 'n:' + nrm(str(x.get('chi') or '').split(' ')[-1])
+        old = next((x for x in RM if chiave(x) == fid and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
         F = [tuple(f) for f in (old or {}).get('f', [])] if old else []
         if old and not old.get('f'):
             F = [(old.get('sito', ''), old.get('testo', ''), old.get('stato'), old.get('iso', ''))]
@@ -1051,7 +1110,9 @@ def mercato(d, L, items=None):
         when = dt.datetime.fromisoformat(mostra[3])
         voce = {'chi': r[1], 'club': inv.get(r[3]), 'verso': dest, 'stato': st, 'testo': (it[0] if it else mostra[1])[:160],
                 'fonte': it[3] if it else (old or {}).get('fonte', ''), 'sito': mostra[0][:40], 'data': when.strftime('%d/%m'),
-                'iso': mostra[3], 'fid': fid, 'nf': nf, 'f': [list(f) for f in F], 'auto': True}
+                'iso': mostra[3], 'fid': fid if r[0] is not None else None, 'nf': nf, 'f': [list(f) for f in F], 'auto': True}
+        if r[0] is None:
+            voce['nuovo'] = True  # non ancora nel listone di Fantacalcio.it
         if old:
             if old == voce:
                 continue

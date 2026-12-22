@@ -184,5 +184,25 @@ n_extra += 1
 if nt([('a', 'Dybala ko, lesione', 'out'), ('b', 'Roma, lesione per Dybala: salta il Napoli', 'out'), ('c', 'Dybala in dubbio per il Napoli', 'dub')])['k'] != 'out':
     err += 1; print('SBAGLIATO: out confermato poi "in dubbio" da un sito')
 
+# rientri dal prestito (richiesta Jordi): anche chi non è nel listone (Emanuele Rao dal Pisa, Serie B)
+cl = {A.nrm(A.surname(r_[1])).split(' ')[-1] for r_ in rows}
+for t, att in [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", ('Rao', 'napoli')),
+               ("Rao torna al Napoli: sarà interrotto in anticipo il prestito al Pisa", ('Rao', 'napoli')),
+               ("Napoli, Rao rientra dal prestito al Pisa: Allegri pronto ad accoglierlo", ('Rao', 'napoli')),
+               ("Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi)", None),
+               ("Lazio, Castellanos torna in gruppo dopo l'infortunio", None)]:
+    n_extra += 1
+    if A.rientro_fuori(t, cl) != att:
+        err += 1; print('SBAGLIATO rientro', A.rientro_fuori(t, cl), 'atteso', att, '|', t)
+n_extra += 1
+r = caso('rao', [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", 'Fantacalcio', 5),
+                 ("Rao torna al Napoli: sarà interrotto in anticipo il prestito al Pisa", 'Gianluca Di Marzio', 4)])
+g = [x for x in r if x.get('nuovo')]
+if not g or g[0]['stato'] != 'rientro' or g[0]['verso'] != 'napoli':
+    err += 1; print('SBAGLIATO: rientro di Rao con 2 fonti', r)
+n_extra += 1
+r = caso('rao1', [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", 'Fantacalcio', 5)])
+if r and r[0]['stato'] != 'voce':
+    err += 1; print('SBAGLIATO: rientro con una fonte sola', r)
 print('mercato: errori %d su %d' % (err, len(CASI) + 3 + n_extra))
 sys.exit(1 if err else 0)
