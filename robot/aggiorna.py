@@ -772,11 +772,11 @@ def mercato_quando(x):
 
 
 def mercato_scadute(RM):
-    """Toglie le voci vecchie, anche quelle scritte a mano: voci e trattative dopo 10 giorni, ufficiali e rinnovi dopo 30."""
+    """Toglie le voci vecchie, anche quelle scritte a mano: voci e trattative dopo 3 settimane, ufficiali e rinnovi dopo 45 giorni."""
     out = []
     for x in RM:
         q = mercato_quando(x)
-        gg = 30 if x.get('stato') in ('ufficiale', 'rinnovo') else 10
+        gg = 45 if x.get('stato') in ('ufficiale', 'rinnovo') else 21
         if q and now() - q <= dt.timedelta(days=gg):
             out.append(x)
     return out
@@ -807,7 +807,7 @@ def mercato(d, L, items=None):
         r, dest, st = res
         voce = {'chi': r[1], 'club': inv.get(r[3]), 'verso': dest, 'stato': st, 'testo': it[0][:160], 'fonte': it[3], 'sito': it[1][:40],
                 'data': it[2].strftime('%d/%m'), 'iso': it[2].isoformat(timespec='minutes'), 'fid': r[0], 'auto': True}
-        old = next((x for x in RM if x.get('fid') == r[0] and x.get('auto')), None)
+        old = next((x for x in RM if x.get('fid') == r[0] and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
         if old:
             if old['stato'] == 'ufficiale' and st != 'ufficiale' or old.get('iso', '') >= voce['iso']:
                 continue
