@@ -501,11 +501,15 @@ function pick(mod){const n=MODS[mod],need={P:1,D:n[0],C:n[1],A:n[2]},st=[],bn=[]
   return{mod,st,bn:bn.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||b.ev-a.ev)}}
 let seed=15;const R=()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 function rnd(){let u=0,v=0;while(!u)u=R();v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
-function sim(f,N=4000){seed=15;let tot=0,low=0;for(let i=0;i<N;i++){const used=new Set();let subs=0,s=0,c=0;
+/* OPP = punteggi simulati dell'avversario della giornata (stesso modello delle Sfide): con lui la formazione si sceglie per vincere la sfida, non solo per la media */
+let OPP=null;
+function sim(f,N=4000,opp=OPP){seed=15;let tot=0,low=0,w=0,dr=0,os=987654321;const orn=()=>{os=Math.imul(os^os>>>13,1597334677)+12345|0;return((os>>>0)+.5)/4294967296};
+  for(let i=0;i<N;i++){const used=new Set();let subs=0,s=0,c=0;
   const bench=f.bn.map(p=>({p,ok:R()<p.pr}));
   for(const p of f.st){if(R()<p.pr){s+=p.v+rnd()*sd[p.r];c++;continue}
     if(subs<5){const b=bench.find(x=>x.ok&&!used.has(x.p.id)&&x.p.r===p.r);if(b){used.add(b.p.id);subs++;s+=b.p.v+rnd()*sd[b.p.r];c++}}}
-  tot+=s;if(c<11)low++}return{fp:tot/N,risk:low/N}}
+  tot+=s;if(c<11)low++;if(opp!=null){const o=opp[Math.floor(orn()*opp.length)];const a=golsOf(s),b=golsOf(o);if(a>b)w++;else if(a===b)dr++}}
+  return opp!=null?{fp:tot/N,risk:low/N,w:w/N,d:dr/N}:{fp:tot/N,risk:low/N}}
 const confl=st=>{const L=[];for(const a of st)if(a.r==='P'||a.r==='D')for(const b of st)if((b.r==='C'||b.r==='A')&&b.club===a.opp)L.push([a,b,a.r==='P'?10:1.5*b.pb*b.pr]);return L};
 const cpen=st=>confl(st).reduce((s,x)=>s+x[2],0);
 const obj=st=>st.reduce((s,p)=>s+p.ev,0)-cpen(st);
@@ -514,7 +518,7 @@ function coherent(f){let st=f.st.slice(),pool=P.filter(p=>!unav(p)&&!st.includes
     for(let i=0;i<st.length;i++)for(let j=0;j<pool.length;j++){if(pool[j].r!==st[i].r||tier(pool[j])>tier(st[i]))continue;const t2=st.slice();t2[i]=pool[j];const s=obj(t2);if(s>bs+1e-9){bs=s;bi=i;bj=j}}
     if(bi>=0){const o=st[bi];st[bi]=pool[bj];pool[bj]=o;imp=true}}
   const bn=pool.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||b.ev-a.ev);return{mod:f.mod,st,bn}}
-let all,best;function calcAll(){all=Object.keys(MODS).map(m=>{const f=coherent(pick(m));f.r=sim(f);f.pen=cpen(f.st);f.r.sc=f.r.fp-3*f.r.risk-f.pen-(DEFPEN[MODS[m][0]]||0);return f}).sort((a,b)=>b.r.sc-a.r.sc);best=all[0]}
+let all,best;function calcAll(){all=Object.keys(MODS).map(m=>{const f=coherent(pick(m));f.r=sim(f);f.pen=cpen(f.st);f.r.sc=(f.r.w!=null?8*(3*f.r.w+f.r.d):f.r.fp-3*f.r.risk)-f.pen-(DEFPEN[MODS[m][0]]||0);return f}).sort((a,b)=>b.r.sc-a.r.sc);best=all[0]}
 calcAll();let cur=best,sel=null,msg='';
 if(DATA.salvata.auto){let bm=null,bo=-1e9;for(const m in MODS){const f=coherent(pick(m));const o=obj(f.st);if(o>bo){bo=o;bm=f}}DATA.salvata={modulo:bm.mod,titolari:bm.st.map(p=>p.id),panchina:bm.bn.map(p=>p.id),auto:true}}
 const sv=pick(DATA.salvata.modulo);sv.st=DATA.salvata.titolari.map(i=>byId[i]);sv.bn=DATA.salvata.panchina.map(i=>byId[i]);sv.r=sim(sv);
@@ -541,7 +545,7 @@ function draw(){
   const cd=left>0?(left>=48*36e5?Math.floor(left/864e5)+' g '+Math.floor(left%864e5/36e5)+' h':Math.floor(left/36e5)+'h '+Math.floor(left%36e5/6e4)+'m'):'Iniziata';
   const LK=fLocked();
   {const sec=document.querySelector('section[data-pane=formazione]');if(sec)sec.classList.toggle('locked',LK)}document.getElementById('kpis').style.display=LK?'none':'';document.getElementById('kpis').innerHTML=LK?'':[
-   ['hl',fmt(cur.r.fp),cur.custom?'attesi (tua versione)':'fantapunti attesi'],['',Math.round(cur.r.risk*100)+'%','rischio meno di 11'],['',fmt(cur.r.fp-sv.r.fp).replace(/^(?!-)/,'+'),DATA.salvata.letta?'vs la tua su Leghe':'vs Leghe (da rileggere)'],...(left>0?[['',cd,'alla prima partita']]:[])
+   ['hl',fmt(cur.r.fp),(cur.custom?'attesi (tua versione)':'fantapunti attesi')+(cur.r.w!=null?` · vinci il ${pc(cur.r.w)} con questa`:'')],['',Math.round(cur.r.risk*100)+'%','rischio meno di 11'],['',fmt(cur.r.fp-sv.r.fp).replace(/^(?!-)/,'+'),DATA.salvata.letta?'vs la tua su Leghe':'vs Leghe (da rileggere)'],...(left>0?[['',cd,'alla prima partita']]:[])
   ].map((k,i)=>`<div class="kpi ${k[0]}"><b>${esc(k[1])}${i===0?gx(cur.r.fp):''}</b><span>${esc(k[2])}</span></div>`).join('');
   document.getElementById('mods').style.display=LK?'none':'';{const cb=document.getElementById('chg').closest('.box');if(cb)cb.hidden=LK}
   document.getElementById('mods').innerHTML=all.slice().sort((a,b)=>a.mod.localeCompare(b.mod)).map(f=>`<button data-m="${f.mod}" aria-pressed="${f===cur}">${f.mod}${f===cur?'':`<small>${fmt(f.r.fp)} · ${golsOf(f.r.fp)} gol</small>`}</button>`).join('')+(cur.custom||cur!==best?'<button data-reset="1">Torna al consiglio</button>':'');
@@ -1400,6 +1404,9 @@ function newsInj(items){const gioc=[],seen=new Set();for(const p of P){const cn=
   try{localStorage.setItem('b11newsinj',JSON.stringify(NINJ))}catch(e){}
   if(sig()!==before)newsRefresh()}
 function newsRefresh(){NFV++;applyAvail();sv.r=sim(sv);try{static_()}catch(e){}if(fLocked()){draw();return}const was=cur===best;calcAll();cur=was?best:cur.custom?cur:(all.find(f=>f.mod===cur.mod)||best);sel=null;draw()}
+/* avversario della giornata: si calcola quando tutta la pagina è pronta, poi si rifà il consiglio */
+setTimeout(()=>{try{if(fLocked())return;const ab=((DATA.lega||{}).abbinamenti||[]).find(a=>a.includes(DATA.lega.mia));const o=ab&&ab.find(x=>x!==DATA.lega.mia);const T=o&&teamSim(o,4000,98765);if(!T||!T.out||!(T.mean>30))return;
+  OPP=T.out;const was=cur===best;sv.r=sim(sv);calcAll();cur=was?best:cur.custom?(cur.r=sim(cur),cur):(all.find(f=>f.mod===cur.mod)||best);draw()}catch(e){console.warn(e)}},0);
 function drawNewsLive(){const el=document.getElementById('newslive');if(!el)return;if(!NL.ok&&!NL.err){el.innerHTML='';return}
   const row=it=>`<a class="nl${it.who&&it.who.length?' my':''}" href="${esc(it.l)}" target="_blank" rel="noopener noreferrer"><span class="na">${esc(ago(it.t))}</span><span class="nb"><b>${esc(it.ti)}</b><small>${esc(it.src)}${it.who&&it.who.length?' · '+it.who.map(i=>esc(byId[i].nome)).join(', '):''}</small></span></a>`;
   el.innerHTML=(NL.err?`<p class="note">${esc(NL.err)}</p>`:'')+`<div class="box"><h3>Ultime dai giornali <small class="note">${NL.ok?new Date(NL.ok).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'}):''}</small></h3>${NL.pl.map(row).join('')||'<p class="note">Niente di nuovo.</p>'}</div>`;
