@@ -5704,11 +5704,10 @@
   "costi_letti": "2026-12-11",
   "stimate": [
    13
-  ],
-  "probabili_ts": "2026-12-22T17:33+00:00"
+  ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T19:01:15+01:00",
+ "aggiornato": "2026-12-22T19:15:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -5878,7 +5877,7 @@
    "nome": "Svilar",
    "r": "P",
    "club": "roma",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 5.51,
    "fm": 5.15,
@@ -5901,7 +5900,7 @@
    "nome": "Caprile",
    "r": "P",
    "club": "cagliari",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 4.88,
    "fm": 4.97,
@@ -5947,7 +5946,7 @@
    "nome": "Hermoso",
    "r": "D",
    "club": "roma",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.42,
    "fm": 6.54,
@@ -5970,7 +5969,7 @@
    "nome": "Couto",
    "r": "D",
    "club": "como",
-   "p": 80,
+   "p": 72,
    "stato": "tit",
    "xfm": 6.21,
    "fm": 6.3,
@@ -6016,7 +6015,7 @@
    "nome": "Valeri",
    "r": "D",
    "club": "parma",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.04,
    "fm": 5.97,
@@ -6039,7 +6038,7 @@
    "nome": "Lucumì",
    "r": "D",
    "club": "juventus",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 5.91,
    "fm": 5.77,
@@ -6085,7 +6084,7 @@
    "nome": "Kabasele",
    "r": "D",
    "club": "udinese",
-   "p": 80,
+   "p": 72,
    "stato": "tit",
    "xfm": 5.72,
    "fm": 5.36,
@@ -6154,7 +6153,7 @@
    "nome": "Zaniolo",
    "r": "C",
    "club": "udinese",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.87,
    "fm": 6.91,
@@ -6177,7 +6176,7 @@
    "nome": "Kessiè",
    "r": "C",
    "club": "atalanta",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.78,
    "fm": 6.94,
@@ -6269,7 +6268,7 @@
    "nome": "McKennie",
    "r": "C",
    "club": "juventus",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.44,
    "fm": 6.31,
@@ -6292,7 +6291,7 @@
    "nome": "Bernabè",
    "r": "C",
    "club": "parma",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.1,
    "fm": 5.35,
@@ -6315,7 +6314,7 @@
    "nome": "Malen",
    "r": "A",
    "club": "roma",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 8.54,
    "fm": 9.3,
@@ -6338,7 +6337,7 @@
    "nome": "Kvernadze",
    "r": "A",
    "club": "frosinone",
-   "p": 85,
+   "p": 76,
    "stato": "tit",
    "xfm": 6.87,
    "fm": 7.36,
@@ -6430,7 +6429,7 @@
    "nome": "Adams A.",
    "r": "A",
    "club": "venezia",
-   "p": 90,
+   "p": 81,
    "stato": "tit",
    "xfm": 6.33,
    "fm": 6.28,
@@ -7573,6 +7572,12 @@
    "s": "Napoli Magazine",
    "d": "2026-12-21T19:00+00:00"
   },
+  "caprile|cagliari": {
+   "k": "out",
+   "t": "Caprile sprona il Cagliari dopo il ko col Torino: “Torneremo più forti”",
+   "s": "https://www.cagliaricalcio-news.it/",
+   "d": "2026-12-20T22:01+00:00"
+  },
   "carlos augusto|inter": {
    "k": "dub",
    "t": "Inter, allenamento pre Supercoppa: a parte solo Carlos Augusto",
@@ -7585,8 +7590,20 @@
    "s": "Fantapazz News",
    "d": "2026-12-21T20:58+00:00"
   },
+  "castro|roma": {
+   "k": "dub",
+   "t": "Castro non si ferma: l’attaccante della Roma al lavoro anche durante la sosta",
+   "s": "Siamo la Roma",
+   "d": "2026-12-22T10:26+00:00"
+  },
+  "chukwueze|milan": {
+   "k": "dub",
+   "t": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
+   "s": "FantaMaster",
+   "d": "2026-12-22T15:31+00:00"
+  },
   "comuzzo|torino": {
-   "k": "ok",
+   "k": "out",
    "t": "Torino-Venezia, chi salta la partita? Comuzzo torna; un assente per gli ospiti",
    "s": "Cuore Toro",
    "d": "2026-12-21T13:00+00:00"
@@ -7615,11 +7632,35 @@
    "s": "La Lazio Siamo Noi",
    "d": "2026-12-22T09:00+00:00"
   },
+  "dovbyk|bologna": {
+   "k": "out",
+   "t": "Udinese, Nani: “Bonazzoli e Dovbyk sono due giocatori forti. Non è il momento di vendere”",
+   "s": "DirettaFanta",
+   "d": "2026-12-21T20:35+00:00"
+  },
+  "esposito|sassuolo": {
+   "k": "out",
+   "t": "Pista smentita, Sebastiano Esposito non è in lista Juventus",
+   "s": "Tifo Juventus",
+   "d": "2026-12-22T15:00+00:00"
+  },
   "gila|milan": {
    "k": "dub",
-   "t": "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMMESSO DA MARINELLI: \"ANDAVA PUNITO\"",
-   "s": "www.agenziagiornalisticaopinione.it",
-   "d": "2026-12-22T14:01+00:00"
+   "t": "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUSIVA)",
+   "s": "Radio Rossonera",
+   "d": "2026-12-22T16:52+00:00"
+  },
+  "goncalves|fiorentina": {
+   "k": "dub",
+   "t": "L'ex compagno allo Sporting si ritira per problemi fisici. Goncalves: \"Che dolore non poter essere lì, un abbraccio\"",
+   "s": "FiorentinaNews.com",
+   "d": "2026-12-21T16:50+00:00"
+  },
+  "hermoso|roma": {
+   "k": "out",
+   "t": "I dolori di Hermoso non preoccupano. Ma gli stop muscolari sono troppi: già 17 -",
+   "s": "Corriere Giallorosso",
+   "d": "2026-12-22T05:26+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7633,17 +7674,35 @@
    "s": "FantaMaster",
    "d": "2026-12-22T11:31+00:00"
   },
+  "kevin carlos|cagliari": {
+   "k": "out",
+   "t": "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report",
+   "s": "Alfredo Pedullà",
+   "d": "2026-12-22T17:55+00:00"
+  },
   "mancini|roma": {
    "k": "dub",
    "t": "Roma, Mancini e Wesley in dubbio per le probabili Fantapazz",
    "s": "Fantapazz News",
    "d": "2026-12-21T19:48+00:00"
   },
+  "martinez|inter": {
+   "k": "dub",
+   "t": "INTER - Lautaro Martinez scrive a Gila dopo l'infortunio: \"Forza fratello\"",
+   "s": "Napoli Magazine",
+   "d": "2026-12-20T21:00+00:00"
+  },
   "mina|cagliari": {
    "k": "out",
-   "t": "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report",
-   "s": "Alfredo Pedullà",
-   "d": "2026-12-22T17:55+00:00"
+   "t": "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana",
+   "s": "Eventi e News",
+   "d": "2026-12-22T18:05+00:00"
+  },
+  "moreira|milan": {
+   "k": "out",
+   "t": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
+   "s": "FantaMaster",
+   "d": "2026-12-22T15:31+00:00"
   },
   "orsolini|bologna": {
    "k": "ok",
@@ -7653,9 +7712,21 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Rabiot fra infortunio e rinnovo: può esserci col Monza, la firma sul rinnovo col Milan è a un passo",
-   "s": "Goal.com",
-   "d": "2026-12-22T10:36+00:00"
+   "t": "Milan, infortunio Rabiot: novità e aggiornamenti per la 17^ giornata",
+   "s": "FantaMaster",
+   "d": "2026-12-22T12:45+00:00"
+  },
+  "ramos|milan": {
+   "k": "out",
+   "t": "Braglia: \"Ramos paga le conseguenze di un prezzo troppo alto. Non è una punta\"",
+   "s": "Milan News",
+   "d": "2026-12-22T12:00+00:00"
+  },
+  "rrahmani|napoli": {
+   "k": "out",
+   "t": "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un preaccordo con Besiktas",
+   "s": "Sport Napoli News",
+   "d": "2026-12-21T12:23+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
@@ -7664,10 +7735,16 @@
    "d": "2026-12-21T09:17+00:00"
   },
   "thuram|juventus": {
-   "k": "ok",
+   "k": "out",
    "t": "Riecco Thuram dopo il lungo stop: come cambia la Juve con lui in campo ma soprattutto il mercato di gennaio",
    "s": "Juventus News 24",
    "d": "2026-12-21T20:37+00:00"
+  },
+  "tiago gabriel|lecce": {
+   "k": "dub",
+   "t": "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila",
+   "s": "Tu Futbolero",
+   "d": "2026-12-21T20:12+00:00"
   },
   "vergara|napoli": {
    "k": "out",
@@ -7682,7 +7759,6 @@
    "d": "2026-12-22T11:10+00:00"
   }
  },
- "ult5_g": 16,
  "ko_prec": {
   "frosinone": "2026-12-18T17:30+00:00",
   "lazio": "2026-12-18T17:30+00:00",
@@ -7705,9 +7781,5 @@
   "atalanta": "2026-12-20T19:45+00:00",
   "napoli": "2026-12-20T19:45+00:00"
  },
- "letture": {
-  "probabili": "2026-12-22",
-  "notizie": "2026-12-22",
-  "listone": "2026-12-22"
- }
+ "ult5_g": 16
 }
