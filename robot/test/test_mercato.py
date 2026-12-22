@@ -50,6 +50,7 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
     ("L'Atalanta respinge l'offerta della Juventus per Kessié", ('Kessi', 'juventus', 'sfumata')),
     ("Kessié, rinnovo saltato con l'Atalanta: accordo mancato", None),
     ('Cacciamani-Napoli? Il Torino non lo cede a gennaio, salvo offerte fuori mercato', ('Cacciamani', 'napoli', 'voce')),
+    ('CALCIOMERCATO | Luis Henrique torna di moda per la Roma: contatti mai interrotti', ('Luis Henrique', 'roma', 'trattativa')),
 ]
 err = 0
 for t, att in CASI:
