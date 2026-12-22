@@ -44,6 +44,12 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
     ("Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?", ('Thorstvedt', 'napoli', 'trattativa')),
     ('Mercato Roma, lo United su Malen: servono 95 milioni', ('Malen', 'Manchester United', 'voce')),
     ('Lucca verso il Genoa: prestito secco dal Napoli fino a giugno', ('Lucca', 'genoa', 'trattativa')),
+    # revisione radiomercato v2
+    ('Kessié-Juventus, trattativa saltata', ('Kessi', 'juventus', 'sfumata')),
+    ('Calciomercato Juventus, Kessié: salta tutto, trattativa interrotta', ('Kessi', 'juventus', 'sfumata')),
+    ("L'Atalanta respinge l'offerta della Juventus per Kessié", ('Kessi', 'juventus', 'sfumata')),
+    ("Kessié, rinnovo saltato con l'Atalanta: accordo mancato", None),
+    ('Cacciamani-Napoli? Il Torino non lo cede a gennaio, salvo offerte fuori mercato', ('Cacciamani', 'napoli', 'voce')),
 ]
 err = 0
 for t, att in CASI:

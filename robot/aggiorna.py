@@ -714,7 +714,7 @@ def sync_listone(d, L):
 M_STATI = [
     ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero)\b')),
     ('rinnovo', re.compile(r'\b(rinnov\w*|prolung\w*)\b')),
-    ('sfumata', re.compile(r'\b(no a|sfuma\w*|salta(to)? l affare|affare saltato|frenata|si raffredda\w*|raffreddat\w*|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
+    ('sfumata', re.compile(r'\b(no a|saltat\w*|salta tutto|interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frenata|si raffredda\w*|raffreddat\w*|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
     ('ufficiale', re.compile(r'(?<!offerta )(?<!proposta )(?<!comunicazione )\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto|e (del|della|dell) (' + _CL + r'))\b')),
     ('trattativa', re.compile(r'\b(visite mediche|accordo (raggiunto|totale|trovato|vicino)|affare fatto|fatta per|e fatta|a un passo|ad un passo|chiusura vicina|si chiude|stretta finale|ai dettagli|ultimi dettagli|c e l accordo|verso (il|la|l|lo) (' + _CL + r')|(?<!possibile )(?<!super )offert\w*|propost\w*|trattativ\w*|contatt\w*|incontro|in pole|si avvicina|accelera|rilancia|bozza|cifre)\b')),
     ('voce', re.compile(r'\b((possibile|super) offert\w*|interess\w*|obiettiv\w*|piace|pista|sondaggi\w*|nel mirino|mirino|pensa (a|al|alla)|ci pensa|sirene|tentazione|idea|occhi su|valuta|osserva|in lista|vuole|cerca|caccia|su di lui|torna di moda|nome nuovo|spunta|ipotesi|chiede|richiest\w*)\b')),
@@ -741,7 +741,7 @@ M_SOCIETA = re.compile(r'\b(cessione (della )?societa|societa in vendita|proprie
 M_NONINC = re.compile(r'\bnon e (piu )?(cosi )?incedibile\b')
 # rinnovo solo se vicino o fatto, non quando è in dubbio
 M_RIN_OK = re.compile(r'\b(accordo|firmat\w*|firma|ufficiale|vicin\w*|trovat\w*|blind\w*|pronto|fatta|dettagli|cifre|a un passo|accelera|chiuso|raggiunt\w*)\b')
-M_RIN_NO = re.compile(r'\b(in salita|rebus|scontato|senza rinnovo|tra rinnovo|ipotesi|distanza|nodo|dubbi\w*|o addio|lontan\w*|non punta|salta|stallo|frenata|non c e)\b')
+M_RIN_NO = re.compile(r'\b(salt\w*|mancat\w*|interrott\w*|in salita|rebus|scontato|senza rinnovo|tra rinnovo|ipotesi|distanza|nodo|dubbi\w*|o addio|lontan\w*|non punta|salta|stallo|frenata|non c e)\b')
 # club italiani fuori dalla Serie A: contano come squadre, così il titolo diventa ambiguo invece di finire al club sbagliato
 ALTRE_IT = ['Sampdoria', 'Catania', 'Salernitana', 'Palermo', 'Bari', 'Spezia', 'Sudtirol', 'Modena', 'Reggiana', 'Cesena', 'Carrarese',
             'Juve Stabia', 'Avellino', 'Padova', 'Mantova', 'Entella', 'Pescara', 'Brescia', 'Cittadella', 'Ternana', 'Benevento', 'Triestina',
@@ -753,6 +753,7 @@ M_VENDE = re.compile(r'\b(il |la |l )?(' + _CL + '|' + '|'.join(re.escape(nrm(c)
 
 M_VENDE2 = re.compile(r'\b(al|il|la|alla|all) (' + _CL + '|' + '|'.join(re.escape(nrm(c)) for c in ESTERE + ALTRE_IT) + r') (conviene )?(vender\w*|vende|cedere|cederlo)')
 M_SU = re.compile(r'\b(' + _CL + r'|united|' + '|'.join(re.escape(nrm(c)) for c in ESTERE) + r') su [a-z]')
+M_FRENA = re.compile(r'\b(non lo (cede|vende|libera)|non vorrebbe ceder\w*|salvo offert\w*|incedibil\w*|fuori mercato)\b')
 M_RANGO = {'voce': 1, 'trattativa': 2, 'ufficiale': 3}
 
 
@@ -799,6 +800,8 @@ def mercato_assegna(titolo, rows, escl=()):
         return None
     t = M_NONINC.sub(' ', t)
     st = mercato_stato(t)
+    if st == 'trattativa' and M_FRENA.search(t):
+        st = 'voce'  # "il Torino non lo cede, salvo offerte fuori mercato": non è una trattativa
     if not st and M_SU.search(t):
         st = 'voce'  # "lo United su Malen"
     if not st or st == 'rinnovo' and (M_RIN_NO.search(t) or not M_RIN_OK.search(t)):
