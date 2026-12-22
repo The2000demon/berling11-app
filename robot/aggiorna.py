@@ -714,7 +714,7 @@ def sync_listone(d, L):
 M_STATI = [
     ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero)\b')),
     ('rinnovo', re.compile(r'\b(rinnov\w*|prolung\w*)\b')),
-    ('sfumata', re.compile(r'\b(no a|saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frenata|si raffredda\w*|raffreddat\w*|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
+    ('sfumata', re.compile(r'\b(saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frenata|si raffredda\w*|raffreddat\w*|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
     ('ufficiale', re.compile(r'(?<!offerta )(?<!proposta )(?<!comunicazione )\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto|e (del|della|dell) (' + _CL + r'))\b')),
     ('trattativa', re.compile(r'\b(visite mediche|accordo (raggiunto|totale|trovato|vicino)|affare fatto|fatta per|e fatta|a un passo|ad un passo|chiusura vicina|si chiude|stretta finale|ai dettagli|ultimi dettagli|c e l accordo|verso (il|la|l|lo) (' + _CL + r')|(?<!possibile )(?<!super )offert\w*|propost\w*|trattativ\w*|contatt\w*|incontro|in pole|si avvicina|accelera|rilancia|bozza|cifre)\b')),
     ('voce', re.compile(r'\b((possibile|super) offert\w*|interess\w*|obiettiv\w*|piace|pista|sondaggi\w*|nel mirino|mirino|pensa (a|al|alla)|ci pensa|sirene|tentazione|idea|occhi su|valuta|osserva|in lista|vuole|cerca|caccia|su di lui|torna di moda|nome nuovo|spunta|ipotesi|chiede|richiest\w*)\b')),
@@ -1026,7 +1026,9 @@ def punti_lega(d, live):
     for s in L.get('squadre', []):
         f = F.get(s['nome'])
         if not f or not f.get('tit'):
-            return None
+            f = prob_xi(d, s['nome'])  # Leghe non letto: formazione probabile, i punti sono una stima
+            if not f or not f.get('tit'):
+                return None
         tot, usati, cambi = 0.0, set(), 0
         for p in f['tit']:
             v = voto(p)
@@ -1037,6 +1039,51 @@ def punti_lega(d, live):
             tot += v or 0
         out[s['nome']] = round(tot, 1)
     return out
+
+
+def prob_xi(d, team):
+    """Formazione probabile di una fantasquadra, come probXI della pagina: per ruolo i giocatori con più probabilità
+    (titolari pieni, panchinari al 40%, dati out dalle notizie a zero, in dubbio a metà), modulo che somma di più.
+    Serve quando Leghe non si può leggere: i punti che ne escono sono stime."""
+    L = d.get('lega') or {}
+    S = next((q for q in L.get('squadre', []) if q['nome'] == team), None)
+    if not S:
+        return None
+    PR = L.get('probabili') or {}
+    NI = d.get('news_inf') or {}
+    KO = {}
+    for m in d.get('partite', []):
+        for c in (m['casa'], m['trasf']):
+            KO[c] = parse_ko(m['ko'])
+    ps = []
+    for x in S['rosa']:
+        q = (PR.get(str(x[3])) or PR.get(x[3]) or '') if len(x) > 3 else ''
+        try:
+            pc = float(q[1:]) if q else 0
+        except ValueError:
+            pc = 0
+        nf = NI.get(nrm(surname(x[1])) + '|' + x[2]) or {}
+        try:  # una notizia uscita dopo il calcio d'inizio non poteva cambiare la formazione
+            if nf and x[2] in KO and dt.datetime.fromisoformat(nf['d']) > (KO[x[2]] if KO[x[2]].tzinfo else KO[x[2]].replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))):
+                nf = {}
+        except (KeyError, ValueError, TypeError):
+            pass
+        if nf.get('k') == 'out':
+            pc = 0
+        sc = (pc if q[:1] == 's' else pc * 0.4) * (0.5 if nf.get('k') == 'dub' else 1)
+        ps.append({'r': x[0], 'x': [x[0], x[1], x[2]], 'sc': sc})
+    by = lambda r: sorted([p for p in ps if p['r'] == r], key=lambda p: -p['sc'])
+    moduli = [m.strip() for m in str((d.get('regole') or {}).get('moduli') or '3-4-3, 3-5-2, 4-3-3, 4-4-2, 4-5-1, 5-3-2, 5-4-1').split(',')]
+    best = None
+    for m in moduli:
+        dd, cc, aa = [int(v) for v in m.split('-')]
+        t = by('P')[:1] + by('D')[:dd] + by('C')[:cc] + by('A')[:aa]
+        sc = sum(p['sc'] for p in t)
+        if best is None or sc > best[0]:
+            best = (sc, t)
+    tit = best[1]
+    pan = sorted([p for p in ps if p not in tit], key=lambda p: ('PDCA'.index(p['r']), -p['sc']))[:12]
+    return {'tit': [p['x'] for p in tit], 'pan': [p['x'] for p in pan], 'prob': True}
 
 
 def chiudi_giornata_lega(d, live):
@@ -1095,15 +1142,70 @@ def ult5_da_fc(d, fc):
         f = lambda v: ('%g' % v).replace('.', ',')
         return t, '%s/%s' % (f(x['v']), f(x['fv'] if x.get('fv') is not None else x['v']))
     n = 0
+    G = d['giornata']
     for p in d.get('giocatori', []) + d.get('svincolati', []):
         t, v = tok(p)
+        # titolarità (% delle giornate da titolare) e minuti della stagione: così non restano fermi
+        if p.get('tit') is not None and G > 1:
+            p['tit'] = round((p['tit'] * (G - 1) + (100 if t[0] == 'T' else 0)) / G)
+        if p.get('min') is not None and t[0] in 'TE':
+            p['min'] += int(t[1:])
         u = (p.get('ult5') or '').split()
         w = (p.get('voti5') or '').split()
         w += ['-'] * (len(u) - len(w))
         p['ult5'] = ' '.join((u + [t])[-5:])
         p['voti5'] = ' '.join((w + [v])[-5:])
         n += 1
-    log('ultime 5 aggiornate per %d giocatori' % n)
+    # stesse ultime 5 nelle schede dei giocatori delle altre fantasquadre (scambi, simulatori, confronti)
+    S = (d.get('lega') or {}).get('schede') or {}
+    NI = d.get('news_inf') or {}
+    fatti = set()
+    for sq in (d.get('lega') or {}).get('squadre', []):
+        for e in sq.get('rosa', []):
+            K = S.get(str(e[3])) if len(e) > 3 else None
+            if not K or str(e[3]) in fatti:
+                continue
+            fatti.add(str(e[3]))
+            ni = NI.get(nrm(surname(e[1])) + '|' + e[2]) or {}
+            t, v = tok({'club': e[2], 'nome': e[1], 'stato': 'out' if ni.get('k') == 'out' else '', 'news': ni.get('t', '')})
+            if t[0] == 'T' and K.get('tit') is not None:
+                K['tit'] += 1  # partite da titolare
+            u, w = (K.get('ult5') or '').split(), (K.get('voti5') or '').split()
+            w += ['-'] * (len(u) - len(w))
+            K['ult5'] = ' '.join((u + [t])[-5:])
+            K['voti5'] = ' '.join((w + [v])[-5:])
+    log('ultime 5 aggiornate per %d giocatori e %d schede' % (n, len(fatti)))
+    return n
+
+
+def schede_da_listone(d, L):
+    """Schede dei giocatori della lega (lega.schede, per id Fantacalcio): media voto, fantamedia, quotazione, presenze,
+    gol subiti, assist, cartellini e rigori parati presi dal listone a ogni lettura, invece di restare a quando
+    sono state scritte. Descrizione e ultime 5 restano. Ritorna quante schede sono cambiate."""
+    S = (d.get('lega') or {}).get('schede')
+    rows = L.get('p') or []
+    if S is None or not rows:
+        return 0
+    C = L.get('cols') or LISTONE_COLS
+    ix = {k: C.index(k) for k in C}
+    by = {str(r[ix['fid']]): r for r in rows}
+    mappa = {'mv': 'mv', 'fm': 'fm', 'qa': 'qa', 'pv': 'pv', 'gs': 'gs', 'ass': 'ass', 'amm': 'amm', 'esp': 'esp', 'rp': 'rp'}
+    n = 0
+    for fid, k in S.items():
+        r = by.get(str(fid))
+        if not r:
+            continue
+        nuovo = {a: r[ix[b]] for a, b in mappa.items() if b in ix and r[ix[b]] is not None}
+        nuovo['pg'] = nuovo.get('pv', k.get('pg'))
+        if 'gol' in ix and r[ix['gol']] is not None:
+            nuovo['gol'] = r[ix['gol']]
+        if 'rigt' in ix and 'rig' in ix and r[ix['rigt']] is not None and r[ix['rig']] is not None:
+            nuovo['rs'] = max(0, r[ix['rigt']] - r[ix['rig']])  # rigori sbagliati ("rig" della scheda è l'ordine dei rigoristi: non si tocca)
+        if any(k.get(a) != v for a, v in nuovo.items()):
+            k.update(nuovo)
+            n += 1
+    if n:
+        (d.get('lega') or {})['schede_nota'] = 'Schede aggiornate dal listone di Fantacalcio.it (%s).' % (L.get('agg') or '')
     return n
 
 
@@ -1226,6 +1328,7 @@ def main():
     try:
         Lst = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
         sync_listone(d, Lst)
+        schede_da_listone(d, Lst)
         if time.time() - st0.get('mercato', 0) > 3 * 3600:
             _, n_mk = mercato(d, Lst)
             if n_mk:
