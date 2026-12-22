@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T16:00:26+01:00",
+ "aggiornato": "2026-12-22T16:14:37+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7491,6 +7491,12 @@
    "s": "Tu Futbolero",
    "d": "2026-12-20T16:31+00:00"
   },
+  "bisseck|inter": {
+   "k": "dub",
+   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+   "s": "www.viviwebtv.it",
+   "d": "2026-12-20T19:00+00:00"
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
@@ -7557,6 +7563,12 @@
    "s": "DirettaFanta",
    "d": "2026-12-21T20:35+00:00"
   },
+  "esposito|sassuolo": {
+   "k": "out",
+   "t": "Pista smentita, Sebastiano Esposito non è in lista Juventus",
+   "s": "Tifo Juventus",
+   "d": "2026-12-22T15:00+00:00"
+  },
   "gila|milan": {
    "k": "dub",
    "t": "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMMESSO DA MARINELLI: \"ANDAVA PUNITO\"",
@@ -7601,9 +7613,9 @@
   },
   "mina|cagliari": {
    "k": "out",
-   "t": "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo",
-   "s": "Centotrentuno",
-   "d": "2026-12-22T14:44+00:00"
+   "t": "Cagliari, lesione al soleo per Mina: allenamento individuale per Kevin Carlos",
+   "s": "Fantapazz News",
+   "d": "2026-12-22T15:10+00:00"
   },
   "orsolini|bologna": {
    "k": "dub",
@@ -7649,9 +7661,9 @@
   },
   "vergara|napoli": {
    "k": "out",
-   "t": "Napoli, Vergara torna a fine gennaio: stop di due mesi secondo l’agente",
-   "s": "Sport Napoli News",
-   "d": "2026-12-21T16:23+00:00"
+   "t": "Napoli, rientro Vergara: quando torna dall’infortunio, i tempi di recupero",
+   "s": "Videoinformazioni",
+   "d": "2026-12-22T15:04+00:00"
   },
   "wesley|roma": {
    "k": "dub",
