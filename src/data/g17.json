@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T17:51:56+01:00",
+ "aggiornato": "2026-12-22T18:05:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7577,15 +7577,21 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMMESSO DA MARINELLI: \"ANDAVA PUNITO\"",
-   "s": "www.agenziagiornalisticaopinione.it",
-   "d": "2026-12-22T14:01+00:00"
+   "t": "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUSIVA)",
+   "s": "Radio Rossonera",
+   "d": "2026-12-22T16:52+00:00"
   },
   "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "L'ex compagno allo Sporting si ritira per problemi fisici. Goncalves: \"Che dolore non poter essere lì, un abbraccio\"",
+   "k": "out",
+   "t": "Un tiro da palla medica e poi il k.o. inatteso: la sosta di Capodanno può aiutare Pedro Gonçalves",
    "s": "FiorentinaNews.com",
-   "d": "2026-12-21T16:50+00:00"
+   "d": "2026-12-20T17:59+00:00"
+  },
+  "hermoso|roma": {
+   "k": "out",
+   "t": "I dolori di Hermoso non preoccupano. Ma gli stop muscolari sono troppi: già 17 -",
+   "s": "Corriere Giallorosso",
+   "d": "2026-12-22T05:26+00:00"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -7619,9 +7625,9 @@
   },
   "mina|cagliari": {
    "k": "out",
-   "t": "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-22T16:32+00:00"
+   "t": "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus",
+   "s": "Tutto Juve",
+   "d": "2026-12-22T17:00+00:00"
   },
   "moreira|milan": {
    "k": "out",
