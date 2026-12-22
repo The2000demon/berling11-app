@@ -1615,6 +1615,11 @@ def main():
                 d['salvata'] = s
                 live['salvata'] = s
                 log('Leghe: formazione salvata di %s aggiornata' % L.get('mia'))
+            elif s and not sv0.get('letta'):
+                # stessa formazione della copiata ma letta davvero da Leghe: va segnata come letta
+                sv0['letta'] = it_time(now())
+                d['salvata'] = sv0
+                live['salvata'] = sv0
         except Exception as e:
             log('Leghe non letto:', type(e).__name__, str(e)[:120])
     try:
