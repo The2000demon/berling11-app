@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T04:14:19+01:00",
+ "aggiornato": "2026-12-22T04:41:59+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7587,11 +7587,17 @@
    "s": "Rivista LA ROMA",
    "d": "2026-12-20T11:00+00:00"
   },
-  "gila|milan": {
+  "gabbia|milan": {
    "k": "dub",
-   "t": "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan",
-   "s": "Libero Quotidiano",
-   "d": "2026-12-22T02:21+00:00"
+   "t": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-20T10:45+00:00"
+  },
+  "gila|milan": {
+   "k": "out",
+   "t": "Calciomercato Roma, il Milan torna su Ghilardi dopo il ko di Gila: D'Amico riflette sul futuro del difensore",
+   "s": "SoloLaRoma",
+   "d": "2026-12-21T22:20+00:00"
   },
   "goncalves|fiorentina": {
    "k": "out",
@@ -7664,6 +7670,12 @@
    "t": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
    "s": "Zazoom Social News",
    "d": "2026-12-20T16:59+00:00"
+  },
+  "saelemaekers|milan": {
+   "k": "dub",
+   "t": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-20T10:45+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
