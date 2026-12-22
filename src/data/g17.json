@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T11:09:34+01:00",
+ "aggiornato": "2026-12-22T11:23:40+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7497,12 +7497,6 @@
    "s": "Tu Futbolero",
    "d": "2026-12-20T16:31+00:00"
   },
-  "bernardeschi|bologna": {
-   "k": "ok",
-   "t": "Fiorentina-Bologna, Njie in dubbio e Bernardeschi recuperato: Odgaard insidia Piccoli",
-   "s": "Bottadiculo",
-   "d": "2026-12-20T10:23+00:00"
-  },
   "bisseck|inter": {
    "k": "dub",
    "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
@@ -7612,10 +7606,10 @@
    "d": "2026-12-21T20:54+00:00"
   },
   "maignan|milan": {
-   "k": "dub",
-   "t": "Maignan furibondo dopo l'infortunio di Gila: l'accusa diretta all'arbitro a DAZN: \"A costo di prendere la squalifica\"",
-   "s": "DAZN",
-   "d": "2026-12-20T10:47+00:00"
+   "k": "out",
+   "t": "Gila Maignan accusa l’arbitro Calvarese | Non è colpa sua ma Marinelli non ha convinto",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T13:07+00:00"
   },
   "mancini|roma": {
    "k": "dub",
