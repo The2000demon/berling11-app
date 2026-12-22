@@ -24,6 +24,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import leghe  # noqa: E402  formazioni della lega da Leghe (solo con i segreti LEGHE_USER/LEGHE_PASS)
+import riepilogo  # noqa: E402  consigliata prima del via e riepilogo di fine giornata (Playwright, solo in quei due momenti)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
@@ -1309,6 +1310,10 @@ def main():
             if os.path.exists(lp0):
                 live0 = json.load(open(lp0, encoding='utf-8'))
                 chiudi_giornata_lega(d, live0)
+                try:
+                    riepilogo.chiudi(d, live0, os.path.join(ROOT, 'index.html'), log)
+                except Exception as e:
+                    log('riepilogo di fine giornata non calcolato:', e)
                 ult5_da_fc(d, live0.get('fc'))
         except Exception as e:
             log('classifica lega non chiusa:', e)
@@ -1428,6 +1433,12 @@ def main():
     for k, v in ris.items():
         if r0.get(k, '').split(' · ')[0] != v:
             r0[k] = v
+    # solo nelle prime 3 ore dalla prima partita: dopo la pagina potrebbe già contenere notizie uscite durante la giornata
+    if iniziate and (d.get('consigliata') or {}).get('g') != G and min(parse_ko(m['ko']) for m in d['partite']) > now() - dt.timedelta(hours=3):
+        try:
+            riepilogo.snapshot(d, os.path.join(ROOT, 'index.html'), log)
+        except Exception as e:
+            log('consigliata non salvata:', e)
     if iniziate:
         try:
             fcm = fc_live(d)
