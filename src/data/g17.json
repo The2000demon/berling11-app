@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T15:46:33+01:00",
+ "aggiornato": "2026-12-22T16:00:26+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7491,12 +7491,6 @@
    "s": "Tu Futbolero",
    "d": "2026-12-20T16:31+00:00"
   },
-  "bisseck|inter": {
-   "k": "dub",
-   "t": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
-   "s": "www.viviwebtv.it",
-   "d": "2026-12-20T19:00+00:00"
-  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
@@ -7589,9 +7583,9 @@
   },
   "kevin carlos|cagliari": {
    "k": "dub",
-   "t": "Cagliari, Mina e Kevin Carlos in dubbio per il Genoa",
-   "s": "Fantapazz News",
-   "d": "2026-12-21T20:54+00:00"
+   "t": "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo",
+   "s": "Centotrentuno",
+   "d": "2026-12-22T14:44+00:00"
   },
   "mancini|roma": {
    "k": "dub",
@@ -7606,10 +7600,10 @@
    "d": "2026-12-20T21:00+00:00"
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "Cagliari, preoccupano le condizioni di Mina: a rischio la prima del 2027",
-   "s": "Tutto Cagliari",
-   "d": "2026-12-22T09:15+00:00"
+   "k": "out",
+   "t": "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo",
+   "s": "Centotrentuno",
+   "d": "2026-12-22T14:44+00:00"
   },
   "orsolini|bologna": {
    "k": "dub",
