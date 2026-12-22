@@ -710,48 +710,86 @@ def sync_listone(d, L):
     return mossi
 
 
-M_NO = re.compile(r'\b(rinnov\w*|prolung\w*|smentit\w*|smentisce|nessun accordo|frenata|sfuma\w*|salta l affare|rifiut\w*|niente da fare|ritorno di fiamma|riscatt\w*)\b')
-M_UFF = re.compile(r'\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto)\b')
-M_QUASI = re.compile(r'\b(visite mediche|accordo raggiunto|accordo totale|accordo trovato|affare fatto|fatta per|e fatta|a un passo|ad un passo)\b')
-# serve una parola di mercato; le cronache di partita no ("formazione ufficiale", "firma il gol", "arriva la Lazio")
-M_MKT = re.compile(r'\b(calciomercato|mercato|acquist\w*|cession\w*|trasferiment\w*|prestito|titolo definitivo|diritto di riscatto|obbligo di riscatto|visite mediche|ingaggi\w*|contratto|nuovo giocatore|accordo|affare|colpo|firma (con|per|fino)|ha firmato|benvenuto)\b')
-M_PARTITA = re.compile(r'\b(gol|formazion\w*|contro|sfida|panchina|vittoria|sconfitta|pareggio|partita|probabili|in campo|titolare|derby|giornata|risultato|highlights|pagelle|voti|non per|ma non)\b')
+# Radiomercato: stato della voce, dal più forte al più debole (vince il primo che compare nel titolo)
+M_STATI = [
+    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero)\b')),
+    ('rinnovo', re.compile(r'\b(rinnov\w*|prolung\w*)\b')),
+    ('sfumata', re.compile(r'\b(sfuma\w*|salta(to)? l affare|affare saltato|frenata|si raffredda\w*|raffreddat\w*|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
+    ('ufficiale', re.compile(r'(?<!offerta )(?<!proposta )(?<!comunicazione )\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto|e (del|della|dell) (' + _CL + r'))\b')),
+    ('trattativa', re.compile(r'\b(visite mediche|accordo (raggiunto|totale|trovato|vicino)|affare fatto|fatta per|e fatta|a un passo|ad un passo|chiusura vicina|si chiude|stretta finale|ai dettagli|ultimi dettagli|offert\w*|propost\w*|trattativ\w*|contatt\w*|incontro|in pole|si avvicina|accelera|rilancia|bozza|cifre)\b')),
+    ('voce', re.compile(r'\b(interess\w*|obiettiv\w*|piace|pista|sondaggi\w*|nel mirino|mirino|pensa (a|al|alla)|ci pensa|sirene|tentazione|idea|occhi su|valuta|osserva|lista|vuole|cerca|caccia|su di lui|torna di moda|nome nuovo|spunta|ipotesi|chiede|richiest\w*)\b')),
+]
+M_MKT = re.compile(r'\b(calciomercato|mercato|acquist\w*|cession\w*|trasferiment\w*|prestito|titolo definitivo|riscatto|visite mediche|ingaggi\w*|contratto|nuovo giocatore|accordo|affare|colpo|firma|benvenuto|gennaio|offert\w*|trattativ\w*|rinnov\w*|interess\w*|obiettiv\w*|sondaggi\w*|pista|nel mirino|sirene|in pole|addio|lascia|milioni|agente|procurator\w*|passaggio|a un passo|ad un passo|pretendent\w*)\b')
+M_PARTITA = re.compile(r'\b(gol|formazion\w*|sfida|vittoria|sconfitta|pareggio|partita|probabili|in campo|giornata|risultato|highlights|pagelle|voti|ammonit\w*|espuls\w*|infortun\w*)\b')
 M_DA = re.compile(r'(?<!passo )(?<!vicino )\b(ex|dal|dalla|dall|dallo|lascia( la| il| l| lo)?|via (dal|dalla|dall)) (' + _CL + r')\b')
 M_VIA = re.compile(r'\b(lascia|addio|ceduto|saluta|passaggio (al|alla|all)|cession\w*|va in|vola in|all estero|in premier|in liga|in bundesliga|in ligue 1|in arabia|in mls|in turchia)\b')
+# squadre estere più citate dal mercato italiano (nome come va mostrato)
+ESTERE = ['Real Madrid', 'Barcellona', 'Atletico Madrid', 'Siviglia', 'Valencia', 'Villarreal', 'Betis', 'Real Sociedad', 'Athletic Bilbao',
+          'Manchester City', 'Manchester United', 'Liverpool', 'Arsenal', 'Chelsea', 'Tottenham', 'Newcastle', 'Aston Villa', 'West Ham',
+          'Brighton', 'Everton', 'Fulham', 'Crystal Palace', 'Wolverhampton', 'Nottingham Forest', 'Bournemouth', 'Brentford',
+          'Bayern', 'Borussia Dortmund', 'Dortmund', 'Lipsia', 'Leverkusen', 'Stoccarda', 'Francoforte', 'Wolfsburg',
+          'PSG', 'Paris Saint-Germain', 'Marsiglia', 'Monaco', 'Lione', 'Lille', 'Nizza', 'Benfica', 'Porto', 'Sporting', 'Ajax', 'PSV',
+          'Feyenoord', 'Galatasaray', 'Fenerbahce', 'Besiktas', 'Trabzonspor', 'Al Nassr', 'Al Hilal', 'Al Ittihad', 'Al Ahli', 'Al Qadsiah',
+          'Celtic', 'Rangers', 'Club Brugge', 'Salisburgo', 'Zenit', 'Flamengo', 'Palmeiras', 'Corinthians', 'Boca Juniors', 'River Plate',
+          'Inter Miami', 'Olympiacos', 'Stella Rossa', 'Dinamo Zagabria', 'Copenaghen', 'Bodo Glimt']
+M_ESTERE = re.compile(r'\b(' + '|'.join(re.escape(nrm(c)) for c in sorted(ESTERE, key=len, reverse=True)) + r')\b')
+ESTERE_N = {nrm(c): c for c in ESTERE}
 
 
-def mercato_assegna(titolo, rows):
-    """Titolo di una notizia di mercato -> (riga listone, club di arrivo o 'estero', 'ufficiale'/'trattativa') o None.
-    Conta solo se il titolo nomina un solo giocatore del listone e una sola squadra di Serie A diversa dalla sua."""
+def mercato_stato(t):
+    for st, rx in M_STATI:
+        if rx.search(t):
+            return st
+    return None
+
+
+GIORNALISTI = {'romano', 'di marzio', 'moretto', 'pedulla', 'schira', 'longo', 'sconcerti', 'criscitiello'}
+
+
+def mercato_assegna(titolo, rows, escl=()):
+    """Titolo di una notizia di mercato -> (riga listone, squadra interessata, stato) o None.
+    stato: ufficiale, trattativa, voce, sfumata, smentita, rinnovo. Squadra: club italiano (chiave), squadra estera
+    (nome), 'estero' o, per i rinnovi, il club del giocatore. Conta solo se il titolo nomina un solo giocatore del
+    listone e una sola squadra interessata diversa dalla sua; le cronache delle partite sono scartate."""
     t = ' ' + nrm(titolo) + ' '
-    if M_NO.search(t) or M_PARTITA.search(t) or not M_MKT.search(t):
+    if M_PARTITA.search(t) and 'mercato' not in t:
         return None
-    st = 'ufficiale' if M_UFF.search(t) else 'trattativa' if M_QUASI.search(t) else None
+    if not M_MKT.search(t):
+        return None
+    st = mercato_stato(t)
     if not st:
         return None
     inv = club_da_sigla()
     maiusc = {nrm(w) for w in re.split(r'[^\w]+', titolo) if w[:1].isupper()}
     da = {N_ALIAS.get(m.group(4), m.group(4)) for m in M_DA.finditer(t)}  # club di provenienza
     club_t = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)} - da
+    est = {ESTERE_N[m] for m in M_ESTERE.findall(t)}
+    if 'dortmund' in {nrm(e) for e in est}:
+        est = {e for e in est if e != 'Dortmund'} | {'Borussia Dortmund'}
     hit = {}
     for r in rows:
         cn = nrm(surname(r[1]))
-        if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc:
+        if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc and cn not in GIORNALISTI and cn not in escl:
             hit.setdefault(cn, []).append(r)
     if len(hit) != 1:
         return None
     (cn, rs), = hit.items()
     if len(rs) > 1:
-        rs = [r for r in rs if inv.get(r[3]) in club_t]
+        rs = [r for r in rs if inv.get(r[3]) in club_t | da]
         if len(rs) != 1:
             return None
     r = rs[0]
-    if inv.get(r[3]) in club_t and st == 'ufficiale' and len(club_t) == 1:
+    mio = inv.get(r[3])
+    if st == 'rinnovo':
+        return (r, 'rinnovo', st) if not (club_t - {mio}) and not est else None
+    if mio in club_t and st == 'ufficiale' and len(club_t) == 1 and not est:
         return None  # già nel club nominato (il listone è già aggiornato)
-    dest = club_t - {inv.get(r[3])}
+    dest = (club_t - {mio}) | est
     if len(dest) == 1:
         return r, dest.pop(), st
-    if not dest and st == 'ufficiale' and M_VIA.search(t):
+    if not dest and st == 'sfumata' and mio in club_t:
+        return r, 'resta', st  # "resta al Napoli", "si raffredda la pista": niente partenza
+    if not dest and M_VIA.search(t) and st in ('ufficiale', 'trattativa'):
         return r, 'estero', st
     return None
 
@@ -784,24 +822,27 @@ def mercato_scadute(RM):
 
 def mercato(d, L, items=None):
     """Colpi di mercato di Serie A da Google News (ultimi 3 giorni): li aggiunge a d['radiomercato'] (voci con
-    "auto": true e "fid"), che la pagina mostra in Notizie > Calciomercato e come etichetta nel Listone.
-    Una voce automatica dura 30 giorni; "ufficiale" non torna a "trattativa"."""
+    "auto": true e "fid"), che la pagina mostra in Mercato > Radiomercato e come etichetta nel Listone.
+    Voci 3 settimane, ufficiali 45 giorni (mercato_scadute); "ufficiale" non torna a "trattativa"."""
     rows = L.get('p') or []
     if items is None:
         items = []
-        parole = '(ufficiale OR "visite mediche" OR "ha firmato" OR "accordo raggiunto" OR "affare fatto" OR "nuovo acquisto")'
+        # due ricerche per club: affari chiusi o vicini, e voci/interessi/smentite (40 richieste ogni 3 ore)
+        parole = ['(ufficiale OR "visite mediche" OR "ha firmato" OR accordo OR "affare fatto" OR "a un passo" OR rinnovo)',
+                  '(trattativa OR offerta OR interessa OR obiettivo OR sondaggio OR pista OR smentisce OR sfuma OR "si raffredda")']
         for club in CLUBS:
-            q = urllib.parse.quote('calciomercato %s %s when:3d' % (club, parole))
-            try:
-                items += rss_items(get('https://news.google.com/rss/search?q=%s&hl=it&gl=IT&ceid=IT:it' % q))
-            except Exception as e:
-                log('mercato %s non letto: %s' % (club, e))
-            time.sleep(1)
+            for pw in parole:
+                q = urllib.parse.quote('calciomercato %s %s when:3d' % (club, pw))
+                try:
+                    items += rss_items(get('https://news.google.com/rss/search?q=%s&hl=it&gl=IT&ceid=IT:it' % q))
+                except Exception as e:
+                    log('mercato %s non letto: %s' % (club, e))
+                time.sleep(1)
     inv = club_da_sigla()
     RM = mercato_scadute(list(d.get('radiomercato') or []))
     nuove = 0
     for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
-        res = mercato_assegna(it[0], rows)
+        res = mercato_assegna(it[0], rows, {nrm(a) for a in (d.get('allenatori') or {}).values()})
         if not res:
             continue
         r, dest, st = res

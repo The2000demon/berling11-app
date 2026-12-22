@@ -27,7 +27,7 @@ jobs:
       - run: pip install -q beautifulsoup4 cryptography
       - name: Prova lettura notizie (avvisa se il classificatore sbaglia)
         continue-on-error: true
-        run: python robot/test/test_notizie.py && python robot/test/test_squalifiche.py
+        run: python robot/test/test_notizie.py && python robot/test/test_squalifiche.py && python robot/test/test_mercato.py
       - name: Aggiorna
         env:
           MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}

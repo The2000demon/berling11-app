@@ -707,7 +707,7 @@ function lstRows(){if(LSTR)return LSTR;const S=DATA.seriea||{};const C=S.cols||[
   const own={};((DATA.lega||{}).squadre||[]).forEach(T=>T.rosa.forEach(e=>{own[e[3]!=null?e[3]:nrm(e[1])+'|'+e[2]]=T.nome}));/* la tua rosa di serie non ha fid: si abbina per nome e club */
   const svk={};SV.forEach(s=>svk[nrm(s.nome)+'|'+s.club]=s);
   /* colpi di mercato (robot: voci "auto" con fid; a mano: solo le ufficiali) */
-  const MV={};for(const x of RMOK)if((x.auto||x.stato==='ufficiale')&&x.verso&&x.verso!=='resta'){const k=x.fid!=null?'f'+x.fid:nrm(surnameOf(String(x.chi||'')))+'|'+(x.club||'');MV[k]=x}
+  const MV={};for(const x of RMOK)if(['ufficiale','trattativa'].includes(x.stato)&&x.verso&&!['resta','rinnovo'].includes(x.verso)){const k=x.fid!=null?'f'+x.fid:nrm(surnameOf(String(x.chi||'')))+'|'+(x.club||'');MV[k]=x}
   return LSTR=(S.p||[]).map(x=>{const o={fid:x[0],nome:x[1],r:x[2],club:IC[x[3]]||''};C.forEach((k,i)=>{if(i>3)o[k]=x[i]});
     if(C.indexOf('rigt')<0)o.rigt=o.rig;o.own=own[o.fid]||own[nrm(o.nome)+'|'+o.club]||'';const sv=!o.own&&svk[nrm(o.nome)+'|'+o.club];o.sv=sv&&sv.id;
     const me=o.own&&P.find(q=>nrm(q.nome)===nrm(o.nome)&&q.club===o.club);o.pid=me&&me.id;const q=PR[o.fid];
