@@ -26,6 +26,24 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
     ('Lucca verso l\u2019addio in prestito: sondaggio della Real Sociedad', ('Lucca', 'Real Sociedad', 'voce')),
     ('Napoli-Thorstvedt, è fatta: "Si prova ad anticipare il suo arrivo già a gennaio"', ('Thorstvedt', 'napoli', 'trattativa')),
     ('Scalvini nel mirino del Milan, ma la clausola blocca i piani', ('Scalvini', 'milan', 'voce')),
+    # revisione radiomercato v1
+    ('Cessione società: nuovo stop nella trattativa Iervolino-Piccoli', None),
+    ('Moretto: "Roberto Fernandez piace al Milan ma ad oggi mi fermerei ad un semplice sondaggio"', None),
+    ('STAMPA NAZIONALE – “Di Gennaro, il Catania non punta sul rinnovo”', None),
+    ('TS – Incubo Fiorentina! Zona retrocessione a un passo | il Bologna rimonta e ne fa tre rosso per Oulai', None),
+    ('SOCIAL. Wesley rinuncia alle vacanze e si allena a Trigoria. Obiettivo Frosinone', None),
+    ('Calciomercato Serie B, le trattative di gennaio: Sampdoria su Cutrone, il Pisa valuta la pista svedese in panchina', None),
+    ('Juve pazza di Woltemade: il Newcastle chiede 50 milioni', None),
+    ('Calciomercato Juventus, Lloyd Kelly non è incedibile: addio possibile già a gennaio', None),
+    ('Dybala non è più intoccabile: rinnovo Roma in salita', None),
+    ('Mercato Fiorentina, la situazione Fagioli: senza rinnovo addio probabile', None),
+    ('Milan, decisione presa: Tomori non è più sul mercato. Ma il rinnovo del contratto è un rebus', None),
+    ('Mandas, il futuro della porta della Lazio tra rinnovo e voci di mercato', None),
+    ('Calciomercato Fiorentina, Dodô e l’ipotesi del rinnovo breve', None),
+    ('Napoli su Cacciamani: possibile offerta, ma il Torino non vorrebbe cederlo a gennaio', ('Cacciamani', 'napoli', 'voce')),
+    ("Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?", ('Thorstvedt', 'napoli', 'trattativa')),
+    ('Mercato Roma, lo United su Malen: servono 95 milioni', ('Malen', 'Manchester United', 'voce')),
+    ('Lucca verso il Genoa: prestito secco dal Napoli fino a giugno', ('Lucca', 'genoa', 'trattativa')),
 ]
 err = 0
 for t, att in CASI:
@@ -35,5 +53,20 @@ for t, att in CASI:
     if not ok:
         err += 1
         print('SBAGLIATO', got, 'atteso', att, '|', t[:80])
-print('mercato: errori %d su %d' % (err, len(CASI)))
+# una voce debole non cancella una trattativa; voci a mano unite al giocatore del robot (fid)
+import datetime as dt  # noqa: E402
+A.log = lambda *a: None
+L = {'p': rows}
+ora = A.now()
+d = {'radiomercato': [{'chi': 'Lucca', 'club': 'napoli', 'verso': 'Genoa', 'stato': 'voce', 'testo': 'x', 'data': ora.strftime('%d/%m')}]}
+it = [{'t': 'Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli', 's': 'x', 'd': ora - dt.timedelta(hours=5), 'l': ''},
+      {'t': 'Il Genoa vuole Lucca in prestito, interessa la formula', 's': 'x', 'd': ora - dt.timedelta(hours=1), 'l': ''}]
+A.mercato(d, L, items=it)
+au = [x for x in d['radiomercato'] if x.get('auto') and x['verso'] == 'genoa']
+man = [x for x in d['radiomercato'] if not x.get('auto')]
+if not au or au[0]['stato'] != 'trattativa':
+    err += 1; print('SBAGLIATO: la voce debole ha cancellato la trattativa', au)
+if not man or man[0].get('fid') != au[0].get('fid'):
+    err += 1; print('SBAGLIATO: voce a mano senza fid del robot', man)
+print('mercato: errori %d su %d' % (err, len(CASI) + 2))
 sys.exit(1 if err else 0)
