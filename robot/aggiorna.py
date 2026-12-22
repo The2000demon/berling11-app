@@ -802,6 +802,14 @@ M_RIENTRO = re.compile(r'\b(rientr\w* (anticipat\w* )?(dal|al termine del) prest
                        r'prestit[oi]( \w+){0,3} (interrott\w*|chius\w*|terminat\w*)|(interromp\w*|interrott\w*|chiud\w*|chiuso) (in anticipo )?(il )?prestito|'
                        r'richiam\w*( \w+){0,2} dal prestito|torna(re)? alla base|riport\w* (a casa|alla base)|riport\w* \w+ (in|a) (azzurro|casa|nerazzurro|rossonero|bianconero|giallorosso|biancoceleste|viola|granata|rossoblu)|'
                        r'(rientro|ritorno) (anticipato|dal prestito|alla base)|verso il (rientro|ritorno)|pronto il (rientro|ritorno))\b')
+# un rientro dal prestito deve parlare di prestito (o di "riportarlo a casa / alla base"); fuori infortuni e allenamenti
+M_RIENTRO_SI = re.compile(r'\b(prestit\w*|riport\w*|alla base)\b')
+M_RIENTRO_NO = re.compile(r'\b(lesion\w*|infortun\w*|in gruppo|gruppo|recuper\w*|allenament\w*|si allena\w*|in campo|convocat\w*|stagione finita)\b')
+M_INTENZ = re.compile(r'\b(vuole|vorrebbe|vogliono|ci prova|ci pensa|pensa (a|al|alla)|ipotesi|idea|valuta|potrebbe|potrebbero|chiede|tentazione|sondaggio)\b')
+
+
+def rientro_ok(t):
+    return bool(M_RIENTRO.search(t) and M_RIENTRO_SI.search(t) and not M_RIENTRO_NO.search(t))
 _NOME = r"([A-Z][a-zA-Z'’]+(?: [A-Z][a-zA-Z'’]+)?)"
 M_RIENTRO_NOME = [re.compile(r'\b(?:riport\w*|richiam\w*|(?:rientro|ritorno) di|torna|rientra) ' + _NOME + r'\b'),
                   re.compile(r'\b' + _NOME + r",? (?:torna|tornera|rientra|rientrera|verso il (?:rientro|ritorno)|pronto a tornare|rientro)\b")]
@@ -814,7 +822,7 @@ def rientro_fuori(titolo, listone_cogn, escl=()):
     """Rientro dal prestito di un giocatore che NON è nel listone (era in Serie B, C o all'estero): titolo ->
     (nome, club di Serie A che lo riprende) o None. Il nome deve stare accanto alla parola del rientro."""
     t = ' ' + nrm(titolo) + ' '
-    if not M_RIENTRO.search(t) or M_SOCIETA.search(t) or M_GIOV.search(t):
+    if not rientro_ok(t) or M_SOCIETA.search(t) or M_GIOV.search(t):
         return None
     via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)}
     clubs = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)} - via
@@ -832,7 +840,8 @@ def rientro_fuori(titolo, listone_cogn, escl=()):
     cogn = {nrm(n.split()[-1]) for n in nomi}
     if len(cogn) != 1 or cogn & listone_cogn:
         return None  # nessun nome, nomi diversi, o è un giocatore del listone (lo gestisce mercato_assegna)
-    return max(nomi, key=len), clubs.pop()
+    st = 'voce' if ('?' in titolo or M_INTENZ.search(t) or M_ATTESA.search(t)) else 'rientro'
+    return max(nomi, key=len), clubs.pop(), st
 
 
 M_GIOV = re.compile(r'\b(under ?\d\d|primavera|giovanili|allievi|classe 20[01]\d|20(0[5-9]|1\d))\b')
@@ -890,9 +899,8 @@ def mercato_assegna(titolo, rows, escl=()):
     st = mercato_stato(t)
     if M_GIOV.search(t):
         return None  # "il bomber 2010 dell'Under 17": un omonimo delle giovanili, non il giocatore del listone
-    rientro = st != 'smentita' and bool(M_RIENTRO.search(t))
-    if rientro:
-        st = 'rientro'
+    if st != 'smentita' and rientro_ok(t):
+        st = 'voce' if ('?' in titolo or M_INTENZ.search(t) or M_ATTESA.search(t)) else 'rientro'  # "vuole richiamare", "torna alla base?" = voce
     domanda = any(mercato_stato(' ' + nrm(x) + ' ') in ('trattativa', 'ufficiale') for x in re.split(r'[:|–—,]', titolo) if '?' in x)
     if st in ('trattativa', 'ufficiale') and (domanda or M_ATTESA.search(t)):
         st = 'voce'  # "Rrahmani verso il Milan?", "attesa la prima offerta": non è ancora una trattativa
@@ -940,7 +948,8 @@ def mercato_assegna(titolo, rows, escl=()):
         pezzo = next((x for x in re.split(r'[,:;|–—!?]', titolo) if ' ' + cn + ' ' in ' ' + nrm(x) + ' '), '')
         if not M_RIENTRO.search(' ' + nrm(pezzo) + ' ') and not re.search(r'\b(torna|rientra)\b', nrm(pezzo)):
             return None
-        dest = club_t - {mio}
+        via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)}
+        dest = club_t - {mio} - via  # "Musah rientra dal prestito all'Atalanta": torna al Milan, non all'Atalanta
         return (r, dest.pop(), st) if len(dest) == 1 else None
     if mio in club_t and st == 'ufficiale' and len(club_t) == 1 and not est:
         return None  # già nel club nominato (il listone è già aggiornato)
@@ -1071,6 +1080,14 @@ def mercato(d, L, items=None):
                 RM.remove(x)  # negazione con una fonte sola: non la mostro come voce (sarebbe il contrario)
             else:
                 x['stato'] = 'voce'
+    # rientri di chi non era nel listone: appena Fantacalcio.it lo aggiunge, la voce si ricollega al giocatore
+    for x in RM:
+        if x.get('nuovo') and x.get('fid') is None:
+            cg = nrm(surname(str(x.get('chi') or ''))).split(' ')[-1]
+            c = [r for r in rows if nrm(surname(r[1])).split(' ')[-1] == cg and inv.get(r[3]) == x.get('verso')]
+            if len(c) == 1:
+                x['fid'], x['club'] = c[0][0], inv.get(c[0][3])
+                x.pop('nuovo', None)
     escl = {nrm(a) for a in (d.get('allenatori') or {}).values()}
     gruppi = {}
     cogn_l = {nrm(surname(r[1])).split(' ')[-1] for r in rows}
@@ -1082,8 +1099,8 @@ def mercato(d, L, items=None):
             continue
         rf = rientro_fuori(it[0], cogn_l, escl)
         if rf:  # rientro di un giocatore che non è ancora nel listone (es. dalla Serie B)
-            nome, dest = rf
-            gruppi.setdefault(('n:' + nrm(nome.split()[-1]), dest), []).append((it, [None, nome, None, None], 'rientro'))
+            nome, dest, st = rf
+            gruppi.setdefault(('n:' + nrm(nome.split()[-1]), dest), []).append((it, [None, nome, None, None], st))
     nuove = 0
     lim_f = (now() - dt.timedelta(days=7)).isoformat(timespec='minutes')
     for (fid, dest), L2 in gruppi.items():

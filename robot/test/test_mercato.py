@@ -186,14 +186,39 @@ if nt([('a', 'Dybala ko, lesione', 'out'), ('b', 'Roma, lesione per Dybala: salt
 
 # rientri dal prestito (richiesta Jordi): anche chi non è nel listone (Emanuele Rao dal Pisa, Serie B)
 cl = {A.nrm(A.surname(r_[1])).split(' ')[-1] for r_ in rows}
-for t, att in [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", ('Rao', 'napoli')),
-               ("Rao torna al Napoli: sarà interrotto in anticipo il prestito al Pisa", ('Rao', 'napoli')),
-               ("Napoli, Rao rientra dal prestito al Pisa: Allegri pronto ad accoglierlo", ('Rao', 'napoli')),
+for t, att in [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", ('Rao', 'napoli', 'rientro')),
+               ("Rao torna al Napoli: sarà interrotto in anticipo il prestito al Pisa", ('Rao', 'napoli', 'rientro')),
+               ("Napoli, Rao rientra dal prestito al Pisa: Allegri pronto ad accoglierlo", ('Rao', 'napoli', 'rientro')),
+               ("Il Napoli vuole richiamare Rao dal prestito al Pisa", ('Rao', 'napoli', 'voce')),
+               ("Okoli verso il ritorno in Italia: sondaggio del Parma", None),
+               ("Lazio, Gigot verso il rientro dopo la lesione", None),
                ("Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi)", None),
                ("Lazio, Castellanos torna in gruppo dopo l'infortunio", None)]:
     n_extra += 1
     if A.rientro_fuori(t, cl) != att:
         err += 1; print('SBAGLIATO rientro', A.rientro_fuori(t, cl), 'atteso', att, '|', t)
+# rientri di giocatori del listone: direzione giusta, niente infortuni, domande = voce
+for t, att in [("Milan, Musah rientra dal prestito all'Atalanta", None),  # nel listone è già del Milan: niente movimento, mai "all'Atalanta"
+               ("Genoa, Lucca rientra dal prestito al Napoli", ('genoa', 'rientro')),
+               ("Mercato Milan, Gabbia verso il rientro contro la Roma", None),
+               ("Lucca torna alla base? Il Genoa ci prova", 'voce')]:
+    n_extra += 1
+    res = A.mercato_assegna(t, rows, escl)
+    got = res[1:] if res and att != 'voce' else (res[2] if res else None)
+    if att == 'voce':
+        ok = res is None or res[2] == 'voce'
+    else:
+        ok = got == att
+    if not ok:
+        err += 1; print('SBAGLIATO rientro listone', res and res[1:], 'atteso', att, '|', t)
+# la voce "nuovo" si ricollega al listone quando il giocatore ci entra
+n_extra += 1
+nap = next(r_ for r_ in rows if r_[3] == 'NAP')
+r = caso('relink', [], [{'chi': nap[1], 'verso': 'napoli', 'stato': 'rientro', 'testo': 'x', 'fid': None, 'nuovo': True, 'auto': True, 'nf': 2,
+                         'f': [['a', 'x prestito', 'rientro', ora.isoformat(timespec='minutes')], ['b', 'y prestito altro', 'rientro', ora.isoformat(timespec='minutes')]],
+                         'iso': ora.isoformat(timespec='minutes'), 'data': ora.strftime('%d/%m')}])
+if not r or r[0].get('fid') != nap[0] or r[0].get('nuovo'):
+    err += 1; print('SBAGLIATO: rientro non ricollegato al listone', r)
 n_extra += 1
 r = caso('rao', [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", 'Fantacalcio', 5),
                  ("Rao torna al Napoli: sarà interrotto in anticipo il prestito al Pisa", 'Gianluca Di Marzio', 4)])
