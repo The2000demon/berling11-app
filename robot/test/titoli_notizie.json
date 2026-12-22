@@ -1,0 +1,617 @@
+[
+{
+"giocatore": "atta|fiorentina",
+"titolo": "Atta, dallo stop alla rinascita. Il Corriere dello Sport: \"Il francese cerca il primo gol in viola\"",
+"atteso": null
+},
+{
+"giocatore": "bastoni|inter",
+"titolo": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
+"atteso": "ok"
+},
+{
+"giocatore": "berardi|sassuolo",
+"titolo": "Berardi squalificato con l'Inter: D'Aversa punta su Volpato",
+"atteso": "out"
+},
+{
+"giocatore": "berardi|sassuolo",
+"titolo": "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter",
+"atteso": "out"
+},
+{
+"giocatore": "berardi|sassuolo",
+"titolo": "Giudice Sportivo, Berardi salta l'Inter: squalificato anche Tonelli. Le decisioni per la 17ª giornata",
+"atteso": "out"
+},
+{
+"giocatore": "bernardeschi|bologna",
+"titolo": "Fiorentina-Bologna, Njie in dubbio e Bernardeschi recuperato: Odgaard insidia Piccoli",
+"atteso": "ok"
+},
+{
+"giocatore": "bisseck|inter",
+"titolo": "Notizie dal mondo | Inter, infortunio per Bisseck: salta Frosinone, Champions a rischio. Come sta e quando torna",
+"atteso": "dub"
+},
+{
+"giocatore": "bisseck|inter",
+"titolo": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
+"atteso": "ok"
+},
+{
+"giocatore": "calhanoglu|inter",
+"titolo": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
+"atteso": "ok"
+},
+{
+"giocatore": "calhanoglu|inter",
+"titolo": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
+"atteso": "ok"
+},
+{
+"giocatore": "calhanoglu|inter",
+"titolo": "Inter-Lazio, Calhanoglu in dubbio dal primo minuto: «Giochi?» e lui risponde così! La probabile formazione di Chivu",
+"atteso": "dub"
+},
+{
+"giocatore": "cambiaghi|bologna",
+"titolo": "Bologna, Cambiaghi: \"Il ko di Como una batosta ma sapevo che avremmo reagito\"",
+"atteso": null
+},
+{
+"giocatore": "caprile|cagliari",
+"titolo": "Caprile sprona il Cagliari dopo il ko col Torino: “Torneremo più forti”",
+"atteso": null
+},
+{
+"giocatore": "carlos augusto|inter",
+"titolo": "Inter, allenamento pre Supercoppa: a parte solo Carlos Augusto",
+"atteso": "dub"
+},
+{
+"giocatore": "carlos augusto|inter",
+"titolo": "SKY - Inter, Diouf si allena in gruppo, Carlos Augusto a parte: il brasiliano salterà la Supercoppa",
+"atteso": "dub"
+},
+{
+"giocatore": "carnesecchi|atalanta",
+"titolo": "Atalanta, Carnesecchi disponibile: novità per l'Udinese",
+"atteso": "ok"
+},
+{
+"giocatore": "carnesecchi|atalanta",
+"titolo": "Atalanta, Carnesecchi torna disponibile per l’Udinese",
+"atteso": "ok"
+},
+{
+"giocatore": "carnesecchi|atalanta",
+"titolo": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
+"atteso": "dub"
+},
+{
+"giocatore": "castro|roma",
+"titolo": "Castro no-stop: il numero 9 al lavoro anche durante la sosta",
+"atteso": null
+},
+{
+"giocatore": "castro|roma",
+"titolo": "Castro non si ferma: l’attaccante della Roma al lavoro anche durante la sosta",
+"atteso": null
+},
+{
+"giocatore": "chalobah|como",
+"titolo": "Como, Fabregas: \"Tanti dalla C a San Siro, a parte Chalobah. Su Maignan...\"",
+"atteso": "dub"
+},
+{
+"giocatore": "chukwueze|milan",
+"titolo": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
+"atteso": "dub"
+},
+{
+"giocatore": "comuzzo|torino",
+"titolo": "Torino-Cagliari, squalificati Comuzzo e Mendy: Adams cerca il gol",
+"atteso": "out"
+},
+{
+"giocatore": "comuzzo|torino",
+"titolo": "Torino-Venezia, chi salta la partita? Comuzzo torna; un assente per gli ospiti",
+"atteso": "ok"
+},
+{
+"giocatore": "davis|udinese",
+"titolo": "Davis infortunio Udinese: l’allarme di De Canio",
+"atteso": "dub"
+},
+{
+"giocatore": "davis|udinese",
+"titolo": "Udinese, Keinan Davis rischia 2-3 mesi di stop: lesione al bicipite femorale destro",
+"atteso": "out"
+},
+{
+"giocatore": "de bruyne|napoli",
+"titolo": "Atalanta-Napoli probabili formazioni: De Bruyne e Rrahmani out, Allegri torna al 4-3-3",
+"atteso": "out"
+},
+{
+"giocatore": "de bruyne|napoli",
+"titolo": "Atalanta-Napoli, rifinitura: De Bruyne ancora a parte, Allegri verso il ballottaggio Lang-Santos",
+"atteso": "dub"
+},
+{
+"giocatore": "di lorenzo|napoli",
+"titolo": "Infortunio Di Lorenzo, l'agente fa chiarezza e svela: \"Tra 4 anni a fine corsa\"",
+"atteso": "dub"
+},
+{
+"giocatore": "di lorenzo|napoli",
+"titolo": "Napoli, quando torna Di Lorenzo: nuovo infortunio, le sue condizioni",
+"atteso": "dub"
+},
+{
+"giocatore": "di lorenzo|napoli",
+"titolo": "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio della sua gara",
+"atteso": "dub"
+},
+{
+"giocatore": "diouf|inter",
+"titolo": "Diouf recuperato, l'Inter non molla Donnarumma: le top news del 20 dicembre",
+"atteso": "ok"
+},
+{
+"giocatore": "doekhi|lazio",
+"titolo": "Doekhi in dubbio per la finale di Supercoppa con l'Inter",
+"atteso": "dub"
+},
+{
+"giocatore": "doekhi|lazio",
+"titolo": "Lazio, Doekhi out in Supercoppa con l'Inter: le sue condizioni",
+"atteso": "out"
+},
+{
+"giocatore": "doekhi|lazio",
+"titolo": "Lazio, Gattuso: “Infortunio per Doekhi, le sue condizioni. Io nella storia del club? La mia vittoria è questa”",
+"atteso": "dub"
+},
+{
+"giocatore": "doekhi|lazio",
+"titolo": "Lazio, il ko di Doekhi disegna l'undici anti-Inter: le scelte di Gattuso",
+"atteso": "out"
+},
+{
+"giocatore": "doekhi|lazio",
+"titolo": "Lazio, stop per Doekhi: in Supercoppa gioca Leite",
+"atteso": "out"
+},
+{
+"giocatore": "dovbyk|bologna",
+"titolo": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
+"atteso": "out"
+},
+{
+"giocatore": "dovbyk|bologna",
+"titolo": "Udinese, Nani: “Bonazzoli e Dovbyk sono due giocatori forti. Non è il momento di vendere”",
+"atteso": null
+},
+{
+"giocatore": "dybala|roma",
+"titolo": "Roma, il gesto da leader di Dybala dopo il ko con la Juve: “Non possiamo prenderci solo gli applausi”",
+"atteso": null
+},
+{
+"giocatore": "dybala|roma",
+"titolo": "Squadra spremuta, difesa fragile, infortuni e Dybala che diventa un caso: Roma, i motivi della crisi",
+"atteso": null
+},
+{
+"giocatore": "esposito|sassuolo",
+"titolo": "Pista smentita, Sebastiano Esposito non è in lista Juventus",
+"atteso": null
+},
+{
+"giocatore": "ferguson|bologna",
+"titolo": "Fiorentina-Bologna, Pobega squalificato e Ferguson in dubbio",
+"atteso": "dub"
+},
+{
+"giocatore": "gabbia|milan",
+"titolo": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+"atteso": "dub"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Calciomercato Roma, il Milan torna su Ghilardi dopo il ko di Gila: D'Amico riflette sul futuro del difensore",
+"atteso": "out"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Ex Lazio | Lungo stop per Gila: il Milan cerca un sostituto. I candidati",
+"atteso": "out"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan",
+"atteso": "dub"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\"",
+"atteso": "dub"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila",
+"atteso": "dub"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUSIVA)",
+"atteso": "dub"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Milan, priorità difesa: caccia ai rinforzi dopo il ko di Gila",
+"atteso": "out"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "Pressing: Pellegatti: \"Milan, ecco quali mosse sul mercato dopo l'infortunio di Gila Video",
+"atteso": "dub"
+},
+{
+"giocatore": "gila|milan",
+"titolo": "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMMESSO DA MARINELLI: \"ANDAVA PUNITO\"",
+"atteso": "dub"
+},
+{
+"giocatore": "gollini|roma",
+"titolo": "Roma, novità tra i convocati: recuperato Hermoso, out Gollini",
+"atteso": "out"
+},
+{
+"giocatore": "goncalves|fiorentina",
+"titolo": "Fiorentina-Bologna, Goncalves esce per infortunio: Pellegrino firma l’1-0",
+"atteso": "dub"
+},
+{
+"giocatore": "goncalves|fiorentina",
+"titolo": "L'ex compagno allo Sporting si ritira per problemi fisici. Goncalves: \"Che dolore non poter essere lì, un abbraccio\"",
+"atteso": null
+},
+{
+"giocatore": "goncalves|fiorentina",
+"titolo": "Un tiro da palla medica e poi il k.o. inatteso: la sosta di Capodanno può aiutare Pedro Gonçalves",
+"atteso": "out"
+},
+{
+"giocatore": "hermoso|roma",
+"titolo": "I dolori di Hermoso non preoccupano. Ma gli stop muscolari sono troppi: già 17 -",
+"atteso": null
+},
+{
+"giocatore": "hermoso|roma",
+"titolo": "Roma, infortunio Hermoso: ecco la decisione per la 16^ giornata",
+"atteso": "dub"
+},
+{
+"giocatore": "hien|atalanta",
+"titolo": "Allenamento Atalanta: Carnesecchi e Hien a parte",
+"atteso": "dub"
+},
+{
+"giocatore": "hien|atalanta",
+"titolo": "Raspadori in parte col gruppo: Hien e Carnesecchi ancora a parte",
+"atteso": "dub"
+},
+{
+"giocatore": "kean|como",
+"titolo": "Como, quando torna Kean dall’infortunio: i nuovi tempi di recupero",
+"atteso": "out"
+},
+{
+"giocatore": "kessie|atalanta",
+"titolo": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
+"atteso": "ok"
+},
+{
+"giocatore": "kevin carlos|cagliari",
+"titolo": "Cagliari, Mina e Kevin Carlos in dubbio per il Genoa",
+"atteso": "dub"
+},
+{
+"giocatore": "kevin carlos|cagliari",
+"titolo": "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo",
+"atteso": "dub"
+},
+{
+"giocatore": "kevin carlos|cagliari",
+"titolo": "Cagliari, lesione per Mina! Differenziato per Kevin Carlos: le ultime",
+"atteso": "dub"
+},
+{
+"giocatore": "kevin carlos|cagliari",
+"titolo": "Kevin Carlos non convocato: problema al ginocchio per il Cagliari",
+"atteso": "out"
+},
+{
+"giocatore": "kolo muani|juventus",
+"titolo": "SKY - Juventus, la probabile formazione contro la Roma, recuperato Kolo Muani, in mezzo in vantaggio Koopmeiners",
+"atteso": "ok"
+},
+{
+"giocatore": "maignan|milan",
+"titolo": "Gila Maignan accusa l’arbitro Calvarese | Non è colpa sua ma Marinelli non ha convinto",
+"atteso": null
+},
+{
+"giocatore": "maignan|milan",
+"titolo": "Maignan furibondo dopo l'infortunio di Gila: l'accusa diretta all'arbitro a DAZN: \"A costo di prendere la squalifica\"",
+"atteso": null
+},
+{
+"giocatore": "mancini|roma",
+"titolo": "Roma, Mancini e Wesley in dubbio per le probabili Fantapazz",
+"atteso": "dub"
+},
+{
+"giocatore": "martinez|inter",
+"titolo": "INTER - Lautaro Martinez scrive a Gila dopo l'infortunio: \"Forza fratello\"",
+"atteso": null
+},
+{
+"giocatore": "martinez|inter",
+"titolo": "Il messaggio di Lautaro Martinez per Mario Gila dopo il brutto infortunio",
+"atteso": null
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Brutte notizie per il Cagliari, tegola Yerry Mina: c’è la lesione al soleo",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari in emergenza difesa: lesione al soleo per Yerri Mina",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, Mina e Kevin Carlos in dubbio per il Genoa",
+"atteso": "dub"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, lesione al soleo per Mina: allenamento individuale per Kevin Carlos",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, preoccupano le condizioni di Mina: a rischio la prima del 2027",
+"atteso": "dub"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "FLASH | Torino-Cagliari, nuovo infortunio per Mina: le sue condizioni",
+"atteso": "dub"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Mina, arriva il verdetto: lesione al soleo per il difensore colombiano. Ecco i tempi di recupero",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Mina, nuovo stop e futuro al Cagliari sempre più in bilico",
+"atteso": "out"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Yerri Mina, lesione al soleo: almeno un mese di stop",
+"atteso": "out"
+},
+{
+"giocatore": "miranda|bologna",
+"titolo": "Bologna, Palladino fa il punto sugli infortunati: Miranda recuperato",
+"atteso": "ok"
+},
+{
+"giocatore": "molina|roma",
+"titolo": "PROBABILI FORMAZIONI LIVE: out Molina | Kessie ce la fa | rientra Bisseck",
+"atteso": "out"
+},
+{
+"giocatore": "moreira|milan",
+"titolo": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
+"atteso": null
+},
+{
+"giocatore": "neres|napoli",
+"titolo": "Neres recuperato: sarà a disposizione per Atalanta-Napoli",
+"atteso": "ok"
+},
+{
+"giocatore": "orsolini|bologna",
+"titolo": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
+"atteso": "dub"
+},
+{
+"giocatore": "orsolini|bologna",
+"titolo": "Bologna, Orsolini rientra lunedì 28 dicembre: obiettivo Juventus",
+"atteso": "ok"
+},
+{
+"giocatore": "orsolini|bologna",
+"titolo": "Calciomercato Bologna, gli stop di Orsolini e Dovbyk mettono alla prova l’attacco",
+"atteso": "out"
+},
+{
+"giocatore": "pellegrini|roma",
+"titolo": "Roma, Pellegrini dopo il ko con la Juventus: “Noi e voi, sempre dalla stessa parte” (FOTO)",
+"atteso": null
+},
+{
+"giocatore": "perri|torino",
+"titolo": "Torino, Perri recuperato. In attacco scalpita Pellegri",
+"atteso": "ok"
+},
+{
+"giocatore": "rabiot|milan",
+"titolo": "Milan, infortunati: Rabiot vicino al rientro, le ultime",
+"atteso": "dub"
+},
+{
+"giocatore": "rabiot|milan",
+"titolo": "Milan, infortunio Rabiot: novità e aggiornamenti per la 17^ giornata",
+"atteso": "dub"
+},
+{
+"giocatore": "rabiot|milan",
+"titolo": "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna",
+"atteso": "dub"
+},
+{
+"giocatore": "rabiot|milan",
+"titolo": "Rabiot fra infortunio e rinnovo: può esserci col Monza, la firma sul rinnovo col Milan è a un passo",
+"atteso": "dub"
+},
+{
+"giocatore": "rabiot|milan",
+"titolo": "Rabiot in dubbio per Monza-Milan: il punto del Milan",
+"atteso": "dub"
+},
+{
+"giocatore": "ramos|milan",
+"titolo": "Braglia: \"Ramos paga le conseguenze di un prezzo troppo alto. Non è una punta\"",
+"atteso": null
+},
+{
+"giocatore": "raspadori|atalanta",
+"titolo": "Atalanta, le ultime da Zingonia: Raspadori parzialmente in gruppo, due giocatori a parte",
+"atteso": "dub"
+},
+{
+"giocatore": "rensch|roma",
+"titolo": "Roma-Juventus, probabili formazioni: Dybala verso il sì, Rensch recuperato e Hermoso stringe i denti",
+"atteso": "ok"
+},
+{
+"giocatore": "romano|cagliari",
+"titolo": "Fabrizio Romano sul mercato del Milan dopo l'infortunio di Gila: \"Cambiano tutte le strategie\"",
+"atteso": null
+},
+{
+"giocatore": "romano|cagliari",
+"titolo": "Infortunio Gila Romano | Ecco come cambiano i piani del Milan in vista del mercato di gennaio",
+"atteso": null
+},
+{
+"giocatore": "rrahmani|napoli",
+"titolo": "Milan su Rrahmani dopo il ko di Gila: primi contatti con il Napoli, il Besiktas era avanti",
+"atteso": null
+},
+{
+"giocatore": "rrahmani|napoli",
+"titolo": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
+"atteso": null
+},
+{
+"giocatore": "rrahmani|napoli",
+"titolo": "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un preaccordo con Besiktas",
+"atteso": null
+},
+{
+"giocatore": "saelemaekers|milan",
+"titolo": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+"atteso": "dub"
+},
+{
+"giocatore": "soule|roma",
+"titolo": "Juve, Carnevali: \"Mi dispiace vedere Soulé con i colori della Roma. Spalletti non è in dubbio\"",
+"atteso": null
+},
+{
+"giocatore": "stones|inter",
+"titolo": "Verso Roma-Inter: Calhanoglu out, Stones a rischio",
+"atteso": "dub"
+},
+{
+"giocatore": "taylor|lazio",
+"titolo": "Infortunio Taylor, il verdetto per Inter-Lazio di Supercoppa",
+"atteso": "dub"
+},
+{
+"giocatore": "thuram|inter",
+"titolo": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+"atteso": "dub"
+},
+{
+"giocatore": "thuram|juventus",
+"titolo": "Riecco Thuram dopo il lungo stop: come cambia la Juve con lui in campo ma soprattutto il mercato di gennaio",
+"atteso": "ok"
+},
+{
+"giocatore": "tiago gabriel|lecce",
+"titolo": "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila",
+"atteso": null
+},
+{
+"giocatore": "vergara|napoli",
+"titolo": "Napoli, Vergara torna a fine gennaio: stop di due mesi secondo l’agente",
+"atteso": "out"
+},
+{
+"giocatore": "vergara|napoli",
+"titolo": "Napoli, rientro Vergara: quando torna dall’infortunio, i tempi di recupero",
+"atteso": "out"
+},
+{
+"giocatore": "wesley|roma",
+"titolo": "Roma, Mancini e Wesley in dubbio per le probabili Fantapazz",
+"atteso": "dub"
+},
+{
+"giocatore": "wesley|roma",
+"titolo": "Roma, infortunio Wesley: il nuovo verdetto sul ritorno in campo",
+"atteso": "dub"
+},
+{
+"giocatore": "wesley|roma",
+"titolo": "Roma, infortunio per Wesley: si ferma con il Bologna e derby a rischio. Come sta e quando torna",
+"atteso": "dub"
+},
+{
+"giocatore": "woltemade|juventus",
+"titolo": "Woltemade convince la Juventus: stop al nuovo centravanti",
+"atteso": null
+},
+{
+"giocatore": "yildiz|juventus",
+"titolo": "Roma-Juventus, orario, streaming e probabili formazioni: Gasperini squalificato, Yildiz in dubbio",
+"atteso": "dub"
+},
+{
+"giocatore": "yildiz|juventus",
+"titolo": "Yildiz, quando rientra dopo il 3-0 Juve a Roma",
+"atteso": "ok"
+}
+]

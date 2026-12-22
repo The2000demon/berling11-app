@@ -87,7 +87,7 @@ function ctxDialog(){const d=document.getElementById('dlg');const L=CTX.leghe;co
 try{let cx='';if(CTX.custom){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nome===Lg.mia);const ab=(Lg.abbinamenti||[]).find(a=>a.includes(Lg.mia));const opp=ab?ab.find(x=>x!==Lg.mia):'';const O=Lg.squadre.find(s=>s.nome===opp);
   cx=JSON.stringify({team:Lg.mia,opp,p:S.rosa.map(x=>[x[1],x[2],'mine']).concat(O?O.rosa.map(x=>[x[1],x[2],'opp']):[])})}
   window.__b11ctx=cx;if(window.B11Native&&B11Native.setCtx)B11Native.setCtx(cx)}catch(e){}
-/* Schermata d'ingresso: la prima volta (anche per gli amici) si sceglie lega e squadra; poi si cambia dal tasto in alto. */
+/* Schermata d'ingresso: la prima volta (anche per gli amici) si sceglie lega e squadra; poi si cambia da Impostazioni. */
 (function(){let st=null;try{st=localStorage.getItem('b11ctx')}catch(e){}if(st)return;
   const w=document.createElement('div');w.id='welcome';w.setAttribute('role','dialog');w.setAttribute('aria-label','Scegli lega e squadra');document.body.appendChild(w);document.documentElement.classList.add('wlon');
   let lg=null,tm=null;
@@ -99,7 +99,7 @@ try{let cx='';if(CTX.custom){const Lg=DATA.lega;const S=Lg.squadre.find(s=>s.nom
       <p class="note" id="wlmsg">Il file si scarica da Leghe Fantacalcio: Rose, menu ⁝, Scarica XLSX. Resta solo sul tuo telefono.</p>
       <h2 class="${lg?'':'wloff'}"><span>2</span> La tua squadra</h2><div class="chips wlt" id="wlteams">${lg?teams.map(t=>`<button type="button" data-wtm="${esc(t)}" aria-pressed="${t===tm}">${typeof fcr==='function'&&lg==='zio'?fcr(t)+' ':''}${esc(t)}</button>`).join(''):'<p class="note">Prima scegli la lega qui sopra.</p>'}</div>
       <button type="button" class="wlgo" data-wgo ${tm?'':'disabled'}>${tm?'Entra come '+esc(tm):lg?'Scegli la tua squadra':'Scegli la lega'}</button>
-      <p class="note">Puoi cambiare lega e squadra quando vuoi dal tasto in alto, accanto a FantaAI.</p></div>`};
+      <p class="note">Si cambia da Impostazioni.</p></div>`};
   w.addEventListener('click',e=>{const a=e.target.closest('[data-wlg]');if(a){lg=a.dataset.wlg;tm=null;draw();const s=w.querySelector('#wlteams');if(s)s.scrollIntoView({block:'center',behavior:'smooth'});return}
     const b=e.target.closest('[data-wtm]');if(b){tm=b.dataset.wtm;draw();w.querySelector('[data-wgo]').scrollIntoView({block:'nearest',behavior:'smooth'});return}
     if(e.target.closest('[data-wgo]')&&tm)ctxSet({lega:lg,team:tm})});

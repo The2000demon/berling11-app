@@ -453,26 +453,31 @@ def highlights(partite, gia):
 
 # ---------------------------------------------------------------- notizie: infortuni e squalifiche
 # Stesse regole della pagina (src/template.html, newsKind): se cambiate qui, cambiate anche lì.
-N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|dalla|dall|disponibile)|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
-N_NEG = re.compile(r'\b(non (e |sara |ce la fa|recupera|e recuperato|convocat|disponibil|a disposizione|ci sara)|rientr\w* (tra|a (\d+ )?(gennaio|febbraio|marzo|aprile)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
-N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|saltera|fuori (per|fino)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
-N_DUB = re.compile(r'\b(infortun\w*|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b')
+N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torna|tornano|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
+N_NEG = re.compile(r'\b(non (e|sara) (disponibile|convocato|recuperato|al meglio|in grado|a disposizione|tra i convocati|in campo)|non (ce la fa|recupera|convocat\w*|disponibil\w*|a disposizione|ci sara|gioca|giochera)|(rientr|torn)\w* (tra|a (fine |meta )?(\d+ )?(gennaio|febbraio|marzo|aprile|maggio)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
+N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|saltera|fuori (per (infortunio|squalifica|un mese|qualche|alcune|diverse|\d+)|fino|almeno)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
+N_DUB = re.compile(r'\b(infortunio|infortunat[oaie]|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b')
+N_CALM = re.compile(r'\b(non preoccup\w*|nulla di grave|niente di grave|ottimismo|vuole esserci|non e in dubbio|stringe i denti)\b')  # notizia rassicurante: non conta
 
 
 N_SQ = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese|italia) (ko|k o)\b')  # "Lazio ko" = sconfitta della squadra, non un infortunio
-
-
 N_CLUB = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)\b')
 N_ALIAS = {'juve': 'juventus', 'hellas': 'verona'}
+_CL = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese'
+# frasi che contengono parole chiave ma non dicono che il giocatore nominato è fuori
+N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|fabrizio romano)\b')
+N_SEP = re.compile(r'[,:;!?|]|\.\s|\s[-–]\s')
+N_QUOTE = re.compile(r'"[^"]*"|“[^”]*”|«[^»]*»')
 
 
 def news_match(t):
     """Testo normalizzato -> [(inizio, tipo)] delle parole chiave. tipo: 'out' indisponibile, 'dub' a rischio,
-    'ok' recuperato. Le parole dentro una negazione ("non convocato") contano solo come negazione."""
+    'ok' recuperato, 'calm' rassicurante. Le parole dentro una negazione ("non convocato") contano solo come negazione."""
     t = N_SQ.sub(lambda m: m.group(1) + ' ' + 'x' * len(m.group(2)), t)
+    t = N_MASK.sub(lambda m: 'x' * len(m.group(0)), t)
     neg = [(m.start(), m.end()) for m in N_NEG.finditer(t)]
     M = [(a, 'neg') for a, _ in neg]
-    for rx, k in ((N_OK, 'ok'), (N_OUT, 'out'), (N_DUB, 'dub')):
+    for rx, k in ((N_OK, 'ok'), (N_OUT, 'out'), (N_DUB, 'dub'), (N_CALM, 'calm')):
         for m in rx.finditer(t):
             if not any(a <= m.start() < b for a, b in neg):
                 M.append((m.start(), k))
@@ -496,44 +501,66 @@ def seriea_cognomi():
 
 
 def news_assegna(titolo, gioc, sa=None):
-    """gioc: [(chiave, cognome normalizzato, club)]; sa: seriea_cognomi(). Per ogni giocatore nominato conta la sua
-    parte di titolo (tra virgole, due punti, punti): negazione > recuperato > out > a rischio. Se la sua parte non ha
-    parole chiave: niente. Se il titolo nomina solo lui tra i giocatori di Serie A, conta tutto il titolo. Un cognome che c'è in più
+    """gioc: [(chiave, cognome normalizzato, club)]; sa: seriea_cognomi(). Il titolo si divide in pezzi (virgole, due
+    punti, " e ", "|"...); il testo tra virgolette (dichiarazioni) e tra parentesi non conta. In ogni pezzo ogni parola
+    chiave va al giocatore nominato più vicino; se il pezzo non nomina nessuno, va al giocatore solo se il titolo nomina
+    solo lui. Per ogni giocatore: rassicurante > negazione > recuperato > out > a rischio. Un cognome che c'è in più
     squadre conta solo se nel titolo c'è anche il club."""
     sa = sa or {}
-    titolo = re.sub(r'\([^)]*\)', ' ', titolo or '')  # "(squalificato)" accanto a un altro nome
-    t = ' ' + nrm(titolo) + ' '
-    if not news_match(t):
-        return []
+    titolo = re.sub(r'\([^)]*\)', ' ', titolo or '')
     maiusc = {nrm(w) for w in re.split(r'[^\w]+', titolo) if w[:1].isupper()}
+    t = ' ' + nrm(titolo) + ' '
     club_t = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)}
-    chi = []
+    chi = {}
     for key, cn, club in gioc:
-        i = t.find(' ' + cn + ' ')
-        if i < 0 or cn.split(' ')[-1] not in maiusc:  # "i piccoli pazienti", "calo delle commesse"
+        if ' ' + cn + ' ' not in t or cn.split(' ')[-1] not in maiusc:  # "i piccoli pazienti", "calo delle commesse"
             continue
         if len(cn) <= 5 and club_t and club not in club_t:  # cognome corto (Mora, Calo) e parla di un'altra squadra
             continue
         doppio = len(sa.get(cn, ())) > 1 or sum(1 for _, c2, _ in gioc if c2 == cn) > 1
         if doppio and club not in club_t:
             continue
-        chi.append((key, cn, i))
-    nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t} | {cn for _, cn, _ in chi}
-    parti = [nrm(x) for x in re.split(r'[,:;!?]|\.\s|\s-\s|\s–\s', ' ' + (titolo or '') + ' ')]
-
-    def parte(i):
-        n = len(t[:i].split())
-        for ps in parti:
-            w = len(ps.split())
-            if n < w:
-                return ps
-            n -= w
-        return ''
+        chi.setdefault(cn, []).append(key)
+    if not chi:
+        return []
+    nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t} | set(chi)
+    # le dichiarazioni tra virgolette contano solo se nominano un giocatore
+    titolo = N_QUOTE.sub(lambda m: m.group(0) if any(' ' + cn + ' ' in ' ' + nrm(m.group(0)) + ' ' for cn in nomi) else ' ', titolo)
+    if not news_match(' ' + nrm(titolo) + ' '):
+        return []
+    solo = len(nomi) == 1
+    K, F = {}, set()
+    for pz in N_SEP.split(' ' + titolo + ' '):
+        ps = ' ' + nrm(pz) + ' '
+        km = news_match(ps)
+        if not km:
+            continue
+        pos = sorted((m.start(), m.end(), cn) for cn in nomi for m in re.finditer(r'(?<= )' + re.escape(cn) + r'(?= )', ps))
+        for i, k in km:
+            if not pos:
+                F.add(k)
+                continue
+            j = min(range(len(pos)), key=lambda j: min(abs(pos[j][0] - i), abs(pos[j][1] - i)))
+            grp = {j}
+            for d in (-1, 1):  # "Mancini e Wesley in dubbio", "De Bruyne, Rrahmani out"
+                x = j
+                while 0 <= x + d < len(pos):
+                    a, b = (pos[x], pos[x + d]) if d > 0 else (pos[x + d], pos[x])
+                    if ps[a[1]:b[0]].strip() not in ('e', ''):
+                        break
+                    x += d
+                    grp.add(x)
+            for x in grp:
+                K.setdefault(pos[x][2], set()).add(k)
+    if solo and F and not K:
+        K[next(iter(nomi))] = F
     out = []
-    for key, cn, i in chi:
-        L = [k for _, k in news_match(t if nomi <= {cn} else ' ' + parte(i) + ' ')]
-        if L:
-            out.append((key, 'out' if 'neg' in L else min(L, key=lambda k: {'ok': 0, 'out': 1, 'dub': 2}[k])))
+    for cn, keys in chi.items():
+        L = K.get(cn)
+        if not L or 'calm' in L:
+            continue
+        k = 'out' if 'neg' in L else min(L, key=lambda k: {'ok': 0, 'out': 1, 'dub': 2}[k])
+        out += [(key, k) for key in keys]
     return out
 
 
@@ -552,11 +579,11 @@ def rss_items(xml):
             when = dt.datetime.strptime(it.findtext('pubDate') or '', '%a, %d %b %Y %H:%M:%S %Z').replace(tzinfo=dt.timezone.utc)
         except ValueError:
             continue
-        out.append({'t': ti.strip(), 's': src.strip(), 'd': when})
+        out.append({'t': ti.strip(), 's': src.strip(), 'd': when, 'l': (it.findtext('link') or '').strip()})
     return out
 
 
-def notizie(d, items=None):
+def notizie(d, items=None, prima=None):
     """Google News (italiano, ultime 48 ore) per ogni club: infortuni, squalifiche e recuperi dei giocatori delle rose
     della lega. Ritorna {"cognome|club": {k: out/dub, t: titolo, s: fonte, d: ora}}: per ogni giocatore conta la
     notizia più recente (k: ok = ha recuperato, annulla le notizie precedenti anche nell'app)."""
@@ -586,9 +613,163 @@ def notizie(d, items=None):
             continue
         for key, k in news_assegna(it[0], gioc, sa):
             ultimo[key] = {'k': k, 't': it[0][:140], 's': it[1][:40], 'd': it[2].isoformat(timespec='minutes')}
+    # un infortunio lungo non deve sparire se nessuno ne riscrive: le notizie "out" restano 7 giorni, le altre 48 ore
+    lim7 = now() - dt.timedelta(days=7)
+    for key, v in (prima or {}).items():
+        if key in ultimo or v.get('k') != 'out':
+            continue
+        try:
+            quando = dt.datetime.fromisoformat(v['d'])
+        except (KeyError, ValueError):
+            continue
+        if quando > lim7:
+            ultimo[key] = v
     out = dict(sorted(ultimo.items()))
     log('notizie: %d titoli letti, %d giocatori segnalati' % (len(items), sum(v['k'] != 'ok' for v in out.values())))
     return out, len(items)
+
+
+# ---------------------------------------------------------------- listone -> rose, e trasferimenti
+def club_da_sigla():
+    return {CODE[c]: c for c in CLUBS}
+
+
+def sync_listone(d, L):
+    """Allinea rose, giocatori e svincolati al listone ufficiale (abbinati per id Fantacalcio.it): club nuovo dopo un
+    trasferimento, gol/assist/presenze/medie di stagione. Ai giocatori senza id (la rosa di serie) lo aggiunge,
+    abbinando nome e club. Ritorna [(nome, club vecchio, club nuovo)]."""
+    rows = L.get('p') or []
+    if not rows:
+        return []
+    inv = club_da_sigla()
+    byf = {r[0]: r for r in rows}
+    byn = {}
+    for r in rows:
+        byn.setdefault(nrm(surname(r[1])), []).append(r)
+    mossi = []
+
+    def trova_fid(nome, club, ruolo):
+        for full in (True, False):
+            k = nrm(nome) if full else nrm(surname(nome))
+            c = [r for r in (rows if full else byn.get(k, [])) if (nrm(r[1]) == k if full else True) and (not ruolo or r[2] == ruolo)]
+            c1 = [r for r in c if inv.get(r[3]) == club]
+            if len(c1) == 1:
+                return c1[0][0]
+            if len(c) == 1 and full:
+                return c[0][0]
+        return None
+
+    def sposta(nome, club, r):
+        c = inv.get(r[3])
+        if c and c != club:
+            mossi.append((nome, club, c))
+            return c
+        return club
+    for p in list(d.get('giocatori', [])) + list(d.get('svincolati', [])):
+        if p.get('fid') is None:
+            p['fid'] = trova_fid(p['nome'], p['club'], p.get('r'))
+        r = byf.get(p.get('fid'))
+        if not r:
+            continue
+        p['club'] = sposta(p['nome'], p['club'], r)
+        p.update(pg=r[4], mv=r[5], fm=r[6], g=r[7], a=r[9])
+    for sq in (d.get('lega') or {}).get('squadre', []):
+        for e in sq['rosa']:
+            if len(e) < 4 or e[3] is None or str(e[3]).startswith('b'):
+                f = None
+                if sq['nome'] == (d.get('lega') or {}).get('mia'):
+                    f = next((p.get('fid') for p in d.get('giocatori', []) if p['nome'] == e[1]), None)
+                f = f or trova_fid(e[1], e[2], e[0])
+                if f is None:
+                    continue
+                e[3:] = [f]
+            r = byf.get(e[3])
+            if r:
+                e[2] = sposta(e[1], e[2], r)
+    mossi = sorted(set(mossi))
+    if mossi:
+        log('trasferimenti dal listone:', mossi)
+    return mossi
+
+
+M_NO = re.compile(r'\b(rinnov\w*|prolung\w*|smentit\w*|smentisce|nessun accordo|frenata|sfuma\w*|salta l affare|rifiut\w*|niente da fare|ritorno di fiamma|riscatt\w*)\b')
+M_UFF = re.compile(r'\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|annuncia|annunciato|e arrivato|benvenuto)\b')
+M_QUASI = re.compile(r'\b(visite mediche|accordo raggiunto|accordo totale|accordo trovato|affare fatto|fatta per|e fatta|chiuso|chiusa|a un passo|ad un passo|in arrivo|arriva|firma)\b')
+M_VIA = re.compile(r'\b(lascia|addio|ceduto|saluta|va in|vola in|all estero|in premier|in liga|in bundesliga|in ligue 1|in arabia|in mls|in turchia)\b')
+
+
+def mercato_assegna(titolo, rows):
+    """Titolo di una notizia di mercato -> (riga listone, club di arrivo o 'estero', 'ufficiale'/'trattativa') o None.
+    Conta solo se il titolo nomina un solo giocatore del listone e una sola squadra di Serie A diversa dalla sua."""
+    t = ' ' + nrm(titolo) + ' '
+    if M_NO.search(t):
+        return None
+    st = 'ufficiale' if M_UFF.search(t) else 'trattativa' if M_QUASI.search(t) else None
+    if not st:
+        return None
+    inv = club_da_sigla()
+    maiusc = {nrm(w) for w in re.split(r'[^\w]+', titolo) if w[:1].isupper()}
+    club_t = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)}
+    hit = {}
+    for r in rows:
+        cn = nrm(surname(r[1]))
+        if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc:
+            hit.setdefault(cn, []).append(r)
+    if len(hit) != 1:
+        return None
+    (cn, rs), = hit.items()
+    if len(rs) > 1:
+        rs = [r for r in rs if inv.get(r[3]) in club_t]
+        if len(rs) != 1:
+            return None
+    r = rs[0]
+    dest = club_t - {inv.get(r[3])}
+    if len(dest) == 1:
+        return r, dest.pop(), st
+    if not dest and st == 'ufficiale' and M_VIA.search(t):
+        return r, 'estero', st
+    return None
+
+
+def mercato(d, L, items=None):
+    """Colpi di mercato di Serie A da Google News (ultimi 3 giorni): li aggiunge a d['radiomercato'] (voci con
+    "auto": true e "fid"), che la pagina mostra in Notizie > Calciomercato e come etichetta nel Listone.
+    Una voce automatica dura 30 giorni; "ufficiale" non torna a "trattativa"."""
+    rows = L.get('p') or []
+    if items is None:
+        items = []
+        parole = '(ufficiale OR "visite mediche" OR "ha firmato" OR "accordo raggiunto" OR "affare fatto" OR "nuovo acquisto")'
+        for club in CLUBS:
+            q = urllib.parse.quote('calciomercato %s %s when:3d' % (club, parole))
+            try:
+                items += rss_items(get('https://news.google.com/rss/search?q=%s&hl=it&gl=IT&ceid=IT:it' % q))
+            except Exception as e:
+                log('mercato %s non letto: %s' % (club, e))
+            time.sleep(1)
+    inv = club_da_sigla()
+    RM = list(d.get('radiomercato') or [])
+    lim = now() - dt.timedelta(days=30)
+    RM = [x for x in RM if not x.get('auto') or (x.get('iso') or '') >= lim.isoformat()]
+    nuove = 0
+    for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
+        res = mercato_assegna(it[0], rows)
+        if not res:
+            continue
+        r, dest, st = res
+        voce = {'chi': r[1], 'club': inv.get(r[3]), 'verso': dest, 'stato': st, 'testo': it[0][:160], 'fonte': it[3], 'sito': it[1][:40],
+                'data': it[2].strftime('%d/%m'), 'iso': it[2].isoformat(timespec='minutes'), 'fid': r[0], 'auto': True}
+        old = next((x for x in RM if x.get('fid') == r[0] and x.get('auto')), None)
+        if old:
+            if old['stato'] == 'ufficiale' and st != 'ufficiale' or old.get('iso', '') >= voce['iso']:
+                continue
+            RM.remove(old)
+        RM.append(voce)
+        nuove += 1
+    log('mercato: %d titoli letti, %d voci nuove' % (len(items), nuove))
+    if RM != (d.get('radiomercato') or []):
+        d['radiomercato'] = RM
+        return True
+    return False
 
 
 # ---------------------------------------------------------------- aggiornamento dati
@@ -600,7 +781,7 @@ def stato_da(g):
     if g.get('bal') is not None and g.get('bal') < 100:
         st, p, fr = 'bal', min(90, round(g['bal'] * 0.9 + (100 - g['bal']) * 0.3)), 'Ballottaggio (%d%%).' % g['bal']
     elif g.get('lista') == 's':
-        st, p, fr = 'tit', min(90, round(pct * 0.9)), 'Titolare nelle probabili (%d%%).' % pct
+        st, p, fr = 'tit', min(95, pct), 'Titolare nelle probabili (%d%%).' % pct  # stessa % delle altre squadre (lega.probabili)
     elif g.get('lista') == 'r':
         st, p, fr = 'pan', min(55, round(pct * 0.6 + 15)), 'Parte dalla panchina.'
     else:
@@ -627,7 +808,7 @@ def applica_probabili(d, pr, iniziate):
         per_club.setdefault(g['club'], []).append(g)
     ok_match = {m['id'] for m in pr['partite'] if m['n_tit'] >= 20}  # entrambe le squadre lette
     cambi = 0
-    for p in d['giocatori']:
+    for p in d['giocatori'] + d.get('svincolati', []):  # anche gli svincolati: probabilità di oggi, non del giorno in cui sono stati scritti
         mid = next((m['id'] for m in d['partite'] if p['club'] in (m['casa'], m['trasf'])), None)
         if not mid or mid in iniziate or mid not in ok_match:
             continue
@@ -851,7 +1032,7 @@ def main():
     # dato out e mette in panchina chi è a rischio. Vanno anche nel live/gNN.json, così le app le vedono subito.
     news_inf = None
     try:
-        ni, n_tit = notizie(d)
+        ni, n_tit = notizie(d, prima=d.get('news_inf'))
         if n_tit:
             news_inf = ni
             if ni != d.get('news_inf'):
@@ -882,6 +1063,31 @@ def main():
             if not PROVA:  # riprova tra un'ora, non a ogni giro
                 st0['listone'] = int(time.time()) - 5 * 3600
                 json.dump(st0, open(stato_p0, 'w'))
+    # rose allineate al listone (club dopo i trasferimenti, statistiche di stagione) e colpi di mercato ogni 3 ore
+    try:
+        Lst = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
+        sync_listone(d, Lst)
+        if time.time() - st0.get('mercato', 0) > 3 * 3600:
+            mercato(d, Lst)
+            if not PROVA:
+                st0['mercato'] = int(time.time())
+                json.dump(st0, open(stato_p0, 'w'))
+    except Exception as e:
+        log('mercato/listone non applicati:', e)
+    # calendario delle prossime 5 giornate di Serie A (colonna "Prossime 5" e calendario dei consigli)
+    sp = d.setdefault('seriea_prossime', {})
+    for n in range(G + 1, min(38, G + 5) + 1):
+        if str(n) in sp:
+            continue
+        try:
+            e_, _ = fc_calendario(n)
+            cp = [[x['casa'], x['trasf']] for x in e_ if x.get('casa') and x.get('trasf')]
+            if len(cp) >= 9:
+                sp[str(n)] = cp
+                log('calendario giornata %d aggiunto' % n)
+        except Exception as e:
+            log('calendario %d non letto:' % n, e)
+            break
     try:
         cl = cl_fc or espn_classifica()
         if cl and cl != d.get('classifica'):
@@ -973,7 +1179,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(SRC, 'make_data.py'), path, ROOT], check=True)
         import shutil
         shutil.copy(os.path.join(SRC, 'dist', 'index.html'), os.path.join(ROOT, 'index.html'))
-        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), 'listone': st.get('listone', 0), **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
+        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), 'listone': st.get('listone', 0), 'mercato': st.get('mercato', 0), **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
     elif dati_cambiati:
         st['in_sospeso'] = True
     if ricostruisci or dati_cambiati:
