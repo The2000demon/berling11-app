@@ -613,5 +613,30 @@
 "giocatore": "yildiz|juventus",
 "titolo": "Yildiz, quando rientra dopo il 3-0 Juve a Roma",
 "atteso": "ok"
+},
+{
+"giocatore": "goncalves|fiorentina",
+"titolo": "Fiorentina, terapie alla caviglia per Pedro Goncalves ma c'è ottimismo",
+"atteso": "dub"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Mina, lesione al soleo: ma c'è ottimismo sui tempi",
+"atteso": "dub"
+},
+{
+"giocatore": "mina|cagliari",
+"titolo": "Cagliari, Mina torna a casa: lesione confermata",
+"atteso": "out"
+},
+{
+"giocatore": "malen|roma",
+"titolo": "Malen, lesione al flessore: salta la Juventus",
+"atteso": "out"
+},
+{
+"giocatore": "bisseck|inter",
+"titolo": "Inter, Bisseck salta il Frosinone",
+"atteso": "out"
 }
 ]
