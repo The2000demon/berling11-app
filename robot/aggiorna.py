@@ -1026,7 +1026,9 @@ def punti_lega(d, live):
     for s in L.get('squadre', []):
         f = F.get(s['nome'])
         if not f or not f.get('tit'):
-            return None
+            f = prob_xi(d, s['nome'])  # Leghe non letto: formazione probabile, i punti sono una stima
+            if not f or not f.get('tit'):
+                return None
         tot, usati, cambi = 0.0, set(), 0
         for p in f['tit']:
             v = voto(p)
@@ -1037,6 +1039,42 @@ def punti_lega(d, live):
             tot += v or 0
         out[s['nome']] = round(tot, 1)
     return out
+
+
+def prob_xi(d, team):
+    """Formazione probabile di una fantasquadra, come probXI della pagina: per ruolo i giocatori con più probabilità
+    (titolari pieni, panchinari al 40%, dati out dalle notizie a zero, in dubbio a metà), modulo che somma di più.
+    Serve quando Leghe non si può leggere: i punti che ne escono sono stime."""
+    L = d.get('lega') or {}
+    S = next((q for q in L.get('squadre', []) if q['nome'] == team), None)
+    if not S:
+        return None
+    PR = L.get('probabili') or {}
+    NI = d.get('news_inf') or {}
+    ps = []
+    for x in S['rosa']:
+        q = (PR.get(str(x[3])) or PR.get(x[3]) or '') if len(x) > 3 else ''
+        try:
+            pc = float(q[1:]) if q else 0
+        except ValueError:
+            pc = 0
+        nf = NI.get(nrm(surname(x[1])) + '|' + x[2]) or {}
+        if nf.get('k') == 'out':
+            pc = 0
+        sc = (pc if q[:1] == 's' else pc * 0.4) * (0.5 if nf.get('k') == 'dub' else 1)
+        ps.append({'r': x[0], 'x': [x[0], x[1], x[2]], 'sc': sc})
+    by = lambda r: sorted([p for p in ps if p['r'] == r], key=lambda p: -p['sc'])
+    moduli = [m.strip() for m in str((d.get('regole') or {}).get('moduli') or '3-4-3, 3-5-2, 4-3-3, 4-4-2, 4-5-1, 5-3-2, 5-4-1').split(',')]
+    best = None
+    for m in moduli:
+        dd, cc, aa = [int(v) for v in m.split('-')]
+        t = by('P')[:1] + by('D')[:dd] + by('C')[:cc] + by('A')[:aa]
+        sc = sum(p['sc'] for p in t)
+        if best is None or sc > best[0]:
+            best = (sc, t)
+    tit = best[1]
+    pan = sorted([p for p in ps if p not in tit], key=lambda p: ('PDCA'.index(p['r']), -p['sc']))[:12]
+    return {'tit': [p['x'] for p in tit], 'pan': [p['x'] for p in pan], 'prob': True}
 
 
 def chiudi_giornata_lega(d, live):
