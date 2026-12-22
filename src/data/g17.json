@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T06:46:39+01:00",
+ "aggiornato": "2026-12-22T07:00:26+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7570,10 +7570,10 @@
    "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Lazio, il ko di Doekhi disegna l'undici anti-Inter: le scelte di Gattuso",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-22T05:30+00:00"
+   "k": "dub",
+   "t": "Doekhi in dubbio per la finale di Supercoppa con l'Inter",
+   "s": "Tu Futbolero",
+   "d": "2026-12-22T05:42+00:00"
   },
   "dovbyk|bologna": {
    "k": "out",
@@ -7586,6 +7586,12 @@
    "t": "Roma, il gesto da leader di Dybala dopo il ko con la Juve: “Non possiamo prenderci solo gli applausi”",
    "s": "Rivista LA ROMA",
    "d": "2026-12-20T11:00+00:00"
+  },
+  "gabbia|milan": {
+   "k": "dub",
+   "t": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-20T10:45+00:00"
   },
   "gila|milan": {
    "k": "dub",
@@ -7664,6 +7670,12 @@
    "t": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
    "s": "Zazoom Social News",
    "d": "2026-12-20T16:59+00:00"
+  },
+  "saelemaekers|milan": {
+   "k": "dub",
+   "t": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-20T10:45+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
