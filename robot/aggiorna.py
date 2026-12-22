@@ -803,8 +803,9 @@ M_RIENTRO = re.compile(r'\b(rientr\w* (anticipat\w* )?(dal|al termine del) prest
                        r'richiam\w*( \w+){0,2} dal prestito|torna(re)? alla base|riport\w* (a casa|alla base)|riport\w* \w+ (in|a) (azzurro|casa|nerazzurro|rossonero|bianconero|giallorosso|biancoceleste|viola|granata|rossoblu)|'
                        r'(rientro|ritorno) (anticipato|dal prestito|alla base)|verso il (rientro|ritorno)|pronto il (rientro|ritorno))\b')
 # un rientro dal prestito deve parlare di prestito (o di "riportarlo a casa / alla base"); fuori infortuni e allenamenti
-M_RIENTRO_SI = re.compile(r'\b(prestit\w*|riport\w*|alla base)\b')
+M_RIENTRO_SI = re.compile(r'\b(prestit\w*|riport\w*)\b')  # "torna alla base" da solo vale anche per gli ex (Totti, Osimhen)
 M_RIENTRO_NO = re.compile(r'\b(lesion\w*|infortun\w*|in gruppo|gruppo|recuper\w*|allenament\w*|si allena\w*|in campo|convocat\w*|stagione finita)\b')
+M_NORISC = re.compile(r'\b(' + _CL + r') non (?:lo |la )?riscatt\w*')
 M_INTENZ = re.compile(r'\b(vuole|vorrebbe|vogliono|ci prova|ci pensa|pensa (a|al|alla)|ipotesi|idea|valuta|potrebbe|potrebbero|chiede|tentazione|sondaggio)\b')
 
 
@@ -824,7 +825,7 @@ def rientro_fuori(titolo, listone_cogn, escl=()):
     t = ' ' + nrm(titolo) + ' '
     if not rientro_ok(t) or M_SOCIETA.search(t) or M_GIOV.search(t):
         return None
-    via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)}
+    via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)} | {N_ALIAS.get(c, c) for c in M_NORISC.findall(t)}
     clubs = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)} - via
     clubs &= set(CLUBS)  # chi lo riprende deve essere un club di questa Serie A
     if len(clubs) != 1:
@@ -948,7 +949,7 @@ def mercato_assegna(titolo, rows, escl=()):
         pezzo = next((x for x in re.split(r'[,:;|–—!?]', titolo) if ' ' + cn + ' ' in ' ' + nrm(x) + ' '), '')
         if not M_RIENTRO.search(' ' + nrm(pezzo) + ' ') and not re.search(r'\b(torna|rientra)\b', nrm(pezzo)):
             return None
-        via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)}
+        via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)} | {N_ALIAS.get(c, c) for c in M_NORISC.findall(t)}
         dest = club_t - {mio} - via  # "Musah rientra dal prestito all'Atalanta": torna al Milan, non all'Atalanta
         return (r, dest.pop(), st) if len(dest) == 1 else None
     if mio in club_t and st == 'ufficiale' and len(club_t) == 1 and not est:

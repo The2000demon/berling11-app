@@ -192,6 +192,7 @@ for t, att in [("Napoli, pronto il rientro di Rao: torna dal prestito, la situaz
                ("Il Napoli vuole richiamare Rao dal prestito al Pisa", ('Rao', 'napoli', 'voce')),
                ("Okoli verso il ritorno in Italia: sondaggio del Parma", None),
                ("Lazio, Gigot verso il rientro dopo la lesione", None),
+               ("Roma, Totti torna alla base", None),
                ("Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi)", None),
                ("Lazio, Castellanos torna in gruppo dopo l'infortunio", None)]:
     n_extra += 1
@@ -200,6 +201,7 @@ for t, att in [("Napoli, pronto il rientro di Rao: torna dal prestito, la situaz
 # rientri di giocatori del listone: direzione giusta, niente infortuni, domande = voce
 for t, att in [("Milan, Musah rientra dal prestito all'Atalanta", None),  # nel listone è già del Milan: niente movimento, mai "all'Atalanta"
                ("Genoa, Lucca rientra dal prestito al Napoli", ('genoa', 'rientro')),
+               ("Milan, Musah torna dal prestito: l'Atalanta non lo riscatta", None),
                ("Mercato Milan, Gabbia verso il rientro contro la Roma", None),
                ("Lucca torna alla base? Il Genoa ci prova", 'voce')]:
     n_extra += 1
