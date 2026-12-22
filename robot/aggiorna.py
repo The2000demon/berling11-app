@@ -756,6 +756,32 @@ def mercato_assegna(titolo, rows):
     return None
 
 
+def mercato_quando(x):
+    """Data di una voce di mercato: iso del robot, altrimenti "gg/mm" scritto a mano (anno dedotto)."""
+    try:
+        return dt.datetime.fromisoformat(x['iso'])
+    except (KeyError, TypeError, ValueError):
+        pass
+    try:
+        g, m = [int(v) for v in str(x.get('data', '')).split('/')[:2]]
+        oggi = now()
+        q = oggi.replace(month=m, day=g, hour=12, minute=0, second=0, microsecond=0)
+        return q.replace(year=q.year - 1) if q > oggi + dt.timedelta(days=1) else q
+    except (ValueError, TypeError):
+        return None
+
+
+def mercato_scadute(RM):
+    """Toglie le voci vecchie, anche quelle scritte a mano: voci e trattative dopo 10 giorni, ufficiali e rinnovi dopo 30."""
+    out = []
+    for x in RM:
+        q = mercato_quando(x)
+        gg = 30 if x.get('stato') in ('ufficiale', 'rinnovo') else 10
+        if q and now() - q <= dt.timedelta(days=gg):
+            out.append(x)
+    return out
+
+
 def mercato(d, L, items=None):
     """Colpi di mercato di Serie A da Google News (ultimi 3 giorni): li aggiunge a d['radiomercato'] (voci con
     "auto": true e "fid"), che la pagina mostra in Notizie > Calciomercato e come etichetta nel Listone.
@@ -772,9 +798,7 @@ def mercato(d, L, items=None):
                 log('mercato %s non letto: %s' % (club, e))
             time.sleep(1)
     inv = club_da_sigla()
-    RM = list(d.get('radiomercato') or [])
-    lim = now() - dt.timedelta(days=30)
-    RM = [x for x in RM if not x.get('auto') or (x.get('iso') or '') >= lim.isoformat()]
+    RM = mercato_scadute(list(d.get('radiomercato') or []))
     nuove = 0
     for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
         res = mercato_assegna(it[0], rows)
@@ -1093,6 +1117,10 @@ def main():
         sync_listone(d, Lst)
         if time.time() - st0.get('mercato', 0) > 3 * 3600:
             _, n_mk = mercato(d, Lst)
+            if n_mk:
+                d.setdefault('letture', {})['mercato'] = it_time(now())[:10]
+            else:  # Google News non risponde: le voci vecchie scadono lo stesso
+                d['radiomercato'] = mercato_scadute(list(d.get('radiomercato') or []))
             if n_mk and not PROVA:  # se Google News non risponde si riprova al giro dopo
                 st0['mercato'] = int(time.time())
                 json.dump(st0, open(stato_p0, 'w'))
