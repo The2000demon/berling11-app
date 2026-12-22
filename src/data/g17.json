@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T12:18:59+01:00",
+ "aggiornato": "2026-12-22T12:46:37+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7545,12 +7545,6 @@
    "s": "懂球帝",
    "d": "2026-12-21T08:50+00:00"
   },
-  "de bruyne|napoli": {
-   "k": "out",
-   "t": "Atalanta-Napoli probabili formazioni: De Bruyne e Rrahmani out, Allegri torna al 4-3-3",
-   "s": "Napoli ZON",
-   "d": "2026-12-20T14:38+00:00"
-  },
   "di lorenzo|napoli": {
    "k": "dub",
    "t": "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio della sua gara",
@@ -7575,17 +7569,11 @@
    "s": "DirettaFanta",
    "d": "2026-12-21T20:35+00:00"
   },
-  "dybala|roma": {
-   "k": "dub",
-   "t": "Squadra spremuta, difesa fragile, infortuni e Dybala che diventa un caso: Roma, i motivi della crisi",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-20T11:34+00:00"
-  },
   "gila|milan": {
-   "k": "dub",
-   "t": "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-22T09:56+00:00"
+   "k": "out",
+   "t": "Ex Lazio | Lungo stop per Gila: il Milan cerca un sostituto. I candidati",
+   "s": "La Lazio Siamo Noi",
+   "d": "2026-12-22T11:30+00:00"
   },
   "goncalves|fiorentina": {
    "k": "out",
@@ -7598,6 +7586,12 @@
    "t": "Allenamento Atalanta: Carnesecchi e Hien a parte",
    "s": "Fantapazz News",
    "d": "2026-12-21T20:58+00:00"
+  },
+  "kean|como": {
+   "k": "out",
+   "t": "Como, quando torna Kean dall’infortunio: i nuovi tempi di recupero",
+   "s": "FantaMaster",
+   "d": "2026-12-22T11:31+00:00"
   },
   "kevin carlos|cagliari": {
    "k": "dub",
@@ -7649,9 +7643,9 @@
   },
   "romano|cagliari": {
    "k": "dub",
-   "t": "Fabrizio Romano sul mercato del Milan dopo l'infortunio di Gila: \"Cambiano tutte le strategie\"",
-   "s": "Milanisti Channel",
-   "d": "2026-12-20T16:45+00:00"
+   "t": "Infortunio Gila Romano | Ecco come cambiano i piani del Milan in vista del mercato di gennaio",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T17:35+00:00"
   },
   "rrahmani|napoli": {
    "k": "out",
