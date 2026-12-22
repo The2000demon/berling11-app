@@ -756,7 +756,10 @@ function static_(){
    {const GR=new Map(),sk=x=>nrm(surnameOf(String(x.chi||'')))+'|'+(x.club||''),FK={};for(const z of RM)if(z.x.fid!=null)FK[sk(z.x)]='f'+z.x.fid;for(const z of RM){const x=z.x;const k=x.fid!=null?'f'+x.fid:FK[sk(x)]||sk(x);if(!GR.has(k))GR.set(k,{w:z.w,v:[]});GR.get(k).v.push(x)}
     const ago=t=>{const d=Math.floor((Date.now()-t)/864e5);return d<=0?'oggi':d===1?'ieri':d+' giorni fa'};
     const dst=v=>CODE[v]?crest(v)+' '+esc(CODE[v]):v==='rinnovo'?'Rinnovo':esc(v==='estero'?'estero':String(v).charAt(0).toUpperCase()+String(v).slice(1));
-    document.getElementById('radio').innerHTML=(GR.size?'':'<p class="note">Nessuna voce di mercato nelle ultime 3 settimane.</p>')+[...GR.values()].map(({w,v})=>{v.sort((a,b)=>rmWhen(b)-rmWhen(a));const x=v[0],pl=w.p||null;
+    /* ordine (richiesta Jordi): i miei giocatori, poi ufficiali/rinnovi, trattative, voci, in fondo sfumate e smentite; poi più recenti */
+    const RK={ufficiale:1,rinnovo:1,trattativa:2,voce:3,sfumata:4,smentita:4};const GV=[...GR.values()];GV.forEach(g=>g.v.sort((a,b)=>rmWhen(b)-rmWhen(a)));
+    GV.sort((a,b)=>(a.w.k==='mio'?0:1)-(b.w.k==='mio'?0:1)||(RK[a.v[0].stato]||3)-(RK[b.v[0].stato]||3)||rmWhen(b.v[0])-rmWhen(a.v[0]));
+    document.getElementById('radio').innerHTML=(GR.size?'':'<p class="note">Nessuna voce di mercato nelle ultime 3 settimane.</p>')+GV.map(({w,v})=>{const x=v[0],pl=w.p||null;
      const tg=w.k==='mio'?'<span class="rs mio">TUO</span>':w.k==='sv'?'<span class="rs svx">SVINCOLATO</span>':w.k==='alt'?`<span class="rs">${esc(w.team)}</span>`:'';
      const T=new Map(),CK={};Object.entries(CODE).forEach(([k,c])=>{CK[nrm(c)]=k;CK[k]=k});CK.juve='juventus';
      for(const y of v){if(!y.verso||y.verso==='resta')continue;/* voci a mano: "Inter, Napoli e Juventus" = una squadra per chip; per squadra conta la voce più recente */
