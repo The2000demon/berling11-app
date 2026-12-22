@@ -877,6 +877,19 @@ def mercato_scadute(RM):
     return out
 
 
+def fonti_indipendenti(grp):
+    """Quante fonti indipendenti dicono la stessa cosa: siti diversi con titoli diversi (due siti che riprendono lo
+    stesso articolo, con quasi le stesse parole, contano una volta sola). grp = [(sito, titolo, stato)]."""
+    scelti = []
+    for sito, tit, _ in grp:
+        w = set(nrm(tit).split())
+        sito = nrm(sito or '')
+        if any(sito == s0 or len(w & w0) / max(1, len(w | w0)) > 0.6 for s0, w0 in scelti):
+            continue
+        scelti.append((sito, w))
+    return len(scelti)
+
+
 def mercato(d, L, items=None):
     """Colpi di mercato di Serie A da Google News (ultimi 3 giorni): li aggiunge a d['radiomercato'] (voci con
     "auto": true e "fid"), che la pagina mostra in Mercato > Radiomercato e come etichetta nel Listone.
@@ -906,14 +919,27 @@ def mercato(d, L, items=None):
             c = byn.get((nrm(surname(x['chi'])), x.get('club')), [])
             if len(c) == 1:
                 x['fid'] = c[0][0]
-    nuove = 0
+    # trattativa solo se confermata da almeno 2 fonti indipendenti (siti diversi, titoli diversi): altrimenti è una voce
+    for x in RM:
+        if x.get('auto') and x.get('stato') == 'trattativa' and (x.get('nf') or 0) < 2:
+            x['stato'] = 'voce'
+    escl = {nrm(a) for a in (d.get('allenatori') or {}).values()}
+    lette = []
     for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
-        res = mercato_assegna(it[0], rows, {nrm(a) for a in (d.get('allenatori') or {}).values()})
-        if not res:
-            continue
-        r, dest, st = res
+        res = mercato_assegna(it[0], rows, escl)
+        if res:
+            lette.append((it, res))
+    gruppi = {}
+    for it, (r, dest, st) in lette:
+        gruppi.setdefault((r[0], dest), []).append((it[1], it[0], st))
+    nuove = 0
+    for it, (r, dest, st) in lette:
+        grp = gruppi[(r[0], dest)]
+        nf = fonti_indipendenti(grp)
+        if st == 'trattativa' and fonti_indipendenti([g for g in grp if g[2] in ('trattativa', 'ufficiale')]) < 2:
+            st = 'voce'
         voce = {'chi': r[1], 'club': inv.get(r[3]), 'verso': dest, 'stato': st, 'testo': it[0][:160], 'fonte': it[3], 'sito': it[1][:40],
-                'data': it[2].strftime('%d/%m'), 'iso': it[2].isoformat(timespec='minutes'), 'fid': r[0], 'auto': True}
+                'data': it[2].strftime('%d/%m'), 'iso': it[2].isoformat(timespec='minutes'), 'fid': r[0], 'nf': nf, 'auto': True}
         old = next((x for x in RM if x.get('fid') == r[0] and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
         if old:
             if old.get('iso', '') > voce['iso'] or old.get('iso', '') == voce['iso'] and M_RANGO.get(st, 0) <= M_RANGO.get(old['stato'], 0):

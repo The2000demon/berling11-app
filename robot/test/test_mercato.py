@@ -68,6 +68,7 @@ L = {'p': rows}
 ora = A.now()
 d = {'radiomercato': [{'chi': 'Lucca', 'club': 'napoli', 'verso': 'Genoa', 'stato': 'voce', 'testo': 'x', 'data': ora.strftime('%d/%m')}]}
 it = [{'t': 'Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli', 's': 'x', 'd': ora - dt.timedelta(hours=5), 'l': ''},
+      {'t': 'Lucca-Genoa, trattativa avanzata: si tratta col Napoli sul prestito', 's': 'y', 'd': ora - dt.timedelta(hours=4), 'l': ''},
       {'t': 'Il Genoa vuole Lucca in prestito, interessa la formula', 's': 'x', 'd': ora - dt.timedelta(hours=1), 'l': ''}]
 A.mercato(d, L, items=it)
 au = [x for x in d['radiomercato'] if x.get('auto') and x['verso'] == 'genoa']
@@ -76,5 +77,12 @@ if not au or au[0]['stato'] != 'trattativa':
     err += 1; print('SBAGLIATO: la voce debole ha cancellato la trattativa', au)
 if not man or man[0].get('fid') != au[0].get('fid'):
     err += 1; print('SBAGLIATO: voce a mano senza fid del robot', man)
-print('mercato: errori %d su %d' % (err, len(CASI) + 2))
+# trattativa da una sola fonte (o due siti con lo stesso articolo) = solo voce
+d2 = {'radiomercato': []}
+it2 = [{'t': "Calciomercato Roma, il Fenerbahçe punta Castro: primi contatti con l'agente", 's': 'sito1', 'd': ora - dt.timedelta(hours=3), 'l': ''},
+       {'t': "Calciomercato Roma: il Fenerbahçe punta Castro, primi contatti con l'agente", 's': 'sito2', 'd': ora - dt.timedelta(hours=2), 'l': ''}]
+A.mercato(d2, L, items=it2)
+if not d2['radiomercato'] or d2['radiomercato'][0]['stato'] != 'voce':
+    err += 1; print('SBAGLIATO: trattativa senza seconda fonte indipendente', d2['radiomercato'])
+print('mercato: errori %d su %d' % (err, len(CASI) + 3))
 sys.exit(1 if err else 0)
