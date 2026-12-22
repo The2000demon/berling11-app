@@ -101,8 +101,8 @@ if not g or g[0]['stato'] != 'trattativa' or g[0]['nf'] != 2:
 # sfumata/smentita/rinnovo/ufficiale con una fonte sola = solo voce, per tutti gli stati
 n_extra += 1
 r = caso('sf', [('Lucca-Genoa, salta tutto: il Napoli non trova l accordo', 'a', 2)])
-if not r or r[0]['stato'] != 'voce':
-    err += 1; print('SBAGLIATO: sfumata con una fonte sola', r)
+if r:
+    err += 1; print('SBAGLIATO: sfumata con una fonte sola va tolta, non mostrata come voce', r)
 # voci scritte a mano: con una fonte sola diventano voce (Varela 7/12)
 n_extra += 1
 r = caso('man', [], [{'chi': 'Varela', 'club': 'monza', 'verso': 'Inter, Napoli, Juventus', 'stato': 'trattativa', 'testo': 'x', 'data': ora.strftime('%d/%m')}])
@@ -121,6 +121,39 @@ r = caso('uff', [('Lucca-Genoa, trattativa avanzata col Napoli sul prestito', 'G
 if not r or r[0]['stato'] != 'trattativa':
     err += 1; print('SBAGLIATO: sito ufficiale del club', r)
 
+# (revisione fonti v1) 1. anche le voci auto già salvate passano dalla regola
+n_extra += 1
+r = caso('vecchia', [], [{'chi': 'Lucca', 'club': 'napoli', 'verso': 'genoa', 'stato': 'trattativa', 'testo': 'x', 'fid': 1, 'auto': True,
+                          'f': [['a', 'Lucca-Genoa, trattativa avanzata', 'trattativa', ora.isoformat(timespec='minutes')]],
+                          'iso': ora.isoformat(timespec='minutes'), 'data': ora.strftime('%d/%m')}])
+if not r or r[0]['stato'] != 'voce':
+    err += 1; print('SBAGLIATO: voce auto salvata con una fonte resta trattativa', r)
+# 2. tante voci nuove non cancellano le 2 fonti della trattativa
+n_extra += 1
+r = caso('t2', [('Lucca-Genoa, trattativa avanzata col Napoli sul prestito', 'a', 30), ("Lucca, accordo vicino tra Genoa e Napoli per l'attaccante", 'b', 29)]
+         + [('Il Genoa vuole Lucca, idea numero %d per gennaio' % i, 's%d' % i, 20 - i) for i in range(9)])
+g = [x for x in r if x['verso'] == 'genoa']
+if not g or g[0]['stato'] != 'trattativa':
+    err += 1; print('SBAGLIATO: le voci nuove hanno cancellato le fonti della trattativa', [(x['stato'], x['nf']) for x in g])
+# 4. sfumata + smentita da due siti si sommano
+n_extra += 1
+r = caso('neg', [('Lucca-Genoa, trattativa avanzata col Napoli sul prestito', 'a', 30), ("Lucca, accordo vicino tra Genoa e Napoli per l'attaccante", 'b', 29),
+                 ('Lucca-Genoa, salta tutto: il Napoli non trova l accordo', 'c', 5), ('Il Napoli smentisce: nessuna trattativa col Genoa per Lucca', 'd', 4)])
+g = [x for x in r if x['verso'] == 'genoa']
+if not g or g[0]['stato'] not in ('sfumata', 'smentita'):
+    err += 1; print('SBAGLIATO: sfumata + smentita non sommate', [(x['stato'], x['nf']) for x in g])
+# 5. negazioni a mano con una fonte: tolte, non voce (Tresoldi, Retegui)
+n_extra += 1
+r = caso('negman', [], [{'chi': 'Retegui', 'club': 'atalanta', 'verso': 'Juventus', 'stato': 'smentita', 'testo': 'x', 'data': ora.strftime('%d/%m')}])
+if r:
+    err += 1; print('SBAGLIATO: smentita a mano con una fonte mostrata', r)
+# minori: "UFFICIALE: ..." letto
+n_extra += 1
+res = A.mercato_assegna('UFFICIALE: Lucca al Genoa', rows, escl)
+if not res or res[1] != 'genoa':
+    err += 1; print('SBAGLIATO: UFFICIALE: Lucca al Genoa', res)
+if A.N_UFF.search(A.nrm("Roma, si attende l'esito degli esami per Dybala")):
+    err += 1; print('SBAGLIATO: esito atteso conta come conferma')
 # NOTIZIE: infortuni e squalifiche certi solo con 2 fonti, fonte ufficiale o probabili
 def nt(storia, prima=None, ind=()):
     u = {}
@@ -142,5 +175,14 @@ for st_, att in NOT:
 n_extra += 1
 if nt([('a', 'Roma, Dybala si ferma: lesione', 'out')], ind=['x|roma'])['k'] != 'out':
     err += 1; print('SBAGLIATO: infortunio confermato dalle probabili')
+# 3. infortunio confermato + un solo "recuperato": resta fuori
+n_extra += 1
+pr0 = {'x|roma': {'k': 'out', 'k0': 'out', 'nf': 2, 't': 'Dybala ko, lesione', 's': 'a', 'd': ora.isoformat(), 'f': [['a', 'Dybala ko, lesione'], ['b', 'Roma, lesione per Dybala: un mese']]}}
+if nt([('c', 'Dybala recuperato, sarà convocato', 'ok')], prima=pr0)['k'] != 'out':
+    err += 1; print('SBAGLIATO: infortunio confermato annullato da un solo recuperato')
+n_extra += 1
+if nt([('a', 'Dybala ko, lesione', 'out'), ('b', 'Roma, lesione per Dybala: salta il Napoli', 'out'), ('c', 'Dybala in dubbio per il Napoli', 'dub')])['k'] != 'out':
+    err += 1; print('SBAGLIATO: out confermato poi "in dubbio" da un sito')
+
 print('mercato: errori %d su %d' % (err, len(CASI) + 3 + n_extra))
 sys.exit(1 if err else 0)

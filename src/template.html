@@ -1373,6 +1373,7 @@ function newsInj(items){const gioc=[],seen=new Set();for(const p of P){const cn=
     let f=((o&&(o.k0||o.k)===k&&o.f)||[]).concat(r&&(r.k0||r.k)===k&&r.f?r.f:[]);f.push([(it.src||'').slice(0,40),it.ti.slice(0,100)]);
     const seen=new Set();f=f.filter(x=>{const z=x[0]+'|'+x[1];if(seen.has(z))return false;seen.add(z);return true}).slice(-6);
     const nf=fontiInd(f),certa=nf>=2||f.some(x=>N_UFF.test(nrmN(x[1]))),ind=(DATA.ind_prob||[]).includes(key);
+    if((k==='ok'||k==='dub')&&!certa&&((o&&o.k==='out'&&!o.dc)||(r&&r.k==='out'&&!r.dc)))continue; // infortunio confermato: resta fuori finché il recupero non è confermato
     let kk=k,dc=0;if(k==='out'&&!certa&&!ind){kk='dub';dc=1}else if(k==='ok'&&!certa&&(k0p==='out'||ind)){kk='dub';dc=1}
     NINJ[key]={k:kk,k0:k,dc,nf,f,t:it.ti.slice(0,140),s:(it.src||'').slice(0,40),d:new Date(it.t).toISOString()}}}}
   try{localStorage.setItem('b11newsinj',JSON.stringify(NINJ))}catch(e){}
