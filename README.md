@@ -1,6 +1,6 @@
 # berling11-app
 
-Dati e aggiornamenti per l'app Android FantaAI (fantacalcio, lega Zio Ricky Enjoyers).
+Dati e aggiornamenti per l'app FantaBussola (prima FantaAI) (fantacalcio, lega Zio Ricky Enjoyers).
 
 - `index.html`: la pagina dell'app
 - `app.json`: partite della giornata e giocatori, per le notifiche live

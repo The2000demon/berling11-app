@@ -28,7 +28,7 @@ namespace FantaAI
                 var b = Program.Res("icon256.png");
                 if (b != null) { Directory.CreateDirectory(Store.Dir); File.WriteAllBytes(png, b); }
                 using (var k = Registry.CurrentUser.CreateSubKey(@"Software\Classes\AppUserModelId\" + AUMID))
-                { k.SetValue("DisplayName", "FantaAI"); if (b != null) k.SetValue("IconUri", png); k.SetValue("IconBackgroundColor", "FF2F7D31"); }
+                { k.SetValue("DisplayName", "FantaBussola"); if (b != null) k.SetValue("IconUri", png); k.SetValue("IconBackgroundColor", "FF2F7D31"); }
                 SetCurrentProcessExplicitAppUserModelID(AUMID);
                 notifier = ToastNotificationManager.CreateToastNotifier(AUMID);
                 return true;

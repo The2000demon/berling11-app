@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System;
 using System.Diagnostics;
 using System.IO;
@@ -11,9 +12,10 @@ namespace FantaAI
     static class Program
     {
         /// <summary>Numero di versione dell'app per PC: alzarlo a ogni nuovo FantaAI.exe (vedi exe.json nella repo).</summary>
-        public const int CODE = 7;
-        public const string VERSION = "1.6";
-        public const string NAME = "FantaAI";
+        public const int CODE = 8;
+        public const string VERSION = "1.7";
+        public const string NAME = "FantaAI";      // nome tecnico: cartelle, registro, processo, file di aggiornamento (NON cambiarlo)
+        public const string TITLE = "FantaBussola"; // nome che vede l'utente
         public static readonly string InstallDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", NAME);
         public static string InstalledExe { get { return Path.Combine(InstallDir, NAME + ".exe"); } }
         public static string SelfExe { get { return Assembly.GetExecutingAssembly().Location; } }
@@ -52,7 +54,7 @@ namespace FantaAI
             {
                 // Primo avvio dal file scaricato: copio FantaAI nella cartella programmi dell'utente e creo i collegamenti.
                 try { Install(); }
-                catch (Exception e) { MessageBox.Show("Non sono riuscito a installare FantaAI:\n" + e.Message + "\n\nApro comunque l'app da qui.", NAME); goto avvia; }
+                catch (Exception e) { MessageBox.Show("Non sono riuscito a installare " + TITLE + ":\n" + e.Message + "\n\nApro comunque l'app da qui.", TITLE); goto avvia; }
                 ShowEvent.Dispose(); ShowEvent = null;
                 Process.Start(new ProcessStartInfo(InstalledExe, "--first") { UseShellExecute = false });
                 return;
@@ -103,11 +105,11 @@ namespace FantaAI
             }
             string desk = Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory);
             string start = Environment.GetFolderPath(Environment.SpecialFolder.Programs);
-            Shortcut(Path.Combine(desk, NAME + ".lnk"));
-            Shortcut(Path.Combine(start, NAME + ".lnk"));
+            Shortcut(Path.Combine(desk, TITLE + ".lnk"));
+            Shortcut(Path.Combine(start, TITLE + ".lnk"));
             using (var k = Registry.CurrentUser.CreateSubKey(UNINST))
             {
-                k.SetValue("DisplayName", NAME); k.SetValue("DisplayVersion", VERSION); k.SetValue("Publisher", "FantaAI");
+                k.SetValue("DisplayName", TITLE); k.SetValue("DisplayVersion", VERSION); k.SetValue("Publisher", TITLE);
                 k.SetValue("DisplayIcon", InstalledExe); k.SetValue("InstallLocation", InstallDir);
                 k.SetValue("UninstallString", "\"" + InstalledExe + "\" --uninstall");
                 k.SetValue("NoModify", 1); k.SetValue("NoRepair", 1);
@@ -122,8 +124,17 @@ namespace FantaAI
         {
             try
             {
-                var links = new[] { Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), NAME + ".lnk"), Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), NAME + ".lnk") };
-                foreach (var l in links) if (File.Exists(l)) { try { File.Delete(l); } catch { } Shortcut(l); }
+                var dirs = new[] { Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), Environment.GetFolderPath(Environment.SpecialFolder.Programs) };
+                var links = new List<string>();
+                foreach (var d in dirs)
+                {
+                    // collegamento col vecchio nome (FantaAI.lnk): lo sostituisco con quello col nome nuovo
+                    string vecchio = Path.Combine(d, NAME + ".lnk"), nuovo = Path.Combine(d, TITLE + ".lnk");
+                    bool c = File.Exists(nuovo) || File.Exists(vecchio);
+                    if (File.Exists(vecchio)) try { File.Delete(vecchio); } catch { }
+                    if (c) { if (File.Exists(nuovo)) try { File.Delete(nuovo); } catch { } Shortcut(nuovo); links.Add(nuovo); }
+                }
+                try { using (var k = Registry.CurrentUser.OpenSubKey(UNINST, true)) if (k != null) { k.SetValue("DisplayName", TITLE); k.SetValue("Publisher", TITLE); k.SetValue("DisplayVersion", VERSION); } } catch { }
                 const uint PATHW = 0x0005, FLUSH = 0x1000;
                 SHChangeNotify(0x00002000, PATHW | FLUSH, InstalledExe, IntPtr.Zero); // SHCNE_UPDATEITEM
                 foreach (var l in links) if (File.Exists(l)) SHChangeNotify(0x00002000, PATHW | FLUSH, l, IntPtr.Zero);
@@ -143,7 +154,7 @@ namespace FantaAI
                 st.InvokeMember("TargetPath", BindingFlags.SetProperty, null, sc, new object[] { InstalledExe });
                 st.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, sc, new object[] { InstallDir });
                 st.InvokeMember("IconLocation", BindingFlags.SetProperty, null, sc, new object[] { InstalledExe + ",0" });
-                st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { "FantaAI - fantacalcio" });
+                st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { TITLE + " - fantacalcio" });
                 st.InvokeMember("Save", BindingFlags.InvokeMethod, null, sc, null);
             }
             catch { }
@@ -161,16 +172,17 @@ namespace FantaAI
 
         static void Uninstall()
         {
-            if (MessageBox.Show("Vuoi disinstallare FantaAI da questo PC?", NAME, MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
+            if (MessageBox.Show("Vuoi disinstallare " + TITLE + " da questo PC?", TITLE, MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
             foreach (var p in Process.GetProcessesByName(NAME)) { if (p.Id != Process.GetCurrentProcess().Id) try { p.Kill(); p.WaitForExit(3000); } catch { } }
             try { SetAutostart(false); } catch { }
             try { Registry.CurrentUser.DeleteSubKeyTree(UNINST, false); } catch { }
-            foreach (var f in new[] { Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), NAME + ".lnk"), Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), NAME + ".lnk") })
+            foreach (var d in new[] { Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), Environment.GetFolderPath(Environment.SpecialFolder.Programs) })
+                foreach (var f in new[] { Path.Combine(d, NAME + ".lnk"), Path.Combine(d, TITLE + ".lnk") })
                 try { File.Delete(f); } catch { }
             // Cancello app e dati dopo che questo processo si è chiuso.
             string cmd = "/c timeout /t 3 /nobreak >nul & rmdir /s /q \"" + InstallDir + "\" & rmdir /s /q \"" + Store.Dir + "\"";
             Process.Start(new ProcessStartInfo("cmd.exe", cmd) { CreateNoWindow = true, UseShellExecute = false, WorkingDirectory = Path.GetTempPath() });
-            MessageBox.Show("FantaAI è stata disinstallata.", NAME);
+            MessageBox.Show(TITLE + " è stata disinstallata.", TITLE);
         }
     }
 }
