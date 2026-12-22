@@ -1243,7 +1243,10 @@ def main():
     stato_p = os.path.join(SRC, 'data', 'robot_stato.json')
     st = json.load(open(stato_p)) if os.path.exists(stato_p) else {}
     ultima = st.get('build', 0)
-    ricostruisci = nuovo or (dati_cambiati and time.time() - ultima > 55 * 60) or st.get('in_sospeso') and time.time() - ultima > 55 * 60
+    # pagina cambiata (template/ctx/build pubblicati da un thread): si ricostruisce e firma subito, senza aspettare i dati
+    import hashlib
+    tpl_h = hashlib.sha1(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('template.html', 'ctx.js', 'build.py'))).hexdigest()[:12]
+    ricostruisci = nuovo or st.get('tpl') != tpl_h or (dati_cambiati and time.time() - ultima > 55 * 60) or st.get('in_sospeso') and time.time() - ultima > 55 * 60
     log('dati cambiati:', dati_cambiati, '| live cambiato:', live_cambiato, '| ricostruisco pagina:', bool(ricostruisci))
     if PROVA:
         print(json.dumps({'giornata': G, 'risultati': ris, 'partite': d['partite'][:3]}, ensure_ascii=False, indent=1))
@@ -1261,7 +1264,7 @@ def main():
         subprocess.run([sys.executable, os.path.join(SRC, 'make_data.py'), path, ROOT], check=True)
         import shutil
         shutil.copy(os.path.join(SRC, 'dist', 'index.html'), os.path.join(ROOT, 'index.html'))
-        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), 'listone': st.get('listone', 0), 'mercato': st.get('mercato', 0), **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
+        st = {'build': int(time.time()), 'giornata': G, 'allenatori': st.get('allenatori', 0), 'listone': st.get('listone', 0), 'mercato': st.get('mercato', 0), 'tpl': tpl_h, **({'leghe_prova': st['leghe_prova']} if st.get('leghe_prova') else {})}
     elif dati_cambiati:
         st['in_sospeso'] = True
     if ricostruisci or dati_cambiati:
