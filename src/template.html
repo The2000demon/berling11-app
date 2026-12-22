@@ -838,27 +838,27 @@ function lineupLive(st,bn,fp){let real=0,proj=0,played=0,subs=0,adj=0;const used
 function lnRow(o,diff){const p=o.p,L=o.sub?o.SL:o.L;const who=o.sub?`<s>${esc(p.nome)}</s> → ${esc(o.sub.nome)}`:esc(p.nome);
   const st=mState((o.sub||p).m);const val=L&&L.fv!=null?`<span title="voto ${fmt(L.v??L.fv)}">${fmt(L.fv)}</span>`:L&&L.sv?'s.v.':st==='pre'?`<small class="note">${esc(day((o.sub||p).m.ko))}</small>`:st==='live'?'<small class="note">in campo</small>':'—';
   return `<div class="ln${diff?' diff':''}"><span class="rl r${p.r}">${p.r}</span><span>${who}${L&&L.v!=null?` <small class="note">voto ${fmt(L.v)}</small>`:''}</span><span class="ic">${bi(L&&L.b)}</span><span class="vv">${val}</span></div>`}
-/* --- a giornata finita: quanto ci ha preso l'app e i punti persi che si potevano evitare (solo chi era già fuori prima del via, niente senno di poi) --- */
+/* --- a giornata finita: quanto ci ha preso l'app e i punti persi che si potevano evitare.
+   Niente senno di poi: consigliata e "chi era fuori" sono quelli salvati dal robot prima del via (DATA.consigliata), non ricalcolati dopo. --- */
 const fbVote=p=>{const L=p&&live[p.id];return L&&L.fv!=null&&!L.sv?L.fv:null};
-function fbRecap(){if(!DATA.partite.length||!DATA.partite.every(m=>mState(m)==='end'))return null;
-  const C=DATA.consigliata&&DATA.consigliata.g===DATA.giornata?DATA.consigliata:null;
-  const cst=C?C.titolari.map(i=>byId[i]).filter(Boolean):best.st,cbn=C?C.panchina.map(i=>byId[i]).filter(Boolean):best.bn;
-  const cons=lineupLive(cst,cbn,0).real;
+const fbDone=()=>{const S=DATA.partite.map(mState);if(S.includes('live'))return false;const now=Date.now();/* una partita rinviata di più di un giorno non blocca il riepilogo */
+  return S.filter(x=>x==='end').length>=Math.max(1,S.length-2)&&DATA.partite.every((m,i)=>S[i]==='end'||new Date(m.ko)-now>864e5)};
+function fbRecap(){if(!DATA.partite.length||!fbDone())return null;const C=DATA.consigliata&&DATA.consigliata.g===DATA.giornata?DATA.consigliata:null;
   const v={P:[],D:[],C:[],A:[]};P.forEach(p=>{const x=fbVote(p);if(x!=null)v[p.r].push(x)});for(const k in v)v[k].sort((a,b)=>b-a);const top=bestXI(v).v;
-  const real=DATA.salvata&&DATA.salvata.letta&&!DATA.salvata.auto;let mine=null,evit=0,who=[];
+  const cons=C?lineupLive(C.titolari.map(i=>byId[i]).filter(Boolean),C.panchina.map(i=>byId[i]).filter(Boolean),0).real:null;
+  const real=!!(DATA.salvata&&DATA.salvata.letta&&!DATA.salvata.auto);let mine=null,evit=null,who=[];
   if(real){mine=lineupLive(sv.st,sv.bn,0).real;
-    /* titolari già fuori prima del via (non nelle probabili o indisponibili) e senza voto: al loro posto il migliore disponibile per valore atteso, non per voto preso */
-    const st=sv.st.slice(),pool=P.filter(p=>!st.includes(p)&&!unav(p)&&p.p>=25);
-    st.forEach((p,i)=>{if(fbVote(p)!=null||!(unav(p)||p.p<25))return;const alt=pool.filter(q=>q.r===p.r).sort((a,b)=>b.ev-a.ev)[0];if(!alt)return;pool.splice(pool.indexOf(alt),1);st[i]=alt;who.push(p.nome)});
-    if(who.length){evit=Math.max(0,lineupLive(st,sv.bn.filter(b=>!st.includes(b)),0).real-mine)}}
+    if(C&&C.fuori){/* titolari già fuori o poco probabili prima del via e senza voto: al loro posto il migliore disponibile allora (per probabilità e valore atteso, non per voto preso) */
+      const F=new Set(C.fuori),st=sv.st.slice(),pool=P.filter(p=>!st.includes(p)&&!F.has(p.id));
+      st.forEach((p,i)=>{if(fbVote(p)!=null||!F.has(p.id))return;const alt=pool.filter(q=>q.r===p.r).sort((a,b)=>b.ev-a.ev)[0];if(!alt)return;pool.splice(pool.indexOf(alt),1);st[i]=alt;if(fbVote(alt)!=null)who.push(p.nome)});
+      evit=Math.max(0,lineupLive(st,sv.bn.filter(b=>!st.includes(b)),0).real-mine)}}
   return{cons,top,mine,evit,who,snap:!!C}}
-/* per il robot (robot/riepilogo.py): formazione consigliata prima del via, e riepilogo a fine giornata con i voti di Fantacalcio.it */
-function fbSnap(){return{g:DATA.giornata,modulo:best.mod,titolari:best.st.map(p=>p.id),panchina:best.bn.map(p=>p.id)}}
-function fbRecapFrom(fc){if(fc)Object.assign(FC.map,fc);applyFC();const R=fbRecap();return R&&{cons:R.cons,top:R.top,mine:R.mine,evit:Math.round(R.evit*10)/10,who:R.who,snap:R.snap}}
-/* a giornata finita i numeri della giornata (fatti, consigliata, massimo, evitabili) e la riga di stagione */
-function recapKpis(s){const R=fbRecap();if(!R)return null;const k=[[fmt(s.real)+gx(s.real),'fatti'],[fmt(R.cons)+gx(R.cons),'consigliata dall\'app'],[fmt(R.top)+gx(R.top),'il massimo possibile']];if(R.evit>=.5)k.push([fmt(R.evit),'persi evitabili']);
-  const H=Object.entries(DATA.riepilogo||{}).filter(([g,x])=>+g!==DATA.giornata&&x&&x.mine!=null&&x.cons!=null);H.push(R.mine!=null?[DATA.giornata,R]:null);const Hs=H.filter(Boolean);const w=Hs.filter(([g,x])=>x.cons>x.mine+.25).length;
-  return `<div class="kpis mk">${k.map(x=>`<div class="kpi"><b>${x[0]}</b><span>${esc(x[1])}</span></div>`).join('')}</div>${R.evit>=.5?`<p class="note">Erano fuori già prima del via: ${esc(R.who.join(', '))}.</p>`:''}${Hs.length>=2?`<p class="note">In stagione la consigliata ha fatto meglio della tua in ${w} giornat${w===1?'a':'e'} su ${Hs.length}.</p>`:''}`}
+/* per il robot (robot/riepilogo.py): prima del via salva consigliata (12 riserve, come su Leghe) e chi era fuori o poco probabile; a fine giornata calcola il riepilogo con i voti */
+function fbSnap(){return{g:DATA.giornata,modulo:best.mod,titolari:best.st.map(p=>p.id),panchina:best.bn.slice(0,12).map(p=>p.id),fuori:P.filter(p=>unav(p)||p.p<25).map(p=>p.id)}}
+function fbRecapFrom(fc){if(fc)Object.assign(FC.map,fc);applyFC();const R=fbRecap();return R&&{cons:R.cons,top:R.top,mine:R.mine,evit:R.evit==null?null:Math.round(R.evit*10)/10,who:R.who,snap:R.snap}}
+function recapKpis(s){const R=fbRecap();if(!R)return null;const k=[];const dl=x=>R.mine!=null?` <small class="note">${x-R.mine>=0?'+':''}${fmt(x-R.mine)}</small>`:'';
+  if(R.mine!=null)k.push([fmt(R.mine)+gx(R.mine),'fatti']);if(R.cons!=null)k.push([fmt(R.cons)+dl(R.cons),'formazione consigliata']);k.push([fmt(R.top)+dl(R.top),'formazione migliore']);if(R.evit!=null)k.push([fmt(R.evit),'persi evitabili']);
+  if(k.length<2)return null;return `<div class="kpis mk">${k.map(x=>`<div class="kpi"><b>${x[0]}</b><span>${esc(x[1])}</span></div>`).join('')}</div>${R.who.length&&R.evit>=.5?`<p class="note">Fuori o in dubbio già prima del via: ${esc(R.who.join(', '))}.</p>`:''}`}
 const LVIEW=()=>{try{return localStorage.getItem('b11lview')||'campo'}catch(e){return 'campo'}};
 function drawMyLive(){const s=lineupLive(sv.st,sv.bn,sv.r.fp);const on=started();const g=golsOf(s.real),gp=golsOf(s.proj);
   const opp=((DATA.lega||{}).abbinamenti||[]).find(a=>a.includes(DATA.lega.mia));const o=opp&&opp.find(x=>x!==DATA.lega.mia);

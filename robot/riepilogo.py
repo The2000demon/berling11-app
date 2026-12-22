@@ -31,7 +31,7 @@ def snapshot(d, html, log=print):
         return False
     s = _valuta(html, '() => fbSnap()', log=log)
     if not s or s.get('g') != d.get('giornata') or len(s.get('titolari') or []) != 11:
-        log('consigliata non salvata:', s)
+        log('consigliata non salvata:', s and s.get('g'))
         return False
     d['consigliata'] = s
     log('consigliata della giornata %s salvata (%s)' % (s['g'], s['modulo']))
@@ -40,11 +40,13 @@ def snapshot(d, html, log=print):
 
 def chiudi(d, live, html, log=print):
     g = str(d.get('giornata'))
-    if (d.get('riepilogo') or {}).get(g) or not os.path.exists(html) or not live.get('fc'):
+    if not os.path.exists(html) or not live.get('fc'):
         return False
     r = _valuta(html, 'fc => fbRecapFrom(fc)', live.get('fc'), log=log)
     if not r:
         log('riepilogo giornata %s non calcolato' % g)
+        return False
+    if (d.get('riepilogo') or {}).get(g) == r:
         return False
     d.setdefault('riepilogo', {})[g] = r
     log('riepilogo giornata %s: %s' % (g, json.dumps(r, ensure_ascii=False)))
