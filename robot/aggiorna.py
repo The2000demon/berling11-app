@@ -454,7 +454,7 @@ def highlights(partite, gia):
 # ---------------------------------------------------------------- notizie: infortuni e squalifiche
 # Stesse regole della pagina (src/template.html, newsKind): se cambiate qui, cambiate anche lì.
 _CL0 = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese'
-N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica)|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
+N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
 N_NEG = re.compile(r'\b(non (e|sara) (disponibile|convocato|recuperato|al meglio|in grado|a disposizione|tra i convocati|in campo)|non (ce la fa|recupera|convocat\w*|disponibil\w*|a disposizione|ci sara|gioca|giochera)|(rientr|torn)\w* (tra|a (fine |meta )?(\d+ )?(gennaio|febbraio|marzo|aprile|maggio)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
 N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|salta (il |l |la )?(' + _CL0 + r')|saltera|fuori (per (infortunio|squalifica|un mese|qualche|alcune|diverse|\d+)|fino|almeno)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
 N_DUB = re.compile(r'\b(infortunio|infortunat[oaie]|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b')
@@ -632,13 +632,13 @@ def notizie(d, items=None, prima=None):
             continue
         if quando > lim7:
             ultimo[key] = v
-    # una squalifica vale per una giornata: conta solo se è uscita dopo l'inizio della giornata precedente
-    ko = [parse_ko(m['ko']) for m in d.get('partite', []) if m.get('ko')]
-    if ko:
-        lim_sq = min(ko) - dt.timedelta(days=6)
-        for key in [k for k, v in ultimo.items() if v['k'] == 'out' and N_SQUAL.search(nrm(v['t']))]:
-            if dt.datetime.fromisoformat(ultimo[key]['d']) < lim_sq:
-                del ultimo[key]
+    # una squalifica vale per una giornata: conta solo se è uscita dopo la partita precedente del club
+    # (d['ko_prec'] = {club: orario}, salvato al cambio giornata: vale anche con soste e turni infrasettimanali)
+    kp = d.get('ko_prec') or {}
+    for key in [k for k, v in ultimo.items() if v['k'] == 'out' and N_SQUAL.search(nrm(v['t']))]:
+        lim = kp.get(key.split('|')[-1])
+        if lim and dt.datetime.fromisoformat(ultimo[key]['d']) < parse_ko(lim):
+            del ultimo[key]
     out = dict(sorted(ultimo.items()))
     log('notizie: %d titoli letti, %d giocatori segnalati' % (len(items), sum(v['k'] != 'ok' for v in out.values())))
     return out, len(items)
@@ -716,8 +716,8 @@ M_QUASI = re.compile(r'\b(visite mediche|accordo raggiunto|accordo totale|accord
 # serve una parola di mercato; le cronache di partita no ("formazione ufficiale", "firma il gol", "arriva la Lazio")
 M_MKT = re.compile(r'\b(calciomercato|mercato|acquist\w*|cession\w*|trasferiment\w*|prestito|titolo definitivo|diritto di riscatto|obbligo di riscatto|visite mediche|ingaggi\w*|contratto|nuovo giocatore|accordo|affare|colpo|firma (con|per|fino)|ha firmato|benvenuto)\b')
 M_PARTITA = re.compile(r'\b(gol|formazion\w*|contro|sfida|panchina|vittoria|sconfitta|pareggio|partita|probabili|in campo|titolare|derby|giornata|risultato|highlights|pagelle|voti|non per|ma non)\b')
-M_DA = re.compile(r'\b(ex|dal|dalla|dall|dallo|lascia( la| il| l| lo)?|via (dal|dalla|dall)) (' + _CL + r')\b')
-M_VIA = re.compile(r'\b(lascia|addio|ceduto|saluta|va in|vola in|all estero|in premier|in liga|in bundesliga|in ligue 1|in arabia|in mls|in turchia)\b')
+M_DA = re.compile(r'(?<!passo )(?<!vicino )\b(ex|dal|dalla|dall|dallo|lascia( la| il| l| lo)?|via (dal|dalla|dall)) (' + _CL + r')\b')
+M_VIA = re.compile(r'\b(lascia|addio|ceduto|saluta|passaggio (al|alla|all)|cession\w*|va in|vola in|all estero|in premier|in liga|in bundesliga|in ligue 1|in arabia|in mls|in turchia)\b')
 
 
 def mercato_assegna(titolo, rows):
@@ -972,6 +972,18 @@ def ult5_da_fc(d, fc):
     return n
 
 
+def ko_prec(d):
+    """{club: orario della sua partita nella giornata d} (in UTC), per sapere quali squalifiche sono già scontate."""
+    out = {}
+    for m in d.get('partite', []):
+        if m.get('ko'):
+            t = parse_ko(m['ko'])
+            t = (t if t.tzinfo else t.replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))).astimezone(dt.timezone.utc)
+            for c in (m['casa'], m['trasf']):
+                out[c] = t.isoformat(timespec='minutes')
+    return out
+
+
 def nuova_giornata(d, pr, ev):
     """Crea gW.json partendo dall'ultima giornata: partite nuove, live azzerato, abbinamenti di lega."""
     W = pr['giornata']
@@ -986,6 +998,7 @@ def nuova_giornata(d, pr, ev):
         log('nuova giornata %d: orari mancanti su ESPN, rimando' % W)
         return None
     n['partite'] = sorted(part, key=lambda x: x['ko'])
+    n['ko_prec'] = ko_prec(d)
     n['live'], n['risultati'] = {}, {}
     n.pop('highlights', None)
     L = n.get('lega', {})
@@ -1086,8 +1099,13 @@ def main():
     except Exception as e:
         log('mercato/listone non applicati:', e)
     # probabili dopo il listone: chi ha cambiato club prende le probabilità del club nuovo
+    # letture riuscite (al giorno, per non cambiare i dati a ogni giro): la pagina avvisa solo se una fonte non risponde da giorni
+    lett = d.setdefault('letture', {})
+    oggi_l = it_time(now())[:10]
     if pr and pr['giornata'] == G:
         applica_probabili(d, pr, iniziate)
+    if pr:
+        lett['probabili'] = oggi_l
     if not d.get('allenatori') or time.time() - st0.get('allenatori', 0) > 12 * 3600:
         try:
             al = allenatori({c for m in d['partite'] for c in (m['casa'], m['trasf'])})
@@ -1108,6 +1126,7 @@ def main():
         ni, n_tit = notizie(d, prima=d.get('news_inf'))
         if n_tit:
             news_inf = ni
+            lett['notizie'] = oggi_l
             if ni != d.get('news_inf'):
                 log('notizie cambiate:', {k: v['k'] for k, v in ni.items() if v['k'] != 'ok'})
                 d['news_inf'] = ni
@@ -1122,6 +1141,7 @@ def main():
             lp_ = os.path.join(SRC, 'data', 'seriea_giocatori.json')
             vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
             nuovo_l = listone(stag)
+            lett['listone'] = oggi_l
             if nuovo_l['p'] != vecchio.get('p') or nuovo_l['cols'] != vecchio.get('cols'):
                 nuovo_l['agg'] = it_time(oggi)[:10]
                 listone_cambiato = True
