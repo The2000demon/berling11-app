@@ -940,6 +940,38 @@ def chiudi_giornata_lega(d, live):
     return True
 
 
+def ult5_da_fc(d, fc):
+    """A giornata finita aggiunge l'ultima partita a "Ultime 5" (ult5) e ai voti (voti5) di rosa e svincolati, dai
+    voti di Fantacalcio.it (live/gNN.json "fc"). T = titolare (T70 se uscito), E = entrato, S2 = fuori per
+    infortunio, S3 = squalificato, S4 = non entrato. Così gol, presenze e forma non restano fermi."""
+    if len(fc or {}) < 150 or (d.get('ult5_g') or 0) >= d['giornata']:
+        return 0
+    d['ult5_g'] = d['giornata']
+    def tok(p):
+        x = fc.get(p['club'] + '|' + pnrm(p['nome']))
+        if not x:
+            st = (p.get('stato') or '')
+            n = (p.get('news') or '').lower()
+            return ('S3' if 'squalific' in n else 'S2' if st == 'out' and 'infortun' in n else 'S4'), '-'
+        b = x.get('b') or []
+        t = 'E25' if 'entrato' in b else 'T70' if 'uscito' in b else 'T90'
+        if x.get('sv') or x.get('v') is None:
+            return t, '-'
+        f = lambda v: ('%g' % v).replace('.', ',')
+        return t, '%s/%s' % (f(x['v']), f(x['fv'] if x.get('fv') is not None else x['v']))
+    n = 0
+    for p in d.get('giocatori', []) + d.get('svincolati', []):
+        t, v = tok(p)
+        u = (p.get('ult5') or '').split()
+        w = (p.get('voti5') or '').split()
+        w += ['-'] * (len(u) - len(w))
+        p['ult5'] = ' '.join((u + [t])[-5:])
+        p['voti5'] = ' '.join((w + [v])[-5:])
+        n += 1
+    log('ultime 5 aggiornate per %d giocatori' % n)
+    return n
+
+
 def nuova_giornata(d, pr, ev):
     """Crea gW.json partendo dall'ultima giornata: partite nuove, live azzerato, abbinamenti di lega."""
     W = pr['giornata']
@@ -1025,7 +1057,9 @@ def main():
         try:
             lp0 = os.path.join(ROOT, 'live', 'g%d.json' % G)
             if os.path.exists(lp0):
-                chiudi_giornata_lega(d, json.load(open(lp0, encoding='utf-8')))
+                live0 = json.load(open(lp0, encoding='utf-8'))
+                chiudi_giornata_lega(d, live0)
+                ult5_da_fc(d, live0.get('fc'))
         except Exception as e:
             log('classifica lega non chiusa:', e)
         n = nuova_giornata(d, pr, ev)

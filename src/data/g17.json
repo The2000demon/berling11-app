@@ -5892,8 +5892,8 @@
    "xg": 0,
    "xa": 0,
    "tit": 88,
-   "ult5": "S2 S2 T90 T90 T90",
-   "voti5": "- - 7/6 6/6 6/5",
+   "ult5": "T90 T90 T90 T90 T90",
+   "voti5": "7/6 6/6 6/5 5,5/3 5,5/2,5",
    "fid": 5841
   },
   {
@@ -5916,7 +5916,7 @@
    "xa": 0,
    "tit": 90,
    "ult5": "T90 T90 T90 T90 T90",
-   "voti5": "6,5/4,5 7,5/7,5 6,5/4,5 4,5/3,5 6,5/3,5",
+   "voti5": "6,5/4,5 4,5/3,5 6,5/3,5 6/7 6,5/5,5",
    "fid": 4360
   },
   {
@@ -5938,8 +5938,8 @@
    "xg": 0,
    "xa": 0,
    "tit": 10,
-   "ult5": "T90 S2 S4 S4 S4",
-   "voti5": "6/4 - - - -",
+   "ult5": "S4 S4 S4 S4 S4",
+   "voti5": "- - - - -",
    "fid": 610
   },
   {
@@ -5961,8 +5961,8 @@
    "xg": 0.6,
    "xa": 1.4,
    "tit": 81,
-   "ult5": "T84 T76 T90 T70 S4",
-   "voti5": "6/6 7,5/10,5 6,5/6,5 7/7 -",
+   "ult5": "T90 T70 S4 T70 T90",
+   "voti5": "6,5/6,5 7/7 - 5,5/5 5/5",
    "fid": 4807
   },
   {
@@ -5984,8 +5984,8 @@
    "xg": 0.3,
    "xa": 1.7,
    "tit": 76,
-   "ult5": "T82 T73 T90 T90 T90",
-   "voti5": "6,5/6,5 5,5/5,5 7/9 6,5/6,5 4,5/4,5",
+   "ult5": "T90 T90 T90 E25 E25",
+   "voti5": "7/9 6,5/6,5 4,5/4,5 6/6 6,5/7",
    "fid": 6727
   },
   {
@@ -6007,8 +6007,8 @@
    "xg": 1,
    "xa": 0.2,
    "tit": 65,
-   "ult5": "S4 S4 T90 T90 T66",
-   "voti5": "- - 6,5/6,5 6,5/6,5 6/6",
+   "ult5": "T90 T90 T66 E25 S4",
+   "voti5": "6,5/6,5 6,5/6,5 6/6 5,5/5,5 -",
    "fid": 6320
   },
   {
@@ -6030,8 +6030,8 @@
    "xg": 0.2,
    "xa": 2.9,
    "tit": 76,
-   "ult5": "T90 T90 T90 S4 T90",
-   "voti5": "6,5/6,5 5,5/5,5 5/4,5 - 6,5/6,5",
+   "ult5": "T90 S4 T90 T90 T90",
+   "voti5": "5/4,5 - 6,5/6,5 6,5/7 5,5/6,5",
    "fid": 5862
   },
   {
@@ -6053,8 +6053,8 @@
    "xg": 0.3,
    "xa": 0.3,
    "tit": 68,
-   "ult5": "T72 T89 S4 T90 S4",
-   "voti5": "6/5,5 5/5 - 6/6 -",
+   "ult5": "S4 T90 S4 T90 T70",
+   "voti5": "- 6/6 - 5/5 6,5/7,5",
    "fid": 6042
   },
   {
@@ -6076,8 +6076,8 @@
    "xg": 0.4,
    "xa": 1.4,
    "tit": 70,
-   "ult5": "T90 T90 E10 T61 T83",
-   "voti5": "5/5 5,5/5,5 - 6/6 5/5",
+   "ult5": "E10 T61 T83 T90 S4",
+   "voti5": "- 6/6 5/5 6,5/7,5 -",
    "fid": 4994
   },
   {
@@ -6099,8 +6099,8 @@
    "xg": 0.5,
    "xa": 0.2,
    "tit": 66,
-   "ult5": "T90 E15 T87 T90 T90",
-   "voti5": "4/4 5,5/5,5 6/6 6,5/6,5 4,5/2,5",
+   "ult5": "T87 T90 T90 S4 T90",
+   "voti5": "6/6 6,5/6,5 4,5/2,5 - 7/7",
    "fid": 4263
   },
   {
@@ -6122,7 +6122,7 @@
    "xg": 0,
    "xa": 0,
    "tit": 42,
-   "ult5": "S2 S4 S2 S2 S2",
+   "ult5": "S2 S2 S2 S4 S4",
    "voti5": "- - - - -",
    "fid": 2188
   },
@@ -6145,8 +6145,8 @@
    "xg": 4.3,
    "xa": 3.3,
    "tit": 84,
-   "ult5": "T55 S2 S2 T70 T76",
-   "voti5": "6/6 - - 7/9 7/10",
+   "ult5": "S2 T70 T76 T70 T70",
+   "voti5": "- 7/9 7/10 7/11 6,5/9",
    "fid": 632
   },
   {
@@ -6168,8 +6168,8 @@
    "xg": 1.9,
    "xa": 1.7,
    "tit": 73,
-   "ult5": "T67 T75 T80 T89 T90",
-   "voti5": "6/9 5,5/5,5 7/10 7/8 5/5",
+   "ult5": "T80 T89 T90 T70 T70",
+   "voti5": "7/10 7/8 5/5 6,5/9 7/7,5",
    "fid": 2766
   },
   {
@@ -6191,8 +6191,8 @@
    "xg": 3.5,
    "xa": 0.2,
    "tit": 63,
-   "ult5": "S2 E7 T90 T90 T83",
-   "voti5": "- - 6,5/9,5 5/2 6,5/9",
+   "ult5": "T90 T90 T83 T70 T70",
+   "voti5": "6,5/9,5 5/2 6,5/9 6/6 6/8,5",
    "fid": 1850
   },
   {
@@ -6214,8 +6214,8 @@
    "xg": 1.4,
    "xa": 0.8,
    "tit": 61,
-   "ult5": "E31 E25 E6 E2 E8",
-   "voti5": "6/6 6,5/6,5 - - -",
+   "ult5": "E6 E2 E8 E25 E25",
+   "voti5": "- - - - 5,5/5,5",
    "fid": 6190
   },
   {
@@ -6237,8 +6237,8 @@
    "xg": 2.9,
    "xa": 1.2,
    "tit": 63,
-   "ult5": "T90 E9 E57 T90 T90",
-   "voti5": "5/5 - 7/10 7/10 5,5/5",
+   "ult5": "E57 T90 T90 T70 S4",
+   "voti5": "7/10 7/10 5,5/5 5/5 -",
    "fid": 7070
   },
   {
@@ -6260,8 +6260,8 @@
    "xg": 0.8,
    "xa": 0.8,
    "tit": 65,
-   "ult5": "E13 T65 T45 E44 T76",
-   "voti5": "7/8 6,5/7,5 6/6 6/6 6,5/6",
+   "ult5": "T45 E44 T76 S2 T70",
+   "voti5": "6/6 6/6 6,5/6 - -",
    "fid": 7625
   },
   {
@@ -6283,8 +6283,8 @@
    "xg": 1.5,
    "xa": 1,
    "tit": 77,
-   "ult5": "T46 T78 T90 T90 T90",
-   "voti5": "5,5/5,5 6/6 6,5/6,5 5,5/5,5 6,5/6,5",
+   "ult5": "T90 T90 T90 T90 T70",
+   "voti5": "6,5/6,5 5,5/5,5 6,5/6,5 6/7 6,5/6,5",
    "fid": 4973
   },
   {
@@ -6306,8 +6306,8 @@
    "xg": 0.9,
    "xa": 1,
    "tit": 63,
-   "ult5": "S2 S2 S4 E31 S4",
-   "voti5": "- - - 5,5/5,5 -",
+   "ult5": "S4 E31 S4 T70 T70",
+   "voti5": "- 5,5/5,5 - 6/5,5 6,5/6",
    "fid": 6666
   },
   {
@@ -6329,8 +6329,8 @@
    "xg": 12.9,
    "xa": 0.8,
    "tit": 92,
-   "ult5": "T59 T76 T90 T46 E44",
-   "voti5": "7/10 6,5/7,5 9/21 7,5/11,5 5/1,5",
+   "ult5": "T90 T46 E44 T90 T70",
+   "voti5": "9/21 7,5/11,5 5/1,5 7/10 5/5",
    "fid": 5585
   },
   {
@@ -6352,8 +6352,8 @@
    "xg": 2.8,
    "xa": 2.3,
    "tit": 84,
-   "ult5": "T80 T65 T63 T74 S2",
-   "voti5": "7/8 5/5 6/6 6/6 -",
+   "ult5": "T63 T74 S2 S4 T70",
+   "voti5": "6/6 6/6 - - 5,5/5,5",
    "fid": 6204
   },
   {
@@ -6375,8 +6375,8 @@
    "xg": 1.8,
    "xa": 0.1,
    "tit": 67,
-   "ult5": "S2 E31 E5 E24 E26",
-   "voti5": "- 6/6 - 5,5/5,5 6,5/6,5",
+   "ult5": "E5 E24 E26 S4 E25",
+   "voti5": "- 5,5/5,5 6,5/6,5 - 7/11",
    "fid": 4359
   },
   {
@@ -6398,8 +6398,8 @@
    "xg": 2.3,
    "xa": 0.1,
    "tit": 61,
-   "ult5": "E13 E4 E24 E22 E2",
-   "voti5": "6/6 - 6/6 5,5/5,5 6/7",
+   "ult5": "E24 E22 E2 E25 E25",
+   "voti5": "6/6 5,5/5,5 6/7 - 5,5/5,5",
    "fid": 5694
   },
   {
@@ -6421,8 +6421,8 @@
    "xg": 0,
    "xa": 0.1,
    "tit": 35,
-   "ult5": "E23 S4 S4 S4 E7",
-   "voti5": "5,5/5,5 - - - -",
+   "ult5": "S4 S4 E7 S4 S4",
+   "voti5": "- - - - -",
    "fid": 5918
   },
   {
@@ -6444,8 +6444,8 @@
    "xg": 4.6,
    "xa": 0.6,
    "tit": 87,
-   "ult5": "T90 T90 T87 T71 T84",
-   "voti5": "5,5/5,5 5,5/5,5 5/5 5,5/5,5 5,5/5,5",
+   "ult5": "T87 T71 T84 T90 T90",
+   "voti5": "5/5 5,5/5,5 5,5/5,5 5,5/5,5 7/9,5",
    "fid": 7484
   }
  ],
@@ -6509,8 +6509,8 @@
    "nota": "12 gol, secondo marcatore della Serie A. Noie muscolari in settimana.",
    "top": 4,
    "merc": "Il più forte ma il più rischioso: il Monza valuta offerte da 25 milioni a gennaio. Su di lui ci sono Napoli e Juve, ma anche Tottenham e Brighton (Calcionews24 16/11, TMW 03/12).",
-   "ult5": "T71 T90 T90 T90 T90",
-   "voti5": "7/10 5,5/5,5 8/14 5,5/5,5 8/11",
+   "ult5": "T90 T90 T90 T70 T70",
+   "voti5": "8/14 5,5/5,5 8/11 6/6 7/10,5",
    "fid": 7523
   },
   {
@@ -6532,8 +6532,8 @@
    "nota": "Titolare nel tridente della capolista. 6 gol e 5 assist.",
    "top": 1,
    "merc": "Resta: Lotito chiede 25-30 milioni a chi lo cerca dalla Premier, e a gennaio dalla Lazio dovrebbero partire Cataldi e Cancellieri, non lui (TMW 09/12).",
-   "ult5": "T90 T90 T83 T70 T66",
-   "voti5": "6,5/7,5 6,5/7,5 7,5/13,5 5/5 6,5/7,5",
+   "ult5": "T83 T70 T66 T90 T70",
+   "voti5": "7,5/13,5 5/5 6,5/7,5 7/10 6/6",
    "fid": 6556
   },
   {
@@ -6555,8 +6555,8 @@
    "nota": "Prima punta e primo rigorista del Genoa.",
    "top": 3,
    "merc": "Ha offerte da club più grandi ma decide il Genoa, che punta a tenerlo fino a fine stagione (TMW e FantaMaster 11/11).",
-   "ult5": "T86 T90 T83 T66 T90",
-   "voti5": "7/10 5,5/5,5 7,5/13,5 5,5/5,5 6/6",
+   "ult5": "T83 T66 T90 T90 T90",
+   "voti5": "7,5/13,5 5,5/5,5 6/6 5/5 6/6",
    "fid": 7600
   },
   {
@@ -6578,8 +6578,8 @@
    "nota": "Titolare nel Frosinone, sesto con 32 gol fatti.",
    "top": 5,
    "merc": "Resta: il Frosinone chiede 25 milioni e lo darebbe solo a una squadra che gioca in Europa (TMW 06/11).",
-   "ult5": "T90 T90 T90 T90 T90",
-   "voti5": "7,5/10,5 6/6 5,5/5,5 7/7 7,5/10,5",
+   "ult5": "T90 T90 T90 T70 T70",
+   "voti5": "5,5/5,5 7/7 7,5/10,5 7,5/11,5 5/5",
    "fid": 6530
   },
   {
@@ -6599,8 +6599,8 @@
    "p": 90,
    "rig": 3,
    "nota": "4 gol in 216 minuti, ora è la prima punta titolare.",
-   "ult5": "S4 E19 S4 T82 T69",
-   "voti5": "- 6/6 - 8/17 7,5/11,5",
+   "ult5": "S4 T82 T69 T70 T70",
+   "voti5": "- 8/17 7,5/11,5 5,5/5,5 4,5/4",
    "fid": 7612
   },
   {
@@ -6622,8 +6622,8 @@
    "nota": "Titolare nel Monza.",
    "top": 10,
    "merc": "Nessuna voce di mercato, titolare nel Monza.",
-   "ult5": "E44 T61 T67 T69 T74",
-   "voti5": "6,5/6,5 6,5/6,5 7,5/10,5 5,5/5,5 7/7",
+   "ult5": "T67 T69 T74 T70 T70",
+   "voti5": "7,5/10,5 5,5/5,5 7/7 5,5/5 6/6",
    "fid": 7546
   },
   {
@@ -6645,8 +6645,8 @@
    "nota": "Esterno titolare della Lazio: 5 gol.",
    "top": 2,
    "merc": "Resta: la Lazio lo considera incedibile a gennaio e tratta il rinnovo fino al 2031 (Affaritaliani 29/11).",
-   "ult5": "T90 T90 T78 T82 T76",
-   "voti5": "7,5/10,5 6,5/6,5 6,5/7,5 7/10 6,5/6,5",
+   "ult5": "T78 T82 T76 T70 T70",
+   "voti5": "6,5/7,5 7/10 6,5/6,5 7/8 8/12",
    "fid": 6398
   },
   {
@@ -6666,8 +6666,8 @@
    "p": 55,
    "rig": 0,
    "nota": "6 gol in 498 minuti, ma è in ballottaggio con Hutchinson.",
-   "ult5": "E7 T61 E39 E17 E33",
-   "voti5": "- 7/10 7/9,5 6/6 6,5/6,5",
+   "ult5": "E39 E17 E33 E25 T70",
+   "voti5": "7/9,5 6/6 6,5/6,5 6/6 5,5/5,5",
    "fid": 6618
   },
   {
@@ -6689,8 +6689,8 @@
    "nota": "Sempre titolare, secondo rigorista e tiratore di punizioni.",
    "top": 9,
    "merc": "Appena riscattato dal Werder con un contratto di 4 anni, nessuna voce di cessione.",
-   "ult5": "T67 T65 T74 T90 T78",
-   "voti5": "6,5/6,5 6/6 5,5/5,5 6/6 6,5/6,5",
+   "ult5": "T74 T90 T78 T70 T90",
+   "voti5": "5,5/5,5 6/6 6,5/6,5 6,5/9,5 6/9",
    "fid": 7551
   },
   {
@@ -6710,8 +6710,8 @@
    "p": 60,
    "rig": 0,
    "nota": "7 assist, primo in Serie A a pari merito.",
-   "ult5": "T75 T90 T74 T82 T68",
-   "voti5": "5,5/5,5 6,5/6,5 7/9 7/9 6,5/6,5",
+   "ult5": "T74 T82 T68 T90 T70",
+   "voti5": "7/9 7/9 6,5/6,5 7/7 6,5/7,5",
    "fid": 5422
   },
   {
@@ -6731,8 +6731,8 @@
    "p": 45,
    "rig": 0,
    "nota": "Alterna titolarità e panchina.",
-   "ult5": "T63 T86 E45 T90 E14",
-   "voti5": "7,5/11 7/10 5,5/5,5 5,5/5,5 6/6",
+   "ult5": "E45 T90 E14 E25 S4",
+   "voti5": "5,5/5,5 5,5/5,5 6/6 5,5/5,5 -",
    "fid": 6827
   },
   {
@@ -6752,8 +6752,8 @@
    "p": 85,
    "rig": 0,
    "nota": "Titolare nell'Atalanta.",
-   "ult5": "E28 T76 T68 T90 T83",
-   "voti5": "5,5/5,5 6/6 6,5/9,5 6,5/9,5 6/6",
+   "ult5": "T68 T90 T83 T70 T70",
+   "voti5": "6,5/9,5 6,5/9,5 6/6 7/10,5 5,5/5,5",
    "fid": 4479
   },
   {
@@ -6775,8 +6775,8 @@
    "nota": "Titolare fisso nel Bologna.",
    "top": 7,
    "merc": "Nessuna voce di mercato, titolare fisso con Palladino.",
-   "ult5": "T74 T90 T90 T90 T90",
-   "voti5": "7/9,5 6/6 5,5/5,5 6,5/6,5 7,5/10",
+   "ult5": "T90 T90 T90 T70 S4",
+   "voti5": "5,5/5,5 6,5/6,5 7,5/10 7/6,5 -",
    "fid": 5298
   },
   {
@@ -6796,8 +6796,8 @@
    "p": 90,
    "rig": 2,
    "nota": "Titolare, secondo rigorista del Genoa.",
-   "ult5": "T86 T62 T74 T56 T76",
-   "voti5": "8/12 6/6 6,5/7,5 5/5 7,5/10,5",
+   "ult5": "T74 T56 T76 T70 T70",
+   "voti5": "6,5/7,5 5/5 7,5/10,5 5/5 5,5/5,5",
    "fid": 4970
   },
   {
@@ -6819,8 +6819,8 @@
    "nota": "Sempre titolare, 2 gol e 3 assist.",
    "top": 6,
    "merc": "Resta: ha appena rinnovato fino al 2030 (TMW 26/11).",
-   "ult5": "T62 T90 T84 T90 T90",
-   "voti5": "5,5/5,5 7/8 6/6 6,5/6 7,5/8",
+   "ult5": "T84 T90 T90 T70 T70",
+   "voti5": "6/6 6,5/6 7,5/8 6/6 5/4,5",
    "fid": 6821
   },
   {
@@ -6843,7 +6843,7 @@
    "top": 8,
    "merc": "Nessuna voce di mercato, sempre titolare.",
    "ult5": "T90 T90 T90 T90 T90",
-   "voti5": "6/5,5 5,5/5,5 6,5/6,5 5/5 7,5/11,5",
+   "voti5": "6,5/6,5 5/5 7,5/11,5 5,5/5,5 6,5/6,5",
    "fid": 7485
   },
   {
@@ -6863,8 +6863,8 @@
    "p": 90,
    "rig": 0,
    "nota": "Titolare a destra nella Roma di Gasperini.",
-   "ult5": "S4 S4 T56 T90 E76",
-   "voti5": "- - 6,5/7,5 6,5/6,5 6,5/6,5",
+   "ult5": "T56 T90 E76 T70 T70",
+   "voti5": "6,5/7,5 6,5/6,5 6,5/6,5 5,5/5,5 5/5",
    "fid": 7599
   },
   {
@@ -6884,8 +6884,8 @@
    "p": 90,
    "rig": 0,
    "nota": "Centrale titolare della miglior difesa.",
-   "ult5": "T75 T90 S4 T90 T90",
-   "voti5": "6/6 6/6 - 7,5/10,5 6/6",
+   "ult5": "S4 T90 T90 T90 T90",
+   "voti5": "- 7,5/10,5 6/6 6/5,5 6/6",
    "fid": 7012
   },
   {
@@ -6905,8 +6905,8 @@
    "p": 90,
    "rig": 0,
    "nota": "Terzino titolare.",
-   "ult5": "S4 T71 T90 T90 T90",
-   "voti5": "- 6/5,5 5/4,5 7/7 6,5/9,5",
+   "ult5": "T90 T90 T90 T90 T90",
+   "voti5": "5/4,5 7/7 6,5/9,5 6,5/6,5 5/5",
    "fid": 6238
   }
  ],
@@ -7681,5 +7681,6 @@
    "s": "FantaMaster",
    "d": "2026-12-22T11:10+00:00"
   }
- }
+ },
+ "ult5_g": 16
 }
