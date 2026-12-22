@@ -1636,7 +1636,7 @@
    "5687": "s55",
    "5695": "s55",
    "5701": "s90",
-   "5734": "s90",
+   "5734": "r0",
    "5735": "s60",
    "5792": "s55",
    "5800": "r50",
@@ -1846,7 +1846,7 @@
    "6191": "s90",
    "6398": "s90",
    "6556": "s90",
-   "632": "s90",
+   "632": "r0",
    "7534": "r1",
    "6319": "s60",
    "2263": "r30",
@@ -1864,7 +1864,7 @@
    "7048": "r1",
    "6631": "r50",
    "6190": "r60",
-   "22": "r50",
+   "22": "r0",
    "2188": "r25",
    "7580": "r0",
    "2296": "r25",
@@ -1925,7 +1925,7 @@
    "7536": "r55",
    "7213": "r50",
    "7554": "r55",
-   "5365": "s90",
+   "5365": "r0",
    "4378": "r50",
    "7175": "r60",
    "6294": "s90",
@@ -1934,7 +1934,7 @@
    "7625": "r0",
    "6403": "r5",
    "158": "r1",
-   "7410": "s80",
+   "7410": "r0",
    "6827": "r60",
    "5694": "r55",
    "7255": "r0",
@@ -2029,7 +2029,7 @@
    "7260": "s90",
    "4925": "s60",
    "7146": "s90",
-   "7477": "s90",
+   "7477": "r0",
    "7485": "s90",
    "7546": "s90",
    "5882": "r60",
@@ -2077,7 +2077,7 @@
    "7652": "r15",
    "6415": "s90",
    "6238": "s90",
-   "5757": "r60",
+   "5757": "r0",
    "4952": "s75",
    "7469": "s80",
    "6917": "s85",
@@ -2111,7 +2111,7 @@
    "7657": "r15",
    "7609": "r10"
   },
-  "probabili_fonte": "Fantacalcio.it, robot 2026-12-21 11:29",
+  "probabili_fonte": "Fantacalcio.it, robot 2026-12-22 17:23",
   "formazioni_letta": null,
   "calendario": {
    "1": [
@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T17:10:22+01:00",
+ "aggiornato": "2026-12-22T17:24:15+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -6094,15 +6094,15 @@
    "nome": "Zaccagni",
    "r": "C",
    "club": "lazio",
-   "p": 81,
-   "stato": "tit",
+   "p": 0,
+   "stato": "out",
    "xfm": 7.11,
    "fm": 7.5,
    "mv": 6.5,
    "rig": 1,
    "g": 3,
    "a": 7,
-   "news": "Titolare nelle probabili (90%).",
+   "news": "Squalificato.",
    "pg": 12,
    "min": 990,
    "xg": 4.3,
@@ -7619,9 +7619,9 @@
   },
   "mina|cagliari": {
    "k": "out",
-   "t": "Mina, arriva il verdetto: lesione al soleo per il difensore colombiano. Ecco i tempi di recupero",
-   "s": "Cagliari News 24",
-   "d": "2026-12-22T16:01+00:00"
+   "t": "Cagliari in emergenza difesa: lesione al soleo per Yerri Mina",
+   "s": "Blasting News",
+   "d": "2026-12-22T16:08+00:00"
   },
   "moreira|milan": {
    "k": "out",
@@ -7630,10 +7630,10 @@
    "d": "2026-12-22T15:31+00:00"
   },
   "orsolini|bologna": {
-   "k": "dub",
-   "t": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
-   "s": "Fantapazz News",
-   "d": "2026-12-21T18:22+00:00"
+   "k": "ok",
+   "t": "Bologna, Orsolini rientra lunedì 28 dicembre: obiettivo Juventus",
+   "s": "Vu Nere Bologna",
+   "d": "2026-12-22T12:10+00:00"
   },
   "rabiot|milan": {
    "k": "dub",
