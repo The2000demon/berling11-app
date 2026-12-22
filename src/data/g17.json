@@ -5682,7 +5682,7 @@
   ]
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T01:25:41+01:00",
+ "aggiornato": "2026-12-22T01:55:52+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7533,6 +7533,12 @@
    "s": "https://www.cagliaricalcio-news.it/",
    "d": "2026-12-20T22:01+00:00"
   },
+  "carlos augusto|inter": {
+   "k": "dub",
+   "t": "Inter, allenamento pre Supercoppa: a parte solo Carlos Augusto",
+   "s": "Corriere dello Sport",
+   "d": "2026-12-21T12:03+00:00"
+  },
   "carnesecchi|atalanta": {
    "k": "ok",
    "t": "Atalanta, Carnesecchi disponibile: novità per l'Udinese",
@@ -7565,9 +7571,9 @@
   },
   "diouf|inter": {
    "k": "ok",
-   "t": "FLASH - Diouf recuperato! L'Inter lo ritrova per la Supercoppa contro la Lazio. Cosa filtra su Carlos Augusto",
-   "s": "Tribuna.com",
-   "d": "2026-12-20T15:27+00:00"
+   "t": "Diouf recuperato, l'Inter non molla Donnarumma: le top news del 20 dicembre",
+   "s": "L'Interista",
+   "d": "2026-12-20T23:30+00:00"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -7623,6 +7629,12 @@
    "s": "Fantapazz News",
    "d": "2026-12-21T19:48+00:00"
   },
+  "martinez|inter": {
+   "k": "dub",
+   "t": "INTER - Lautaro Martinez scrive a Gila dopo l'infortunio: \"Forza fratello\"",
+   "s": "Napoli Magazine",
+   "d": "2026-12-20T21:00+00:00"
+  },
   "mina|cagliari": {
    "k": "dub",
    "t": "Cagliari, Mina e Kevin Carlos in dubbio per il Genoa",
@@ -7655,9 +7667,9 @@
   },
   "rrahmani|napoli": {
    "k": "out",
-   "t": "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un preaccordo con Besiktas",
-   "s": "Sport Napoli News",
-   "d": "2026-12-21T12:23+00:00"
+   "t": "Rrahmani al Milan dopo il ko di Gila | perché il Napoli rischia un boomerang",
+   "s": "Zazoom Social News",
+   "d": "2026-12-20T16:59+00:00"
   },
   "taylor|lazio": {
    "k": "dub",
