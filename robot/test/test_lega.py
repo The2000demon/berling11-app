@@ -23,6 +23,28 @@ else:
         err.append('classifica incoerente')
     if c['lega']['giornata_lega'] not in c['lega']['stimate']:
         err.append('giornata non segnata come stimata')
+# notizia uscita dopo il calcio d'inizio: non cambia la formazione probabile
+c2 = copy.deepcopy(d)
+t0 = A.prob_xi(c2, c2['lega']['squadre'][0]['nome'])
+x = t0['tit'][1]
+m = next(m for m in c2['partite'] if x[2] in (m['casa'], m['trasf']))
+ko = A.parse_ko(m['ko'])
+ko = ko if ko.tzinfo else ko.replace(tzinfo=A.dt.timezone(A.dt.timedelta(hours=1)))
+c2['news_inf'] = {A.nrm(A.surname(x[1])) + '|' + x[2]: {'k': 'out', 't': 'infortunato', 'd': (ko + A.dt.timedelta(hours=2)).isoformat()}}
+if x not in A.prob_xi(c2, c2['lega']['squadre'][0]['nome'])['tit']:
+    err.append('notizia dopo la partita usata per la formazione probabile')
+c2['news_inf'] = {A.nrm(A.surname(x[1])) + '|' + x[2]: {'k': 'out', 't': 'infortunato', 'd': (ko - A.dt.timedelta(hours=20)).isoformat()}}
+if x in A.prob_xi(c2, c2['lega']['squadre'][0]['nome'])['tit']:
+    err.append('notizia prima della partita ignorata')
+# schede: gol e rigori sbagliati uguali al listone
+Ls = json.load(open(os.path.join(ROOT, 'src', 'data', 'seriea_giocatori.json'), encoding='utf-8'))
+c3 = copy.deepcopy(d)
+A.schede_da_listone(c3, Ls)
+C = Ls['cols']; by = {str(r[0]): r for r in Ls['p']}
+for fid, k in c3['lega']['schede'].items():
+    r = by.get(str(fid))
+    if r and (k.get('gol') != r[C.index('gol')] or k.get('rs') != max(0, r[C.index('rigt')] - r[C.index('rig')])):
+        err.append('scheda %s: gol o rigori sbagliati diversi dal listone' % fid); break
 for e in err:
     print('SBAGLIATO', e)
 print('lega: errori %d' % len(err))

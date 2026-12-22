@@ -1051,6 +1051,10 @@ def prob_xi(d, team):
         return None
     PR = L.get('probabili') or {}
     NI = d.get('news_inf') or {}
+    KO = {}
+    for m in d.get('partite', []):
+        for c in (m['casa'], m['trasf']):
+            KO[c] = parse_ko(m['ko'])
     ps = []
     for x in S['rosa']:
         q = (PR.get(str(x[3])) or PR.get(x[3]) or '') if len(x) > 3 else ''
@@ -1059,6 +1063,11 @@ def prob_xi(d, team):
         except ValueError:
             pc = 0
         nf = NI.get(nrm(surname(x[1])) + '|' + x[2]) or {}
+        try:  # una notizia uscita dopo il calcio d'inizio non poteva cambiare la formazione
+            if nf and x[2] in KO and dt.datetime.fromisoformat(nf['d']) > (KO[x[2]] if KO[x[2]].tzinfo else KO[x[2]].replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))):
+                nf = {}
+        except (KeyError, ValueError, TypeError):
+            pass
         if nf.get('k') == 'out':
             pc = 0
         sc = (pc if q[:1] == 's' else pc * 0.4) * (0.5 if nf.get('k') == 'dub' else 1)
@@ -1149,6 +1158,7 @@ def ult5_da_fc(d, fc):
         n += 1
     # stesse ultime 5 nelle schede dei giocatori delle altre fantasquadre (scambi, simulatori, confronti)
     S = (d.get('lega') or {}).get('schede') or {}
+    NI = d.get('news_inf') or {}
     fatti = set()
     for sq in (d.get('lega') or {}).get('squadre', []):
         for e in sq.get('rosa', []):
@@ -1156,7 +1166,8 @@ def ult5_da_fc(d, fc):
             if not K or str(e[3]) in fatti:
                 continue
             fatti.add(str(e[3]))
-            t, v = tok({'club': e[2], 'nome': e[1]})
+            ni = NI.get(nrm(surname(e[1])) + '|' + e[2]) or {}
+            t, v = tok({'club': e[2], 'nome': e[1], 'stato': 'out' if ni.get('k') == 'out' else '', 'news': ni.get('t', '')})
             if t[0] == 'T' and K.get('tit') is not None:
                 K['tit'] += 1  # partite da titolare
             u, w = (K.get('ult5') or '').split(), (K.get('voti5') or '').split()
@@ -1186,6 +1197,10 @@ def schede_da_listone(d, L):
             continue
         nuovo = {a: r[ix[b]] for a, b in mappa.items() if b in ix and r[ix[b]] is not None}
         nuovo['pg'] = nuovo.get('pv', k.get('pg'))
+        if 'gol' in ix and r[ix['gol']] is not None:
+            nuovo['gol'] = r[ix['gol']]
+        if 'rigt' in ix and 'rig' in ix and r[ix['rigt']] is not None and r[ix['rig']] is not None:
+            nuovo['rs'] = max(0, r[ix['rigt']] - r[ix['rig']])  # rigori sbagliati ("rig" della scheda è l'ordine dei rigoristi: non si tocca)
         if any(k.get(a) != v for a, v in nuovo.items()):
             k.update(nuovo)
             n += 1
