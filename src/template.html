@@ -185,6 +185,12 @@ svg.hm{width:1em;height:1em;vertical-align:-.12em}
 .trade{padding:8px 0;border-top:1px solid var(--line);font-size:14px}.trade.me{background:rgba(255,210,63,.07)}
 .wa{white-space:pre-wrap;font:13px/1.45 Barlow,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:10px}
 .asg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px}.asg h4{font:700 18px "Barlow Condensed";margin:8px 0;display:flex;justify-content:space-between;align-items:center}.asr{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:14px;min-height:44px}.asr input[type=checkbox]{width:20px;height:20px;flex:none}.asr input[type=number]{margin-left:auto;width:64px;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right;padding:0 8px;font:600 16px Barlow}.asr small{flex:1}
+.ald{margin:4px 0 12px}.ald summary{cursor:pointer;font:700 18px "Barlow Condensed";min-height:44px;display:flex;align-items:center;gap:6px}.ald .vs,.chips button .vs{font-size:12px;opacity:.75}
+.alq{width:100%;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:600 16px Barlow}
+#alhits{display:grid;gap:4px;margin:6px 0 12px}.alh{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;text-align:left;font:600 15px Barlow}.alh small{margin-left:auto}
+.alsel{display:grid;gap:8px;margin:4px 0 12px}.alsel .chips{margin:0}.alrow{display:flex;gap:8px;align-items:center}.alrow input{width:120px;-moz-appearance:textfield;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-align:right;padding:0 10px;font:700 18px Barlow}.alrow .act{margin:0}.alrow input::-webkit-inner-spin-button{-webkit-appearance:none}.act:disabled{opacity:.45;cursor:default}
+.alt{width:100%}.alt tr.me td{background:rgba(240,200,60,.10)}.alt tr.off td{opacity:.4}.alt td.on{font-weight:700;color:var(--acc)}.alt td:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+.allog{list-style:none;padding:0;margin:0 0 10px}.allog li{display:flex;align-items:center;gap:8px;min-height:40px;border-top:1px solid var(--line)}.allog small{flex:1}.alrm{min-width:40px;min-height:40px;border:0;background:none;color:inherit;font-size:16px;cursor:pointer;opacity:.7}
 .act.sm{min-height:34px;font-size:14px;padding:0 12px}
 @media(max-width:700px){.asg{grid-template-columns:minmax(0,1fr)}}
 .totop{position:fixed;right:16px;bottom:20px;z-index:55;width:46px;height:46px;border-radius:50%;border:0;background:var(--acc);color:#13261c;font:800 22px Barlow;box-shadow:0 6px 16px rgba(0,0,0,.35);cursor:pointer}@media(max-width:600px){.totop{bottom:calc(76px + env(safe-area-inset-bottom))}}
@@ -1083,9 +1089,11 @@ function asCalc(){let refund=0;const relRole={P:0,D:0,C:0,A:0};let relV=0;for(co
 function asOptimal(){const c=asCalc();const B=c.budget;const need=c.relRole;const cand=SV.filter(s=>need[s.r]>0).sort((a,b)=>b.ev-a.ev).slice(0,16);let best={v:-1,set:[]};
   const rec=(i,set,cost,cnt,v)=>{if(cost>B)return;if(v>best.v&&['P','D','C','A'].every(r=>cnt[r]===need[r]))best={v,set:set.slice()};if(i>=cand.length)return;const s=cand[i];if(cnt[s.r]<need[s.r]){set.push(s);cnt[s.r]++;rec(i+1,set,cost+(+AS.offer[s.id]||0),cnt,v+s.ev);cnt[s.r]--;set.pop()}rec(i+1,set,cost,cnt,v)};
   rec(0,[],0,{P:0,D:0,C:0,A:0},0);if(best.v<0)return false;AS.buy={};best.set.forEach(s=>AS.buy[s.id]=true);return true}
-function asBox(){asInit();const c=asCalc();const ok=['P','D','C','A'].every(r=>c.relRole[r]===c.buyRole[r]);
+function asBox(){const tg=`<div class="chips" role="group" aria-label="Modalità"><button type="button" data-asm="prep" aria-pressed="${ASM!=='live'}">Prima dell'asta</button><button type="button" data-asm="live" aria-pressed="${ASM==='live'}">Dal vivo</button></div>`;
+  if(ASM==='live')return `<div class="box" id="asim"><h3>Simulatore asta</h3>${tg}${alBox()}</div>`;
+  asInit();const c=asCalc();const ok=['P','D','C','A'].every(r=>c.relRole[r]===c.buyRole[r]);
   const rel=P.filter(p=>p.r!=='P'||SV.some(s=>s.r==='P')).map(p=>({p,v:myVal(p)})).sort((a,b)=>'PDCA'.indexOf(a.p.r)-'PDCA'.indexOf(b.p.r)||a.v-b.v).map(o=>o.p);
-  return `<div class="box" id="asim"><h3>Simulatore asta</h3>
+  return `<div class="box" id="asim"><h3>Simulatore asta</h3>${tg}
   <div class="kpis mk"><div class="kpi"><b>${c.budget}</b><span>crediti</span></div><div class="kpi"><b style="color:${c.left<0?'var(--bad)':'inherit'}">${c.left}</b><span>restano</span></div><div class="kpi"><b>${(c.gain>=0?'+':'')+fmt(c.gain)}</b><span>punti a giornata in più</span></div></div>
   ${ok?'':`<p class="alert">Ruoli non pareggiati: svincoli ${['P','D','C','A'].map(r=>c.relRole[r]+r).join(' ')}, acquisti ${['P','D','C','A'].map(r=>c.buyRole[r]+r).join(' ')}. </p>`}
   <div class="asg"><div><h4>Svincoli</h4>${rel.map(p=>`<label class="asr"><input type="checkbox" data-asrel="${esc(p.id)}"${AS.rel.has(p.id)?' checked':''}><span class="rl r${p.r}">${p.r}</span> ${esc(p.nome)} <small class="note">${costOf(p)?'+'+refundOf(p)+' cr':'cr ?'} · ${fmt(myVal(p))}</small></label>`).join('')}<label class="asr"><input type="checkbox" data-asres${AS.res?' checked':''}> +${DATA.crediti||0} residui</label></div>
@@ -1093,6 +1101,57 @@ function asBox(){asInit();const c=asCalc();const ok=['P','D','C','A'].every(r=>c
 function asRedraw(){const el=document.getElementById('asim');if(el)el.outerHTML=asBox()}
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.asrel){t.checked?AS.rel.add(t.dataset.asrel):AS.rel.delete(t.dataset.asrel);asRedraw()}else if(t.dataset.asbuy){AS.buy[t.dataset.asbuy]=t.checked;asRedraw()}else if(t.dataset.asoff){AS.offer[t.dataset.asoff]=Math.max(1,+t.value||1);asRedraw()}else if('asres' in t.dataset){AS.res=t.checked;asRedraw()}});
 document.addEventListener('click',e=>{if(e.target.closest('[data-asopt]')){if(!asOptimal()){const b=e.target.closest('[data-asopt]');b.textContent='Non ci sta nel budget'}else asRedraw()}});
+/* --- asta dal vivo: segni svincoli e acquisti di tutti, l'app tiene i conti di ogni squadra --- */
+const ALIM={P:3,D:8,C:8,A:6};let ASM='prep';try{ASM=localStorage.getItem('b11asm')||'prep'}catch(e){}
+const ALK=()=>'b11asta_'+((DATA.lega||{}).nome||'');let AL=null;
+function alLoad(){if(AL)return AL;let o=null;try{o=JSON.parse(localStorage.getItem(ALK()))}catch(e){}AL=o&&o.v===1?o:{v:1,rel:{},buy:[]};AL.ui={q:'',sel:null,team:null,price:'',rt:null};return AL}
+function alSave(){try{localStorage.setItem(ALK(),JSON.stringify({v:1,rel:AL.rel,buy:AL.buy}))}catch(e){}}
+const alKe=e=>e[3]!=null?'f'+e[3]:nrm(e[1])+'|'+e[2];
+const alKo=o=>['f'+o.fid,nrm(o.nome)+'|'+o.club];
+/* crediti all'asta = budget + residui + rimborsi di chi svincola − spese; offerta massima = crediti − 1 per ogni altro posto da riempire */
+function alTeams(){const A=alLoad(),Lg=DATA.lega||{},B=DATA.budget_asta||100,rb=DATA.rimborso||.5;
+  return (Lg.squadre||[]).map(T=>{const rel=new Set(A.rel[T.nome]||[]),keys=new Set(),cnt={P:0,D:0,C:0,A:0};let cr=B+(T.cred||0),rf=0;
+    T.rosa.forEach((e,i)=>{const k=alKe(e);keys.add(k);if(rel.has(k))rf+=Math.floor(((T.costi||[])[i]||0)*rb);else cnt[e[0]]++});
+    /* se le rose sono già aggiornate dopo l'asta, un acquisto segnato è già dentro la rosa: non lo conto due volte */
+    const buys=A.buy.filter(b=>b.team===T.nome&&!b.k.some(k=>keys.has(k)));buys.forEach(b=>{cnt[b.r]++;cr-=b.price});cr+=rf;
+    const free={};let slots=0;for(const r in ALIM){free[r]=Math.max(0,ALIM[r]-cnt[r]);slots+=free[r]}
+    return{nome:T.nome,T,cr,rf,free,slots,max:slots?Math.max(0,cr-(slots-1)):0,rel}})}
+function alPool(){const A=alLoad(),relK=new Set(),got=new Set();Object.values(A.rel).forEach(a=>a.forEach(k=>relK.add(k)));A.buy.forEach(b=>b.k.forEach(k=>got.add(k)));
+  return lstRows().filter(o=>{const K=alKo(o);if(K.some(k=>got.has(k)))return false;return !o.own||K.some(k=>relK.has(k))})}
+function alHits(){const U=alLoad().ui,q=nrm(U.q.trim());if(q.length<2)return'';const H=alPool().filter(o=>nrm(o.nome).includes(q)).sort((a,b)=>b.ev-a.ev).slice(0,6);
+  return H.length?H.map(o=>`<button type="button" class="alh" data-alpick="${o.fid}"><span class="rl r${o.r}">${o.r}</span> ${esc(o.nome)} ${crest(o.club)}<small class="note">${fmt(o.ev)} · Q.att. ${o.qa??'—'}</small></button>`).join(''):'<p class="note">Nessun giocatore libero con questo nome</p>'}
+function alBox(){const A=alLoad(),U=A.ui,TM=alTeams(),mia=(DATA.lega||{}).mia;const sel=U.sel!=null?lstRows().find(o=>o.fid===U.sel):null;
+  const rows=TM.slice().sort((a,b)=>(b.nome===mia)-(a.nome===mia)||b.max-a.max).map(t=>{const can=!sel||t.free[sel.r]>0;
+    return `<tr class="${t.nome===mia?'me':''}${can?'':' off'}"><td>${fcr(t.nome)} ${esc(t.nome)}</td><td class="c">${t.cr}</td>${'PDCA'.split('').map(r=>`<td class="c${sel&&sel.r===r?' on':''}">${t.free[r]||''}</td>`).join('')}<td class="c"><b>${can?t.max:'—'}</b></td></tr>`}).join('');
+  const buy=sel?`<div class="alsel"><div><span class="rl r${sel.r}">${sel.r}</span> <b>${esc(sel.nome)}</b> ${crest(sel.club)} <button type="button" class="act sm" data-alx>Cambia</button></div>
+    ${TM.some(t=>t.free[sel.r]>0)?'':`<p class="alert">Nessuna squadra ha un posto da ${RN[sel.r]}: segna prima gli svincoli.</p>`}<div class="chips" role="group" aria-label="Chi lo prende">${TM.filter(t=>t.free[sel.r]>0).map(t=>`<button type="button" data-alteam="${esc(t.nome)}" aria-pressed="${U.team===t.nome}">${fcr(t.nome)} ${esc(t.nome)}</button>`).join('')}</div>
+    <div class="alrow"><input type="number" min="1" max="999" inputmode="numeric" placeholder="Prezzo" value="${esc(U.price)}" data-alprice aria-label="Prezzo pagato"><button type="button" class="act" data-alok${U.team&&+U.price>0?'':' disabled'}>Segna</button></div></div>`
+    :`<input type="search" class="alq" placeholder="Cerca chi va all'asta" value="${esc(U.q)}" data-alq aria-label="Cerca giocatore"><div id="alhits">${alHits()}</div>`;
+  const rt=U.rt||mia,RT=TM.find(t=>t.nome===rt)||TM[0];
+  const relN=Object.values(A.rel).reduce((a,x)=>a+x.length,0);
+  const rel=RT?`<div class="chips" role="group" aria-label="Squadra">${TM.map(t=>`<button type="button" data-alrt="${esc(t.nome)}" aria-pressed="${t.nome===RT.nome}">${esc(t.nome)}${t.rel.size?` <span class="vs">${t.rel.size}</span>`:''}</button>`).join('')}</div>
+    ${RT.T.rosa.map((e,i)=>({e,i})).sort((a,b)=>'PDCA'.indexOf(a.e[0])-'PDCA'.indexOf(b.e[0])).map(({e,i})=>{const k=alKe(e);return `<label class="asr"><input type="checkbox" data-alrel="${esc(k)}"${RT.rel.has(k)?' checked':''}><span class="rl r${e[0]}">${e[0]}</span> ${esc(e[1])} ${crest(e[2])}<small class="note">${(v=>v>0?'+'+v+' cr':'')(Math.floor(((RT.T.costi||[])[i]||0)*(DATA.rimborso||.5)))}</small></label>`}).join('')}`:'';
+  const log=A.buy.slice().reverse().map(b=>`<li><span class="rl r${b.r}">${b.r}</span> ${esc(b.nome)} <small class="note">${esc(b.team)} · ${b.price}</small> <button type="button" class="alrm" data-alrm="${b.t}" aria-label="Togli ${esc(b.nome)}">✕</button></li>`).join('');
+  return `<details class="ald"${(U.ro??!(relN||A.buy.length))?' open':''}><summary>Svincoli${relN?` <span class="vs">${relN}</span>`:''}</summary>${rel}</details>
+    <div class="albuy">${buy}</div>
+    <table class="bt alt"><thead><tr><th>Squadra</th><th class="c">Crediti</th><th class="c">P</th><th class="c">D</th><th class="c">C</th><th class="c">A</th><th class="c">Max</th></tr></thead><tbody>${rows}</tbody></table>
+    ${log?`<h4>Acquisti</h4><ol class="allog">${log}</ol>`:''}${relN||log?`<button type="button" class="act sm" data-alreset>Ricomincia</button>`:''}`}
+function alRedraw(){const el=document.getElementById('asim');if(el)el.outerHTML=asBox()}
+document.addEventListener('input',e=>{const t=e.target;if('alq' in t.dataset){alLoad().ui.q=t.value;const h=document.getElementById('alhits');if(h)h.innerHTML=alHits()}else if('alprice' in t.dataset){const U=alLoad().ui;U.price=t.value;const b=document.querySelector('[data-alok]');if(b)b.disabled=!(U.team&&+U.price>0)}});
+document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('ald'))alLoad().ui.ro=e.target.open},true);
+document.addEventListener('change',e=>{const t=e.target;if(!t.dataset.alrel)return;const A=alLoad(),n=A.ui.rt||(DATA.lega||{}).mia;const S=new Set(A.rel[n]||[]);t.checked?S.add(t.dataset.alrel):S.delete(t.dataset.alrel);A.rel[n]=[...S];alSave();alRedraw()});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-asm],[data-alpick],[data-alx],[data-alteam],[data-alok],[data-alrt],[data-alrm],[data-alreset]');if(!t)return;const A=alLoad(),U=A.ui,d=t.dataset;
+  if(d.asm){ASM=d.asm;try{localStorage.setItem('b11asm',ASM)}catch(x){}}
+  else if(d.alpick){U.sel=+d.alpick;U.team=null;U.price=''}
+  else if('alx' in d){U.sel=null;U.team=null;U.price=''}
+  else if(d.alteam){U.team=d.alteam}
+  else if('alok' in d){const o=lstRows().find(x=>x.fid===U.sel),T=alTeams().find(x=>x.nome===U.team),p=Math.round(+U.price);if(!o||!T||!(p>0))return;
+    if(p>T.max&&!confirm(`${T.nome} può offrire al massimo ${T.max}. Segno lo stesso ${p}?`))return;
+    A.buy.push({t:Date.now(),fid:o.fid,k:alKo(o),nome:o.nome,r:o.r,club:o.club,team:T.nome,price:p});U.sel=null;U.team=null;U.price='';U.q='';alSave()}
+  else if(d.alrt){U.rt=d.alrt}
+  else if(d.alrm){A.buy=A.buy.filter(b=>String(b.t)!==d.alrm);alSave()}
+  else if('alreset' in d){if(!confirm('Cancello svincoli e acquisti segnati?'))return;A.rel={};A.buy=[];alSave()}
+  alRedraw();if(d.alpick){const i=document.querySelector('[data-alprice]');if(i)i.focus()}else if('alx' in d||'alok' in d){const q=document.querySelector('[data-alq]');if(q&&'alx' in d)q.focus()}});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-pid],[data-fx],[data-vs],[data-sv][role=button]')){e.preventDefault();e.target.click()}});
 (()=>{const b=document.createElement('button');b.className='totop';b.type='button';b.setAttribute('aria-label','Torna su');b.textContent='↑';b.hidden=true;document.body.appendChild(b);b.onclick=()=>scrollTo({top:0,behavior:'smooth'});addEventListener('scroll',()=>{b.hidden=scrollY<1200},{passive:true});
   const d=document.getElementById('dlg');if(d)d.addEventListener('click',e=>{if(e.target===d)d.close()});
