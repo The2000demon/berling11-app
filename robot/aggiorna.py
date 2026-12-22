@@ -1095,15 +1095,64 @@ def ult5_da_fc(d, fc):
         f = lambda v: ('%g' % v).replace('.', ',')
         return t, '%s/%s' % (f(x['v']), f(x['fv'] if x.get('fv') is not None else x['v']))
     n = 0
+    G = d['giornata']
     for p in d.get('giocatori', []) + d.get('svincolati', []):
         t, v = tok(p)
+        # titolarità (% delle giornate da titolare) e minuti della stagione: così non restano fermi
+        if p.get('tit') is not None and G > 1:
+            p['tit'] = round((p['tit'] * (G - 1) + (100 if t[0] == 'T' else 0)) / G)
+        if p.get('min') is not None and t[0] in 'TE':
+            p['min'] += int(t[1:])
         u = (p.get('ult5') or '').split()
         w = (p.get('voti5') or '').split()
         w += ['-'] * (len(u) - len(w))
         p['ult5'] = ' '.join((u + [t])[-5:])
         p['voti5'] = ' '.join((w + [v])[-5:])
         n += 1
-    log('ultime 5 aggiornate per %d giocatori' % n)
+    # stesse ultime 5 nelle schede dei giocatori delle altre fantasquadre (scambi, simulatori, confronti)
+    S = (d.get('lega') or {}).get('schede') or {}
+    fatti = set()
+    for sq in (d.get('lega') or {}).get('squadre', []):
+        for e in sq.get('rosa', []):
+            K = S.get(str(e[3])) if len(e) > 3 else None
+            if not K or str(e[3]) in fatti:
+                continue
+            fatti.add(str(e[3]))
+            t, v = tok({'club': e[2], 'nome': e[1]})
+            if t[0] == 'T' and K.get('tit') is not None:
+                K['tit'] += 1  # partite da titolare
+            u, w = (K.get('ult5') or '').split(), (K.get('voti5') or '').split()
+            w += ['-'] * (len(u) - len(w))
+            K['ult5'] = ' '.join((u + [t])[-5:])
+            K['voti5'] = ' '.join((w + [v])[-5:])
+    log('ultime 5 aggiornate per %d giocatori e %d schede' % (n, len(fatti)))
+    return n
+
+
+def schede_da_listone(d, L):
+    """Schede dei giocatori della lega (lega.schede, per id Fantacalcio): media voto, fantamedia, quotazione, presenze,
+    gol subiti, assist, cartellini e rigori parati presi dal listone a ogni lettura, invece di restare a quando
+    sono state scritte. Descrizione e ultime 5 restano. Ritorna quante schede sono cambiate."""
+    S = (d.get('lega') or {}).get('schede')
+    rows = L.get('p') or []
+    if S is None or not rows:
+        return 0
+    C = L.get('cols') or LISTONE_COLS
+    ix = {k: C.index(k) for k in C}
+    by = {str(r[ix['fid']]): r for r in rows}
+    mappa = {'mv': 'mv', 'fm': 'fm', 'qa': 'qa', 'pv': 'pv', 'gs': 'gs', 'ass': 'ass', 'amm': 'amm', 'esp': 'esp', 'rp': 'rp'}
+    n = 0
+    for fid, k in S.items():
+        r = by.get(str(fid))
+        if not r:
+            continue
+        nuovo = {a: r[ix[b]] for a, b in mappa.items() if b in ix and r[ix[b]] is not None}
+        nuovo['pg'] = nuovo.get('pv', k.get('pg'))
+        if any(k.get(a) != v for a, v in nuovo.items()):
+            k.update(nuovo)
+            n += 1
+    if n:
+        (d.get('lega') or {})['schede_nota'] = 'Schede aggiornate dal listone di Fantacalcio.it (%s).' % (L.get('agg') or '')
     return n
 
 
@@ -1226,6 +1275,7 @@ def main():
     try:
         Lst = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
         sync_listone(d, Lst)
+        schede_da_listone(d, Lst)
         if time.time() - st0.get('mercato', 0) > 3 * 3600:
             _, n_mk = mercato(d, Lst)
             if n_mk:
