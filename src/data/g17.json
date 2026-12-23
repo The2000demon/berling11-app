@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T21:10:45+01:00",
+ "aggiornato": "2026-12-23T21:26:08+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7743,40 +7743,6 @@
    "auto": true
   },
   {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-   "fonte": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOanYzQzFFZHhJNFFfZTJTX00zOVZUOE1aMmFYYXdSdV9Kd21MSG9IakZEN2ZVUDFiUVllMjUycktScXg0amx6dlFVMmVOWVdWWm4zejFrbHdFcWY3am5PdndiNmh2TEo0NF9taG52SjNUNk12RHVBMWhUeHRIOFFaLWRDYTZyVDhhUVcwdE9BMDN6enBWUXp0d0dkdktNRTVrOXhSdUxsN1M0Nmc1Vkt6MnN3dGcyelNvOTAzX2RqR2ZOVnZ4N180a3RYREVhcG9UUjdHQ2hpQk5EclJTcEJmQWhpV3dyc0JPWTB5cQ?oc=5",
-   "sito": "Lottomatica.Sport",
-   "data": "22/12",
-   "iso": "2026-12-22T11:10+00:00",
-   "fid": 2194,
-   "nf": 3,
-   "f": [
-    [
-     "FC Inter 1908",
-     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
-     "rinnovo",
-     "2026-12-20T18:33+00:00"
-    ],
-    [
-     "Inter News 24",
-     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
-     "rinnovo",
-     "2026-12-20T19:15+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-     "rinnovo",
-     "2026-12-22T11:10+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Varela G.",
    "club": "monza",
    "verso": "inter",
@@ -8397,70 +8363,6 @@
    "auto": true
   },
   {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDB0UVc4eWJtY2RNcVM0THdfX25xNEJYWVJZRkx0ZDFQb01saUVoS0hMcjAxQW9aTWhqRGU3M2tSYm1DX09uZlBEdG12V0pWZUItSG9Dem5uNDVRZlpNN2xVQUs1YkNSWi0wRzJWeFZUSzhESWdLc2lRTFpQMk1GSnpkVXJPRFd6MGdWMjNUT3YycEt3eUU2WkV2YWlrS3h2ZVhCUjF3?oc=5",
-   "sito": "Bottadiculo",
-   "data": "22/12",
-   "iso": "2026-12-22T21:43+00:00",
-   "fid": 5844,
-   "nf": 5,
-   "f": [
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
-     "voce",
-     "2026-12-21T16:35+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
-     "trattativa",
-     "2026-12-21T17:00+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
-     "trattativa",
-     "2026-12-21T17:09+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
-     "voce",
-     "2026-12-21T18:15+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
-     "trattativa",
-     "2026-12-21T18:37+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
-     "trattativa",
-     "2026-12-21T18:57+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-     "trattativa",
-     "2026-12-22T19:40+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-     "trattativa",
-     "2026-12-22T21:43+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Bernasconi",
    "club": "atalanta",
    "verso": "juventus",
@@ -8718,70 +8620,6 @@
    "auto": true
   },
   {
-   "chi": "Malen",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Calciomercato Roma news | Donyell Malen, rinnovo super: le cifre del nuovo contratto (oggi 23 dicembre 2026)",
-   "fonte": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3REZTM5Q1k0c2JoM2drUHl3Ny1KVy1jSmdhWEZSdGNTNk1TTDZFN2hIcGxuM0lyaEF6ZVhwVUp1ZjQzZlE2Y3lJVW9ZQ2hOMUhBSldXTFhhUXB2V0hScEdyZnZ6TEk2RGFxSGx4eFhXV0RMRXRtUUVGOEVFQWM3d1hFWHRUSUYtYnNhMFkxV0hxMDdJVFdpd1QwaWZYUzRod2xOM2RsM0FRMW1XRDBsUXU0YkZ2a0M4ZVRmdi1UUXNHQlRTT0VOZWxhQlNLdWJWZTVuUld3UkdDOGxzNjNB0gHkAUFVX3lxTE1uZnVjTGVDQ2JxNzJoMm1jcEFuTHVSbjYza04xZlpONWJpUVhEQmpYN05HaXlZT0lLb2RnY2JYWVlmNmdSdnB5S284WWlGUDhENXR5OUR4dFZFMWZya2Z3WUNEcWc0WDM3YXM2NWJoQkJCRkhWTXQ5MUZiR0FYakNDZTNKMllQNzA0aUxMX2JZNW41YkZWSkhJUzVVWGxmQ3Z0cmQ1M2RoWkJnLXBHWENURHRoaXN4clhkRkNGellKMFkxZUh1bi1RZi1jazFMZm1QazJlQ2hhcXlMMm1FbVZpOVM2VA?oc=5",
-   "sito": "IlSussidiario.net",
-   "data": "23/12",
-   "iso": "2026-12-23T13:56+00:00",
-   "fid": 5585,
-   "nf": 6,
-   "f": [
-    [
-     "LaRoma24",
-     "Calciomercato Roma: D'Amico al lavoro per il rinnovo di Malen con l'aumento dell'ingaggio. Pronto il muro in caso di off",
-     "rinnovo",
-     "2026-12-22T10:05+00:00"
-    ],
-    [
-     "AllRoma",
-     "Calciomercato Roma, D’Amico lavora al rinnovo di Malen. Le cifre",
-     "rinnovo",
-     "2026-12-22T10:50+00:00"
-    ],
-    [
-     "Calciomercato",
-     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
-     "rinnovo",
-     "2026-12-22T12:40+00:00"
-    ],
-    [
-     "Calciomercato.com",
-     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
-     "rinnovo",
-     "2026-12-22T12:40+00:00"
-    ],
-    [
-     "Siamo la Roma",
-     "La Roma vuole blindare Malen: con il rinnovo sarà il più pagato della rosa",
-     "rinnovo",
-     "2026-12-23T10:21+00:00"
-    ],
-    [
-     "Calciomercato",
-     "La Roma vuole blindare Malen: ecco l'offerta giallorossa per il rinnovo",
-     "rinnovo",
-     "2026-12-23T11:13+00:00"
-    ],
-    [
-     "Top Scommesse",
-     "Calciomercato Roma, Pronto un Rinnovo Faraonico per Malen! E sui COlpi in Entrata... 🏆",
-     "rinnovo",
-     "2026-12-23T12:45+00:00"
-    ],
-    [
-     "IlSussidiario.net",
-     "Calciomercato Roma news | Donyell Malen, rinnovo super: le cifre del nuovo contratto (oggi 23 dicembre 2026)",
-     "rinnovo",
-     "2026-12-23T13:56+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Konè M.",
    "club": "roma",
    "verso": "Chelsea",
@@ -8980,70 +8818,6 @@
    "auto": true
   },
   {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Lucca verso il Genoa: formula del prestito e risparmio Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0szOFpSM1FqRWJQR1RnVHA0a3NBMHlsaVVIZ2x0a1N1Nm9saHJfSS1naXBfa3dVQV9ZUEhCTy1mWmVIX1EwU3ZNWDBjd3FDZnBHUzYtRmV6VDF0U1A3a3ZZOEVSRFkyLWdCOUhhWkY4bEFJZVpjR3lMMzFYSldvMXg5bkdqUjlRYm02OTlHaUxKeFhE?oc=5",
-   "sito": "Notizie Napoli Calcio",
-   "data": "23/12",
-   "iso": "2026-12-23T14:27+00:00",
-   "fid": 6215,
-   "nf": 7,
-   "f": [
-    [
-     "Europacalcio",
-     "Lucca lascia il Napoli: Genoa in pole, trattativa avanzata",
-     "trattativa",
-     "2026-12-22T07:20+00:00"
-    ],
-    [
-     "Siamo il Napoli",
-     "Napoli, Lucca verso l’addio a gennaio: il Genoa accelera per il prestito",
-     "trattativa",
-     "2026-12-22T08:14+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Napoli, il punto sulle uscite: Lucca si avvicina al Genoa",
-     "trattativa",
-     "2026-12-22T09:10+00:00"
-    ],
-    [
-     "Pianeta Genoa 1893",
-     "Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli",
-     "trattativa",
-     "2026-12-22T09:31+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Lucca verso il Genoa: prestito secco fino a giugno, senza riscatto",
-     "trattativa",
-     "2026-12-22T12:13+00:00"
-    ],
-    [
-     "365Scores",
-     "Lucca verso il Genoa: prestito secco dal Napoli fino a giugno",
-     "trattativa",
-     "2026-12-22T14:01+00:00"
-    ],
-    [
-     "IlSussidiario.net",
-     "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
-     "trattativa",
-     "2026-12-22T14:15+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Lucca verso il Genoa: formula del prestito e risparmio Napoli",
-     "trattativa",
-     "2026-12-23T14:27+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Gagliardini",
    "club": "cagliari",
    "verso": "Sampdoria",
@@ -9061,40 +8835,6 @@
      "Gagliardini grande occasione a parametro zero per la Sampdoria? Il Cagliari pensa al suo addio anticipato",
      "voce",
      "2026-12-23T09:10+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Raimondo",
-   "club": "frosinone",
-   "verso": "bologna",
-   "stato": "voce",
-   "testo": "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
-   "fonte": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1lOczJVMnZyN3hianFhMDNaMUcyalViWUpWLVZqTGV2azNfNnhYQ3I5ZkM1emg2cHRIaGdMQjZJT2l4ajlFeVBwU2NlaVJlY2Q0blA1QTBJSmdWN3lVSFZjZWZDeXBKelZ3MzRfMDlhS3V2RjZCYy1WbUpPa1VUUDZoSHRpSzd0ZzVkdU1lNkNHWXBtUGZCZ3E2QWVZakpyQml2dzRaa215bnlXSnBvWktzeFdUYU8zRlBoWVVTSHpzWnZ6UXdKSy1mcnNJZmwybFZCWkNoQQ?oc=5",
-   "sito": "Sportal.it",
-   "data": "23/12",
-   "iso": "2026-12-23T15:08+00:00",
-   "fid": 5436,
-   "nf": 3,
-   "f": [
-    [
-     "TuttoFrosinone.com",
-     "Calciomercato Frosinone, Moretto gela il Bologna su Raimondo: «Pista da raffreddare, non mi risulta»",
-     "voce",
-     "2026-12-23T11:12+00:00"
-    ],
-    [
-     "Vu Nere Bologna",
-     "Raimondo Bologna ritorno gennaio: Moretto raffredda la pista",
-     "voce",
-     "2026-12-23T15:07+00:00"
-    ],
-    [
-     "Sportal.it",
-     "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
-     "voce",
-     "2026-12-23T15:08+00:00"
     ]
    ],
    "auto": true
@@ -9158,34 +8898,6 @@
    "auto": true
   },
   {
-   "chi": "Yildiz",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "voce",
-   "testo": "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è successo",
-   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRklQY1p1ZEhoZ1MyY1hXVUNuclNDMEFIOUhKNUxxbGM0ZzMyaG02WDhpRHJkcnByME1sVUJtS3ljRkR4QkkybTJ2SzBVbGpacFpfM1k5UktZSXlQYVlmN0hWOExxVXFtQk1ZX1FRSm84eXo5MktjeUNKZXZ4VnUtYWhJanRHdw?oc=5",
-   "sito": "Calcio News 24",
-   "data": "23/12",
-   "iso": "2026-12-23T16:10+00:00",
-   "fid": 6434,
-   "nf": 2,
-   "f": [
-    [
-     "Top Scommesse",
-     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
-     "trattativa",
-     "2026-12-23T13:04+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
-     "voce",
-     "2026-12-23T16:10+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Massolin",
    "club": "cagliari",
    "verso": "inter",
@@ -9225,6 +8937,400 @@
      "Instagram, Natale da stakanovista: Wesley non si ferma a Trigoria, nel mirino c'è il Frosinone",
      "voce",
      "2026-12-23T15:44+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTNhb1FfZmIwVmoyTHlLV2piMzZnOENQQzRSM2lXTXAzYXd4NnBVc1ZCRFZlYlBxZGtwZjlXNEcyTFlGaTdiTUxTU0kwMEtMd1ZjZFVwaHhhTjJkcG1pOGRhYnk0NW52eEdYdDlKOEtOT3k5UEJXZkJLSHlPbUprYV83Q3NnZ2VZcXUxX2g4R3RMYTl3UDdybVR4QVNwZ3h4NFhrTkZGVnZsVnQ2U2V4YURMN2VOSEFxeHh4S1VVczkzNm53ZU02MGRB?oc=5",
+   "sito": "Sassuolo News",
+   "data": "23/12",
+   "iso": "2026-12-23T17:30+00:00",
+   "fid": 5844,
+   "nf": 6,
+   "f": [
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
+     "voce",
+     "2026-12-21T16:35+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
+     "trattativa",
+     "2026-12-21T17:00+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
+     "trattativa",
+     "2026-12-21T17:09+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
+     "trattativa",
+     "2026-12-21T18:37+00:00"
+    ],
+    [
+     "Tu Futbolero",
+     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
+     "trattativa",
+     "2026-12-21T18:57+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
+     "trattativa",
+     "2026-12-22T19:40+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+     "trattativa",
+     "2026-12-22T21:43+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
+     "trattativa",
+     "2026-12-23T17:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Calciomercato Napoli, Lucca verso il Genoa: addio a gennaio, ma il Grifone non ha ancora chiuso",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3V6anBpTmZZa3NhRUJtR2tGMmtCanNaZWRXRHRIcTZMX1FFeDNudTQ0TXdfOVFtbk5yUmktbnJwVzFUcklZdUpNZkJTMHBxZHM0dlNoczJoeW03VlM2ekRJbEtybWtONGNhb2xWQXBibVRYZ0pPWV8xdlNzUHMzbGxUWWtvNE1VcFYxeEU1bUVkSzg?oc=5",
+   "sito": "MondoNapoli",
+   "data": "23/12",
+   "iso": "2026-12-23T17:26+00:00",
+   "fid": 6215,
+   "nf": 6,
+   "f": [
+    [
+     "Siamo il Napoli",
+     "Napoli, Lucca verso l’addio a gennaio: il Genoa accelera per il prestito",
+     "trattativa",
+     "2026-12-22T08:14+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Napoli, il punto sulle uscite: Lucca si avvicina al Genoa",
+     "trattativa",
+     "2026-12-22T09:10+00:00"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli",
+     "trattativa",
+     "2026-12-22T09:31+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Lucca verso il Genoa: prestito secco fino a giugno, senza riscatto",
+     "trattativa",
+     "2026-12-22T12:13+00:00"
+    ],
+    [
+     "365Scores",
+     "Lucca verso il Genoa: prestito secco dal Napoli fino a giugno",
+     "trattativa",
+     "2026-12-22T14:01+00:00"
+    ],
+    [
+     "IlSussidiario.net",
+     "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
+     "trattativa",
+     "2026-12-22T14:15+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Lucca verso il Genoa: formula del prestito e risparmio Napoli",
+     "trattativa",
+     "2026-12-23T14:27+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Calciomercato Napoli, Lucca verso il Genoa: addio a gennaio, ma il Grifone non ha ancora chiuso",
+     "trattativa",
+     "2026-12-23T17:26+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Malen",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Calciomercato Roma news | Donyell Malen, rinnovo super: le cifre del nuovo contratto (oggi 23 dicembre 2026)",
+   "fonte": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3REZTM5Q1k0c2JoM2drUHl3Ny1KVy1jSmdhWEZSdGNTNk1TTDZFN2hIcGxuM0lyaEF6ZVhwVUp1ZjQzZlE2Y3lJVW9ZQ2hOMUhBSldXTFhhUXB2V0hScEdyZnZ6TEk2RGFxSGx4eFhXV0RMRXRtUUVGOEVFQWM3d1hFWHRUSUYtYnNhMFkxV0hxMDdJVFdpd1QwaWZYUzRod2xOM2RsM0FRMW1XRDBsUXU0YkZ2a0M4ZVRmdi1UUXNHQlRTT0VOZWxhQlNLdWJWZTVuUld3UkdDOGxzNjNB0gHkAUFVX3lxTE1uZnVjTGVDQ2JxNzJoMm1jcEFuTHVSbjYza04xZlpONWJpUVhEQmpYN05HaXlZT0lLb2RnY2JYWVlmNmdSdnB5S284WWlGUDhENXR5OUR4dFZFMWZya2Z3WUNEcWc0WDM3YXM2NWJoQkJCRkhWTXQ5MUZiR0FYakNDZTNKMllQNzA0aUxMX2JZNW41YkZWSkhJUzVVWGxmQ3Z0cmQ1M2RoWkJnLXBHWENURHRoaXN4clhkRkNGellKMFkxZUh1bi1RZi1jazFMZm1QazJlQ2hhcXlMMm1FbVZpOVM2VA?oc=5",
+   "sito": "IlSussidiario.net",
+   "data": "23/12",
+   "iso": "2026-12-23T13:56+00:00",
+   "fid": 5585,
+   "nf": 5,
+   "f": [
+    [
+     "AllRoma",
+     "Calciomercato Roma, D’Amico lavora al rinnovo di Malen. Le cifre",
+     "rinnovo",
+     "2026-12-22T10:50+00:00"
+    ],
+    [
+     "Calciomercato",
+     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
+     "rinnovo",
+     "2026-12-22T12:40+00:00"
+    ],
+    [
+     "Calciomercato.com",
+     "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
+     "rinnovo",
+     "2026-12-22T12:40+00:00"
+    ],
+    [
+     "Siamo la Roma",
+     "La Roma vuole blindare Malen: con il rinnovo sarà il più pagato della rosa",
+     "rinnovo",
+     "2026-12-23T10:21+00:00"
+    ],
+    [
+     "Calciomercato",
+     "La Roma vuole blindare Malen: ecco l'offerta giallorossa per il rinnovo",
+     "rinnovo",
+     "2026-12-23T11:13+00:00"
+    ],
+    [
+     "Top Scommesse",
+     "Calciomercato Roma, Pronto un Rinnovo Faraonico per Malen! E sui COlpi in Entrata... 🏆",
+     "rinnovo",
+     "2026-12-23T12:45+00:00"
+    ],
+    [
+     "Top Scommesse",
+     "Calciomercato Roma, Pronto un Rinnovo Faraonico per Malen! E sui Colpi in Entrata... 🏆",
+     "rinnovo",
+     "2026-12-23T12:45+00:00"
+    ],
+    [
+     "IlSussidiario.net",
+     "Calciomercato Roma news | Donyell Malen, rinnovo super: le cifre del nuovo contratto (oggi 23 dicembre 2026)",
+     "rinnovo",
+     "2026-12-23T13:56+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+   "fonte": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hNXpzM2lWUm9sREZUblJfRG53SzFremV3VVFkcnU2cEV2eVZCZDhIN2t1aHg0MDcwa3J4aHhUWWlNUjNoNTFyeGs2Z0NCMzdJaUlrdl9BZTNpX0g0ZmZyWnRfNzExdGRvMFFvbVg2WjFQVXJGUHd2T183aXY?oc=5",
+   "sito": "Inter News 24",
+   "data": "23/12",
+   "iso": "2026-12-23T19:09+00:00",
+   "fid": 2194,
+   "nf": 3,
+   "f": [
+    [
+     "FC Inter 1908",
+     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
+     "rinnovo",
+     "2026-12-20T18:33+00:00"
+    ],
+    [
+     "Inter News 24",
+     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
+     "rinnovo",
+     "2026-12-20T19:15+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
+     "rinnovo",
+     "2026-12-22T11:10+00:00"
+    ],
+    [
+     "Inter News 24",
+     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+     "rinnovo",
+     "2026-12-23T19:09+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Raimondo",
+   "club": "frosinone",
+   "verso": "bologna",
+   "stato": "voce",
+   "testo": "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
+   "fonte": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1lOczJVMnZyN3hianFhMDNaMUcyalViWUpWLVZqTGV2azNfNnhYQ3I5ZkM1emg2cHRIaGdMQjZJT2l4ajlFeVBwU2NlaVJlY2Q0blA1QTBJSmdWN3lVSFZjZWZDeXBKelZ3MzRfMDlhS3V2RjZCYy1WbUpPa1VUUDZoSHRpSzd0ZzVkdU1lNkNHWXBtUGZCZ3E2QWVZakpyQml2dzRaa215bnlXSnBvWktzeFdUYU8zRlBoWVVTSHpzWnZ6UXdKSy1mcnNJZmwybFZCWkNoQQ?oc=5",
+   "sito": "Sportal.it",
+   "data": "23/12",
+   "iso": "2026-12-23T15:08+00:00",
+   "fid": 5436,
+   "nf": 3,
+   "f": [
+    [
+     "TuttoFrosinone.com",
+     "Calciomercato Frosinone, Moretto gela il Bologna su Raimondo: «Pista da raffreddare, non mi risulta»",
+     "voce",
+     "2026-12-23T11:12+00:00"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Raimondo Bologna ritorno gennaio: Moretto raffredda la pista",
+     "voce",
+     "2026-12-23T15:07+00:00"
+    ],
+    [
+     "Sportal.it",
+     "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
+     "voce",
+     "2026-12-23T15:08+00:00"
+    ],
+    [
+     "Fantamagazine",
+     "Bologna, Raimondo resta al Frosinone: niente ritorno a gennaio, avanti con il prestito",
+     "sfumata",
+     "2026-12-23T17:31+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Yildiz",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "voce",
+   "testo": "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWm1Ua2Jkbk5tVGVrYnZKR3VaM1lRQUNJb3RUUXpaSTRJNXB1R1JlQ1NadUNnSWFBaTBqS2FGOWdpVVBRUWk1SDhHd1JwSWZFNEVCTjlWcXkyWVg4UUJ3MHgtWjZmTDlwaDhmTVo2SXBvQlp0VVM4N1pOOWNYRlZTcmMxZHk2OXZuTUxPdnlET3YyakRHWi1GZWEwOHRVQ0XSAaQBQVVfeXFMT2ZpdUVLR2xGV1VNNlhBZ1pJZHZhRHk3eWdUNGZwcFUyZTBqMzdnNzMtbVVnZXl4RDNDdFBMUS11cVJEU09FdmFZX040S2E2SjlCMnlvc3FIVkY2WUdOOGNuaEhnQ1oxZmlVQ2E1ek45YU1oU2VqRFNIS1ZaeGkyWlNhTGpxS1VxN3A0SU1WaU8wVHNfeVRZNHR2WGNsR2NrOGRqSlk?oc=5",
+   "sito": "Calciomercato.it",
+   "data": "23/12",
+   "iso": "2026-12-23T18:02+00:00",
+   "fid": 6434,
+   "nf": 3,
+   "f": [
+    [
+     "Top Scommesse",
+     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
+     "trattativa",
+     "2026-12-23T13:04+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
+     "voce",
+     "2026-12-23T16:10+00:00"
+    ],
+    [
+     "Calciomercato.it",
+     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
+     "voce",
+     "2026-12-23T18:02+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cutrone",
+   "club": "monza",
+   "verso": "Sampdoria",
+   "stato": "voce",
+   "testo": "Calciomercato Sampdoria, Cutrone nel mirino per gennaio: la situazione del Monza può favorire l’operazione",
+   "fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVJ6VDhreWNod0MxbDVEeklkazhPS1dzd0ZzXzJSRDVkSWJJanJsRUo4WFdUTGJXWlAzSF9NdTFRQ214V2J4Z1lyajZuSGp0UDc1SGxUSGpCb3hLa0d2elJzU3VZWWlIdmxkN0RVZVZwSnhIRmpXNm15cm5tZGJqYkdrc0tkNDZfa0NWQkM3WVBvdw?oc=5",
+   "sito": "Sampdoria News 24",
+   "data": "23/12",
+   "iso": "2026-12-23T18:30+00:00",
+   "fid": 2155,
+   "nf": 1,
+   "f": [
+    [
+     "Sampdoria News 24",
+     "Calciomercato Sampdoria, Cutrone nel mirino per gennaio: la situazione del Monza può favorire l’operazione",
+     "voce",
+     "2026-12-23T18:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Piccoli",
+   "club": "bologna",
+   "verso": "Salernitana",
+   "stato": "voce",
+   "testo": "Salernitana, Piccoli avvia l’escrow: Wise senza offerta ufficiale",
+   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWVFwWTd0VmptMW5HR0ViLWNPZ2lRTnI2cFRBVTJKeG9tOHlwUzB1aDd4Y1VvMW5LQlFFRHJ0ZUljanBmZjRLQVpWYlBPTzlOOHo5NzlMVkViaDIwcEVlVFlSelhWU0FFT3VxeThtdndPYVdUWndNTUxibkJZN3MwdGhWcDRaNzJzbEpIa3BXUkRUTzk3?oc=5",
+   "sito": "Bottadiculo",
+   "data": "23/12",
+   "iso": "2026-12-23T18:38+00:00",
+   "fid": 4359,
+   "nf": 1,
+   "f": [
+    [
+     "Bottadiculo",
+     "Salernitana, Piccoli avvia l’escrow: Wise senza offerta ufficiale",
+     "trattativa",
+     "2026-12-23T18:38+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Frendrup",
+   "club": "genoa",
+   "verso": "fiorentina",
+   "stato": "voce",
+   "testo": "Morten Frendrup, un'idea della Fiorentina per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQXJ2c2hnR0d4OUh1UDJDWGw5ODljaVRlcEVhYjVUN3pCRThSSUVHTkZMN25XS2dFbkZpcUNSSTk4WDFqM2VpLWFuc08yeEwyVGI3Z3ZkVzJrY0ExbFVSaWlLRGNxUzE5Mm5zSUxReVBWZG9iaGhSOThyWEd0MXpMc1lseFN4S1hSV3pvdE1UOTF1akVsWWQwa1JDaThseGM?oc=5",
+   "sito": "Tu Futbolero",
+   "data": "23/12",
+   "iso": "2026-12-23T19:44+00:00",
+   "fid": 5791,
+   "nf": 1,
+   "f": [
+    [
+     "Tu Futbolero",
+     "Morten Frendrup, un'idea della Fiorentina per gennaio",
+     "voce",
+     "2026-12-23T19:44+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Athekame",
+   "club": "milan",
+   "verso": "Lione",
+   "stato": "voce",
+   "testo": "Calciomercato Milan, Athekame: perché il prestito al Lione non si chiude da solo",
+   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa2FUYWM4LUFmQlhKMUhxcmt3YzQwUDkzR2xKVTl3VWRrLTk3WXZLVWlmaml6Ulljc1FEMnlsMWhDYk1IeUg4WUo0R2RuSUh0QUdMYjh3UjJJektxRUNFenM2d1poMU5yYkdLZ1c4dXFpUXAyZUNra2RsQjhTNG1RWjVKc3FELWNtd1NxUVZ5R2o1THFnRGp4aVN4ZDhsTVM4V21fTm1QbjNIVWk5cXVzYzdJZ2xpQWlpUER1Z05Ya0pJTWItbkZBQmd3?oc=5",
+   "sito": "DiariodelWeb.it",
+   "data": "23/12",
+   "iso": "2026-12-23T20:03+00:00",
+   "fid": 7211,
+   "nf": 1,
+   "f": [
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Milan, Athekame: perché il prestito al Lione non si chiude da solo",
+     "trattativa",
+     "2026-12-23T20:03+00:00"
     ]
    ],
    "auto": true
@@ -9737,10 +9843,6 @@
    "d": "2026-12-22T16:13+00:00",
    "f": [
     [
-     "Sassuolo News",
-     "Giudice Sportivo, Berardi salta l'Inter: squalificato anche Tonelli. Le decisioni per la 17ª giornat"
-    ],
-    [
      "FC Inter 1908",
      "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter"
     ],
@@ -9759,6 +9861,10 @@
     [
      "Virgilio",
      "Giudice Sportivo Serie A: Berardi salta l'Inter, la squalifica a Oulai, che stangata al Lecce"
+    ],
+    [
+     "365Scores",
+     "Giudice sportivo, Berardi salta l'Inter. Fermi anche Oulai e Juan Jesus"
     ]
    ],
    "nf": 5,
@@ -9837,10 +9943,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Davis ancora ai box con l'Udinese: da sostituire al fantacalcio"
-    ],
-    [
      "Pazzi di Fanta",
      "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
     ],
@@ -9859,9 +9961,13 @@
     [
      "FantaMaster",
      "Udinese, tegola Davis: tempi di recupero più lunghi del previsto"
+    ],
+    [
+     "Bottadiculo",
+     "Udinese, lesione per Davis: rientro nella seconda metà di febbraio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "di lorenzo|napoli": {
@@ -9906,18 +10012,6 @@
    "f": [
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
-    ],
-    [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
-    ],
-    [
-     "Tribuna.com",
      "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
@@ -9927,9 +10021,21 @@
     [
      "Tuttosport",
      "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "Fantapazz News",
+     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
+    ],
+    [
+     "SOS Fanta",
+     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "doekhi|lazio": {
@@ -10168,31 +10274,31 @@
    "d": "2026-12-23T10:26+00:00",
    "f": [
     [
-     "Alfredo Pedullà",
-     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
+     "La Gazzetta dello Sport",
+     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
     ],
     [
-     "Eventi e News",
-     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "Tutto Juve",
+     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
     ],
     [
-     "FC Inter 1908",
-     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
+     "Bottadiculo",
+     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
     ],
     [
-     "Tutto Cagliari",
-     "Cagliari, Mina ancora ai box: da definire i tempi di recupero. Kevin Carlos dovrebbe recuperare per "
+     "Calcio Casteddu",
+     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
     ],
     [
-     "Tutto Cagliari",
-     "Rai News - Cagliari, emergenza in difesa: Mina ai box per alcune settimane"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "Tu Futbolero",
-     "Yerry Mina, con ogni probabilità fuori fino al girone di ritorno"
+     "CalcioNapoli24",
+     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "moreira|milan": {
@@ -10308,14 +10414,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
     ],
@@ -10330,6 +10428,14 @@
     [
      "Tu Futbolero",
      "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 6,
