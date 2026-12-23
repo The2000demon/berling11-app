@@ -44,7 +44,7 @@ function rosaPicker(){
   const cnt=r=>[...sel].filter(f=>CTX.byFid[f].r===r).length;
   const ok=()=>cnt('P')>=1&&sel.size>=11;
   const list=()=>{const n=CTX.nrm(q);let L=CTX.all.filter(p=>(!ru||p.r===ru)&&(!club||p.club===club)&&(!n||CTX.nrm(p.nome).includes(n)));
-    L.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||(b.pres-a.pres)||a.nome.localeCompare(b.nome));const tot=L.length;L=L.slice(0,80);
+    L.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||(b.pres-a.pres)||a.nome.localeCompare(b.nome));const tot=L.length;L=L.slice(0,40);
     return (L.length?`<div class="rpl">${L.map(p=>`<button type="button" class="rpi" data-rp="${p.fid}" aria-pressed="${sel.has(p.fid)}"><span class="rl r${p.r}">${p.r}</span><span class="rpn">${esc(p.nome)}</span><span class="rpc">${crest(p.club)}</span></button>`).join('')}</div>`:'<p class="note">Nessun giocatore trovato.</p>')+(tot>L.length?`<p class="note">Altri ${tot-L.length}: scrivi il nome o scegli il club.</p>`:'')};
   const mineH=()=>sel.size?`<div class="rpm">${['P','D','C','A'].map(r=>[...sel].map(f=>CTX.byFid[f]).filter(p=>p.r===r).map(p=>`<button type="button" class="chip on" data-rp="${p.fid}" aria-label="Togli ${esc(p.nome)}"><span class="rl r${p.r}">${p.r}</span> ${esc(p.nome)} ✕</button>`).join('')).join('')}</div>`:'<p class="note">Tocca i giocatori qui sotto per aggiungerli.</p>';
   const draw=()=>{w.innerHTML=`<div class="wlin"><p class="wlb"><img class="blogo" src="${window.APPICON||''}" alt=""> FantaBussola</p><h1>${CTX.rosa?'La tua rosa':'Benvenuto'}</h1>
@@ -59,7 +59,7 @@ function rosaPicker(){
     ${CTX.rosa?'<button type="button" class="btn" data-rno>Annulla</button>':''}<p class="note">La rosa resta solo su questo dispositivo. Si cambia da Impostazioni.</p></div>`};
   const part=()=>{w.querySelector('#rplist').innerHTML=list();w.querySelector('#rpmine').innerHTML=mineH();const h=w.querySelector('h2');h.innerHTML=`<span>${sel.size}</span> I tuoi giocatori <small class="note">${['P','D','C','A'].map(r=>r+' '+cnt(r)+'/'+NEED[r]).join(' · ')}</small>`;
     const g=w.querySelector('[data-rgo]');g.disabled=!ok();g.textContent=ok()?'Fatto':cnt('P')<1?'Aggiungi almeno un portiere':'Aggiungi almeno 11 giocatori'};
-  w.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){const f=+b.dataset.rp;sel.has(f)?sel.delete(f):sel.add(f);part();return}
+  w.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){const f=+b.dataset.rp;if(sel.has(f))sel.delete(f);else{const r=CTX.byFid[f].r;if(cnt(r)>=NEED[r]){b.classList.add('rpfull');setTimeout(()=>b.classList.remove('rpfull'),900);return}sel.add(f)}part();return}
     const r=e.target.closest('[data-rr]');if(r){ru=r.dataset.rr;w.querySelectorAll('[data-rr]').forEach(x=>x.setAttribute('aria-pressed',x===r));part();return}
     if(e.target.closest('[data-rno]')){w.remove();document.documentElement.classList.remove('wlon');return}
     if(e.target.closest('[data-rgo]')&&ok()){try{localStorage.setItem('b11rosa',JSON.stringify({nome:nome.trim(),ids:[...sel]}))}catch(x){}location.hash='';location.reload()}});
