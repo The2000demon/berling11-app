@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-22T23:57:22+01:00",
+ "aggiornato": "2026-12-23T08:50:00+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8557,70 +8557,6 @@
    "auto": true
   },
   {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDB0UVc4eWJtY2RNcVM0THdfX25xNEJYWVJZRkx0ZDFQb01saUVoS0hMcjAxQW9aTWhqRGU3M2tSYm1DX09uZlBEdG12V0pWZUItSG9Dem5uNDVRZlpNN2xVQUs1YkNSWi0wRzJWeFZUSzhESWdLc2lRTFpQMk1GSnpkVXJPRFd6MGdWMjNUT3YycEt3eUU2WkV2YWlrS3h2ZVhCUjF3?oc=5",
-   "sito": "Bottadiculo",
-   "data": "22/12",
-   "iso": "2026-12-22T21:43+00:00",
-   "fid": 5844,
-   "nf": 5,
-   "f": [
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
-     "voce",
-     "2026-12-21T16:35+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
-     "trattativa",
-     "2026-12-21T17:00+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
-     "trattativa",
-     "2026-12-21T17:09+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
-     "trattativa",
-     "2026-12-21T18:37+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
-     "trattativa",
-     "2026-12-21T18:57+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
-     "voce",
-     "2026-12-22T00:15+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-     "trattativa",
-     "2026-12-22T19:40+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-     "trattativa",
-     "2026-12-22T21:43+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Dovbyk",
    "club": "bologna",
    "verso": "udinese",
@@ -8719,11 +8655,61 @@
    "auto": true
   },
   {
+   "chi": "Esposito Se.",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
+   "sito": "Tutto Cagliari",
+   "data": "22/12",
+   "iso": "2026-12-22T20:45+00:00",
+   "fid": 4463,
+   "nf": 2,
+   "f": [
+    [
+     "Mundo Napoli Sport 24",
+     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
+     "trattativa",
+     "2026-12-22T13:30+00:00"
+    ],
+    [
+     "Tutto Cagliari",
+     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+     "trattativa",
+     "2026-12-22T20:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lang",
+   "club": "napoli",
+   "verso": "roma",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, spunta Noa Lang per Gasperini. Il Napoli chiede 20 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3kyNnhWRWNGN185WENSTVNlRmdFRUhubWlTTGtOX09ET3NyRHNDdU9SNk5HTnZ2aC10YVpSdEo1WjRvNUJkd2M0eHlGSmNMTHhhX2QzV3R0Vll3Y09WQXBBdzBkV2pvRS1ZR2ZJYWdGbVhfOEtqWVNSOWdYc1RENEh6OTZiVXhDaG5yTlVSY3ptTHl1T2gzU1BvVDAzeGVaUE9ydktfaGh4NU9xRnhoTF9VYUc?oc=5",
+   "sito": "Rivista LA ROMA",
+   "data": "21/12",
+   "iso": "2026-12-21T23:57+00:00",
+   "fid": 7120,
+   "nf": 1,
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Calciomercato Roma, spunta Noa Lang per Gasperini. Il Napoli chiede 20 milioni",
+     "voce",
+     "2026-12-21T23:57+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
    "chi": "Malen",
    "club": "roma",
    "verso": "rinnovo",
    "stato": "rinnovo",
-   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche Gasperini",
+   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
    "fonte": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbHlaTmxnSWZZVWFyVmhYbnVHbElRVS04YTBNbnE4VmlJSFZBWV92V3VoaF9FZlhzZkF3TXQtV0lTYXc0NV9Qc2l1Qnh4Uk85TVFHU3NKN19obkR6eDRSVW9TdjV1N2NxYmxTQnJhR0xKcDdWbWRtOEYyWV9LWHRQT05henc3UjNJNFFTTmhoeXNGOE93ekVFelUyd0ptaWJ1aGtvYndDM2xoN2ZLekJycGtlYVRvZ2hkSDZ6MHNYaTFjYzBZQ2YwdmNubGpzeVg5bkNOMk9WeDRqOEFWRm54U0dsamZqLVMyWjBNeVRLN0NoaDExMFlYQzRDUTlVa3Y4RmRXa2ZCMHBYVHRWaDdReUhkUQ?oc=5",
    "sito": "Calciomercato.com",
    "data": "22/12",
@@ -8783,29 +8769,65 @@
    "auto": true
   },
   {
-   "chi": "Esposito Se.",
+   "chi": "Thorstvedt",
    "club": "sassuolo",
    "verso": "napoli",
    "stato": "trattativa",
-   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
-   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
-   "sito": "Tutto Cagliari",
+   "testo": "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDB0UVc4eWJtY2RNcVM0THdfX25xNEJYWVJZRkx0ZDFQb01saUVoS0hMcjAxQW9aTWhqRGU3M2tSYm1DX09uZlBEdG12V0pWZUItSG9Dem5uNDVRZlpNN2xVQUs1YkNSWi0wRzJWeFZUSzhESWdLc2lRTFpQMk1GSnpkVXJPRFd6MGdWMjNUT3YycEt3eUU2WkV2YWlrS3h2ZVhCUjF3?oc=5",
+   "sito": "Bottadiculo",
    "data": "22/12",
-   "iso": "2026-12-22T20:45+00:00",
-   "fid": 4463,
-   "nf": 2,
+   "iso": "2026-12-22T21:43+00:00",
+   "fid": 5844,
+   "nf": 5,
    "f": [
     [
-     "Mundo Napoli Sport 24",
-     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
-     "trattativa",
-     "2026-12-22T13:30+00:00"
+     "Sassuolo News",
+     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
+     "voce",
+     "2026-12-21T16:35+00:00"
     ],
     [
-     "Tutto Cagliari",
-     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+     "CalcioNapoli24",
+     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
      "trattativa",
-     "2026-12-22T20:45+00:00"
+     "2026-12-21T17:00+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
+     "trattativa",
+     "2026-12-21T17:09+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
+     "voce",
+     "2026-12-21T18:15+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
+     "trattativa",
+     "2026-12-21T18:37+00:00"
+    ],
+    [
+     "Tu Futbolero",
+     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
+     "trattativa",
+     "2026-12-21T18:57+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
+     "trattativa",
+     "2026-12-22T19:40+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+     "trattativa",
+     "2026-12-22T21:43+00:00"
     ]
    ],
    "auto": true
@@ -9336,9 +9358,13 @@
     [
      "FC Inter 1908",
      "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter"
+    ],
+    [
+     "懂球帝",
+     "Berardi squalificato, salterà Sassuolo-Inter: tre stop e Lecce multato di 10000 euro"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "calhanoglu|inter": {
@@ -9401,6 +9427,10 @@
     [
      "FantaMaster",
      "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
+    ],
+    [
+     "Football Addict",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all'asta di riparazione"
     ]
    ],
    "nf": 2,
@@ -9459,6 +9489,10 @@
     [
      "Fantamagazine",
      "Davis ancora ai box con l'Udinese: da sostituire al fantacalcio"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
     ]
    ],
    "nf": 5,
@@ -9470,14 +9504,6 @@
    "s": "CalcioNapoli24",
    "d": "2026-12-21T21:00+00:00",
    "f": [
-    [
-     "Spazio Napoli",
-     "Infortunio Di Lorenzo: ecco i tempi di recupero e la mossa di Allegri"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio"
-    ],
     [
      "Sport Napoli News",
      "Di Lorenzo infortunio all’intervallo: Napoli non fornisce aggiornamenti, tifosi in attesa"
@@ -9493,92 +9519,86 @@
     [
      "CalcioNapoli24",
      "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio dell"
+    ],
+    [
+     "bet365 - Scommesse sportive online",
+     "Infortunio Di Lorenzo, cosa è successo? Le condizioni e i tempi di recupero del capitano del Napoli"
+    ],
+    [
+     "SNAI sportnews",
+     "Infortunio Di Lorenzo, come sta e quando rientra il capitano del Napoli"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Inter, Dimarco si ferma: problema alla coscia sinistra",
-   "s": "365Scores",
-   "d": "2026-12-22T22:02+00:00",
+   "t": "Inter, infortunio Dimarco: quando rientra e chi schierare al fantacalcio",
+   "s": "Calciodangolo",
+   "d": "2026-12-23T07:34+00:00",
    "f": [
+    [
+     "Goal.com",
+     "Infortunio Dimarco in Inter-Lazio di Supercoppa? Le ultime sulle sue condizioni e il motivo del camb"
+    ],
+    [
+     "Inter News 24",
+     "Infortunio per Dimarco durante Inter Lazio: stop dopo 45 minuti in Supercoppa Italiana, ecco cosa è "
+    ],
     [
      "Sky Sport",
      "Dimarco, infortunio in Inter-Lazio: fuori per un problema alla coscia"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Inter, infortunio per Dimarco: Chivu lo sostituisce nell'intervallo della Supercoppa"
+     "Calciodangolo",
+     "Inter, infortunio Dimarco: quando rientra e chi schierare al fantacalcio"
     ],
     [
      "365Scores",
      "Inter, Dimarco si ferma: problema alla coscia sinistra"
     ],
     [
-     "Pazzi di Fanta",
-     "Inter, infortunio per Dimarco in Supercoppa: le sue condizioni"
-    ],
-    [
-     "DAZN",
-     "Infortunio Dimarco, cosa è successo in Inter-Lazio"
-    ],
-    [
-     "Goal.com",
-     "Infortunio Dimarco in Inter-Lazio di Supercoppa? Le ultime sulle sue condizioni e il motivo del camb"
+     "FC Inter News",
+     "GdS - Supercoppa, Dimarco sostituito all'intervallo: piccolo affaticamento"
     ]
    ],
    "nf": 6,
    "k0": "dub"
   },
-  "diouf|inter": {
-   "k": "ok",
-   "t": "Diouf recuperato, l'Inter non molla Donnarumma: le top news del 20 dicembre",
-   "s": "L'Interista",
-   "d": "2026-12-20T23:30+00:00",
-   "f": [
-    [
-     "L'Interista",
-     "Diouf recuperato, l'Inter non molla Donnarumma: le top news del 20 dicembre"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
-  },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Lazio, stop per Doekhi: in Supercoppa gioca Leite",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-22T07:50+00:00",
+   "k": "dub",
+   "t": "Infortunio Doekhi, l’olandese verso il forfait: ecco le ultime",
+   "s": "Lazionews.eu",
+   "d": "2026-12-23T03:13+00:00",
    "f": [
     [
-     "Lazio Family",
-     "Formello: stop Doekhi nella rifinitura pre-Inter"
+     "Tu Futbolero",
+     "Doekhi in dubbio per la finale di Supercoppa con l'Inter"
     ],
     [
-     "Spazio Inter",
-     "Inter-Lazio, stop Doekhi e duello sulle fasce: le chiavi di Chivu in Supercoppa"
+     "Lazionews.eu",
+     "Infortunio Doekhi, l’olandese verso il forfait: ecco le ultime"
     ],
     [
      "TUTTOmercatoWEB",
-     "Lazio, il ko di Doekhi disegna l'undici anti-Inter: le scelte di Gattuso"
+     "Lazio, si ferma Doekhi alla vigilia della Supercoppa. Gattuso recupera Pedraza e Dele-Bashiru"
     ],
     [
-     "La Lazio Siamo Noi",
-     "Lazio, Doekhi out in Supercoppa con l'Inter: le sue condizioni"
+     "Il Messaggero",
+     "Lazio, rifinitura sotto la pioggia a Formello. Sutalo a parte, Pedraza c'è. Ma si ferma subito Doekh"
     ],
     [
-     "Pazzi di Fanta",
-     "Lazio, stop per Doekhi a poche ore dalla Supercoppa: le sue condizioni"
+     "IlSussidiario.net",
+     "Infortunio Doekhi, la Lazio perde i primi pezzi | Cosa si è fatto il difensore olandese (21 dicembre"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Lazio, stop per Doekhi: in Supercoppa gioca Leite"
+     "FantaMaster",
+     "Lazio, Gattuso: “Infortunio per Doekhi, le sue condizioni. Io nella storia del club? La mia vittoria"
     ]
    ],
    "nf": 6,
-   "k0": "out"
+   "k0": "dub"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -9629,36 +9649,54 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUSIVA)",
-   "s": "Radio Rossonera",
-   "d": "2026-12-22T16:52+00:00",
+   "t": "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a inizio gennaio",
+   "s": "懂球帝",
+   "d": "2026-12-22T23:48+00:00",
    "f": [
     [
+     "Corriere dello Sport",
+     "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
+    ],
+    [
+     "MilanPress.it",
+     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
+    ],
+    [
+     "MilanPress.it",
+     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
+    ],
+    [
+     "Radio Rossonera",
+     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
+    ],
+    [
      "Milan News 24",
-     "Infortunio Gila, in casa Milan c’è ancora tantissima rabbia: nel mirino la gestione degli arbitri"
-    ],
-    [
-     "Milanisti Channel",
-     "Il Milan contro gli arbitri: tutti gli episodi fino al grave infortunio di Gila"
-    ],
-    [
-     "Tu Futbolero",
-     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
-    ],
-    [
-     "Pianeta Milan",
-     "\"Guarisci presto e torna più forte\": il bel messaggio del presidente Suwarso dopo l'infortunio di Gi"
-    ],
-    [
-     "Libero Quotidiano",
-     "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
+     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
+   "k0": "dub"
+  },
+  "goncalves|fiorentina": {
+   "k": "dub",
+   "t": "Gazzetta - Gonçalves a parte, ma punta la Lazio. Segnali positivi da Pongracic",
+   "s": "LaViola.it",
+   "d": "2026-12-23T07:08+00:00",
+   "f": [
+    [
+     "Firenze Viola",
+     "Un 2026 in panchina: i numeri dell'annus horribilis di Pedro Gonçalves e le ultime sul suo infortuni"
+    ],
+    [
+     "LaViola.it",
+     "Gazzetta - Gonçalves a parte, ma punta la Lazio. Segnali positivi da Pongracic"
+    ]
+   ],
+   "nf": 2,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -9769,36 +9807,36 @@
   },
   "mina|cagliari": {
    "k": "out",
-   "t": "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari",
-   "s": "CalcioNapoli24",
-   "d": "2026-12-22T21:30+00:00",
+   "t": "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore",
+   "s": "FC Inter 1908",
+   "d": "2026-12-23T01:00+00:00",
    "f": [
     [
-     "L'Unione Sarda",
-     "Cagliari, non c’è pace per Mina: ancora una lesione muscolare"
+     "Tutto Juve",
+     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
     ],
     [
-     "Cagliari News 24",
-     "Mina, arriva il verdetto: lesione al soleo per il difensore colombiano. Ecco i tempi di recupero"
+     "Bottadiculo",
+     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
     ],
     [
-     "Blasting News",
-     "Cagliari in emergenza difesa: lesione al soleo per Yerri Mina"
+     "Calcio Casteddu",
+     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
     ],
     [
-     "Sportmediaset",
-     "Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
+     "Alfredo Pedullà",
+     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
     ],
     [
-     "CalcioNapoli24",
-     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
+     "Eventi e News",
+     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "out"
   },
   "moreira|milan": {
@@ -9899,8 +9937,8 @@
   "taylor|lazio": {
    "k": "dub",
    "t": "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni",
-   "s": "Calciomercato.com",
-   "d": "2026-12-22T22:26+00:00",
+   "s": "Calciomercato",
+   "d": "2026-12-22T22:30+00:00",
    "f": [
     [
      "FantaMaster",
@@ -9916,6 +9954,10 @@
     ],
     [
      "Calciomercato.com",
+     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
+    ],
+    [
+     "Calciomercato",
      "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
     ]
    ],
@@ -9960,22 +10002,22 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "dub",
-   "t": "Roma, infortunio Wesley: il nuovo verdetto sul ritorno in campo",
-   "s": "FantaMaster",
-   "d": "2026-12-22T11:10+00:00",
+   "k": "ok",
+   "t": "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-23T05:06+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Roma, Mancini e Wesley in dubbio per le probabili Fantapazz"
+     "Il Messaggero",
+     "Roma, il peso di chi non c'è: quanto sono mancati Wesley e Mancini e quando tornano"
     ],
     [
-     "FantaMaster",
-     "Roma, infortunio Wesley: il nuovo verdetto sul ritorno in campo"
+     "Roma Giallorossa",
+     "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini"
     ]
    ],
    "nf": 2,
-   "k0": "dub"
+   "k0": "ok"
   }
  },
  "ko_prec": {
@@ -10002,9 +10044,10 @@
  },
  "ult5_g": 16,
  "letture": {
-  "probabili": "2026-12-22",
-  "notizie": "2026-12-22",
-  "mercato": "2026-12-22"
+  "probabili": "2026-12-23",
+  "notizie": "2026-12-23",
+  "mercato": "2026-12-23",
+  "listone": "2026-12-23"
  },
  "ind_prob": [
   "addai|como",
