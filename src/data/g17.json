@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T16:18:09+01:00",
+ "aggiornato": "2026-12-23T16:32:01+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9662,6 +9662,21 @@
    "nf": 6,
    "k0": "out"
   },
+  "beto|fiorentina": {
+   "k": "dub",
+   "t": "Beto verso il Cagliari: stop per motivi di regolamento",
+   "s": "www.cagliaricalcio-news.it",
+   "d": "2026-12-23T15:14+00:00",
+   "f": [
+    [
+     "www.cagliaricalcio-news.it",
+     "Beto verso il Cagliari: stop per motivi di regolamento"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "calhanoglu|inter": {
    "k": "ok",
    "t": "INTER - Calhanoglu recuperato dall'infortunio risponde ad un tifoso: \"Se gioco in finale di Supercoppa? Non lo so\"",
@@ -9798,18 +9813,6 @@
    "d": "2026-12-23T14:31+00:00",
    "f": [
     [
-     "Tuttosport",
-     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
      "StadioSport.it",
      "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ],
@@ -9820,25 +9823,29 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "Tribuna.com",
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
+    ],
+    [
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "out"
   },
   "doekhi|lazio": {
    "k": "dub",
-   "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
-   "s": "La Lazio Siamo Noi",
-   "d": "2026-12-23T15:00+00:00",
+   "t": "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida",
+   "s": "Tu Futbolero",
+   "d": "2026-12-23T15:15+00:00",
    "f": [
-    [
-     "Lazionews.eu",
-     "Infortunio Doekhi, l’olandese verso il forfait: ecco le ultime"
-    ],
-    [
-     "IlSussidiario.net",
-     "Infortunio Doekhi, la Lazio perde i primi pezzi | Cosa si è fatto il difensore olandese (21 dicembre"
-    ],
     [
      "FantaMaster",
      "Lazio, Gattuso: “Infortunio per Doekhi, le sue condizioni. Io nella storia del club? La mia vittoria"
@@ -9854,6 +9861,14 @@
     [
      "La Lazio Siamo Noi",
      "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Tu Futbolero",
+     "Doekhi in dubbio per la finale di Supercoppa con l'Inter"
+    ],
+    [
+     "Tu Futbolero",
+     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
     ]
    ],
    "nf": 5,
@@ -9921,31 +9936,31 @@
    "d": "2026-12-23T08:22+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
+     "Tu Futbolero",
+     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
+    ],
+    [
+     "Pianeta Milan",
+     "\"Guarisci presto e torna più forte\": il bel messaggio del presidente Suwarso dopo l'infortunio di Gi"
+    ],
+    [
+     "Libero Quotidiano",
+     "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
     ],
     [
      "懂球帝",
-     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
     ],
     [
-     "MilanPress.it",
-     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
-    ],
-    [
-     "MilanPress.it",
-     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
-    ],
-    [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -10083,31 +10098,31 @@
    "d": "2026-12-23T10:26+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "Tutto Juve",
-     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
+     "Alfredo Pedullà",
+     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
     ],
     [
-     "Bottadiculo",
-     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
+     "Eventi e News",
+     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
     ],
     [
-     "Calcio Casteddu",
-     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
+     "Tutto Cagliari",
+     "Cagliari, Mina ancora ai box: da definire i tempi di recupero. Kevin Carlos dovrebbe recuperare per "
     ],
     [
-     "CalcioNapoli24",
-     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
+     "Tutto Cagliari",
+     "Rai News - Cagliari, emergenza in difesa: Mina ai box per alcune settimane"
     ],
     [
-     "FC Inter 1908",
-     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
+     "Tu Futbolero",
+     "Yerry Mina, con ogni probabilità fuori fino al girone di ritorno"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "out"
   },
   "moreira|milan": {
@@ -10218,18 +10233,10 @@
   },
   "taylor|lazio": {
    "k": "dub",
-   "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
-   "s": "La Lazio Siamo Noi",
-   "d": "2026-12-23T15:00+00:00",
+   "t": "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida",
+   "s": "Tu Futbolero",
+   "d": "2026-12-23T15:15+00:00",
    "f": [
-    [
-     "SNAI sportnews",
-     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
-    ],
-    [
-     "Lazio News 24",
-     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
-    ],
     [
      "Sisal",
      "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
@@ -10245,9 +10252,17 @@
     [
      "La Lazio Siamo Noi",
      "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Calciomercato",
+     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
+    ],
+    [
+     "Tu Futbolero",
+     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "thuram|juventus": {
