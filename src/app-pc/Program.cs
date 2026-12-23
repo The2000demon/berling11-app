@@ -154,7 +154,7 @@ namespace FantaAI
                 st.InvokeMember("TargetPath", BindingFlags.SetProperty, null, sc, new object[] { InstalledExe });
                 st.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, sc, new object[] { InstallDir });
                 st.InvokeMember("IconLocation", BindingFlags.SetProperty, null, sc, new object[] { InstalledExe + ",0" });
-                st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { TITLE + " - fantacalcio" });
+                st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { TITLE });
                 st.InvokeMember("Save", BindingFlags.InvokeMethod, null, sc, null);
             }
             catch { }

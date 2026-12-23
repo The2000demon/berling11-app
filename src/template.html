@@ -295,7 +295,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
-window.__b11fc=B11Native.fc?function(s,g){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.fc(String(s),String(g),id)})}:null;
+
 var FS={};var D={permissions:{state:async function(){return 'granted'},request:async function(){return {'full-access':'granted'}}},os:{platform:async function(){return 'android'},tmpdir:async function(){return '/tmp'}},
 fs:{exists:async function(){return false},readFile:async function(f){return FS[f]||''}},childProcess:{exec:async function(c){var m=c.match(/-o "([^"]+)" "(https:[^"]+)"/);FS[m[1]]=await get(m[2]);return {stdout:'',code:0}}}};
 var BASE='https://raw.githubusercontent.com/The2000demon/berling11-app/main/';

@@ -22,7 +22,7 @@ namespace FantaAI
         static readonly Regex LIVE = new Regex(@"^live/g[0-9]{1,3}\.json$");
         const string SHIM = @"(function(){if(location.host!=='app.fantaai'||!window.chrome||!chrome.webview)return;
 var w=chrome.webview,s=function(o){w.postMessage(JSON.stringify(o))};
-window.B11Native={get:function(u,c){s({k:'get',u:String(u),c:String(c)})},fc:function(a,g,c){s({k:'fc',a:String(a),g:String(g),c:String(c)})},setCtx:function(j){s({k:'ctx',j:String(j)})},embed:function(){return true}};
+window.B11Native={get:function(u,c){s({k:'get',u:String(u),c:String(c)})},setCtx:function(j){s({k:'ctx',j:String(j)})},embed:function(){return true}};
 window.B11Desktop=true;})();";
 
         readonly WebView2 wv = new WebView2();
@@ -139,12 +139,6 @@ window.B11Desktop=true;})();";
                     }
                     catch (Exception ex) { Done(cb, false, ex.Message); }
                 });
-            }
-            else if (k == "fc")
-            {
-                string a = Json.S(m, "a"), g = Json.S(m, "g");
-                if (!Regex.IsMatch(a, "^[0-9]{1,3}$") || !Regex.IsMatch(g, "^[0-9]{1,2}$")) return;
-                Task.Run(() => { try { Done(cb, true, Store.FcLive(int.Parse(a), int.Parse(g))); } catch (Exception ex) { Done(cb, false, ex.Message); } });
             }
         }
 

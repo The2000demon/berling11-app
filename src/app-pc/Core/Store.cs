@@ -19,9 +19,6 @@ namespace FantaAI
         public const string NEWS = "https://news.google.com/rss/search?";
         const string PUB = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXmNb98lD73J4grY6S9x6GZQhj75rP+cchfuuvDtvXgCYqo9FsR6l91YQOcA+NDQtKXCXOoSBSrHCsOLrmEpxFw==";
         public const int MAX = 8 * 1024 * 1024;
-        const string FC_SIGN = "https://www.fantacalcio.it/api/v1/SignedUri";
-        const string FC_DAT = "https://api.fantacalcio.it/v1/st/";
-        static readonly Regex FC_OK = new Regex(@"^https://api\.fantacalcio\.it/v1/st/[0-9]{1,3}/matches/live/[0-9]{1,2}\.dat\?[A-Za-z0-9=&_~.%-]+$");
 
         /// <summary>Cartella dati: %LOCALAPPDATA%\FantaAI (sovrascrivibile per i test).</summary>
         public static string Dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "FantaAI");
@@ -32,7 +29,7 @@ namespace FantaAI
             try { ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12; } catch { }
         }
 
-        public static bool Allowed(string url) { return url.StartsWith(ESPN) || url.StartsWith(BASE) || url.StartsWith(NEWS) || FC_OK.IsMatch(url); }
+        public static bool Allowed(string url) { return url.StartsWith(ESPN) || url.StartsWith(BASE) || url.StartsWith(NEWS); }
 
         public static byte[] HttpBytes(string url, int max, string method = "GET", byte[] body = null, bool check = true)
         {
@@ -60,18 +57,6 @@ namespace FantaAI
         }
 
         public static string Http(string url) { return Encoding.UTF8.GetString(HttpBytes(url, MAX)); }
-
-        /// <summary>Voti live di Fantacalcio.it: indirizzo firmato e poi il file .dat (base64).</summary>
-        public static string FcLive(int season, int mw)
-        {
-            if (season < 1 || season > 999 || mw < 1 || mw > 38) throw new IOException("parametri");
-            string res = FC_DAT + season + "/matches/live/" + mw + ".dat";
-            byte[] body = Encoding.UTF8.GetBytes("{\"resourcesUri\":[" + Json.Quote(res) + "]}");
-            var j = Json.Parse(Encoding.UTF8.GetString(HttpBytes(FC_SIGN, 65536, "POST", body, false)));
-            string su = Json.S(((List<object>)Json.O(j, res)["resources"])[0], "signedUri");
-            if (!FC_OK.IsMatch(su)) throw new IOException("indirizzo non consentito");
-            return Convert.ToBase64String(HttpBytes(su, 1 << 20));
-        }
 
         public static string Sha256(byte[] b)
         {
