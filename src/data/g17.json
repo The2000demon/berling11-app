@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T21:39:58+01:00",
+ "aggiornato": "2026-12-23T21:53:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9844,10 +9844,6 @@
    "f": [
     [
      "懂球帝",
-     "Berardi squalificato, salterà Sassuolo-Inter: tre stop e Lecce multato di 10000 euro"
-    ],
-    [
-     "懂球帝",
      "Serie A, Oulai, Berardi e Juan Jesus squalificati: a Juan Jesus anche 1500 euro di multa"
     ],
     [
@@ -9865,9 +9861,13 @@
     [
      "Sassuolo News",
      "Giudice Sportivo, Berardi salta l'Inter: squalificato anche Tonelli. Le decisioni per la 17ª giornat"
+    ],
+    [
+     "FC Inter 1908",
+     "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "beto|fiorentina": {
@@ -9906,18 +9906,21 @@
   },
   "carnesecchi|atalanta": {
    "k": "dub",
-   "t": "Atalanta, Carnesecchi disponibile: novità per l'Udinese",
-   "s": "Fantapazz News",
-   "d": "2026-12-21T20:58+00:00",
+   "t": "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione",
+   "s": "FantaMaster",
+   "d": "2026-12-22T18:02+00:00",
    "f": [
     [
      "Fantapazz News",
-     "Atalanta, Carnesecchi disponibile: novità per l'Udinese"
+     "Allenamento Atalanta: Carnesecchi e Hien a parte"
+    ],
+    [
+     "FantaMaster",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
     ]
    ],
-   "nf": 1,
-   "k0": "ok",
-   "dc": 1
+   "nf": 2,
+   "k0": "dub"
   },
   "chukwueze|milan": {
    "k": "dub",
@@ -9940,10 +9943,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "Gonfia la Rete",
-     "Udinese, Davis ancora ai box: il rientro slitta a febbraio"
-    ],
-    [
      "Fantamagazine",
      "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
     ],
@@ -9962,44 +9961,14 @@
     [
      "Fantamagazine",
      "Davis ancora ai box con l'Udinese: da sostituire al fantacalcio"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
     ]
    ],
    "nf": 5,
    "k0": "out"
-  },
-  "di lorenzo|napoli": {
-   "k": "dub",
-   "t": "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio della sua gara",
-   "s": "CalcioNapoli24",
-   "d": "2026-12-21T21:00+00:00",
-   "f": [
-    [
-     "Spazio Napoli",
-     "Infortunio Di Lorenzo: ecco i tempi di recupero e la mossa di Allegri"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio"
-    ],
-    [
-     "Sport Napoli News",
-     "Di Lorenzo infortunio all’intervallo: Napoli non fornisce aggiornamenti, tifosi in attesa"
-    ],
-    [
-     "FantaMaster",
-     "Napoli, infortunio Di Lorenzo: è arrivato il primo verdetto"
-    ],
-    [
-     "AreaNapoli",
-     "Infortunio Di Lorenzo, l'agente fa chiarezza e svela: \"Tra 4 anni a fine corsa\""
-    ],
-    [
-     "CalcioNapoli24",
-     "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio dell"
-    ]
-   ],
-   "nf": 5,
-   "k0": "dub"
   },
   "dimarco|inter": {
    "k": "out",
@@ -10007,18 +9976,6 @@
    "s": "Fantamagazine",
    "d": "2026-12-23T14:31+00:00",
    "f": [
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
-    ],
     [
      "Tribuna.com",
      "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
@@ -10030,9 +9987,21 @@
     [
      "Fantamagazine",
      "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
+    ],
+    [
+     "Tribuna.com",
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
+    ],
+    [
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "out"
   },
   "doekhi|lazio": {
@@ -10271,31 +10240,31 @@
    "d": "2026-12-23T10:26+00:00",
    "f": [
     [
-     "Alfredo Pedullà",
-     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
+     "La Gazzetta dello Sport",
+     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
     ],
     [
-     "Eventi e News",
-     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "Tutto Juve",
+     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
     ],
     [
-     "FC Inter 1908",
-     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
+     "Bottadiculo",
+     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
     ],
     [
-     "Tutto Cagliari",
-     "Cagliari, Mina ancora ai box: da definire i tempi di recupero. Kevin Carlos dovrebbe recuperare per "
+     "Calcio Casteddu",
+     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
     ],
     [
-     "Tutto Cagliari",
-     "Rai News - Cagliari, emergenza in difesa: Mina ai box per alcune settimane"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "Tu Futbolero",
-     "Yerry Mina, con ogni probabilità fuori fino al girone di ritorno"
+     "CalcioNapoli24",
+     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "moreira|milan": {
@@ -10411,14 +10380,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "Calciomercato",
-     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
-    ],
-    [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
-    ],
-    [
      "SNAI sportnews",
      "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
     ],
@@ -10433,6 +10394,14 @@
     [
      "Sisal",
      "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Lazio, infortunio Taylor: è arrivato il primo verdetto"
+    ],
+    [
+     "La Lazio Siamo Noi",
+     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
     ]
    ],
    "nf": 5,
