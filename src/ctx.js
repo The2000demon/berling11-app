@@ -11,16 +11,17 @@ const clubOf=sq=>IC[sq]||String(sq||'').toLowerCase();
 const INJ=[[/suspend|red card|yellow card/i,'squalificato'],[/knee/i,'infortunio al ginocchio'],[/ankle/i,'infortunio alla caviglia'],[/hamstring|thigh|muscle|calf|groin/i,'problema muscolare'],[/illness|virus|flu/i,'malato'],[/knock|bruise/i,'botta'],[/injur/i,'infortunato'],[/inactive|coach|lack of fitness/i,'non convocato']];
 const injIt=r=>{for(const [re,t] of INJ)if(re.test(r||''))return t;return r?'indisponibile':''};
 const row2p=r=>{const g=k=>C[k]!=null?r[C[k]]:null;const id='s'+r[0];const x=X[String(r[0])]||{};const inj=x.inj;const why=inj?injIt(inj[1]):'';
-  const pres=g('pv')||0;const stato=x.st||'pan';const p=x.p!=null?x.p:5;
+  const pres=g('pv')||0;const stato=x.st||(S.base?'bal':'pan');const p=x.p!=null?x.p:S.base?50:5;
   const news=inj?(inj[0]==='out'?(why==='squalificato'?'Squalificato':'Fuori: '+why)+' (indisponibili annunciati).':'In dubbio: '+why+'.'):
-    stato==='tit'?`Titolare di recente (${p}%).`:stato==='bal'?`A volte titolare di recente (${p}%).`:`Gioca poco di recente (${p}%).`;
+    S.base?'':stato==='tit'?`Titolare di recente (${p}%).`:stato==='bal'?`A volte titolare di recente (${p}%).`:`Gioca poco di recente (${p}%).`;
   return{id,fid:r[0],nome:r[1],r:r[2],club:clubOf(r[3]),p,stato:inj&&inj[0]==='out'?(why==='squalificato'?'squal':'out'):stato,
     mv:g('mv')||6,fm:g('fm')||6,xfm:g('fm')||6,rig:g('rig')||0,g:g('gol')||0,a:g('ass')||0,amm:g('amm')||0,esp:g('esp')||0,gs:g('gs')||0,rp:g('rp')||0,cs:g('cs')||0,
     pg:pres,pres,min:g('min')||0,xg:g('gol')||0,xa:g('ass')||0,tit:g('tit')||0,ult5:x.ult5||'',voti5:x.voti5||'',news}};
 const ALL=(S.p||[]).map(row2p);const byFid={};ALL.forEach(p=>byFid[p.fid]=p);
 /* prezzo stimato (crediti, base 500 per rosa): nostro, dal rendimento in stagione. Percentile nel ruolo al cubo, così pochi big costano tanto e i più vanno a 1-5. */
 {const MAXQ={P:26,D:32,C:45,A:60};const sc=p=>p.g+.5*p.a+Math.max(0,p.fm-6)*2*Math.min(1,p.pres/8)+p.tit/25+(p.rig?1:0);
-  for(const r of 'PDCA'){const L=ALL.filter(p=>p.r===r).sort((x,y)=>sc(x)-sc(y));L.forEach((p,i)=>{const q=L.length>1?i/(L.length-1):0;p.qa=Math.max(1,Math.round(1+(MAXQ[r]-1)*q*q*q))})}}
+  for(const r of 'PDCA'){const L=ALL.filter(p=>p.r===r).sort((x,y)=>sc(x)-sc(y));const n=L.length;/* a pari punteggio stesso prezzo (senza statistiche tutti a 1) */
+  L.forEach((p,i)=>{let j=i;while(j>0&&sc(L[j-1])===sc(p))j--;const q=n>1?j/(n-1):0;p.qa=Math.max(1,Math.round(1+(MAXQ[r]-1)*q*q*q))})}}
 let R=LS('b11rosa',null);
 if(R&&!Array.isArray(R.ids))R=null;
 /* se la fonte cambia (es. da football-data.org ad API-Football) gli id cambiano: si ritrovano per nome e club */

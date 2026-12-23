@@ -243,7 +243,15 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
         return S or None
     P, dis, usate = fonti.unisci_partite(cal, log)
     S['partite'] = P
-    S['classifica'] = fonti.classifica(P)
+    # classifica dai risultati solo se ci sono tutti quelli delle partite già giocate (openfootball è in ritardo):
+    # altrimenti resta quella di prima
+    adesso = oggi.strftime('%Y-%m-%dT%H:%M')
+    giocate = [m for L in P.values() for m in L if m[2] and m[2] < adesso and m[3] != 'live']
+    mancano = [m for m in giocate if not (m[3] == 'fin' and m[4]) and m[2] < (oggi - dt.timedelta(hours=3)).strftime('%Y-%m-%dT%H:%M')]
+    if not mancano:
+        S['classifica'] = fonti.classifica(P)
+    else:
+        log('classifica non ricalcolata: mancano %d risultati' % len(mancano))
     pf = S.setdefault('pf', {})
     nuove = 0
     if api:
@@ -379,14 +387,17 @@ def per_pagina(S, formazioni=None):
         n = (r[12] or 0) + (r[13] or 0)
         if n and n > rig_club.get(r[3], (0, None))[0]:
             rig_club[r[3]] = (n, r[0])
+    # modo base: giocatori da football-data.org, senza statistiche partita per partita. Niente rating, media punti
+    # o probabilità inventati: la pagina lo dice e consiglia solo con gol, assist, rigori e calendario.
+    base = S.get('p_da') != 'API-Football'
     rows, X = [], {}
     inf_all = {str(k): v for k, v in (S.get('infortuni') or {}).items()}
     for r in S.get('p') or []:
         (pid, nome, ru, club, pres, tit, mi, gol, ass, amm, esp, gs, rigS, rigM, rigP, rat, tiri, eta) = r
         k = str(pid)
-        mv = rat or (6.0 if pres else None)
+        mv = None if base else rat or (6.0 if pres else None)
         fm = None
-        if pres:
+        if pres and not base:
             bon = 3 * gol + ass - .5 * amm - esp - 3 * rigM
             if ru == 'P':
                 bon += -gs + cs.get(k, 0) + 3 * rigP
@@ -401,7 +412,7 @@ def per_pagina(S, formazioni=None):
         p, st = prob_gioca(u5, tit / club_n[club] if club_n.get(club) else 0, inf_all.get(k), fo if formazioni and club in formazioni else None)
         ult5 = ' '.join(('T%d' % x[1]) if x[2] else ('E%d' % x[1]) if x[1] else 'S0' for x in u5)
         voti5 = ' '.join(('%s/%s' % (str(x[7] if x[7] else 6).replace('.', ','), str(punti(ru, x[1], x[3], x[4], x[5], x[6], x[7], x[8])).replace('.', ','))) if x[1] else '-' for x in u5)
-        X[k] = {'p': p, 'st': st, 'ult5': ult5, 'voti5': voti5}
+        X[k] = {'p': None, 'st': None, 'ult5': '', 'voti5': ''} if base else {'p': p, 'st': st, 'ult5': ult5, 'voti5': voti5}
         if k in inf_all:
             X[k]['inj'] = inf_all[k]
-    return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'agg': (S.get('agg') or '')[:10]}
+    return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'base': base, 'agg': (S.get('agg') or '')[:10]}
