@@ -42,7 +42,7 @@ def club_key(nome):
     for w in s.split():
         if w in ('fc', 'ac', 'acf', 'as', 'ss', 'ssc', 'ssd', 'us', 'uc', 'sc', 'cfc', 'calcio', 'bc') or w.isdigit():
             continue
-        return 'verona' if w == 'hellas' else w
+        return {'hellas': 'verona', 'internazionale': 'inter'}.get(w, w)
     return s
 
 
@@ -205,38 +205,91 @@ def leggi_allenatori(api, team):
     return out
 
 
-def aggiorna(path, log=print, api=None, oggi=None):
-    """Aggiorna src/data/statistiche.json. Le partite finite si leggono una volta sola (cache 'pf')."""
+def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
+    """Aggiorna src/data/statistiche.json unendo più fonti (vedi fonti.py). Funziona anche senza API-Football:
+    calendario e risultati da football-data.org e openfootball, rose da football-data.org.
+    Le partite finite di API-Football si leggono una volta sola (cache 'pf')."""
+    try:
+        import fonti
+    except ImportError:  # pragma: no cover
+        from robot import fonti
     key = chiave()
-    if not api and not key:
-        log('statistiche: manca il segreto APIFOOTBALL_KEY, niente statistiche')
-        return None
-    api = api or Api(key, log)
+    api = api or (Api(key, log) if key else None)
+    fkey = fonti.fd_chiave()
+    fd = fd or (fonti.FD(fkey) if fkey else None)
     oggi = oggi or dt.datetime.now(dt.timezone.utc)
     S = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
     stag = stagione_da(oggi)
     if S.get('stagione') != stag:
         S = {'stagione': stag}
-    P, team = leggi_partite(api, stag)
+    cal, team = [], {}
+    if api:
+        try:
+            P_af, team = leggi_partite(api, stag)
+            cal.append(('API-Football', P_af))
+        except Exception as e:
+            log('API-Football calendario non letto:', e)
+    if fd:
+        try:
+            cal.append(('football-data.org', fonti.fd_partite(fd, stag)))
+        except Exception as e:
+            log('football-data.org calendario non letto:', e)
+    try:
+        cal.append(('openfootball', fonti.openfootball_partite(stag, log, **({'get': get} if get else {}))))
+    except Exception as e:
+        log('openfootball non letto:', e)
+    if not cal:
+        log('statistiche: nessuna fonte raggiungibile, tengo i dati di prima')
+        return S or None
+    P, dis, usate = fonti.unisci_partite(cal, log)
     S['partite'] = P
-    S['classifica'] = leggi_classifica(api, stag) or S.get('classifica') or []
+    S['classifica'] = fonti.classifica(P)
     pf = S.setdefault('pf', {})
     nuove = 0
-    for g, L in P.items():
-        for m in L:
-            if m[3] == 'fin' and str(m[5]) not in pf:
-                pf[str(m[5])] = leggi_partita(api, m[5], team)
-                nuove += 1
+    if api:
+        for g, L in P.items():
+            for m in L:
+                if m[3] == 'fin' and m[5] is not None and str(m[5]) not in pf:
+                    try:
+                        pf[str(m[5])] = leggi_partita(api, m[5], team)
+                        nuove += 1
+                    except Exception as e:
+                        log('partita %s non letta:' % m[5], e)
     # stagione: dopo partite nuove o almeno ogni 12 ore (trasferimenti, ruoli)
-    if nuove or not S.get('p') or time.time() - S.get('t_gioc', 0) > 12 * 3600:
-        G = leggi_giocatori(api, stag, team)
-        if G:
-            S['cols'], S['p'], S['t_gioc'] = COLS, sorted(G.values(), key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time())
+    if api and (nuove or not S.get('p') or S.get('p_da') != 'API-Football' or time.time() - S.get('t_gioc', 0) > 12 * 3600):
+        try:
+            G = leggi_giocatori(api, stag, team)
+            if G:
+                S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(G.values(), key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'API-Football'
+        except Exception as e:
+            log('API-Football giocatori non letti:', e)
+    marc = {}
+    if fd:
+        try:
+            marc = fonti.fd_marcatori(fd, stag)
+        except Exception as e:
+            log('football-data.org marcatori non letti:', e)
+        # senza API-Football: rose da football-data.org, con gol/assist/rigori dei marcatori
+        if S.get('p_da') != 'API-Football' and (not S.get('p') or time.time() - S.get('t_gioc', 0) > 12 * 3600):
+            try:
+                R = fonti.fd_rose(fd, stag)
+                rows = []
+                for pid, (i_, nome, r, c, eta) in R.items():
+                    mk = marc.get((c, fonti.cognome(nome))) or {}
+                    rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
+                if rows:
+                    S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(rows, key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'football-data.org'
+            except Exception as e:
+                log('football-data.org rose non lette:', e)
+    if marc and S.get('p_da') == 'API-Football':
+        dis += fonti.confronta_gol(S['p'], marc, log)
+        if 'football-data.org' not in usate:
+            usate.append('football-data.org')
     # ultime 5 partite del club di ogni giocatore (anche quelle in cui non ha giocato: conta per la titolarità)
     club_fix = {}
     for g, L in sorted(P.items(), key=lambda x: -int(x[0])):
         for m in L:
-            if m[3] == 'fin':
+            if m[3] == 'fin' and m[5] is not None:
                 for c in m[:2]:
                     if len(club_fix.setdefault(c, [])) < 5:
                         club_fix[c].append((int(g), str(m[5])))
@@ -244,19 +297,25 @@ def aggiorna(path, log=print, api=None, oggi=None):
     for r in S.get('p') or []:
         u5[str(r[0])] = [[g] + (pf.get(f, {}).get(str(r[0])) or [0, 0, 0, 0, 0, 0, None, None]) for g, f in club_fix.get(r[3], [])]
     S['u5'] = u5
-    try:
-        S['infortuni'] = leggi_infortuni(api, stag, oggi)
-    except Exception as e:
-        log('infortuni non letti:', e)
-    if not S.get('allenatori') or time.time() - S.get('t_all', 0) > 24 * 3600:
+    if api:
         try:
-            S['allenatori'], S['t_all'] = leggi_allenatori(api, team), int(time.time())
+            S['infortuni'] = leggi_infortuni(api, stag, oggi)
         except Exception as e:
-            log('allenatori non letti:', e)
-    S['fonte'] = 'API-Football'
+            log('infortuni non letti:', e)
+        if not S.get('allenatori') or time.time() - S.get('t_all', 0) > 24 * 3600:
+            try:
+                S['allenatori'], S['t_all'] = leggi_allenatori(api, team), int(time.time())
+            except Exception as e:
+                log('allenatori non letti:', e)
+    if S.get('p_da') and S['p_da'] not in usate:
+        usate.append(S['p_da'])
+    S['fonti'] = [f for f in fonti.PRIO if f in usate]
+    S['fonte'] = ' + '.join(S['fonti'])
+    S['disaccordi'] = dis[-50:]
     S['agg'] = oggi.isoformat(timespec='minutes')
     json.dump(S, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    log('statistiche: %d giocatori, %d partite nuove lette, %d richieste' % (len(S.get('p') or []), nuove, api.n))
+    log('statistiche: fonti %s, %d giocatori, %d partite nuove, %d disaccordi, richieste API-Football %d' % (
+        S['fonte'], len(S.get('p') or []), nuove, len(dis), api.n if api else 0))
     return S
 
 
@@ -345,4 +404,4 @@ def per_pagina(S, formazioni=None):
         X[k] = {'p': p, 'st': st, 'ult5': ult5, 'voti5': voti5}
         if k in inf_all:
             X[k]['inj'] = inf_all[k]
-    return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'agg': (S.get('agg') or '')[:10]}
+    return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'agg': (S.get('agg') or '')[:10]}

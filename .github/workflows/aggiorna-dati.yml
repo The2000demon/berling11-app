@@ -27,12 +27,12 @@ jobs:
       - run: pip install -q beautifulsoup4 cryptography
       - name: Prova lettura notizie (avvisa se il classificatore sbaglia)
         continue-on-error: true
-        run: python robot/test/test_notizie.py && python robot/test/test_squalifiche.py && python robot/test/test_mercato.py && python robot/test/test_lega.py
+        run: python robot/test/test_notizie.py && python robot/test/test_squalifiche.py && python robot/test/test_mercato.py && python robot/test/test_statistiche.py && python robot/test/test_fonti.py
       - name: Aggiorna
         env:
           MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
-          LEGHE_USER: ${{ secrets.LEGHE_USER }}
-          LEGHE_PASS: ${{ secrets.LEGHE_PASS }}
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+          FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
         run: python robot/aggiorna.py
       - name: Pubblica se qualcosa è cambiato
         run: |

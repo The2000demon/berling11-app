@@ -23,6 +23,9 @@ const ALL=(S.p||[]).map(row2p);const byFid={};ALL.forEach(p=>byFid[p.fid]=p);
   for(const r of 'PDCA'){const L=ALL.filter(p=>p.r===r).sort((x,y)=>sc(x)-sc(y));L.forEach((p,i)=>{const q=L.length>1?i/(L.length-1):0;p.qa=Math.max(1,Math.round(1+(MAXQ[r]-1)*q*q*q))})}}
 let R=LS('b11rosa',null);
 if(R&&!Array.isArray(R.ids))R=null;
+/* se la fonte cambia (es. da football-data.org ad API-Football) gli id cambiano: si ritrovano per nome e club */
+if(R&&R.nomi){const ix={},sx={};ALL.forEach(p=>{ix[nrm(p.nome)+'|'+p.club]=p.fid;const w=nrm(p.nome).split(' ').pop();const k=w+'|'+p.club;sx[k]=sx[k]===undefined?p.fid:null});
+  R.ids=R.ids.map(f=>{if(byFid[f])return f;const n=R.nomi[f];if(!n)return f;const [nm,cl]=n.split('|');return ix[nrm(nm)+'|'+cl]??sx[nrm(nm).split(' ').pop()+'|'+cl]??f})}
 const mine=R?R.ids.map(f=>byFid[f]).filter(Boolean):[];
 const persi=R?R.ids.filter(f=>!byFid[f]).length:0;
 DATA.giocatori=mine;
@@ -62,7 +65,7 @@ function rosaPicker(){
   w.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){const f=+b.dataset.rp;if(sel.has(f))sel.delete(f);else{const r=CTX.byFid[f].r;if(cnt(r)>=NEED[r]){b.classList.add('rpfull');setTimeout(()=>b.classList.remove('rpfull'),900);return}sel.add(f)}part();return}
     const r=e.target.closest('[data-rr]');if(r){ru=r.dataset.rr;w.querySelectorAll('[data-rr]').forEach(x=>x.setAttribute('aria-pressed',x===r));part();return}
     if(e.target.closest('[data-rno]')){w.remove();document.documentElement.classList.remove('wlon');return}
-    if(e.target.closest('[data-rgo]')&&ok()){try{localStorage.setItem('b11rosa',JSON.stringify({nome:nome.trim(),ids:[...sel]}))}catch(x){}location.hash='';location.reload()}});
+    if(e.target.closest('[data-rgo]')&&ok()){try{localStorage.setItem('b11rosa',JSON.stringify({nome:nome.trim(),ids:[...sel],nomi:Object.fromEntries([...sel].map(f=>[f,CTX.byFid[f].nome+'|'+CTX.byFid[f].club]))}))}catch(x){}location.hash='';location.reload()}});
   w.addEventListener('input',e=>{if(e.target.matches('[data-rq]')){q=e.target.value;part()}else if(e.target.matches('[data-rname]'))nome=e.target.value});
   w.addEventListener('change',e=>{if(e.target.matches('[data-rc]')){club=e.target.value;part()}});
   draw()}

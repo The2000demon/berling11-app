@@ -1775,9 +1775,13 @@ VIA_FC = ('lega', 'squadra', 'salvata', 'giocatori', 'live', 'crediti', 'rosa_qa
 
 def giornata_attuale(P):
     """Prima giornata con partite non finite (dati statistiche: {g: [[casa, trasf, ko UTC, stato, ris, id]]})."""
+    # una partita senza risultato conta come giocata 3 ore dopo il via: una fonte lenta a dare i risultati
+    # (openfootball) non deve tenere ferma la giornata
+    adesso = now().strftime('%Y-%m-%dT%H:%M')
+    tardi = lambda m: bool(m[2]) and (dt.datetime.strptime(m[2][:16], '%Y-%m-%dT%H:%M') + dt.timedelta(hours=3)).strftime('%Y-%m-%dT%H:%M') < adesso
     gs = sorted(int(g) for g in P)
     for g in gs:
-        if any(m[3] != 'fin' for m in P[str(g)]):
+        if any(m[3] != 'fin' and not tardi(m) for m in P[str(g)]):
             return g
     return gs[-1] if gs else None
 
@@ -1844,6 +1848,8 @@ def main_stat():
             F = S.setdefault('form', {})
             api = statistiche.Api(statistiche.chiave(), log)
             for x in L:
+                if x[5] is None or not x[2]:
+                    continue
                 ko = dt.datetime.fromisoformat(x[2]).replace(tzinfo=dt.timezone.utc)
                 if str(x[5]) not in F and ko - dt.timedelta(minutes=60) <= now() <= ko + dt.timedelta(hours=3):
                     try:

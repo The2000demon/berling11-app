@@ -55,9 +55,9 @@ class Fake:
 def main():
     with tempfile.TemporaryDirectory() as t:
         p = os.path.join(t, 'statistiche.json')
-        R = S.aggiorna(p, log=lambda *a: None, api=Fake(), oggi=dt.datetime(2026, 8, 25, tzinfo=dt.timezone.utc))
+        R = S.aggiorna(p, log=lambda *a: None, api=Fake(), get=lambda u: {'matches': []}, oggi=dt.datetime(2026, 8, 25, tzinfo=dt.timezone.utc))
         assert R['stagione'] == 2026, R['stagione']
-        assert R['classifica'][:2] == ['inter', 'roma'], R['classifica']
+        assert R['classifica'][0] == 'inter', R['classifica']  # calcolata dai risultati
         assert R['partite']['1'][0][:2] == ['roma', 'lazio'] and R['partite']['1'][1][4] == '2-1', R['partite']['1']
         assert R['infortuni'] == {'20': ['out', 'Muscle Injury']} or R['infortuni'] == {20: ['out', 'Muscle Injury']}, R['infortuni']
         assert R['u5']['10'][0][:5] == [1, 90, 1, 2, 0], R['u5']['10']
