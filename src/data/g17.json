@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T10:42:41+01:00",
+ "aggiornato": "2026-12-23T10:56:27+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9588,10 +9588,6 @@
    "d": "2026-12-21T21:00+00:00",
    "f": [
     [
-     "Sport Napoli News",
-     "Di Lorenzo infortunio all’intervallo: Napoli non fornisce aggiornamenti, tifosi in attesa"
-    ],
-    [
      "FantaMaster",
      "Napoli, infortunio Di Lorenzo: è arrivato il primo verdetto"
     ],
@@ -9610,44 +9606,48 @@
     [
      "Spazio Napoli",
      "Infortunio Di Lorenzo: ecco i tempi di recupero e la mossa di Allegri"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio"
+    ]
+   ],
+   "nf": 5,
+   "k0": "dub"
+  },
+  "dimarco|inter": {
+   "k": "dub",
+   "t": "Dimarco infortunio: ko in Supercoppa, da valutare per Inter-Sassuolo",
+   "s": "Sassuolo News",
+   "d": "2026-12-23T09:44+00:00",
+   "f": [
+    [
+     "Inter News 24",
+     "Infortunio per Dimarco durante Inter Lazio: stop dopo 45 minuti in Supercoppa Italiana, ecco cosa è "
+    ],
+    [
+     "Sky Sport",
+     "Dimarco, infortunio in Inter-Lazio: fuori per un problema alla coscia"
+    ],
+    [
+     "365Scores",
+     "Inter, Dimarco si ferma: problema alla coscia sinistra"
+    ],
+    [
+     "FC Inter News",
+     "GdS - Supercoppa, Dimarco sostituito all'intervallo: piccolo affaticamento"
+    ],
+    [
+     "Calciodangolo",
+     "Inter, infortunio Dimarco: quando rientra e chi schierare al fantacalcio"
+    ],
+    [
+     "Sassuolo News",
+     "Dimarco infortunio: ko in Supercoppa, da valutare per Inter-Sassuolo"
     ]
    ],
    "nf": 6,
    "k0": "dub"
-  },
-  "dimarco|inter": {
-   "k": "out",
-   "t": "Inter, Chivu furioso: campo disastroso, Dimarco ko",
-   "s": "StadioSport.it",
-   "d": "2026-12-23T09:15+00:00",
-   "f": [
-    [
-     "Tribuna.com",
-     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
-    ],
-    [
-     "FantaMaster",
-     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
-    ],
-    [
-     "Tuttosport",
-     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
-    ]
-   ],
-   "nf": 6,
-   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -9656,31 +9656,31 @@
    "d": "2026-12-23T03:13+00:00",
    "f": [
     [
-     "Lazionews.eu",
-     "Petrucci: \"Ecco chi giocherà in difesa dopo infortunio Doekhi\""
-    ],
-    [
-     "Lazio News 24",
-     "Gattuso in ansia per Doekhi: il difensore è in dubbio per la finale di Supercoppa contro l’Inter"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Lazio, si ferma Doekhi alla vigilia della Supercoppa. Gattuso recupera Pedraza e Dele-Bashiru"
-    ],
-    [
-     "Il Messaggero",
-     "Lazio, rifinitura sotto la pioggia a Formello. Sutalo a parte, Pedraza c'è. Ma si ferma subito Doekh"
-    ],
-    [
      "Tu Futbolero",
      "Doekhi in dubbio per la finale di Supercoppa con l'Inter"
     ],
     [
      "Lazionews.eu",
      "Infortunio Doekhi, l’olandese verso il forfait: ecco le ultime"
+    ],
+    [
+     "Radiosei",
+     "Supercoppa, rifinitura anti-Inter con infortunio: si ferma Doekhi. Pedraza e Dele…(VD)"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Doekhi in dubbio per l'Inter, il Napoli valuta le offerte per Lucca: le top news delle 13"
+    ],
+    [
+     "IlSussidiario.net",
+     "Infortunio Doekhi, la Lazio perde i primi pezzi | Cosa si è fatto il difensore olandese (21 dicembre"
+    ],
+    [
+     "FantaMaster",
+     "Lazio, Gattuso: “Infortunio per Doekhi, le sue condizioni. Io nella storia del club? La mia vittoria"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "dovbyk|bologna": {
@@ -9737,31 +9737,31 @@
    "d": "2026-12-22T23:48+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila"
+     "Tu Futbolero",
+     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
+    ],
+    [
+     "Pianeta Milan",
+     "\"Guarisci presto e torna più forte\": il bel messaggio del presidente Suwarso dopo l'infortunio di Gi"
+    ],
+    [
+     "Libero Quotidiano",
+     "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
     ],
     [
      "懂球帝",
-     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
-    ],
-    [
-     "MilanPress.it",
-     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
-    ],
-    [
-     "MilanPress.it",
-     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
-    ],
-    [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -9934,18 +9934,22 @@
    "dc": 1
   },
   "orsolini|bologna": {
-   "k": "ok",
-   "t": "Bologna, Orsolini rientra lunedì 28 dicembre: obiettivo Juventus",
-   "s": "Vu Nere Bologna",
-   "d": "2026-12-22T12:10+00:00",
+   "k": "dub",
+   "t": "Bologna, Orsolini e Dovbyk in dubbio per la Juventus",
+   "s": "Fantapazz News",
+   "d": "2026-12-21T18:22+00:00",
    "f": [
     [
-     "Vu Nere Bologna",
-     "Bologna, Orsolini rientra lunedì 28 dicembre: obiettivo Juventus"
+     "Tu Futbolero",
+     "Orsolini può tornare contro la Juventus dopo la contusione"
+    ],
+    [
+     "Fantapazz News",
+     "Bologna, Orsolini e Dovbyk in dubbio per la Juventus"
     ]
    ],
-   "nf": 1,
-   "k0": "ok"
+   "nf": 2,
+   "k0": "dub"
   },
   "rabiot|milan": {
    "k": "dub",
@@ -10015,9 +10019,9 @@
   },
   "taylor|lazio": {
    "k": "dub",
-   "t": "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni",
-   "s": "Calciomercato",
-   "d": "2026-12-22T22:30+00:00",
+   "t": "Lazio, infortunio Taylor: le sue condizioni e quando rientra",
+   "s": "SNAI sportnews",
+   "d": "2026-12-23T09:48+00:00",
    "f": [
     [
      "FantaMaster",
@@ -10038,9 +10042,13 @@
     [
      "Calciomercato",
      "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "thuram|juventus": {
