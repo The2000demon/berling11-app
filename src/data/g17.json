@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T20:01:41+01:00",
+ "aggiornato": "2026-12-23T20:15:30+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9732,9 +9732,9 @@
  "news_inf": {
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Giudice Sportivo, Berardi salta l'Inter: squalificato anche Tonelli. Le decisioni per la 17ª giornata",
-   "s": "Sassuolo News",
-   "d": "2026-12-22T15:45+00:00",
+   "t": "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter",
+   "s": "FC Inter 1908",
+   "d": "2026-12-22T16:13+00:00",
    "f": [
     [
      "Corriere dello Sport",
@@ -9816,16 +9816,26 @@
    "nf": 2,
    "k0": "dub"
   },
+  "chukwueze|milan": {
+   "k": "dub",
+   "t": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
+   "s": "FantaMaster",
+   "d": "2026-12-22T15:31+00:00",
+   "f": [
+    [
+     "FantaMaster",
+     "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "davis|udinese": {
    "k": "out",
    "t": "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio",
    "s": "Fantamagazine",
    "d": "2026-12-23T18:02+00:00",
    "f": [
-    [
-     "Gonfia la Rete",
-     "Udinese, Davis ancora ai box: il rientro slitta a febbraio"
-    ],
     [
      "Fantamagazine",
      "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
@@ -9845,6 +9855,10 @@
     [
      "Fantamagazine",
      "Davis ancora ai box con l'Udinese: da sostituire al fantacalcio"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
     ]
    ],
    "nf": 5,
@@ -9885,38 +9899,38 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce",
-   "s": "Assopoker",
-   "d": "2026-12-23T13:38+00:00",
+   "k": "out",
+   "t": "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter",
+   "s": "Fantamagazine",
+   "d": "2026-12-23T14:31+00:00",
    "f": [
     [
-     "FC Inter News",
-     "GdS - Supercoppa, Dimarco sostituito all'intervallo: piccolo affaticamento"
+     "Fantapazz News",
+     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
     ],
     [
-     "Sassuolo News",
-     "Dimarco infortunio: ko in Supercoppa, da valutare per Inter-Sassuolo"
+     "SOS Fanta",
+     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
     ],
     [
-     "FantaMaster",
-     "Inter, infortunio Dimarco: il primo responso e i tempi di recupero"
+     "StadioSport.it",
+     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ],
     [
-     "Sky Sport",
-     "Infortunio Dimarco, problema muscolare in Inter Lazio: le ultime news"
+     "Tribuna.com",
+     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
     ],
     [
-     "Chiamarsi Bomber",
-     "Infortunio Dimarco, la decisione dell’Inter dopo il problema muscoltare accusato contro la Lazio"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
     ],
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ]
    ],
    "nf": 6,
-   "k0": "dub"
+   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -9969,9 +9983,9 @@
   },
   "gabbia|milan": {
    "k": "out",
-   "t": "Gabbia vede il rientro dopo la lesione al flessore: obiettivo metà gennaio per tornare da Amorim",
-   "s": "Milan News 24",
-   "d": "2026-12-23T11:25+00:00",
+   "t": "Milan, Gabbia punta al rientro a metà gennaio: le condizioni del difensore",
+   "s": "WebMagazine24",
+   "d": "2026-12-23T14:12+00:00",
    "f": [
     [
      "Tu Futbolero",
@@ -9990,22 +10004,30 @@
    "k0": "out"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortunio»",
-   "s": "Milan News 24",
-   "d": "2026-12-22T22:15+00:00",
+   "k": "out",
+   "t": "Milan, con lo stop di Gila cambia la gestione di Tomori al Fantacalcio?",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-23T16:45+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
+     "SoloLaRoma",
+     "Calciomercato Roma, il Milan torna su Ghilardi dopo il ko di Gila: D'Amico riflette sul futuro del d"
     ],
     [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
+     "Fantapazz News",
+     "Milan, priorità difesa: caccia ai rinforzi dopo il ko di Gila"
+    ],
+    [
+     "La Lazio Siamo Noi",
+     "Ex Lazio | Lungo stop per Gila: il Milan cerca un sostituto. I candidati"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Milan, con lo stop di Gila cambia la gestione di Tomori al Fantacalcio?"
     ]
    ],
-   "nf": 2,
-   "k0": "dub"
+   "nf": 4,
+   "k0": "out"
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -10146,28 +10168,28 @@
    "d": "2026-12-23T10:26+00:00",
    "f": [
     [
-     "Sportmediaset",
-     "Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "Alfredo Pedullà",
+     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
     ],
     [
-     "Tutto Juve",
-     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
+     "Eventi e News",
+     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
     ],
     [
-     "Bottadiculo",
-     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
+     "FC Inter 1908",
+     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
     ],
     [
-     "Calcio Casteddu",
-     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
+     "Tutto Cagliari",
+     "Cagliari, Mina ancora ai box: da definire i tempi di recupero. Kevin Carlos dovrebbe recuperare per "
     ],
     [
-     "TUTTOmercatoWEB",
-     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
+     "Tutto Cagliari",
+     "Rai News - Cagliari, emergenza in difesa: Mina ai box per alcune settimane"
     ],
     [
-     "CalcioNapoli24",
-     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
+     "Tu Futbolero",
+     "Yerry Mina, con ogni probabilità fuori fino al girone di ritorno"
     ]
    ],
    "nf": 5,
@@ -10204,9 +10226,9 @@
   },
   "rabiot|milan": {
    "k": "ok",
-   "t": "Fantacalcio Milan, il punto dall'infermeria: quando rientrano Rabiot, Gabbia, Chukwueze e Saelemaekers",
-   "s": "Lottomatica.Sport",
-   "d": "2026-12-22T11:30+00:00",
+   "t": "Il 2027 comincerà col sorriso, l'infermeria del Milan si svuota: quando rientrano Rabiot e Gabbia",
+   "s": "Tribuna.com",
+   "d": "2026-12-23T08:53+00:00",
    "f": [
     [
      "Lottomatica.Sport",
@@ -10286,14 +10308,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "SNAI sportnews",
-     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
-    ],
-    [
-     "Lazio News 24",
-     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
-    ],
-    [
      "DAZN",
      "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
     ],
@@ -10308,9 +10322,17 @@
     [
      "La Lazio Siamo Noi",
      "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Calciomercato",
+     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
+    ],
+    [
+     "Tu Futbolero",
+     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "thuram|juventus": {
