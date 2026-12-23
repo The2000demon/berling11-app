@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T02:44:23+01:00",
+ "aggiornato": "2026-12-23T02:59:40+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8557,70 +8557,6 @@
    "auto": true
   },
   {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDB0UVc4eWJtY2RNcVM0THdfX25xNEJYWVJZRkx0ZDFQb01saUVoS0hMcjAxQW9aTWhqRGU3M2tSYm1DX09uZlBEdG12V0pWZUItSG9Dem5uNDVRZlpNN2xVQUs1YkNSWi0wRzJWeFZUSzhESWdLc2lRTFpQMk1GSnpkVXJPRFd6MGdWMjNUT3YycEt3eUU2WkV2YWlrS3h2ZVhCUjF3?oc=5",
-   "sito": "Bottadiculo",
-   "data": "22/12",
-   "iso": "2026-12-22T21:43+00:00",
-   "fid": 5844,
-   "nf": 5,
-   "f": [
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
-     "voce",
-     "2026-12-21T16:35+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
-     "trattativa",
-     "2026-12-21T17:00+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
-     "trattativa",
-     "2026-12-21T17:09+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
-     "trattativa",
-     "2026-12-21T18:37+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
-     "trattativa",
-     "2026-12-21T18:57+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
-     "voce",
-     "2026-12-22T00:15+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-     "trattativa",
-     "2026-12-22T19:40+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-     "trattativa",
-     "2026-12-22T21:43+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Dovbyk",
    "club": "bologna",
    "verso": "udinese",
@@ -8719,11 +8655,125 @@
    "auto": true
   },
   {
+   "chi": "Esposito Se.",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
+   "sito": "Tutto Cagliari",
+   "data": "22/12",
+   "iso": "2026-12-22T20:45+00:00",
+   "fid": 4463,
+   "nf": 2,
+   "f": [
+    [
+     "Mundo Napoli Sport 24",
+     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
+     "trattativa",
+     "2026-12-22T13:30+00:00"
+    ],
+    [
+     "Tutto Cagliari",
+     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+     "trattativa",
+     "2026-12-22T20:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDB0UVc4eWJtY2RNcVM0THdfX25xNEJYWVJZRkx0ZDFQb01saUVoS0hMcjAxQW9aTWhqRGU3M2tSYm1DX09uZlBEdG12V0pWZUItSG9Dem5uNDVRZlpNN2xVQUs1YkNSWi0wRzJWeFZUSzhESWdLc2lRTFpQMk1GSnpkVXJPRFd6MGdWMjNUT3YycEt3eUU2WkV2YWlrS3h2ZVhCUjF3?oc=5",
+   "sito": "Bottadiculo",
+   "data": "22/12",
+   "iso": "2026-12-22T21:43+00:00",
+   "fid": 5844,
+   "nf": 5,
+   "f": [
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo LIVE oggi: il Napoli blocca Thorstvedt e vuole anticipare a gennaio",
+     "voce",
+     "2026-12-21T08:00+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, il Napoli vuole anticipare l'arrivo di Thorstvedt a gennaio",
+     "voce",
+     "2026-12-21T16:35+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
+     "trattativa",
+     "2026-12-21T17:00+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
+     "trattativa",
+     "2026-12-21T17:09+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
+     "trattativa",
+     "2026-12-21T18:37+00:00"
+    ],
+    [
+     "Tu Futbolero",
+     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
+     "trattativa",
+     "2026-12-21T18:57+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
+     "trattativa",
+     "2026-12-22T19:40+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+     "trattativa",
+     "2026-12-22T21:43+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lang",
+   "club": "napoli",
+   "verso": "roma",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, spunta Noa Lang per Gasperini. Il Napoli chiede 20 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3kyNnhWRWNGN185WENSTVNlRmdFRUhubWlTTGtOX09ET3NyRHNDdU9SNk5HTnZ2aC10YVpSdEo1WjRvNUJkd2M0eHlGSmNMTHhhX2QzV3R0Vll3Y09WQXBBdzBkV2pvRS1ZR2ZJYWdGbVhfOEtqWVNSOWdYc1RENEh6OTZiVXhDaG5yTlVSY3ptTHl1T2gzU1BvVDAzeGVaUE9ydktfaGh4NU9xRnhoTF9VYUc?oc=5",
+   "sito": "Rivista LA ROMA",
+   "data": "21/12",
+   "iso": "2026-12-21T23:57+00:00",
+   "fid": 7120,
+   "nf": 1,
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Calciomercato Roma, spunta Noa Lang per Gasperini. Il Napoli chiede 20 milioni",
+     "voce",
+     "2026-12-21T23:57+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
    "chi": "Malen",
    "club": "roma",
    "verso": "rinnovo",
    "stato": "rinnovo",
-   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche Gasperini",
+   "testo": "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
    "fonte": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbHlaTmxnSWZZVWFyVmhYbnVHbElRVS04YTBNbnE4VmlJSFZBWV92V3VoaF9FZlhzZkF3TXQtV0lTYXc0NV9Qc2l1Qnh4Uk85TVFHU3NKN19obkR6eDRSVW9TdjV1N2NxYmxTQnJhR0xKcDdWbWRtOEYyWV9LWHRQT05henc3UjNJNFFTTmhoeXNGOE93ekVFelUyd0ptaWJ1aGtvYndDM2xoN2ZLekJycGtlYVRvZ2hkSDZ6MHNYaTFjYzBZQ2YwdmNubGpzeVg5bkNOMk9WeDRqOEFWRm54U0dsamZqLVMyWjBNeVRLN0NoaDExMFlYQzRDUTlVa3Y4RmRXa2ZCMHBYVHRWaDdReUhkUQ?oc=5",
    "sito": "Calciomercato.com",
    "data": "22/12",
@@ -8778,34 +8828,6 @@
      "La Roma blinda Malen con un super rinnovo ma il Manchester United non molla: c'è un prezzo che può far vacillare anche G",
      "rinnovo",
      "2026-12-22T12:40+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Esposito Se.",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
-   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
-   "sito": "Tutto Cagliari",
-   "data": "22/12",
-   "iso": "2026-12-22T20:45+00:00",
-   "fid": 4463,
-   "nf": 2,
-   "f": [
-    [
-     "Mundo Napoli Sport 24",
-     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
-     "trattativa",
-     "2026-12-22T13:30+00:00"
-    ],
-    [
-     "Tutto Cagliari",
-     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
-     "trattativa",
-     "2026-12-22T20:45+00:00"
     ]
    ],
    "auto": true
@@ -9475,14 +9497,6 @@
    "d": "2026-12-21T21:00+00:00",
    "f": [
     [
-     "Spazio Napoli",
-     "Infortunio Di Lorenzo: ecco i tempi di recupero e la mossa di Allegri"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio"
-    ],
-    [
      "Sport Napoli News",
      "Di Lorenzo infortunio all’intervallo: Napoli non fornisce aggiornamenti, tifosi in attesa"
     ],
@@ -9497,9 +9511,17 @@
     [
      "CalcioNapoli24",
      "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio dell"
+    ],
+    [
+     "bet365 - Scommesse sportive online",
+     "Infortunio Di Lorenzo, cosa è successo? Le condizioni e i tempi di recupero del capitano del Napoli"
+    ],
+    [
+     "SNAI sportnews",
+     "Infortunio Di Lorenzo, come sta e quando rientra il capitano del Napoli"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "dimarco|inter": {
@@ -9624,31 +9646,31 @@
    "d": "2026-12-22T23:48+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
-    [
-     "Pianeta Milan",
-     "\"Guarisci presto e torna più forte\": il bel messaggio del presidente Suwarso dopo l'infortunio di Gi"
-    ],
-    [
-     "Libero Quotidiano",
-     "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
+     "Corriere dello Sport",
+     "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila"
     ],
     [
      "懂球帝",
-     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
+    ],
+    [
+     "MilanPress.it",
+     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
+    ],
+    [
+     "MilanPress.it",
+     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
+    ],
+    [
+     "Radio Rossonera",
+     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
+    ],
+    [
+     "Milan News 24",
+     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -9764,31 +9786,31 @@
    "d": "2026-12-23T01:00+00:00",
    "f": [
     [
-     "Cagliari News 24",
-     "Mina, arriva il verdetto: lesione al soleo per il difensore colombiano. Ecco i tempi di recupero"
+     "Tutto Juve",
+     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
     ],
     [
-     "Blasting News",
-     "Cagliari in emergenza difesa: lesione al soleo per Yerri Mina"
+     "Bottadiculo",
+     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
     ],
     [
-     "Sportmediaset",
-     "Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "Calcio Casteddu",
+     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "CalcioNapoli24",
-     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
+     "Alfredo Pedullà",
+     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
     ],
     [
-     "FC Inter 1908",
-     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
+     "Eventi e News",
+     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "out"
   },
   "moreira|milan": {
@@ -9998,7 +10020,7 @@
  "letture": {
   "probabili": "2026-12-23",
   "notizie": "2026-12-23",
-  "mercato": "2026-12-22",
+  "mercato": "2026-12-23",
   "listone": "2026-12-23"
  },
  "ind_prob": [
