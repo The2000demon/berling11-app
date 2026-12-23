@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-23T05:20:29+01:00",
+ "aggiornato": "2026-12-23T05:34:17+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9501,14 +9501,6 @@
    "d": "2026-12-21T21:00+00:00",
    "f": [
     [
-     "AreaNapoli",
-     "Infortunio Di Lorenzo, l'agente fa chiarezza e svela: \"Tra 4 anni a fine corsa\""
-    ],
-    [
-     "CalcioNapoli24",
-     "Voti e pagelle Di Lorenzo: gioca quasi mezzo tempo infortunato, poi l'ultimo atto di sacrificio dell"
-    ],
-    [
      "bet365 - Scommesse sportive online",
      "Infortunio Di Lorenzo, cosa è successo? Le condizioni e i tempi di recupero del capitano del Napoli"
     ],
@@ -9523,9 +9515,17 @@
     [
      "AreaNapoli",
      "Napoli, seduta mattutina. \"Giallo\" Di Lorenzo: nessuna notizia dopo il suo infortunio"
+    ],
+    [
+     "Sport Napoli News",
+     "Di Lorenzo infortunio all’intervallo: Napoli non fornisce aggiornamenti, tifosi in attesa"
+    ],
+    [
+     "FantaMaster",
+     "Napoli, infortunio Di Lorenzo: è arrivato il primo verdetto"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "dimarco|inter": {
@@ -9650,31 +9650,31 @@
    "d": "2026-12-22T23:48+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Milan sonda il Lecce per Tiago Gabriel dopo l'infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
-    [
-     "Pianeta Milan",
-     "\"Guarisci presto e torna più forte\": il bel messaggio del presidente Suwarso dopo l'infortunio di Gi"
-    ],
-    [
-     "Libero Quotidiano",
-     "Gila infortunato, la frase di Orsato che fa infuriare i tifosi del Milan"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
+     "Corriere dello Sport",
+     "L'ipocrisia dei leoni da tastiera che accusano Caqueret dopo il grave infortunio di Gila"
     ],
     [
      "懂球帝",
-     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
+    ],
+    [
+     "MilanPress.it",
+     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
+    ],
+    [
+     "MilanPress.it",
+     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
+    ],
+    [
+     "Radio Rossonera",
+     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
+    ],
+    [
+     "Milan News 24",
+     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -9790,31 +9790,31 @@
    "d": "2026-12-23T01:00+00:00",
    "f": [
     [
-     "Cagliari News 24",
-     "Mina, arriva il verdetto: lesione al soleo per il difensore colombiano. Ecco i tempi di recupero"
+     "Tutto Juve",
+     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
     ],
     [
-     "Blasting News",
-     "Cagliari in emergenza difesa: lesione al soleo per Yerri Mina"
+     "Bottadiculo",
+     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
     ],
     [
-     "Sportmediaset",
-     "Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "Calcio Casteddu",
+     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "CalcioNapoli24",
-     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
+     "Alfredo Pedullà",
+     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
     ],
     [
-     "FC Inter 1908",
-     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
+     "Eventi e News",
+     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "out"
   },
   "moreira|milan": {
