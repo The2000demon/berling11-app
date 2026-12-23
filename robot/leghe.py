@@ -18,6 +18,7 @@ PROVA_V = 2  # alza per far ripetere la prova di accesso
 
 
 def credenziali():
+    return None  # 23/12/2026: nessun accesso a Leghe (divieto di Fantacalcio.it)
     u, p = os.environ.get('LEGHE_USER', '').strip(), os.environ.get('LEGHE_PASS', '')
     return (u, p) if u and p else None
 

@@ -44,7 +44,19 @@ def log(*a):
     print(s, flush=True)
 
 
+# 23/12/2026: Fantacalcio.it ha vietato accesso automatico e riuso dei suoi dati (voti compresi).
+# Nessuna lettura da fantacalcio.it / leghe / api.fantacalcio.it finché FC_STOP è vero.
+FC_STOP = True
+FC_HOST = re.compile(r'^https?://([a-z0-9-]+\.)*fantacalcio\.it(/|$)', re.I)
+
+
+def fc_vietato(url):
+    if FC_STOP and FC_HOST.match(url or ''):
+        raise RuntimeError('lettura da Fantacalcio.it fermata (FC_STOP)')
+
+
 def get(url, timeout=25):
+    fc_vietato(url)
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode('utf-8', 'replace')
@@ -235,6 +247,7 @@ def pb_ints(w, v):
 def fc_live(d):
     """Voti e bonus di tutti i giocatori dal live di Fantacalcio.it. Formato = FC.map della pagina:
     {"club|nome": {v, fv, b, sv, fin}}."""
+    fc_vietato('https://www.fantacalcio.it/')
     S, G = d.get('fcSeason') or 21, d['giornata']
     res = 'https://api.fantacalcio.it/v1/st/%d/matches/live/%d.dat' % (S, G)
     req = urllib.request.Request('https://www.fantacalcio.it/api/v1/SignedUri', method='POST',
@@ -588,6 +601,8 @@ def rss_items(xml):
             when = dt.datetime.strptime(it.findtext('pubDate') or '', '%a, %d %b %Y %H:%M:%S %Z').replace(tzinfo=dt.timezone.utc)
         except ValueError:
             continue
+        if FC_STOP and 'fantacalcio' in (src + ' ' + (it.find('source').get('url', '') if it.find('source') is not None else '')).lower():
+            continue  # niente notizie prese da Fantacalcio.it
         out.append({'t': ti.strip(), 's': src.strip(), 'd': when, 'l': (it.findtext('link') or '').strip()})
     return out
 
