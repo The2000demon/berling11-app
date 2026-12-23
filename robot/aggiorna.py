@@ -645,12 +645,15 @@ def news_conferma(ultimo, storia, prima, ind):
                 v['k'], v['dc'] = 'dub', 1  # "recuperato" detto da un sito solo: resta a rischio
 
 
-def notizie(d, items=None, prima=None):
+def notizie(d, items=None, prima=None, tutti=None):
     """Google News (italiano, ultime 48 ore) per ogni club: infortuni, squalifiche e recuperi dei giocatori delle rose
     della lega. Ritorna {"cognome|club": {k: out/dub, t: titolo, s: fonte, d: ora}}: per ogni giocatore conta la
     notizia più recente (k: ok = ha recuperato, annulla le notizie precedenti anche nell'app)."""
     gioc, seen = [], set()
-    rose = [p for p in d.get('giocatori', [])] + [{'nome': e[1], 'club': e[2]} for s in (d.get('lega') or {}).get('squadre', []) for e in s['rosa']]
+    rose = [p for p in d.get('giocatori') or []] + [{'nome': e[1], 'club': e[2]} for s in (d.get('lega') or {}).get('squadre', []) for e in s['rosa']]
+    if tutti:  # versione senza lega: tutta la Serie A (club dalla sigla del listone)
+        inv = club_da_sigla()
+        rose += [{'nome': r[1], 'club': inv.get(r[3], str(r[3]).lower())} for r in tutti.get('p') or []]
     for p in rose:
         cn = nrm(surname(p['nome']))
         key = cn + '|' + p['club']
@@ -1763,5 +1766,176 @@ def main():
         subprocess.run([sys.executable, os.path.join(ROOT, 'robot', 'sign_manifest.py'), ROOT], check=True)
 
 
+# ---------------------------------------------------------------- versione senza Fantacalcio.it (dal 23/12/2026)
+# Togli dai dati della giornata tutto ciò che veniva da Fantacalcio.it/Leghe (archiviato nei file di progetto, non nella repo).
+VIA_FC = ('lega', 'squadra', 'salvata', 'giocatori', 'live', 'crediti', 'rosa_qa', 'svincolati', 'rimborso', 'budget_asta',
+          'piano_asta', 'ult5_nota', 'mercato_date', 'regole', 'storico', 'ult5_g', 'ind_prob', 'consigliata', 'riepilogo',
+          'fcSeason', 'stimate', 'fc', 'fonti')
+
+
+def giornata_attuale(P):
+    """Prima giornata con partite non finite (dati statistiche: {g: [[casa, trasf, ko UTC, stato, ris, id]]})."""
+    gs = sorted(int(g) for g in P)
+    for g in gs:
+        if any(m[3] != 'fin' for m in P[str(g)]):
+            return g
+    return gs[-1] if gs else None
+
+
+def utc_it(s):
+    return it_time(dt.datetime.fromisoformat(s.replace('Z', '+00:00')).replace(tzinfo=dt.timezone.utc) if len(s) <= 16 else dt.datetime.fromisoformat(s))
+
+
+def partite_da_stat(L):
+    from statistiche import SIGLE
+    sg = lambda c: SIGLE.get(c, c[:3].upper())
+    return [{'id': '%s-%s' % (sg(m[0]), sg(m[1])), 'casa': m[0], 'trasf': m[1], 'ko': utc_it(m[2])} for m in L]
+
+
+def main_stat():
+    import statistiche
+    files = sorted(glob.glob(os.path.join(SRC, 'data', 'g[0-9]*.json')), key=lambda f: int(re.findall(r'\d+', os.path.basename(f))[0]))
+    path = files[-1]
+    d = json.load(open(path, encoding='utf-8'))
+    prima = json.dumps(d, sort_keys=True, ensure_ascii=False)
+    for k in VIA_FC:
+        d.pop(k, None)
+    sp_ = os.path.join(SRC, 'data', 'statistiche.json')
+    stato_p = os.path.join(SRC, 'data', 'robot_stato.json')
+    st0 = json.load(open(stato_p)) if os.path.exists(stato_p) else {}
+    S = None
+    try:
+        S = statistiche.aggiorna(sp_, log) if not PROVA else None
+    except Exception as e:
+        log('statistiche non lette:', type(e).__name__, str(e)[:160])
+    if S is None and os.path.exists(sp_):
+        S = json.load(open(sp_, encoding='utf-8'))
+    nuovo = False
+    G = d['giornata']
+    lett = d.setdefault('letture', {})
+    for k in ('probabili', 'listone'):
+        lett.pop(k, None)
+    oggi_l = it_time(now())[:10]
+    form = None
+    if S and S.get('partite'):
+        lett['statistiche'] = (S.get('agg') or '')[:10] or oggi_l
+        Gs = giornata_attuale(S['partite'])
+        if Gs and Gs > G:
+            # giornata nuova: quella vecchia resta com'è, con i risultati finali
+            d.setdefault('risultati', {}).update({m['id']: r for m, r in ((m, next((x[4] for x in S['partite'].get(str(G), []) if x[0] == m['casa'] and x[1] == m['trasf']), None)) for m in d['partite']) if r})
+            if not PROVA:
+                json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            d = {k: v for k, v in d.items() if k not in ('risultati', 'highlights')}
+            d['ko_prec'] = ko_prec(d)
+            d['giornata'], G, nuovo, prima = Gs, Gs, True, ''
+            path = os.path.join(SRC, 'data', 'g%d.json' % G)
+            log('nuova giornata', G)
+        L = S['partite'].get(str(G)) or []
+        if L:
+            d['partite'] = partite_da_stat(L)
+            d['risultati'] = {m['id']: x[4] for m, x in zip(d['partite'], L) if x[3] == 'fin' and x[4]}
+        d['seriea_prossime'] = {str(n): [[m[0], m[1]] for m in S['partite'][str(n)]] for n in range(G + 1, min(38, G + 5) + 1) if str(n) in S['partite']}
+        if S.get('classifica'):
+            d['classifica'] = S['classifica']
+        if S.get('allenatori'):
+            d['allenatori'] = dict(d.get('allenatori') or {}, **S['allenatori'])
+        # formazioni ufficiali: escono ~40' prima del via; si leggono da 60' prima fino a fine partita, una volta per partita
+        if statistiche.chiave() and not PROVA:
+            F = S.setdefault('form', {})
+            api = statistiche.Api(statistiche.chiave(), log)
+            for x in L:
+                ko = dt.datetime.fromisoformat(x[2]).replace(tzinfo=dt.timezone.utc)
+                if str(x[5]) not in F and ko - dt.timedelta(minutes=60) <= now() <= ko + dt.timedelta(hours=3):
+                    try:
+                        fo = statistiche.leggi_formazioni(api, x[5])
+                        if fo:
+                            F[str(x[5])] = fo
+                    except Exception as e:
+                        log('formazione %s non letta: %s' % (x[5], e))
+            json.dump(S, open(sp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            form = {}
+            for x in L:
+                if str(x[5]) in (S.get('form') or {}):
+                    for c in x[:2]:
+                        form[c] = S['form'][str(x[5])]
+        # listone della pagina: solo dati elaborati da noi (punti, probabilità), mai le risposte grezze dell'API
+        lp_ = os.path.join(SRC, 'data', 'seriea_giocatori.json')
+        vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
+        nuovo_l = statistiche.per_pagina(S, form)
+        listone_cambiato = {k: nuovo_l.get(k) for k in ('p', 'x')} != {k: vecchio.get(k) for k in ('p', 'x')}
+        if listone_cambiato and not PROVA:
+            json.dump(nuovo_l, open(lp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    else:
+        log('nessuna statistica: calendario e giocatori restano quelli di prima')
+        listone_cambiato = False
+    Lst = json.load(open(os.path.join(SRC, 'data', 'seriea_giocatori.json'), encoding='utf-8'))
+    if 'x' not in Lst:  # listone vecchio di Fantacalcio.it: non si usa più
+        Lst = {'cols': [], 'p': []}
+    # notizie su infortuni e squalifiche per tutti i giocatori della Serie A (ognuno sceglie i suoi), da Google News
+    news_inf = None
+    try:
+        ni, n_tit = notizie(d, prima=d.get('news_inf'), tutti=Lst)
+        if n_tit:
+            news_inf = ni
+            lett['notizie'] = oggi_l
+            d['news_inf'] = ni
+    except Exception as e:
+        log('notizie non lette:', e)
+    try:
+        if Lst['p'] and time.time() - st0.get('mercato', 0) > 3 * 3600:
+            _, n_mk = mercato(d, Lst)
+            if n_mk:
+                lett['mercato'] = oggi_l
+                st0['mercato'] = int(time.time())
+            else:
+                d['radiomercato'] = mercato_scadute(list(d.get('radiomercato') or []))
+    except Exception as e:
+        log('mercato non letto:', e)
+    lp = os.path.join(ROOT, 'live', 'g%d.json' % G)
+    live = json.load(open(lp, encoding='utf-8')) if os.path.exists(lp) and not nuovo else {'giornata': G, 'risultati': {}}
+    for k in ('fc', 'lega', 'salvata'):
+        live.pop(k, None)
+    live_prima = json.dumps(live, sort_keys=True)
+    ris = d.get('risultati') or {}
+    live.setdefault('risultati', {}).update(ris)
+    try:
+        fin = [m for m in d['partite'] if m['id'] in ris]
+        hl = highlights(fin, live.get('highlights', {})) if fin else {}
+        if hl:
+            live.setdefault('highlights', {}).update(hl)
+    except Exception as e:
+        log('highlights non letti:', e)
+    if news_inf is not None:
+        live['news_inf'] = news_inf
+    live_cambiato = json.dumps(live, sort_keys=True) != live_prima
+    dati_cambiati = json.dumps(d, sort_keys=True, ensure_ascii=False) != prima or listone_cambiato
+    import hashlib
+    tpl_h = hashlib.sha1(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('template.html', 'ctx.js', 'build.py'))).hexdigest()[:12]
+    ultima = st0.get('build', 0)
+    ricostruisci = nuovo or st0.get('tpl') != tpl_h or (dati_cambiati and time.time() - ultima > 55 * 60) or st0.get('in_sospeso') and time.time() - ultima > 55 * 60
+    log('dati cambiati:', dati_cambiati, '| live cambiato:', live_cambiato, '| ricostruisco pagina:', bool(ricostruisci))
+    if PROVA:
+        return d
+    if dati_cambiati:
+        d['aggiornato'] = it_time(now())
+        json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if live_cambiato or nuovo:
+        os.makedirs(os.path.dirname(lp), exist_ok=True)
+        live['giornata'] = G
+        json.dump(live, open(lp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    if ricostruisci:
+        subprocess.run([sys.executable, os.path.join(SRC, 'build.py'), path], check=True)
+        subprocess.run([sys.executable, os.path.join(SRC, 'make_data.py'), path, ROOT], check=True)
+        import shutil
+        shutil.copy(os.path.join(SRC, 'dist', 'index.html'), os.path.join(ROOT, 'index.html'))
+        st0.update({'build': int(time.time()), 'giornata': G, 'tpl': tpl_h, 'in_sospeso': False})
+    elif dati_cambiati:
+        st0['in_sospeso'] = True
+    json.dump(st0, open(stato_p, 'w'))
+    if ricostruisci or live_cambiato or nuovo:
+        subprocess.run([sys.executable, os.path.join(ROOT, 'robot', 'sign_manifest.py'), ROOT], check=True)
+    return d
+
+
 if __name__ == '__main__':
-    main()
+    main_stat() if FC_STOP else main()

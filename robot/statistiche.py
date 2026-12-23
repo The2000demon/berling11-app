@@ -1,0 +1,348 @@
+"""Statistiche vere della Serie A da API-Football (api-sports.io), al posto dei dati di Fantacalcio.it.
+
+Termini API-Football: si possono usare i dati in app e siti (anche giochi di fantacalcio), non si possono
+rivendere i dati grezzi. La chiave sta solo nel segreto GitHub APIFOOTBALL_KEY: mai nel codice o nella pagina
+(la repo è pubblica). La pagina riceve solo numeri già elaborati dal robot.
+
+Cosa produce (src/data/statistiche.json):
+  stagione, agg, fonte
+  cols / p   una riga per giocatore della rosa attuale di ogni club (statistiche di stagione)
+  u5         {id: ultime partite del suo club, più recente prima: [giornata, minuti, titolare, gol, assist, amm, esp, rating, gol subiti]}
+  partite    {giornata: [[casa, trasf, ko UTC, stato, "gol casa-gol trasf"|null, id partita]]}
+  classifica club in ordine
+  infortuni  {id: [tipo, motivo]}  ("Missing Fixture" = fuori, "Questionable" = in dubbio)
+  allenatori {club: cognome}
+Richieste: ~45 a giro completo (giocatori a pagine da 20), poi solo partite nuove. Il piano Pro ne permette 7.500 al giorno.
+"""
+import datetime as dt, json, os, re, time, unicodedata, urllib.parse, urllib.request
+
+BASE = 'https://v3.football.api-sports.io'
+LEGA = 135  # Serie A
+RUOLO = {'Goalkeeper': 'P', 'Defender': 'D', 'Midfielder': 'C', 'Attacker': 'A', 'G': 'P', 'D': 'D', 'M': 'C', 'F': 'A'}
+COLS = ['id', 'nome', 'r', 'club', 'pres', 'tit', 'min', 'gol', 'ass', 'amm', 'esp', 'gs', 'rigS', 'rigM', 'rigP', 'rat', 'tiri', 'eta']
+
+
+def chiave():
+    return os.environ.get('APIFOOTBALL_KEY', '').strip() or None
+
+
+def nrm(s):
+    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+
+CLUB_NOMI = {'ac milan': 'milan', 'as roma': 'roma', 'ss lazio': 'lazio', 'hellas verona': 'verona', 'inter': 'inter',
+             'internazionale': 'inter', 'ssc napoli': 'napoli', 'juventus': 'juventus', 'atalanta': 'atalanta'}
+
+
+def club_key(nome):
+    s = nrm(nome)
+    if s in CLUB_NOMI:
+        return CLUB_NOMI[s]
+    for w in s.split():
+        if w in ('fc', 'ac', 'acf', 'as', 'ss', 'ssc', 'ssd', 'us', 'uc', 'sc', 'cfc', 'calcio', 'bc') or w.isdigit():
+            continue
+        return 'verona' if w == 'hellas' else w
+    return s
+
+
+class Api:
+    def __init__(self, key, log=print, pausa=0.25):
+        self.key, self.log, self.pausa, self.n = key, log, pausa, 0
+
+    def get(self, path, **q):
+        url = BASE + path + ('?' + urllib.parse.urlencode(q) if q else '')
+        req = urllib.request.Request(url, headers={'x-apisports-key': self.key, 'Accept': 'application/json'})
+        for tent in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    j = json.loads(r.read().decode('utf-8'))
+                self.n += 1
+                err = j.get('errors')
+                if err and (not isinstance(err, list) or err):
+                    if 'rateLimit' in str(err) and tent < 2:
+                        time.sleep(7)
+                        continue
+                    raise RuntimeError('API-Football %s: %s' % (path, str(err)[:200]))
+                time.sleep(self.pausa)
+                return j
+            except (urllib.error.URLError, TimeoutError) as e:
+                if tent == 2:
+                    raise
+                time.sleep(3)
+
+    def tutte(self, path, **q):
+        out, page = [], 1
+        while True:
+            j = self.get(path, page=page, **q)
+            out += j.get('response') or []
+            tot = (j.get('paging') or {}).get('total') or 1
+            if page >= tot:
+                return out
+            page += 1
+
+
+def giornata_di(round_):
+    m = re.search(r'(\d+)\s*$', round_ or '')
+    return int(m.group(1)) if m else None
+
+
+def stagione_da(oggi=None):
+    oggi = oggi or dt.datetime.now(dt.timezone.utc)
+    return oggi.year if oggi.month >= 7 else oggi.year - 1
+
+
+FINITE = {'FT', 'AET', 'PEN', 'AWD', 'WO'}
+IN_CORSO = {'1H', 'HT', '2H', 'ET', 'BT', 'P', 'SUSP', 'INT', 'LIVE'}
+
+
+def leggi_partite(api, stag):
+    """Tutto il calendario della stagione con orari UTC, stato e risultato."""
+    P, team = {}, {}
+    for x in api.get('/fixtures', league=LEGA, season=stag).get('response') or []:
+        f, t, g = x['fixture'], x['teams'], x['goals']
+        gi = giornata_di((x.get('league') or {}).get('round'))
+        if not gi:
+            continue
+        c, tr = club_key(t['home']['name']), club_key(t['away']['name'])
+        team[t['home']['id']], team[t['away']['id']] = c, tr
+        st = (f.get('status') or {}).get('short') or 'NS'
+        ris = '%d-%d' % (g['home'], g['away']) if g.get('home') is not None and st in FINITE | IN_CORSO else None
+        P.setdefault(str(gi), []).append([c, tr, (f.get('date') or '')[:16], 'fin' if st in FINITE else 'live' if st in IN_CORSO else 'pre', ris, f['id']])
+    for v in P.values():
+        v.sort(key=lambda m: m[2])
+    return P, team
+
+
+def leggi_classifica(api, stag):
+    r = api.get('/standings', league=LEGA, season=stag).get('response') or []
+    try:
+        rows = r[0]['league']['standings'][0]
+    except (IndexError, KeyError):
+        return []
+    return [club_key(x['team']['name']) for x in sorted(rows, key=lambda x: x['rank'])]
+
+
+def _n(x):
+    try:
+        return int(x or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
+def leggi_giocatori(api, stag, team):
+    """Statistiche di stagione di tutti i giocatori della Serie A (solo il club in cui giocano ora)."""
+    righe = {}
+    for x in api.tutte('/players', league=LEGA, season=stag):
+        pl, S = x['player'], [s for s in x.get('statistics') or [] if (s.get('league') or {}).get('id') == LEGA]
+        if not S:
+            continue
+        s = S[-1]  # se ha cambiato club a gennaio, l'ultima voce è il club attuale
+        tid = (s.get('team') or {}).get('id')
+        gm, gl, cd, pe, sh = s.get('games') or {}, s.get('goals') or {}, s.get('cards') or {}, s.get('penalty') or {}, s.get('shots') or {}
+        tot = lambda k, kk: sum(_n((z.get(k) or {}).get(kk)) for z in S)
+        r = RUOLO.get(gm.get('position') or '', 'C')
+        rat = [float(z['games']['rating']) for z in S if (z.get('games') or {}).get('rating')]
+        righe[pl['id']] = [pl['id'], pl.get('name') or '', r, team.get(tid) or club_key((s.get('team') or {}).get('name')),
+                           tot('games', 'appearences'), tot('games', 'lineups'), tot('games', 'minutes'),
+                           tot('goals', 'total'), tot('goals', 'assists'), tot('cards', 'yellow'), tot('cards', 'red'),
+                           tot('goals', 'conceded') if r == 'P' else 0, tot('penalty', 'scored'), tot('penalty', 'missed'),
+                           tot('penalty', 'saved') if r == 'P' else 0, round(sum(rat) / len(rat), 2) if rat else None,
+                           tot('shots', 'total'), pl.get('age')]
+    return righe
+
+
+def leggi_partita(api, fid, team):
+    """Statistiche di ogni giocatore in una partita finita: {id: [minuti, titolare, gol, assist, amm, esp, rating, gol subiti]}."""
+    out = {}
+    for t in api.get('/fixtures/players', fixture=fid).get('response') or []:
+        for x in t.get('players') or []:
+            s = (x.get('statistics') or [{}])[0]
+            gm, gl, cd = s.get('games') or {}, s.get('goals') or {}, s.get('cards') or {}
+            mi = _n(gm.get('minutes'))
+            if not mi:
+                continue
+            rat = gm.get('rating')
+            out[str(x['player']['id'])] = [mi, 0 if gm.get('substitute') else 1, _n(gl.get('total')), _n(gl.get('assists')),
+                                          _n(cd.get('yellow')), _n(cd.get('red')), float(rat) if rat else None,
+                                          _n(gl.get('conceded')) if gm.get('position') == 'G' else None]
+    return out
+
+
+def leggi_infortuni(api, stag, oggi=None):
+    """Indisponibili annunciati per le prossime partite: {id: [tipo, motivo]}; tipo 'out' (Missing Fixture) o 'dub' (Questionable)."""
+    oggi = oggi or dt.datetime.now(dt.timezone.utc)
+    out = {}
+    for x in api.get('/injuries', league=LEGA, season=stag).get('response') or []:
+        d = ((x.get('fixture') or {}).get('date') or '')[:10]
+        if d and d < oggi.strftime('%Y-%m-%d'):
+            continue
+        pl = x.get('player') or {}
+        k = 'out' if (pl.get('type') or '').lower().startswith('missing') else 'dub'
+        prev = out.get(pl.get('id'))
+        if not prev or (k == 'out' and prev[0] != 'out'):
+            out[pl.get('id')] = [k, pl.get('reason') or '']
+    return out
+
+
+def leggi_formazioni(api, fid):
+    """Formazioni ufficiali (escono circa 40' prima): {id: 'tit'|'pan'}."""
+    out = {}
+    for t in api.get('/fixtures/lineups', fixture=fid).get('response') or []:
+        for k, lab in (('startXI', 'tit'), ('substitutes', 'pan')):
+            for x in t.get(k) or []:
+                out[str(x['player']['id'])] = lab
+    return out
+
+
+def leggi_allenatori(api, team):
+    out = {}
+    for tid, c in team.items():
+        r = api.get('/coachs', team=tid).get('response') or []
+        cur = [x for x in r if any((cr.get('team') or {}).get('id') == tid and not cr.get('end') for cr in x.get('career') or [])]
+        if cur:
+            out[c] = (cur[0].get('lastname') or cur[0].get('name') or '').split(' ')[-1]
+    return out
+
+
+def aggiorna(path, log=print, api=None, oggi=None):
+    """Aggiorna src/data/statistiche.json. Le partite finite si leggono una volta sola (cache 'pf')."""
+    key = chiave()
+    if not api and not key:
+        log('statistiche: manca il segreto APIFOOTBALL_KEY, niente statistiche')
+        return None
+    api = api or Api(key, log)
+    oggi = oggi or dt.datetime.now(dt.timezone.utc)
+    S = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+    stag = stagione_da(oggi)
+    if S.get('stagione') != stag:
+        S = {'stagione': stag}
+    P, team = leggi_partite(api, stag)
+    S['partite'] = P
+    S['classifica'] = leggi_classifica(api, stag) or S.get('classifica') or []
+    pf = S.setdefault('pf', {})
+    nuove = 0
+    for g, L in P.items():
+        for m in L:
+            if m[3] == 'fin' and str(m[5]) not in pf:
+                pf[str(m[5])] = leggi_partita(api, m[5], team)
+                nuove += 1
+    # stagione: dopo partite nuove o almeno ogni 12 ore (trasferimenti, ruoli)
+    if nuove or not S.get('p') or time.time() - S.get('t_gioc', 0) > 12 * 3600:
+        G = leggi_giocatori(api, stag, team)
+        if G:
+            S['cols'], S['p'], S['t_gioc'] = COLS, sorted(G.values(), key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time())
+    # ultime 5 partite del club di ogni giocatore (anche quelle in cui non ha giocato: conta per la titolarità)
+    club_fix = {}
+    for g, L in sorted(P.items(), key=lambda x: -int(x[0])):
+        for m in L:
+            if m[3] == 'fin':
+                for c in m[:2]:
+                    if len(club_fix.setdefault(c, [])) < 5:
+                        club_fix[c].append((int(g), str(m[5])))
+    u5 = {}
+    for r in S.get('p') or []:
+        u5[str(r[0])] = [[g] + (pf.get(f, {}).get(str(r[0])) or [0, 0, 0, 0, 0, 0, None, None]) for g, f in club_fix.get(r[3], [])]
+    S['u5'] = u5
+    try:
+        S['infortuni'] = leggi_infortuni(api, stag, oggi)
+    except Exception as e:
+        log('infortuni non letti:', e)
+    if not S.get('allenatori') or time.time() - S.get('t_all', 0) > 24 * 3600:
+        try:
+            S['allenatori'], S['t_all'] = leggi_allenatori(api, team), int(time.time())
+        except Exception as e:
+            log('allenatori non letti:', e)
+    S['fonte'] = 'API-Football'
+    S['agg'] = oggi.isoformat(timespec='minutes')
+    json.dump(S, open(path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    log('statistiche: %d giocatori, %d partite nuove lette, %d richieste' % (len(S.get('p') or []), nuove, api.n))
+    return S
+
+
+# ---------------------------------------------------------------- per la pagina
+SIGLE = {'atalanta': 'ATA', 'bologna': 'BOL', 'cagliari': 'CAG', 'como': 'COM', 'fiorentina': 'FIO', 'frosinone': 'FRO',
+         'genoa': 'GEN', 'inter': 'INT', 'juventus': 'JUV', 'lazio': 'LAZ', 'lecce': 'LEC', 'milan': 'MIL', 'monza': 'MON',
+         'napoli': 'NAP', 'parma': 'PAR', 'roma': 'ROM', 'sassuolo': 'SAS', 'torino': 'TOR', 'udinese': 'UDI', 'venezia': 'VEN',
+         'verona': 'VER', 'empoli': 'EMP', 'pisa': 'PIS', 'cremonese': 'CRE', 'salernitana': 'SAL', 'spezia': 'SPE',
+         'sampdoria': 'SAM', 'palermo': 'PAL', 'bari': 'BAR', 'pescara': 'PES'}
+PCOLS = ['fid', 'nome', 'r', 'sq', 'pv', 'mv', 'fm', 'gol', 'rig', 'ass', 'amm', 'esp', 'gs', 'rp', 'rigt', 'cs', 'tit', 'min', 'tiri', 'eta']
+PESI5 = [.35, .25, .18, .12, .10]
+
+
+def punti(r, mi, gol, ass, amm, esp, rat, gs, rig_sb=0, rig_par=0):
+    """Punti FantaBussola di una partita: rating della partita (6 se manca) + bonus/malus classici dai fatti veri.
+    Gol +3, assist +1, ammonizione -0,5, espulsione -1, rigore sbagliato -3; portiere: -1 a gol subito, +1 porta inviolata (almeno 60'), +3 rigore parato."""
+    v = (rat if rat else 6.0) + 3 * gol + ass - .5 * amm - esp - 3 * rig_sb
+    if r == 'P':
+        v += -(gs or 0) + (1 if (gs or 0) == 0 and mi >= 60 else 0) + 3 * rig_par
+    return round(v, 2)
+
+
+def prob_gioca(u5, stag_tit, inf=None, form=None):
+    """Probabilità (0-100) che giochi la prossima partita e stato: tit / bal / pan / dub / out.
+    Dalle ultime 5 partite del club (titolare 1, entrato almeno 30' 0,6, meno 0,35, fuori 0) pesate verso le più recenti,
+    più un quarto di titolarità di stagione. Infortunio annunciato = out; in dubbio = al massimo 50%.
+    Formazione ufficiale (form: 'tit'/'pan'/None se uscita e non c'è) vince su tutto."""
+    if form is not None:
+        return (100, 'tit') if form == 'tit' else (20, 'pan') if form == 'pan' else (0, 'out')
+    if inf and inf[0] == 'out':
+        return 0, 'out'
+    rec = 0.0
+    w = PESI5[:len(u5)]
+    for x, pw in zip(u5, w):
+        mi, ti = x[1], x[2]
+        rec += pw * (1 if ti else .6 if mi >= 30 else .35 if mi > 0 else 0)
+    rec = rec / sum(w) if w else stag_tit
+    p = round(100 * (.75 * rec + .25 * stag_tit))
+    p = max(5, min(95, p))
+    if inf and inf[0] == 'dub':
+        return min(p, 50), 'dub'
+    return p, 'tit' if p >= 60 else 'bal' if p >= 35 else 'pan'
+
+
+def per_pagina(S, formazioni=None):
+    """statistiche.json -> seriea_giocatori.json (colonne PCOLS) + x {id: {p, st, ult5, voti5, inj}} per la pagina."""
+    pf = S.get('pf') or {}
+    # porte inviolate e partite giocate dal club (per la titolarità di stagione)
+    cs, club_n = {}, {}
+    for g, L in (S.get('partite') or {}).items():
+        for m in L:
+            if m[3] != 'fin':
+                continue
+            for c in m[:2]:
+                club_n[c] = club_n.get(c, 0) + 1
+            for pid, v in (pf.get(str(m[5])) or {}).items():
+                if v[7] is not None and v[7] == 0 and v[0] >= 60:
+                    cs[pid] = cs.get(pid, 0) + 1
+    rig_club = {}
+    for r in S.get('p') or []:
+        n = (r[12] or 0) + (r[13] or 0)
+        if n and n > rig_club.get(r[3], (0, None))[0]:
+            rig_club[r[3]] = (n, r[0])
+    rows, X = [], {}
+    inf_all = {str(k): v for k, v in (S.get('infortuni') or {}).items()}
+    for r in S.get('p') or []:
+        (pid, nome, ru, club, pres, tit, mi, gol, ass, amm, esp, gs, rigS, rigM, rigP, rat, tiri, eta) = r
+        k = str(pid)
+        mv = rat or (6.0 if pres else None)
+        fm = None
+        if pres:
+            bon = 3 * gol + ass - .5 * amm - esp - 3 * rigM
+            if ru == 'P':
+                bon += -gs + cs.get(k, 0) + 3 * rigP
+            fm = round(mv + bon / pres, 2)
+        rows.append([pid, nome, ru, SIGLE.get(club, club[:3].upper()), pres, mv, fm, gol, 1 if rig_club.get(club, (0, None))[1] == pid else 0,
+                     ass, amm, esp, gs if ru == 'P' else 0, rigP if ru == 'P' else 0, rigS + rigM, cs.get(k, 0) if ru == 'P' else 0,
+                     round(100 * tit / club_n[club]) if club_n.get(club) else 0, mi, tiri, eta])
+        u5 = (S.get('u5') or {}).get(k) or []
+        fo = None
+        if formazioni is not None and club in formazioni:
+            fo = formazioni[club].get(k)
+        p, st = prob_gioca(u5, tit / club_n[club] if club_n.get(club) else 0, inf_all.get(k), fo if formazioni and club in formazioni else None)
+        ult5 = ' '.join(('T%d' % x[1]) if x[2] else ('E%d' % x[1]) if x[1] else 'S0' for x in u5)
+        voti5 = ' '.join(('%s/%s' % (str(x[7] if x[7] else 6).replace('.', ','), str(punti(ru, x[1], x[3], x[4], x[5], x[6], x[7], x[8])).replace('.', ','))) if x[1] else '-' for x in u5)
+        X[k] = {'p': p, 'st': st, 'ult5': ult5, 'voti5': voti5}
+        if k in inf_all:
+            X[k]['inj'] = inf_all[k]
+    return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'agg': (S.get('agg') or '')[:10]}

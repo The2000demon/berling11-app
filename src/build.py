@@ -16,17 +16,9 @@ def load(p, default):
 data = load(data_path, None)
 data['seriea'] = load(os.path.join(base, 'data', 'seriea_giocatori.json'), {'p': []})
 ctxjs = open(os.path.join(base, 'ctx.js'), encoding='utf-8').read()
-img = load(os.path.join(base, 'img', 'fanta_campioncini.json'), {})
-logo = load(os.path.join(base, 'img', 'fanta_loghi.json'), {})
-ids = {p['id'] for p in data['giocatori']} | {s['id'] for s in data.get('svincolati', [])}
-img = {k: v for k, v in img.items() if k in ids}
-clubs = {p['club'] for p in data['giocatori']} | {m['casa'] for m in data['partite']} | {m['trasf'] for m in data['partite']}
-logo = {k: v for k, v in logo.items() if k in clubs}
-bonus = load(os.path.join(base, 'img', 'fanta_bonus.json'), {})
+# niente immagini di Fantacalcio/Leghe (campioncini, loghi, icone bonus/malus): archiviate fuori dalla repo il 23/12/2026
+img, logo, bonus, img2 = {}, {}, {}, {}
 appicon = load(os.path.join(base, 'img', 'berling_logo.json'), {}).get('logo', '')
-img2 = load(os.path.join(base, 'img', 'fanta_campioncini_lega.json'), {})
-lids = {'f%s' % e[3] for sq in data.get('lega', {}).get('squadre', []) for e in sq['rosa'] if len(e) > 3}
-img2 = {k: v for k, v in img2.items() if k in lids}
 
 def js(o):
     return json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
@@ -39,4 +31,4 @@ out = os.path.join(base, 'dist', f"formazione-g{data['giornata']}.html")
 for p in (out, os.path.join(base, 'dist', 'index.html')):
     with open(p, 'w', encoding='utf-8') as f:
         f.write(html)
-print(out, len(html), 'byte,', len(img), 'figurine,', len(logo), 'loghi')
+print(out, len(html), 'byte')
