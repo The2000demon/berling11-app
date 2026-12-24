@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T09:17:29+01:00",
+ "aggiornato": "2026-12-24T09:31:33+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9979,10 +9979,6 @@
    "d": "2026-12-22T16:13+00:00",
    "f": [
     [
-     "懂球帝",
-     "Serie A, Oulai, Berardi e Juan Jesus squalificati: a Juan Jesus anche 1500 euro di multa"
-    ],
-    [
      "Corriere dello Sport",
      "Berardi salta l'Inter, Fiorentina senza Oulai per la Lazio: le decisioni del Giudice Sportivo"
     ],
@@ -10001,6 +9997,10 @@
     [
      "FC Inter 1908",
      "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter"
+    ],
+    [
+     "懂球帝",
+     "Berardi squalificato, salterà Sassuolo-Inter: tre stop e Lecce multato di 10000 euro"
     ]
    ],
    "nf": 6,
@@ -10040,16 +10040,30 @@
    "k0": "out",
    "dc": 1
   },
+  "carnesecchi|atalanta": {
+   "k": "dub",
+   "t": "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione",
+   "s": "FantaMaster",
+   "d": "2026-12-22T18:02+00:00",
+   "f": [
+    [
+     "Tu Futbolero",
+     "Carnesecchi, 14 gare a porta inviolata nel 2026: ora terapie"
+    ],
+    [
+     "FantaMaster",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
+    ]
+   ],
+   "nf": 2,
+   "k0": "dub"
+  },
   "davis|udinese": {
    "k": "out",
    "t": "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio",
    "s": "Fantamagazine",
    "d": "2026-12-23T18:02+00:00",
    "f": [
-    [
-     "Fantamagazine",
-     "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
-    ],
     [
      "TUTTOmercatoWEB",
      "Udinese, non arrivano segnali incoraggianti da Davis: l'attaccante può tornare a fine febbraio"
@@ -10069,9 +10083,13 @@
     [
      "Pazzi di Fanta",
      "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
+    ],
+    [
+     "Gonfia la Rete",
+     "Udinese, Davis ancora ai box: il rientro slitta a febbraio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "dimarco|inter": {
@@ -10080,18 +10098,6 @@
    "s": "Fantamagazine",
    "d": "2026-12-23T14:31+00:00",
    "f": [
-    [
-     "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
-    ],
-    [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
-    ],
     [
      "Tribuna.com",
      "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
@@ -10103,9 +10109,21 @@
     [
      "Tuttosport",
      "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "Fantapazz News",
+     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
+    ],
+    [
+     "SOS Fanta",
+     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "doekhi|lazio": {
@@ -10186,28 +10204,28 @@
    "d": "2026-12-24T08:15+00:00",
    "f": [
     [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
-    [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
-    ],
-    [
-     "懂球帝",
-     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
-    ],
-    [
      "Tribuna.com",
      "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
     ],
     [
      "Romanews.eu",
      "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Caqueret minacciato di morte dopo l'infortunio di Mario Gila; il Corriere dello Sport attac"
+    ],
+    [
+     "MilanPress.it",
+     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
+    ],
+    [
+     "MilanPress.it",
+     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
     ]
    ],
    "nf": 5,
@@ -10265,38 +10283,18 @@
    "k0": "out"
   },
   "kevin carlos|cagliari": {
-   "k": "dub",
-   "t": "Kevin Carlos ancora a parte: il Cagliari spera di recuperarlo per il Genoa",
-   "s": "Cagliari News 24",
-   "d": "2026-12-22T21:06+00:00",
+   "k": "out",
+   "t": "Kevin Carlos: stop per infortunio e riflessioni a Cagliari",
+   "s": "https://www.cagliaricalcio-news.it/",
+   "d": "2026-12-22T19:02+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Cagliari, Mina e Kevin Carlos in dubbio per il Genoa"
-    ],
-    [
-     "Centotrentuno",
-     "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo"
-    ],
-    [
-     "DirettaFanta",
-     "Cagliari, lesione per Mina! Differenziato per Kevin Carlos: le ultime"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
-    ],
-    [
-     "Cagliari News 24",
-     "Kevin Carlos ancora a parte: il Cagliari spera di recuperarlo per il Genoa"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Cagliari, perché il lavoro a parte di Kevin Carlos non decide il riscatto"
+     "https://www.cagliaricalcio-news.it/",
+     "Kevin Carlos: stop per infortunio e riflessioni a Cagliari"
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "out"
   },
   "mancini|roma": {
    "k": "dub",
@@ -10332,34 +10330,34 @@
    "dc": 1
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "Mina e Carlos a parte: il Cagliari verso la sfida contro il Genoa",
-   "s": "Genoa Oggi",
-   "d": "2026-12-24T07:20+00:00",
+   "k": "out",
+   "t": "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore",
+   "s": "FC Inter 1908",
+   "d": "2026-12-23T01:00+00:00",
    "f": [
     [
-     "https://www.cagliaricalcio-news.it/",
-     "Mina si ferma ancora: il Cagliari valuta l'addio a gennaio"
+     "Tu Futbolero",
+     "Yerri Mina, lesione al soleo: almeno un mese di stop"
     ],
     [
-     "FantaMaster",
-     "FLASH | Cagliari, infortunio Mina: l’esito degli esami, tempi di recupero lunghi"
+     "L'Unione Sarda",
+     "Cagliari, non c’è pace per Mina: ancora una lesione muscolare"
     ],
     [
-     "Tuttosport",
-     "Mina, l'esito degli esami dopo l'infortunio in Torino-Cagliari: per quanto lo perde Pisacane"
+     "La Gazzetta dello Sport",
+     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
     ],
     [
-     "Tutto Cagliari",
-     "Cagliari, non solo attacco: Accardi prepara altri due rinforzi. Resta in dubbio il futuro di Mina"
+     "CalcioNapoli24",
+     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
     ],
     [
-     "Genoa Oggi",
-     "Mina e Carlos a parte: il Cagliari verso la sfida contro il Genoa"
+     "FC Inter 1908",
+     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
     ]
    ],
    "nf": 5,
-   "k0": "dub"
+   "k0": "out"
   },
   "moreira|milan": {
    "k": "dub",
@@ -10478,14 +10476,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
     ],
@@ -10500,6 +10490,14 @@
     [
      "Tu Futbolero",
      "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 6,
@@ -10507,9 +10505,9 @@
   },
   "thuram|juventus": {
    "k": "dub",
-   "t": "Juventus, infortunio Thuram: novità sul rientro",
-   "s": "SNAI sportnews",
-   "d": "2026-12-24T08:09+00:00",
+   "t": "TRIBUNA.COM * SERIE A: «INFORTUNIO THURAM, SI AVVICINA IL RITORNO IN CAMPO! DUE DATE CERCHIATE SUL CALENDARIO DELLA JUVENTUS",
+   "s": "agenzia giornalistica opinione",
+   "d": "2026-12-23T12:15+00:00",
    "f": [
     [
      "Juventus News 24",
