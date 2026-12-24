@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T23:45:07+01:00",
+ "aggiornato": "2026-12-24T23:58:52+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10719,10 +10719,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "FC Inter News",
-     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
-    ],
-    [
      "Passione Inter",
      "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ],
@@ -10741,6 +10737,10 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ]
    ],
    "nf": 6,
@@ -10827,18 +10827,6 @@
    "d": "2026-12-24T22:15+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
      "懂球帝",
      "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
     ],
@@ -10849,6 +10837,18 @@
     [
      "Milan News",
      "Ordine propone: “Ho una suggestione, infortunio Gila? Milan, fai come con Kjaer nel 2021”"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
+    ],
+    [
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ]
    ],
    "nf": 6,
@@ -11188,10 +11188,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "La Lazio Siamo Noi",
-     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
-    ],
-    [
      "Lazio News 24",
      "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ],
@@ -11210,9 +11206,13 @@
     [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "thuram|juventus": {
