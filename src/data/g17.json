@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T00:12:40+01:00",
+ "aggiornato": "2026-12-25T00:26:28+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10719,10 +10719,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Calciomercato.it",
-     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
-    ],
-    [
      "StadioSport.it",
      "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ],
@@ -10741,6 +10737,10 @@
     [
      "FC Inter News",
      "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ]
    ],
    "nf": 6,
@@ -10827,18 +10827,6 @@
    "d": "2026-12-24T22:15+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
-    ],
-    [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
     ],
@@ -10849,9 +10837,21 @@
     [
      "Barzacom",
      "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Milan News",
+     "Ordine propone: “Ho una suggestione, infortunio Gila? Milan, fai come con Kjaer nel 2021”"
     ]
    ],
-   "nf": 4,
+   "nf": 6,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -11188,10 +11188,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
-    ],
-    [
      "Calciomercato",
      "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
     ],
@@ -11210,6 +11206,10 @@
     [
      "La Lazio Siamo Noi",
      "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 5,
