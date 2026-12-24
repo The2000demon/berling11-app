@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T22:49:52+01:00",
+ "aggiornato": "2026-12-24T23:03:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10705,14 +10705,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
-    ],
-    [
      "Tribuna.com",
      "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
     ],
@@ -10727,6 +10719,14 @@
     [
      "FC Inter News",
      "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+    ],
+    [
+     "Calciomercato.it",
+     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ]
    ],
    "nf": 6,
@@ -10813,18 +10813,6 @@
    "d": "2026-12-24T15:36+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
-    ],
-    [
      "Milan News 24",
      "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
     ],
@@ -10835,9 +10823,21 @@
     [
      "Tribuna.com",
      "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Milan News",
+     "Ordine propone: “Ho una suggestione, infortunio Gila? Milan, fai come con Kjaer nel 2021”"
     ]
    ],
-   "nf": 4,
+   "nf": 6,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -11174,14 +11174,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Calciomercato",
-     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
-    ],
-    [
      "Sisal",
      "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
     ],
@@ -11196,6 +11188,14 @@
     [
      "La Lazio Siamo Noi",
      "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
+    ],
+    [
+     "Tu Futbolero",
+     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
     ]
    ],
    "nf": 5,
