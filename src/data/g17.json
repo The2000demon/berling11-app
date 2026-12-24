@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T20:16:00+01:00",
+ "aggiornato": "2026-12-24T20:29:47+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10534,21 +10534,6 @@
    "nf": 1,
    "k0": "out"
   },
-  "carnesecchi|atalanta": {
-   "k": "dub",
-   "t": "Atalanta, riecco Carnesecchi: \"Sto bene, ma non voglio affrettare i tempi di rientro\"",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-24T16:30+00:00",
-   "f": [
-    [
-     "TUTTOmercatoWEB",
-     "Atalanta, riecco Carnesecchi: \"Sto bene, ma non voglio affrettare i tempi di rientro\""
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok",
-   "dc": 1
-  },
   "chukwueze|milan": {
    "k": "out",
    "t": "Chukwueze operato all'anca: rientro a febbraio con il Milan",
@@ -10618,31 +10603,31 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
     ],
     [
-     "FantaMaster",
-     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
     ],
     [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
     [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ],
     [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ],
     [
-     "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
+     "Calciomercato.it",
+     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "doekhi|lazio": {
@@ -10723,18 +10708,6 @@
    "d": "2026-12-24T15:36+00:00",
    "f": [
     [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
      "懂球帝",
      "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
     ],
@@ -10745,6 +10718,18 @@
     [
      "Milan News",
      "Ordine propone: “Ho una suggestione, infortunio Gila? Milan, fai come con Kjaer nel 2021”"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
+    ],
+    [
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ]
    ],
    "nf": 6,
@@ -11069,14 +11054,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "SNAI sportnews",
-     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
-    ],
-    [
-     "Lazio News 24",
-     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
-    ],
-    [
      "DAZN",
      "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
     ],
@@ -11091,9 +11068,17 @@
     [
      "La Lazio Siamo Noi",
      "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Calciomercato",
+     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
+    ],
+    [
+     "Tu Futbolero",
+     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "thuram|juventus": {
