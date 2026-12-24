@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T13:02:45+01:00",
+ "aggiornato": "2026-12-24T13:16:34+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10257,10 +10257,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Udinese, tegola Davis: tempi di recupero più lunghi del previsto"
-    ],
-    [
      "Bottadiculo",
      "Udinese, lesione per Davis: rientro nella seconda metà di febbraio"
     ],
@@ -10279,6 +10275,10 @@
     [
      "Fantamagazine",
      "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Udinese, non arrivano segnali incoraggianti da Davis: l'attaccante può tornare a fine febbraio"
     ]
    ],
    "nf": 5,
@@ -10291,28 +10291,28 @@
    "d": "2026-12-24T08:31+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ],
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
-     "FC Inter News",
-     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ]
    ],
    "nf": 6,
@@ -10391,36 +10391,36 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila",
-   "s": "Romanews.eu",
-   "d": "2026-12-24T08:15+00:00",
+   "t": "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CONSIGLIA: \"TOMORI UNA CERTEZZA!\". POI ESAL",
+   "s": "agenzia giornalistica opinione",
+   "d": "2026-12-24T11:40+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
+     "MilanPress.it",
+     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
     ],
     [
      "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
     ],
     [
-     "MilanPress.it",
-     "Assemblea di Lega, prima presenza di Krösche coi colleghi italiani. E Scaroni parla dell'infortunio "
+     "懂球帝",
+     "Milan, l'infortunio di Gila cambia il mercato: priorità al difensore, poi la caccia al numero 9"
     ],
     [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
+     "懂球帝",
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
     ],
     [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
     ],
     [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -10638,7 +10638,7 @@
    "k0": "ok"
   },
   "raimondo|frosinone": {
-   "k": "dub",
+   "k": "out",
    "t": "Bologna, Raimondo può tornare a gennaio: possibile stop anticipato al prestito al Frosinone",
    "s": "Fantamagazine",
    "d": "2026-12-23T12:53+00:00",
@@ -10646,11 +10646,14 @@
     [
      "Fantamagazine",
      "Bologna, Raimondo può tornare a gennaio: possibile stop anticipato al prestito al Frosinone"
+    ],
+    [
+     "DirettaCalcioMercato",
+     "Bologna, Raimondo torna a gennaio? L’ipotesi è concreta: la situazione"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 2,
+   "k0": "out"
   },
   "ramos|milan": {
    "k": "dub",
@@ -10703,14 +10706,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
     ],
@@ -10725,6 +10720,14 @@
     [
      "Tu Futbolero",
      "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 6,
