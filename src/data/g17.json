@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T14:53:04+01:00",
+ "aggiornato": "2026-12-24T15:06:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10257,10 +10257,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Udinese, lesione per Davis: rientro nella seconda metà di febbraio"
-    ],
-    [
      "Fantamagazine",
      "Davis ancora ai box con l'Udinese: da sostituire al fantacalcio"
     ],
@@ -10279,6 +10275,10 @@
     [
      "TUTTOmercatoWEB",
      "Udinese, non arrivano segnali incoraggianti da Davis: l'attaccante può tornare a fine febbraio"
+    ],
+    [
+     "FantaMaster",
+     "Udinese, tegola Davis: tempi di recupero più lunghi del previsto"
     ]
    ],
    "nf": 5,
@@ -10291,28 +10291,28 @@
    "d": "2026-12-24T08:31+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ]
    ],
    "nf": 6,
@@ -10396,31 +10396,31 @@
    "d": "2026-12-24T11:40+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
-    [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
-    ],
-    [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
     ],
     [
      "Napoli Magazine",
      "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "懂球帝",
+     "Milan, l'infortunio di Gila cambia il mercato: priorità al difensore, poi la caccia al numero 9"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -10605,7 +10605,7 @@
    "k": "out",
    "t": "Genoa, stop per Natale: ripresa fissata lunedì. Obiettivo avere Ostigard al 100%",
    "s": "TUTTOmercatoWEB",
-   "d": "2026-12-24T13:15+00:00",
+   "d": "2026-12-24T13:22+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -10724,14 +10724,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
     ],
@@ -10746,6 +10738,14 @@
     [
      "Tu Futbolero",
      "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 6,
