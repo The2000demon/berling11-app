@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T15:48:16+01:00",
+ "aggiornato": "2026-12-24T16:03:34+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7771,28 +7771,6 @@
    "auto": true
   },
   {
-   "chi": "Malen",
-   "club": "roma",
-   "verso": "Manchester United",
-   "stato": "voce",
-   "testo": "Mercato Roma, lo United su Malen: servono 95 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW12Tk1nMXBtemNsTGFaLV9NTkJleTJsbjZ5WTRDY3lTaEVsMGpuc0piaHFDS0k2d1BRckd6S0lLaTZiTWZTSFNsQXlEQUdYSEpVcThMTktWSjZicV9adWVERU9zN2taRjJmZGZyN2x3ZUQyRWZlNGZuaC00WUlyam9lX3BMdw?oc=5",
-   "sito": "Pagine Romaniste",
-   "data": "20/12",
-   "iso": "2026-12-20T19:00+00:00",
-   "fid": 5585,
-   "nf": 1,
-   "f": [
-    [
-     "Pagine Romaniste",
-     "Mercato Roma, lo United su Malen: servono 95 milioni",
-     "voce",
-     "2026-12-20T19:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Marin R.",
    "club": "napoli",
    "verso": "atalanta",
@@ -8055,28 +8033,6 @@
    "auto": true
   },
   {
-   "chi": "Gatti",
-   "club": "juventus",
-   "verso": "napoli",
-   "stato": "voce",
-   "testo": "Calciomercato Juve: il Napoli pensa a Gatti. Pazza idea scambio",
-   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdGs4OHNCNnRHaGVDLXI3RUYzenhHaEU3RnNiSjZac1dIYllyWVFsaEJyNGxHbk14a3U1UDBuMHFnOWNNVU1XMWptNEpBd0VIcGFmUUl0MWRZS1FUSGFQaXBlSnlGeGprU1BUcDRyeF9pVUdIZG5yQ0NVZE5LamttWll2cENaQQ?oc=5",
-   "sito": "Juventus News 24",
-   "data": "22/12",
-   "iso": "2026-12-22T10:20+00:00",
-   "fid": 5831,
-   "nf": 1,
-   "f": [
-    [
-     "Juventus News 24",
-     "Calciomercato Juve: il Napoli pensa a Gatti. Pazza idea scambio",
-     "voce",
-     "2026-12-22T10:20+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Turati",
    "club": "sassuolo",
    "verso": "genoa",
@@ -8099,34 +8055,6 @@
    "auto": true
   },
   {
-   "chi": "Palmisani",
-   "club": "frosinone",
-   "verso": "juventus",
-   "stato": "voce",
-   "testo": "Juventus, Palmisani resta un obiettivo: la situazione",
-   "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2JpV09UaXlUcTBNWWkyUnE1YUNTRUlZZ3ByR3JXck1LZWZyS2NzWlhONjJONDZzRW4wOVN5Z0tfVG52SmtwZ2pPa0dvZWRBbVN6Z1BabC13ZXVScnM3WTU4cktueDNXY0NXTE1NWnU2aWxKc2NudEIxNjVzSG5Ua2NWZS1rYU5TNlE?oc=5",
-   "sito": "Europacalcio",
-   "data": "22/12",
-   "iso": "2026-12-22T14:13+00:00",
-   "fid": 6415,
-   "nf": 2,
-   "f": [
-    [
-     "Juventus News 24",
-     "Palmisani è l'obiettivo primario per la porta Juve: delineata la strategia bianconera per il futuro. Cosa succede a genn",
-     "voce",
-     "2026-12-22T11:19+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Juventus, Palmisani resta un obiettivo: la situazione",
-     "voce",
-     "2026-12-22T14:13+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Ghilardi",
    "club": "roma",
    "verso": "milan",
@@ -8144,28 +8072,6 @@
      "Milan, derby di calciomercato con l’Inter per Ghilardi: spunta uno scambio che può indirizzare l'affare",
      "voce",
      "2026-12-22T11:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Vitinha O.",
-   "club": "genoa",
-   "verso": "cagliari",
-   "stato": "voce",
-   "testo": "Cagliari, Vitinha in pole per l’attacco: idea dal Genoa",
-   "fonte": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc1R5WW5oRDNTM0dnbmNyTHB5cmx4anlCcEVEVFEwM3dla05tYmwycDZPZ0lnV252Q2t0ZE54TmZTR1ZMcWwzVURpS2xTa2Z5enJWelBIUEVkS0twM3QxUkhkLWhHcVBVVGpqS2JXVXVueEZYTGREN3RwUzFuRzFMMG5B?oc=5",
-   "sito": "Europacalcio",
-   "data": "22/12",
-   "iso": "2026-12-22T12:25+00:00",
-   "fid": 6164,
-   "nf": 1,
-   "f": [
-    [
-     "Europacalcio",
-     "Cagliari, Vitinha in pole per l’attacco: idea dal Genoa",
-     "trattativa",
-     "2026-12-22T12:25+00:00"
     ]
    ],
    "auto": true
@@ -8397,40 +8303,6 @@
      "Dovbyk apre al ritorno in Liga: il Valencia in pole",
      "trattativa",
      "2026-12-21T08:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rabiot",
-   "club": "milan",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Rabiot, rinnovo a un passo: il Milan prepara un contratto da top player",
-   "fonte": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVdWMU80cUlhb0VBY0hJdUFXdzBFX1JzVU5fMmUzUnZ4d2o1OXgzSjBQczNrSHFjblZZMWVFUFlIRy1iNmRsbzlJN1NzX3hMdFkzQnEtb2RSTU5YbjJ0QTRGYXZjTVB4cExMVFAxXzUxZjRZbXNwa2Q3SnU0ZzFkSWpyZUlrMEFnWFN1QUhMbnR2X0xQeGdicEpVTE10d2RBVDRVOHhNTkN4ckdnSkHSAbMBQVVfeXFMT0dxLU5SX3BPLWxka2hGQmhkY0pRZFVyeHVYUm1RVzlIMTdMRnk5UE5Ca2JMSHpoV3FMa19RNm1zTzMzMHB4SFlrOXpBNEo2bGtncDYzVWp5ZERnSGh4WmY0amFiVHQ1MTVTYThDRVl5TVMxUkF1VjNFaU85M2JhcnJCV0pNQzFlbzRqNmFQVlFiMkNLZlEyUF95SUFxbVdvNnJSZjQ1SjBXdGVKYWMwVW1qRlU?oc=5",
-   "sito": "Pianeta Milan",
-   "data": "23/12",
-   "iso": "2026-12-23T11:30+00:00",
-   "fid": 2379,
-   "nf": 3,
-   "f": [
-    [
-     "Calciomercato",
-     "Milan, nuovo contatto con l'agente di Rabiot: Cardinale accelera sul rinnovo del centrocampista francese",
-     "rinnovo",
-     "2026-12-21T11:31+00:00"
-    ],
-    [
-     "Calciomercato.it",
-     "Milan, vicinissimo il rinnovo di Rabiot: che cifre",
-     "rinnovo",
-     "2026-12-22T10:56+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Rabiot, rinnovo a un passo: il Milan prepara un contratto da top player",
-     "rinnovo",
-     "2026-12-23T11:30+00:00"
     ]
    ],
    "auto": true
@@ -8691,46 +8563,6 @@
      "Calciomercato Roma news | Donyell Malen, rinnovo super: le cifre del nuovo contratto (oggi 23 dicembre 2026)",
      "rinnovo",
      "2026-12-23T13:56+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Raimondo",
-   "club": "frosinone",
-   "verso": "bologna",
-   "stato": "voce",
-   "testo": "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
-   "fonte": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1lOczJVMnZyN3hianFhMDNaMUcyalViWUpWLVZqTGV2azNfNnhYQ3I5ZkM1emg2cHRIaGdMQjZJT2l4ajlFeVBwU2NlaVJlY2Q0blA1QTBJSmdWN3lVSFZjZWZDeXBKelZ3MzRfMDlhS3V2RjZCYy1WbUpPa1VUUDZoSHRpSzd0ZzVkdU1lNkNHWXBtUGZCZ3E2QWVZakpyQml2dzRaa215bnlXSnBvWktzeFdUYU8zRlBoWVVTSHpzWnZ6UXdKSy1mcnNJZmwybFZCWkNoQQ?oc=5",
-   "sito": "Sportal.it",
-   "data": "23/12",
-   "iso": "2026-12-23T15:08+00:00",
-   "fid": 5436,
-   "nf": 3,
-   "f": [
-    [
-     "TuttoFrosinone.com",
-     "Calciomercato Frosinone, Moretto gela il Bologna su Raimondo: «Pista da raffreddare, non mi risulta»",
-     "voce",
-     "2026-12-23T11:12+00:00"
-    ],
-    [
-     "Vu Nere Bologna",
-     "Raimondo Bologna ritorno gennaio: Moretto raffredda la pista",
-     "voce",
-     "2026-12-23T15:07+00:00"
-    ],
-    [
-     "Sportal.it",
-     "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
-     "voce",
-     "2026-12-23T15:08+00:00"
-    ],
-    [
-     "Fantamagazine",
-     "Bologna, Raimondo resta al Frosinone: niente ritorno a gennaio, avanti con il prestito",
-     "sfumata",
-     "2026-12-23T17:31+00:00"
     ]
    ],
    "auto": true
@@ -9070,70 +8902,6 @@
    "auto": true
   },
   {
-   "chi": "Tiago Gabriel",
-   "club": "lecce",
-   "verso": "milan",
-   "stato": "trattativa",
-   "testo": "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
-   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSGEzY2M0UFNnemNLeGxVcV9yTUZnY0Jla2FMUkpVT1JEM2hyWkZ4WUlkaTVidERUQnhaSThBdkp2bUszZGhZSDBreHlyS3hkQkFDUjQ2elNQUVh6UUczTWNMVFZVbHRtMUgzWUVLZ2N6YWtlVHNnaUZ2Vms0MG9WSUdnSU9RZ0NOeGlybEI5Q0hrS2UtbE5fYWVwRWVWVTNZY2FVTGhKONIBrAFBVV95cUxPMFRNa19SaW9lOGpsalB5bllfOEhTdmlGX2pOWGFQUGs4YUZsX1RYdTdfa0UyWnN3ZWRSaXhTMVA0WnZKYXpiQUliV0RXbk9sZEhJRzROZjkwVUxSeXRsOWg2Tmk2RmQtRHptdnhTTXJKWGY4R2VzeGMyMnZPRWZFMXBCM0RGOUJCVWlZcWFpSURtSVdyUlRwUWtYZTd1QzZ5OHVWQ1hhdkE5cVlL?oc=5",
-   "sito": "La Gazzetta dello Sport",
-   "data": "24/12",
-   "iso": "2026-12-24T08:31+00:00",
-   "fid": 6989,
-   "nf": 6,
-   "f": [
-    [
-     "Bottadiculo",
-     "Lecce, Milan in pole per Tiago Gabriel: i piani per gennaio",
-     "trattativa",
-     "2026-12-21T13:08+00:00"
-    ],
-    [
-     "Tuttosport",
-     "Calciomercato Milan: Tiago Gabriel in pole, ma il casting è caldo",
-     "trattativa",
-     "2026-12-22T08:24+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Calciomercato Milan, Tiago Gabriel torna di moda: contatto con il Lecce, ecco quanto costa",
-     "trattativa",
-     "2026-12-22T12:30+00:00"
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, Tiago Gabriel in pole per la difesa: il ruolo di Mendes e l'ipotesi di scambio col Lecce",
-     "trattativa",
-     "2026-12-23T09:21+00:00"
-    ],
-    [
-     "Tuttosport",
-     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
-     "trattativa",
-     "2026-12-23T09:39+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
-     "trattativa",
-     "2026-12-24T07:39+00:00"
-    ],
-    [
-     "Radio Rossonera",
-     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
-     "trattativa",
-     "2026-12-24T08:08+00:00"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
-     "trattativa",
-     "2026-12-24T08:31+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Frendrup",
    "club": "genoa",
    "verso": "fiorentina",
@@ -9382,58 +9150,6 @@
    "auto": true
   },
   {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXVRejJNOExJY2pDZ3p5YlZ4N2dRendBUzZxcm02MFpaczNMcWpacFl0N21ubkNXRnBhYXQ5dE1VTkhKUzgyZk5iY3FPQTNXNXpZbk16VFlYRHBxWEUtOWswa0hXQ3VkbklYbnJjM2NuNWU4RnlVMjNHdUVVcXNKQmFRQjBjdEl6aEF6M2RhQW1uWWc?oc=5",
-   "sito": "Passione Inter",
-   "data": "24/12",
-   "iso": "2026-12-24T05:31+00:00",
-   "fid": 2194,
-   "nf": 4,
-   "f": [
-    [
-     "FC Inter 1908",
-     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
-     "rinnovo",
-     "2026-12-20T18:33+00:00"
-    ],
-    [
-     "Inter News 24",
-     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
-     "rinnovo",
-     "2026-12-20T19:15+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-     "rinnovo",
-     "2026-12-22T11:10+00:00"
-    ],
-    [
-     "Inter News 24",
-     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-     "rinnovo",
-     "2026-12-23T19:09+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Yildiz",
    "club": "juventus",
    "verso": "PSG",
@@ -9631,6 +9347,528 @@
      "Calciomercato Bologna, spunta Shpendi del Cesena: 12 gol in Serie B per il dopo Dovbyk",
      "voce",
      "2026-12-24T11:39+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Tiago Gabriel",
+   "club": "lecce",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
+   "fonte": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdWEtampSRDRmMDREOUxfbHZ0cEZ3bjluSGx5MEwtcjNLQ2YzTmhmdWNzMnA2VHViVWQzRlV3cDg2LWhkYWVFWjBRczNZSTNTNEtaOFFCYmw5Y3d2SFNLdHBlMFFUUkN0a2w5Y3gxbnJzMVhIQVROUWttMkpSNDFtYVVSVWdlTmppYnVLcDJSenRmRUNCRWtTWUgybVdRLUNBNHZRRkZXd3lvSE5lbFk0dEZVd3Q3enFoSk1Wa05OSWRrOXBrTTg5RTRQUms0YzJLbDY4TDZIYzhTNUNrWG5qWHRiejRVVVA5RWfSAe8BQVVfeXFMTTVXRnVKVGFPOGJUZUNDSWdIbFphd2U4dkprLXlSUEMtSlFFZEpnbVJqUGkxRHhjdWg2YTNOZ1VIY1Q0R0Zqcm5oaGVtc3RyZXlXNEF3ZUhGeUxycjVGVURmSVJVb01RazJnbTg5dmtPa3B1SUZZS1p2RjkxWmJaT3BhM3RlbnNscjBkZGNVNGR4bGwyVzloUmdDVFF4VzZqZmJudzk5U3l6dGw2NzdnWE1lNUhGTzVlT2xDRVBSM3pPNVNwUzJOSmxLZkV0N1phVWtxRHRranB3WV9XZWJCVVlRdllTLTJMc1V6XzFzeEU?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "24/12",
+   "iso": "2026-12-24T13:45+00:00",
+   "fid": 6989,
+   "nf": 5,
+   "f": [
+    [
+     "Tuttosport",
+     "Calciomercato Milan: Tiago Gabriel in pole, ma il casting è caldo",
+     "trattativa",
+     "2026-12-22T08:24+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, Tiago Gabriel torna di moda: contatto con il Lecce, ecco quanto costa",
+     "trattativa",
+     "2026-12-22T12:30+00:00"
+    ],
+    [
+     "Radio Rossonera",
+     "Milan, Tiago Gabriel in pole per la difesa: il ruolo di Mendes e l'ipotesi di scambio col Lecce",
+     "trattativa",
+     "2026-12-23T09:21+00:00"
+    ],
+    [
+     "Tuttosport",
+     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
+     "trattativa",
+     "2026-12-23T09:39+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
+     "trattativa",
+     "2026-12-24T07:39+00:00"
+    ],
+    [
+     "Radio Rossonera",
+     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
+     "trattativa",
+     "2026-12-24T08:08+00:00"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
+     "trattativa",
+     "2026-12-24T08:31+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
+     "trattativa",
+     "2026-12-24T13:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Malen",
+   "club": "roma",
+   "verso": "Manchester United",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, caccia al nuovo Malen in Premier League: Gittens in pole, intrecci con lo United e opzioni europee per la fascia",
+   "fonte": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTWlzX0F3aXlhX1lyVzZtMzZLVHFrdkN3MGxUQm9mSHR6OEpWY1czMm9mVjc1amt6NnFrLXUyTjh4cE90eURBMGJKa3ZQRW93amtZNDJDTWxxMnIzd1VnbVVnMmpGSldFdW04SG9IcUVCeXNpVEE1ZVhJUk1MQUU0UzEyWEFzWFZTU1BBeFM2eHg5YV96MGlLMURqLWRhUkZ0dHRDNGpaWXlydW5uYXpNX2dRa0VCSGptTldnVXlhOWR1dTM0Sm5FVmZYdTFhT0lPNWxkcDRxbzBxcFQtbnVLdGVpQXQtdzRlSWZQTVowRFcyR2I3OWRFWHRlUDVVV3lwUmF1TGpFdnVZWllfZVE?oc=5",
+   "sito": "Roma Giallorossa",
+   "data": "21/12",
+   "iso": "2026-12-21T23:00+00:00",
+   "fid": 5585,
+   "nf": 2,
+   "f": [
+    [
+     "Pagine Romaniste",
+     "Mercato Roma, lo United su Malen: servono 95 milioni",
+     "voce",
+     "2026-12-20T19:00+00:00"
+    ],
+    [
+     "Roma Giallorossa",
+     "Calciomercato Roma, caccia al nuovo Malen in Premier League: Gittens in pole, intrecci con lo United e opzioni europee p",
+     "trattativa",
+     "2026-12-21T23:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Gatti",
+   "club": "juventus",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Gatti al Napoli a gennaio? Spunta la verità. La volontà del giocatore e la posizione della Juventus",
+   "fonte": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oa1hXTGV1eGFhZV9YS1pZcG12M1V1QS0yMEpKVHh3dURDTzNCbVFOWHEzeFZfWU9SYjhoRTZRTWtiaDhrZkR0d1VoXzFrT1RKOW9ZYzlpa3dZOVBrNHhMRDR4NmFvaHlIMVJoWUNtcG1ldw?oc=5",
+   "sito": "Juventus News 24",
+   "data": "24/12",
+   "iso": "2026-12-24T13:30+00:00",
+   "fid": 5831,
+   "nf": 1,
+   "f": [
+    [
+     "Juventus News 24",
+     "Calciomercato Juve: il Napoli pensa a Gatti. Pazza idea scambio",
+     "voce",
+     "2026-12-22T10:20+00:00"
+    ],
+    [
+     "Juventus News 24",
+     "Gatti al Napoli a gennaio? Spunta la verità. La volontà del giocatore e la posizione della Juventus",
+     "voce",
+     "2026-12-24T13:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rabiot",
+   "club": "milan",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Milan-Rabiot, le cifre del rinnovo: oltre 5 milioni più bonus fino al 2031",
+   "fonte": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUl9mTU5tckpkR3Y2TEtFdm1LZG1NUXh6d2xmTWwxajdDUk5UYnZfSWV6bVNMLU9FV3pVLUVPb1o1SzhtclN6a1p0Q0pET0YycHFSSUFLNG8zTUtYS3Zwd1F3ZW0tWTlmcjFTMnoxZmJVbVNyb29mOEdjbWNBaEs0QlFQTWppMDdYNmdHeGcxVnprRUw0TUFWYVVXOFd1T2RVb3c?oc=5",
+   "sito": "Bottadiculo",
+   "data": "24/12",
+   "iso": "2026-12-24T13:48+00:00",
+   "fid": 2379,
+   "nf": 5,
+   "f": [
+    [
+     "Calciomercato",
+     "Milan, nuovo contatto con l'agente di Rabiot: Cardinale accelera sul rinnovo del centrocampista francese",
+     "rinnovo",
+     "2026-12-21T11:31+00:00"
+    ],
+    [
+     "Calciomercato.it",
+     "Milan, vicinissimo il rinnovo di Rabiot: che cifre",
+     "rinnovo",
+     "2026-12-22T10:56+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Rabiot, rinnovo a un passo: il Milan prepara un contratto da top player",
+     "rinnovo",
+     "2026-12-23T11:30+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan-Rabiot, ritorno lampo e rinnovo: cifre e dettagli del nuovo contratto",
+     "rinnovo",
+     "2026-12-24T10:56+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, rinnovo Rabiot ad un passo: cifre, dettagli e quando può arrivare l'annuncio",
+     "rinnovo",
+     "2026-12-24T12:00+00:00"
+    ],
+    [
+     "www.lottomatica.sport",
+     "Calciomercato Milan, rinnovo di Rabiot rimandato al 2027: le cifre in ballo",
+     "rinnovo",
+     "2026-12-24T12:51+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan-Rabiot, le cifre del rinnovo: oltre 5 milioni più bonus fino al 2031",
+     "rinnovo",
+     "2026-12-24T13:48+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+   "fonte": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNRGFlNnFuMTNjX3hsTzIxR0c4MTFzeWFfUlRUZmtzS1dTX1VMZXlFSjhHaHNFTW5FZG1UZnBBTzJqZnpuWHZjajlRLWdPOVBpdzdvNzFYX0NQVzJ1VVZpaEw3WTBUbTR2VnhreHI2eVhOaEI5V0ptc2lyY1E0ZmduTWxGdnVZZy1hcjJ6RDAycVRYUDdIUjdySEdILWtwT0NGazdSWmcyMG1FLVhyQkFTV2ZzczUxa2oxRkwzbEkyTWlpUVo2bkJpa2pWZkhrSGkwb2xYR3gzelE2R0JIX0VTQmhoa3ZhWXR5aTFTcVhwX2J0dXNpU2VGQ3duUWdtcXhLNjRvcjBEaVJXcnBKZ191NkVn?oc=5",
+   "sito": "Eurosport.it",
+   "data": "24/12",
+   "iso": "2026-12-24T14:12+00:00",
+   "fid": 2194,
+   "nf": 5,
+   "f": [
+    [
+     "FC Inter 1908",
+     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
+     "rinnovo",
+     "2026-12-20T18:33+00:00"
+    ],
+    [
+     "Inter News 24",
+     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
+     "rinnovo",
+     "2026-12-20T19:15+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
+     "rinnovo",
+     "2026-12-22T11:10+00:00"
+    ],
+    [
+     "Inter News 24",
+     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+     "rinnovo",
+     "2026-12-23T19:09+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
+     "rinnovo",
+     "2026-12-24T12:01+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Palmisani",
+   "club": "frosinone",
+   "verso": "juventus",
+   "stato": "voce",
+   "testo": "Juventus, Palmisani obiettivo concreto: la strategia dei bianconeri per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWG9EYTdYd3lNUkJSOC0tUnBfRmgtM2toMURoYXJVSXBnUUdfR1I3NWpleXNWdjQ4RFVJLTBiVm05SWQ5N1dWU2xyVU9wcVc5T3YzUU0zdGp3R3lmV0VyenVleHNoZVRwQ2pvVU1EejFwU0M2THZWYTQ5dHR6UDctSU4wTTdIR3RlUVpRMEJ6MlNmSlBqNnhUdWgwYlQ0RjhqTU93LXhLNFhLWHVGeW5OS3E4YnhIeGgwS0g4bEpnZjdieWp2VnpLeA?oc=5",
+   "sito": "www.chiamarsibomber.com",
+   "data": "24/12",
+   "iso": "2026-12-24T12:09+00:00",
+   "fid": 6415,
+   "nf": 3,
+   "f": [
+    [
+     "Juventus News 24",
+     "Palmisani è l'obiettivo primario per la porta Juve: delineata la strategia bianconera per il futuro. Cosa succede a genn",
+     "voce",
+     "2026-12-22T11:19+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Juventus, Palmisani resta un obiettivo: la situazione",
+     "voce",
+     "2026-12-22T14:13+00:00"
+    ],
+    [
+     "www.chiamarsibomber.com",
+     "Juventus, Palmisani obiettivo concreto: la strategia dei bianconeri per gennaio",
+     "voce",
+     "2026-12-24T12:09+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Vitinha O.",
+   "club": "genoa",
+   "verso": "cagliari",
+   "stato": "voce",
+   "testo": "Calciomercato Genoa, Vitinha nel mirino del Cagliari: i sardi cercano rinforzi in attacco",
+   "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMjhObUU1Y19nVUxyTFZuS2RpbDhJcDE5TE0yRG9SVS1jeXF3QjAtUlBFb2NOTmRqeHR6UmIyTGZ6T29wYVhhVWZwZzFFYzJHMWpOOGItZTB5V0d2LXZ2anRnYXdwZUstR3JhdFV5MjhQeXFzS0ctQXZDZ2hrcDQwRTFhQ2p2VG9SLWNpcTFDM1hqTjgxVXoxOTVtS2lPdWRtVlhvWWUza1IwcVE1ZTBMVGJYWXRZWXl1M2g3OXZuaHczTWdCbDVPU3cwMEMtX3ZqUXMyTTFhOGw?oc=5",
+   "sito": "Genoa Oggi",
+   "data": "23/12",
+   "iso": "2026-12-23T16:41+00:00",
+   "fid": 6164,
+   "nf": 2,
+   "f": [
+    [
+     "Europacalcio",
+     "Cagliari, Vitinha in pole per l’attacco: idea dal Genoa",
+     "trattativa",
+     "2026-12-22T12:25+00:00"
+    ],
+    [
+     "Genoa Oggi",
+     "Calciomercato Genoa, Vitinha nel mirino del Cagliari: i sardi cercano rinforzi in attacco",
+     "voce",
+     "2026-12-23T16:41+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Raimondo",
+   "club": "frosinone",
+   "verso": "bologna",
+   "stato": "voce",
+   "testo": "Si complica la pista Raimondo, il Bologna pronto a riprenderlo e valorizzarlo",
+   "fonte": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWE2R1EwVWdCaGd6dWZtSzlsT25WVkE5dU1Kd2U4dnFreDFLc2VtSmdFaHR6LXFuNzk3ZldqWC1LeVMxRmRaVDJvWFZUcGRpODBvZF9GNW4xZmFaUEVpcUVmRG1IVVltZWlVOHo3Q3gySzN4VkVPMXM0c3pmX0lVeHdWa3E3NHEtZ1lYcFRMOVFvT1B6eTl0Ri1tanljX0l5N2RGUUNDX09nU0wxRV9z?oc=5",
+   "sito": "Tutto Juve",
+   "data": "24/12",
+   "iso": "2026-12-24T11:50+00:00",
+   "fid": 5436,
+   "nf": 4,
+   "f": [
+    [
+     "TuttoFrosinone.com",
+     "Calciomercato Frosinone, Moretto gela il Bologna su Raimondo: «Pista da raffreddare, non mi risulta»",
+     "voce",
+     "2026-12-23T11:12+00:00"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Raimondo Bologna ritorno gennaio: Moretto raffredda la pista",
+     "voce",
+     "2026-12-23T15:07+00:00"
+    ],
+    [
+     "Sportal.it",
+     "Mercato Bologna, Raimondo nel mirino per gennaio: possibile ritorno anticipato",
+     "voce",
+     "2026-12-23T15:08+00:00"
+    ],
+    [
+     "Fantamagazine",
+     "Bologna, Raimondo resta al Frosinone: niente ritorno a gennaio, avanti con il prestito",
+     "sfumata",
+     "2026-12-23T17:31+00:00"
+    ],
+    [
+     "Tutto Juve",
+     "Si complica la pista Raimondo, il Bologna pronto a riprenderlo e valorizzarlo",
+     "voce",
+     "2026-12-24T11:50+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Biraghi",
+   "club": "torino",
+   "verso": "lecce",
+   "stato": "voce",
+   "testo": "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i pugliesi",
+   "fonte": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95YzdoYmR1eWY1a0ZfRWlJRTluY3NadG5WVl9ZMi03OTE2WWFuWWFzRW5RZEhGMHpRSXZRek4wQ3RzNDlhMGJNRGRVOG1GVTlzN3NTYWJRSkd3bjlTMEVJSXRXVV96RzBENE1Fa21HTGNXejJJ?oc=5",
+   "sito": "Calcio News 24",
+   "data": "24/12",
+   "iso": "2026-12-24T14:39+00:00",
+   "fid": 252,
+   "nf": 1,
+   "f": [
+    [
+     "懂球帝",
+     "Serie A: Schira: Cristiano Biraghi potrebbe lasciare il Torino a gennaio 2027 dopo aver rifiutato il Lecce la scorsa est",
+     "sfumata",
+     "2026-12-23T23:00+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
+     "trattativa",
+     "2026-12-24T14:39+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "cagliari",
+   "stato": "voce",
+   "testo": "Dovbyk nel mirino del Cagliari: ipotesi prestito a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdURVdU1jRkFMV3d2WFVpWFVnQWpEcVZSSWVFZWNfYW0yZ0VDZ2RadWRnVGxiY0NXUmZlYUtJcDRQMkNESHpvd2FGajZzcGtHUVJ3a01jZWxUTFNWVnRyNDRhenBNekdsSGU3V3ZZLXZsdDBWVWlGQjhBZ183cUNJUk9fLVF6YTJCc05oLXZJRDl1d1dSN29DamZ4Z0JUZ3hrdmUxaXhUWVlfWTdtXy1fRGpwMU95TmplLXZRLTZMZkZCdjR5SkE?oc=5",
+   "sito": "https://www.cagliaricalcio-news.it/",
+   "data": "24/12",
+   "iso": "2026-12-24T13:51+00:00",
+   "fid": 6675,
+   "nf": 2,
+   "f": [
+    [
+     "Cagliari News 24",
+     "Il Cagliari sogna il grande colpo in attacco: occhi su Dovbyk, il piano per portarlo in Sardegna",
+     "voce",
+     "2026-12-24T12:10+00:00"
+    ],
+    [
+     "https://www.cagliaricalcio-news.it/",
+     "Dovbyk nel mirino del Cagliari: ipotesi prestito a gennaio",
+     "voce",
+     "2026-12-24T13:51+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "voce",
+   "testo": "Politano nel mirino del Besiktas: offerta fino al 2029",
+   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZk90a3diVVMtaWdZMU42S3RoTkRjUks1NVZWOGEzdmVPN2hTZjQ0aHk0MVRGbHRkZEFySW41VGJCelcxUUlNS0l6U3prOEFQSUpZZWRoek81NDE5R0JnMFhWWFdlVHRHNUZwaGR3X0Z5alNldGRSWnlFX2UxZ3k0QWZ5Sjg5Wll4Y2VXTXZpSUlHQ2lua3V3?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "24/12",
+   "iso": "2026-12-24T14:22+00:00",
+   "fid": 536,
+   "nf": 2,
+   "f": [
+    [
+     "MondoNapoli",
+     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
+     "voce",
+     "2026-12-24T12:45+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Politano nel mirino del Besiktas: offerta fino al 2029",
+     "trattativa",
+     "2026-12-24T14:22+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "McTominay",
+   "club": "napoli",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "McTominay, per il rinnovo servirebbero 6 milioni netti più un bonus alla firma",
+   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2FiR2Jka3B2bjRWd2tFelR3T3Z0VE5pYTRkQndDVm5CbTBvdzlSSldDYzFxWWxoR1UtSXdhMWdMdUhxUG9BZFpuN0syT1N6cTFDU21UTTlzUTc5RlYwYXF3dkNYWW1JclhnU2NPeXVmc3dMOU1fdWZuNTZvb0phTkZkMVRPVFRTdndQMVBZcDhiT3VRZjJzUg?oc=5",
+   "sito": "MondoNapoli",
+   "data": "24/12",
+   "iso": "2026-12-24T12:45+00:00",
+   "fid": 4777,
+   "nf": 1,
+   "f": [
+    [
+     "MondoNapoli",
+     "McTominay, per il rinnovo servirebbero 6 milioni netti più un bonus alla firma",
+     "rinnovo",
+     "2026-12-24T12:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calvani",
+   "club": "frosinone",
+   "verso": "inter",
+   "stato": "voce",
+   "testo": "Inter, idea Calvani per la difesa: il nodo del prestito",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0R1Y3EtUDlYNHhnM3F1WEFJTmFwRTVMT2Y3SXJXZUNmbkxUS2ZoenRYRkhiNFJlcU5BTnJnSW9laThWcWZMZ3JZNEp0VU5GR2dPMVhNby1oejhSejJDblBMMjh0ckFfWHhPbm1fb04zUUpzcG9rSEJqdVFpNGp3N0EwTFNfeFA4SEZTX1ZzekVnZTU5YTB5V2hneEZKMjQxZUNkb3R0eEc?oc=5",
+   "sito": "SetteCalcio",
+   "data": "24/12",
+   "iso": "2026-12-24T14:07+00:00",
+   "fid": 7467,
+   "nf": 1,
+   "f": [
+    [
+     "SetteCalcio",
+     "Inter, idea Calvani per la difesa: il nodo del prestito",
+     "voce",
+     "2026-12-24T14:07+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cambiaghi",
+   "club": "bologna",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Calciomercato Bologna, il Napoli punta Cambiaghi: contatti con gli agenti, i rossoblù chiedono almeno 25 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZFlRNFpxSjlmNHVYRExjRGVSMGFqX2pzTllXUUItRWpqcGdVVDRrWWdUMktRaC0tOThZb003bl9ZNkpoSEpycGxtNTVqVFBCQjdUZjVPRU9nWnpNZ2xTT2VSN1Vzb1lWOUhsZjE5M3JfdFJjUmxicTFOVXZHcFo0cWN1VmE4NkdpeDFSZ21reFNXSDlPQTJYS184b2pobkFPZFVOSjBydktldw?oc=5",
+   "sito": "Vu Nere Bologna",
+   "data": "24/12",
+   "iso": "2026-12-24T14:10+00:00",
+   "fid": 4436,
+   "nf": 1,
+   "f": [
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, il Napoli punta Cambiaghi: contatti con gli agenti, i rossoblù chiedono almeno 25 milioni",
+     "trattativa",
+     "2026-12-24T14:10+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mota",
+   "club": "monza",
+   "verso": "venezia",
+   "stato": "voce",
+   "testo": "Venezia, Dany Mota nel mirino: il Monza deve coprire un disavanzo",
+   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZkg1d2szYjdXT2dzMkZJOG41VFZZSU11cm1WclZrY0RRQ05tdnI0TDFPbnNOS0k3SjBiLUVmZEdDVEtxY2hqTjE2NGx2N3FyNk1KSzZ2b00tMWVLSmd1d2trRkQzUUFyQkRHaWl2NURCMTkzTDlGakpvQkgzWGRPWHNrUGlzaFhMSVQ2dWxTQ1pvXzNvcnc?oc=5",
+   "sito": "Bottadiculo",
+   "data": "24/12",
+   "iso": "2026-12-24T14:48+00:00",
+   "fid": 5882,
+   "nf": 1,
+   "f": [
+    [
+     "Bottadiculo",
+     "Venezia, Dany Mota nel mirino: il Monza deve coprire un disavanzo",
+     "voce",
+     "2026-12-24T14:48+00:00"
     ]
    ],
    "auto": true
@@ -10257,10 +10495,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
-    ],
-    [
      "TUTTOmercatoWEB",
      "Udinese, non arrivano segnali incoraggianti da Davis: l'attaccante può tornare a fine febbraio"
     ],
@@ -10279,9 +10513,13 @@
     [
      "Pazzi di Fanta",
      "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
+    ],
+    [
+     "Gonfia la Rete",
+     "Udinese, Davis ancora ai box: il rientro slitta a febbraio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "dimarco|inter": {
@@ -10291,28 +10529,28 @@
    "d": "2026-12-24T08:31+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ],
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
-     "FC Inter News",
-     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ]
    ],
    "nf": 6,
@@ -10391,26 +10629,10 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CONSIGLIA: \"TOMORI UNA CERTEZZA!\". POI ESAL",
-   "s": "agenzia giornalistica opinione",
-   "d": "2026-12-24T11:40+00:00",
+   "t": "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una certezza!\". Poi esalta Endrick",
+   "s": "Tribuna.com",
+   "d": "2026-12-24T13:30+00:00",
    "f": [
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
     [
      "Tribuna.com",
      "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
@@ -10418,9 +10640,25 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Milan News 24",
+     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+    ],
+    [
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -10724,14 +10962,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
     ],
@@ -10746,6 +10976,14 @@
     [
      "Tu Futbolero",
      "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 6,
