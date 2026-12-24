@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T16:19:42+01:00",
+ "aggiornato": "2026-12-24T16:33:32+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10529,28 +10529,28 @@
    "d": "2026-12-24T08:31+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ]
    ],
    "nf": 6,
@@ -10628,38 +10628,30 @@
    "k0": "ok"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una certezza!\". Poi esalta Endrick",
-   "s": "Tribuna.com",
-   "d": "2026-12-24T13:30+00:00",
+   "k": "out",
+   "t": "Gila ko, Maignan contro l’arbitro dopo Milan-Como: “Se faceva il suo lavoro…”",
+   "s": "Planetwin365 news",
+   "d": "2026-12-24T14:11+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+     "Spazio Milan",
+     "Gila out, la risposta del Milan: spuntano i tre nomi di mercato"
     ],
     [
      "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+     "Ko Mario Gila, parla la compagna Eleonora: il ringraziamento per l'affetto ricevuto"
     ],
     [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
+     "Pazzi di Fanta",
+     "Milan, con lo stop di Gila cambia la gestione di Tomori al Fantacalcio?"
     ],
     [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+     "Planetwin365 news",
+     "Gila ko, Maignan contro l’arbitro dopo Milan-Como: “Se faceva il suo lavoro…”"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 4,
+   "k0": "out"
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -10962,14 +10954,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "Calciomercato",
-     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
-    ],
-    [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
-    ],
-    [
      "SNAI sportnews",
      "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
     ],
@@ -10984,6 +10968,14 @@
     [
      "Sisal",
      "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Lazio, infortunio Taylor: è arrivato il primo verdetto"
+    ],
+    [
+     "La Lazio Siamo Noi",
+     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
     ]
    ],
    "nf": 5,
@@ -11042,22 +11034,18 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "dub",
-   "t": "'RADIO PENSIERI', PRUZZO: \"Wesley è spesso infortunato ed è un limite per la Roma\"",
-   "s": "Forzaroma.info",
-   "d": "2026-12-24T08:58+00:00",
+   "k": "ok",
+   "t": "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-23T05:06+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Roma, infortunio Wesley: il nuovo verdetto sul ritorno in campo"
-    ],
-    [
-     "Forzaroma.info",
-     "'RADIO PENSIERI', PRUZZO: \"Wesley è spesso infortunato ed è un limite per la Roma\""
+     "Roma Giallorossa",
+     "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini"
     ]
    ],
-   "nf": 2,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "ok"
   }
  },
  "ko_prec": {
