@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T06:29:41+01:00",
+ "aggiornato": "2026-12-24T06:44:50+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8864,46 +8864,6 @@
    "auto": true
   },
   {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-   "fonte": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hNXpzM2lWUm9sREZUblJfRG53SzFremV3VVFkcnU2cEV2eVZCZDhIN2t1aHg0MDcwa3J4aHhUWWlNUjNoNTFyeGs2Z0NCMzdJaUlrdl9BZTNpX0g0ZmZyWnRfNzExdGRvMFFvbVg2WjFQVXJGUHd2T183aXY?oc=5",
-   "sito": "Inter News 24",
-   "data": "23/12",
-   "iso": "2026-12-23T19:09+00:00",
-   "fid": 2194,
-   "nf": 3,
-   "f": [
-    [
-     "FC Inter 1908",
-     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
-     "rinnovo",
-     "2026-12-20T18:33+00:00"
-    ],
-    [
-     "Inter News 24",
-     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
-     "rinnovo",
-     "2026-12-20T19:15+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-     "rinnovo",
-     "2026-12-22T11:10+00:00"
-    ],
-    [
-     "Inter News 24",
-     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-     "rinnovo",
-     "2026-12-23T19:09+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Raimondo",
    "club": "frosinone",
    "verso": "bologna",
@@ -9017,52 +8977,6 @@
      "Milan, spunta Scamacca per l'attacco! L'Atalanta apre alle offerte già a gennaio: l'indiscrezione",
      "trattativa",
      "2026-12-23T21:24+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSzBTaHVFMXJ4WWh1aFA3SWRnaUJVQUhZOGMxNlFiWkNPSm8yQ2ZtOG1JZlh5UVdpZEVzT2R4V2x5dmsyZ2N5QjA4M3Jvb0dIUTl5SzFlR0NMMFV1QVl5UjVuakZBMjRTRDZTdFhqbV9BWWttZGxkT0hDV2VxRFFSWEpqamZDY0QzVGUyVi1PMEJDWWFwY0x3azBJSkstZEVXNXlUWElmQXZpa0dvWE5scGhubFlUZkxJVFJyenVGc0h0NzJBaGpDeVZqSQ?oc=5",
-   "sito": "Gonfia la Rete",
-   "data": "23/12",
-   "iso": "2026-12-23T13:40+00:00",
-   "fid": 4409,
-   "nf": 2,
-   "f": [
-    [
-     "Gianluca Di Marzio",
-     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
-     "voce",
-     "2026-12-21T11:46+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Il Mio Napoli",
-     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
-     "voce",
-     "2026-12-21T22:06+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:04+00:00"
     ]
    ],
    "auto": true
@@ -9182,28 +9096,6 @@
    "auto": true
   },
   {
-   "chi": "Scalvini",
-   "club": "atalanta",
-   "verso": "rinnovo",
-   "stato": "voce",
-   "testo": "Calciomercato Atalanta, Scalvini e il valore di un rinnovo già firmato",
-   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHlIbXNuN0tPLUlwUG95QUFlOW5GWUUwaVNaMVhTV3A5Z1hjS3R2cjVsZ1VyR0U2RU1OT3BWUjVVa0doQ2dMRU1JcUhZMzNCX0YyM3ZxeTFEOG53TG9oWUpmbVh2ZmY4NERUNFlxWlFzZG9zMlZGTFFlSXE4bVA0QWtBTTIzV3ZSR0tJS3VhZXBPZUVsQjBZZEpBRmZKWENPSjJVeXNib1RoUQ?oc=5",
-   "sito": "DiariodelWeb.it",
-   "data": "23/12",
-   "iso": "2026-12-23T21:22+00:00",
-   "fid": 5526,
-   "nf": 1,
-   "f": [
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Atalanta, Scalvini e il valore di un rinnovo già firmato",
-     "rinnovo",
-     "2026-12-23T21:22+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scamacca",
    "club": "atalanta",
    "verso": "roma",
@@ -9285,64 +9177,6 @@
      "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
      "trattativa",
      "2026-12-23T17:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Bernasconi",
-   "club": "atalanta",
-   "verso": "juventus",
-   "stato": "trattativa",
-   "testo": "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUFlalhBRy0wNTRVcDhZVXdmb0lwTmdxbmZMUkdLelFhUlBqV2w4a29pWVF1Xy1hWGJfeHBuZDlkVUJBMi14bkk4ZnNvY1BueEFHdzFsZG9SSU1CbElQdl8tSlQ1R0xsamxnRUVNWS1Ra2VUOW9LUGd6ZkFpTjF3Rlc2YzJMMzIzYUtfSnFDdlhobWN3NXg4cmpjOFFxNmNOdDVUT084cw?oc=5",
-   "sito": "Juventus News 24",
-   "data": "22/12",
-   "iso": "2026-12-22T15:24+00:00",
-   "fid": 7219,
-   "nf": 5,
-   "f": [
-    [
-     "Atalanta news, calciomercato, classifica",
-     "Atalanta, la Juventus insiste per Bernasconi: incontro con il suo agente",
-     "trattativa",
-     "2026-12-20T09:30+00:00"
-    ],
-    [
-     "Tutto Juve",
-     "Juventus, incontro con gli agenti di Bernasconi: prende quota la pista italiana per la fascia sinistra",
-     "trattativa",
-     "2026-12-21T08:10+00:00"
-    ],
-    [
-     "Tifo Juventus",
-     "Juventus, incontro con gli agenti di Bernasconi: prende quota la pista italiana per la fascia sinistra",
-     "trattativa",
-     "2026-12-21T09:00+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Juventus a caccia di un terzino sinistro sul mercato invernale, incontro con l'agente di Bernasconi dell'Atalanta",
-     "trattativa",
-     "2026-12-21T11:02+00:00"
-    ],
-    [
-     "SetteCalcio",
-     "Calciomercato Juventus, incontro con l'agente di Bernasconi",
-     "trattativa",
-     "2026-12-21T11:25+00:00"
-    ],
-    [
-     "Juventus News 24",
-     "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
-     "trattativa",
-     "2026-12-22T15:24+00:00"
-    ],
-    [
-     "Tutto Atalanta",
-     "Bernasconi-Juventus, il nodo stranieri può riaprire la pista di gennaio",
-     "voce",
-     "2026-12-23T13:15+00:00"
     ]
    ],
    "auto": true
@@ -9455,6 +9289,184 @@
      "Calciomercato Milan, Athekame: perché il prestito al Lione non si chiude da solo",
      "trattativa",
      "2026-12-23T20:06+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Bernasconi",
+   "club": "atalanta",
+   "verso": "juventus",
+   "stato": "trattativa",
+   "testo": "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
+   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm5YaXlMa1BZVDdmOUNiemdRZmpQeWd2RzJiXzdMdmZFc054RENUc1VwV1laRXJzZ216U3FuOFNTaU13VjBoWDNMTkpHTW5MdS11NjZZY2xXWnU0ODZXU0VuelZ5NER2OW5sR1BWdlZxQlJ3bXhVbVEyaktweWZLaVZvLVVuWDhxS291OHNQQ1NCNFYxNzRucWhfTDlETnR6blVJQWdTdmtWc1ZfRTctYVRyMzkyUjFkSmVz?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "23/12",
+   "iso": "2026-12-23T21:00+00:00",
+   "fid": 7219,
+   "nf": 6,
+   "f": [
+    [
+     "Atalanta news, calciomercato, classifica",
+     "Atalanta, la Juventus insiste per Bernasconi: incontro con il suo agente",
+     "trattativa",
+     "2026-12-20T09:30+00:00"
+    ],
+    [
+     "Tutto Juve",
+     "Juventus, incontro con gli agenti di Bernasconi: prende quota la pista italiana per la fascia sinistra",
+     "trattativa",
+     "2026-12-21T08:10+00:00"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, incontro con gli agenti di Bernasconi: prende quota la pista italiana per la fascia sinistra",
+     "trattativa",
+     "2026-12-21T09:00+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Juventus a caccia di un terzino sinistro sul mercato invernale, incontro con l'agente di Bernasconi dell'Atalanta",
+     "trattativa",
+     "2026-12-21T11:02+00:00"
+    ],
+    [
+     "SetteCalcio",
+     "Calciomercato Juventus, incontro con l'agente di Bernasconi",
+     "trattativa",
+     "2026-12-21T11:25+00:00"
+    ],
+    [
+     "Juventus News 24",
+     "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
+     "trattativa",
+     "2026-12-22T15:24+00:00"
+    ],
+    [
+     "Tutto Atalanta",
+     "Bernasconi-Juventus, il nodo stranieri può riaprire la pista di gennaio",
+     "voce",
+     "2026-12-23T13:15+00:00"
+    ],
+    [
+     "Tifo Juventus",
+     "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
+     "trattativa",
+     "2026-12-23T21:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSzBTaHVFMXJ4WWh1aFA3SWRnaUJVQUhZOGMxNlFiWkNPSm8yQ2ZtOG1JZlh5UVdpZEVzT2R4V2x5dmsyZ2N5QjA4M3Jvb0dIUTl5SzFlR0NMMFV1QVl5UjVuakZBMjRTRDZTdFhqbV9BWWttZGxkT0hDV2VxRFFSWEpqamZDY0QzVGUyVi1PMEJDWWFwY0x3azBJSkstZEVXNXlUWElmQXZpa0dvWE5scGhubFlUZkxJVFJyenVGc0h0NzJBaGpDeVZqSQ?oc=5",
+   "sito": "Gonfia la Rete",
+   "data": "23/12",
+   "iso": "2026-12-23T13:40+00:00",
+   "fid": 4409,
+   "nf": 2,
+   "f": [
+    [
+     "Gianluca Di Marzio",
+     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
+     "voce",
+     "2026-12-21T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
+     "trattativa",
+     "2026-12-21T12:46+00:00"
+    ],
+    [
+     "Il Mio Napoli",
+     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
+     "voce",
+     "2026-12-21T22:06+00:00"
+    ],
+    [
+     "Gonfia la Rete",
+     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+     "trattativa",
+     "2026-12-23T13:40+00:00"
+    ],
+    [
+     "Napoli ZON",
+     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
+     "smentita",
+     "2026-12-23T22:07+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXVRejJNOExJY2pDZ3p5YlZ4N2dRendBUzZxcm02MFpaczNMcWpacFl0N21ubkNXRnBhYXQ5dE1VTkhKUzgyZk5iY3FPQTNXNXpZbk16VFlYRHBxWEUtOWswa0hXQ3VkbklYbnJjM2NuNWU4RnlVMjNHdUVVcXNKQmFRQjBjdEl6aEF6M2RhQW1uWWc?oc=5",
+   "sito": "Passione Inter",
+   "data": "24/12",
+   "iso": "2026-12-24T05:31+00:00",
+   "fid": 2194,
+   "nf": 4,
+   "f": [
+    [
+     "FC Inter 1908",
+     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
+     "rinnovo",
+     "2026-12-20T18:33+00:00"
+    ],
+    [
+     "Inter News 24",
+     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
+     "rinnovo",
+     "2026-12-20T19:15+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
+     "rinnovo",
+     "2026-12-22T11:10+00:00"
+    ],
+    [
+     "Inter News 24",
+     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+     "rinnovo",
+     "2026-12-23T19:09+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Scalvini",
+   "club": "atalanta",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "Calciomercato Atalanta, Scalvini e il valore di un rinnovo già firmato",
+   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHlIbXNuN0tPLUlwUG95QUFlOW5GWUUwaVNaMVhTV3A5Z1hjS3R2cjVsZ1VyR0U2RU1OT3BWUjVVa0doQ2dMRU1JcUhZMzNCX0YyM3ZxeTFEOG53TG9oWUpmbVh2ZmY4NERUNFlxWlFzZG9zMlZGTFFlSXE4bVA0QWtBTTIzV3ZSR0tJS3VhZXBPZUVsQjBZZEpBRmZKWENPSjJVeXNib1RoUQ?oc=5",
+   "sito": "DiariodelWeb.it",
+   "data": "23/12",
+   "iso": "2026-12-23T21:23+00:00",
+   "fid": 5526,
+   "nf": 1,
+   "f": [
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Atalanta, Scalvini e il valore di un rinnovo già firmato",
+     "rinnovo",
+     "2026-12-23T21:23+00:00"
     ]
    ],
    "auto": true
@@ -9967,10 +9979,6 @@
    "d": "2026-12-22T16:13+00:00",
    "f": [
     [
-     "Virgilio",
-     "Giudice Sportivo Serie A: Berardi salta l'Inter, la squalifica a Oulai, che stangata al Lecce"
-    ],
-    [
      "365Scores",
      "Giudice sportivo, Berardi salta l'Inter. Fermi anche Oulai e Juan Jesus"
     ],
@@ -9989,6 +9997,10 @@
     [
      "懂球帝",
      "Serie A, Oulai, Berardi e Juan Jesus squalificati: a Juan Jesus anche 1500 euro di multa"
+    ],
+    [
+     "Corriere dello Sport",
+     "Berardi salta l'Inter, Fiorentina senza Oulai per la Lazio: le decisioni del Giudice Sportivo"
     ]
    ],
    "nf": 5,
@@ -10053,10 +10065,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Udinese, tegola Davis: tempi di recupero più lunghi del previsto"
-    ],
-    [
      "Bottadiculo",
      "Udinese, lesione per Davis: rientro nella seconda metà di febbraio"
     ],
@@ -10075,6 +10083,10 @@
     [
      "Fantamagazine",
      "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Udinese, non arrivano segnali incoraggianti da Davis: l'attaccante può tornare a fine febbraio"
     ]
    ],
    "nf": 5,
@@ -10088,18 +10100,6 @@
    "f": [
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
-    ],
-    [
-     "Fantamagazine",
-     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
-    ],
-    [
-     "Tribuna.com",
      "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
@@ -10109,9 +10109,21 @@
     [
      "Tuttosport",
      "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "Fantapazz News",
+     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
+    ],
+    [
+     "SOS Fanta",
+     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "doekhi|lazio": {
@@ -10332,31 +10344,31 @@
    "d": "2026-12-23T10:26+00:00",
    "f": [
     [
-     "Alfredo Pedullà",
-     "Cagliari: lesione al soleo per Yerry Mina e personalizzato per Kevin Carlos. Il report"
+     "La Gazzetta dello Sport",
+     "Cagliari, nuovo stop per Mina: lesione al soleo della gamba sinistra"
     ],
     [
-     "Eventi e News",
-     "Calcio: Cagliari, lesione al soleo e Mina fuori per qualche settimana"
+     "Tutto Juve",
+     "Cagliari, nuovo stop per Mina, rischia di saltare la Juventus"
     ],
     [
-     "FC Inter 1908",
-     "Cagliari, lesione al soleo e Mina: ecco quanto starà fuori il difensore"
+     "Bottadiculo",
+     "Cagliari, lesione al soleo per Mina: fuori per qualche settimana"
     ],
     [
-     "Tutto Cagliari",
-     "Cagliari, Mina ancora ai box: da definire i tempi di recupero. Kevin Carlos dovrebbe recuperare per "
+     "Calcio Casteddu",
+     "Mina, nuovo stop e futuro al Cagliari sempre più in bilico"
     ],
     [
-     "Tutto Cagliari",
-     "Rai News - Cagliari, emergenza in difesa: Mina ai box per alcune settimane"
+     "TUTTOmercatoWEB",
+     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
     ],
     [
-     "Tu Futbolero",
-     "Yerry Mina, con ogni probabilità fuori fino al girone di ritorno"
+     "CalcioNapoli24",
+     "UFFICIALE - Lesione al soleo: Yerry Mina salta Napoli-Cagliari"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "moreira|milan": {
@@ -10458,14 +10470,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "DAZN",
-     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
-    ],
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
      "FantaMaster",
      "Lazio, infortunio Taylor: è arrivato il primo verdetto"
     ],
@@ -10480,6 +10484,14 @@
     [
      "Tu Futbolero",
      "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+    ],
+    [
+     "SNAI sportnews",
+     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
+    ],
+    [
+     "Lazio News 24",
+     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
     ]
    ],
    "nf": 6,
