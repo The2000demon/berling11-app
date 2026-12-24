@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T12:33:38+01:00",
+ "aggiornato": "2026-12-24T12:48:48+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8530,46 +8530,6 @@
    "auto": true
   },
   {
-   "chi": "Dovbyk",
-   "club": "bologna",
-   "verso": "udinese",
-   "stato": "voce",
-   "testo": "Udinese, non solo Dovbyk: Zanetti vuole un altro colpo dalla Roma",
-   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVNocW9aNWxHbWx3QXZuU3VGbjhGeGJYWHR4QzZaTnIzdnEya0FkU1ZoeGFjYkxLYWlYYk5reTc2WnNJOG0wVWFpbURZTVhiUDFlN3RmbENvN3FNNWFSaWdKUXpySmtMQUI0X0o2dzU2VjYwVjhYVGVIcUZpaXZ0b2x4azVtOGpDWElWTDlkVllReTFS?oc=5",
-   "sito": "FantaMaster",
-   "data": "22/12",
-   "iso": "2026-12-22T21:38+00:00",
-   "fid": 6675,
-   "nf": 4,
-   "f": [
-    [
-     "Forzaroma.info",
-     "Udinese, il ds Nani conferma l'interesse per Dovbyk: \"Un fuoriclasse, ma è uno dei tanti nomi\"",
-     "voce",
-     "2026-12-21T17:29+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Udinese, Nani cerca una punta per gennaio: Bonazzoli e Dovbyk tra i profili seguiti",
-     "voce",
-     "2026-12-21T21:23+00:00"
-    ],
-    [
-     "Calcio Bologna",
-     "Dt Udinese: \"Dovbyk un fuoriclasse, è in lista per gennaio\"",
-     "voce",
-     "2026-12-22T08:45+00:00"
-    ],
-    [
-     "FantaMaster",
-     "Udinese, non solo Dovbyk: Zanetti vuole un altro colpo dalla Roma",
-     "voce",
-     "2026-12-22T21:38+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Gagliardini",
    "club": "cagliari",
    "verso": "Sampdoria",
@@ -8820,70 +8780,6 @@
    "auto": true
   },
   {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Calciomercato Napoli, Lucca verso il Genoa: prestito secco fino a giugno e ritorno in estate",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3V6anBpTmZZa3NhRUJtR2tGMmtCanNaZWRXRHRIcTZMX1FFeDNudTQ0TXdfOVFtbk5yUmktbnJwVzFUcklZdUpNZkJTMHBxZHM0dlNoczJoeW03VlM2ekRJbEtybWtONGNhb2xWQXBibVRYZ0pPWV8xdlNzUHMzbGxUWWtvNE1VcFYxeEU1bUVkSzg?oc=5",
-   "sito": "MondoNapoli",
-   "data": "23/12",
-   "iso": "2026-12-23T19:38+00:00",
-   "fid": 6215,
-   "nf": 5,
-   "f": [
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Napoli, il punto sulle uscite: Lucca si avvicina al Genoa",
-     "trattativa",
-     "2026-12-22T09:10+00:00"
-    ],
-    [
-     "Pianeta Genoa 1893",
-     "Gazzetta dello Sport – Lucca, accordo a un passo tra Genoa e Napoli",
-     "trattativa",
-     "2026-12-22T09:31+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Lucca verso il Genoa: prestito secco fino a giugno, senza riscatto",
-     "trattativa",
-     "2026-12-22T12:13+00:00"
-    ],
-    [
-     "365Scores",
-     "Lucca verso il Genoa: prestito secco dal Napoli fino a giugno",
-     "trattativa",
-     "2026-12-22T14:01+00:00"
-    ],
-    [
-     "IlSussidiario.net",
-     "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
-     "trattativa",
-     "2026-12-22T14:15+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Lucca verso il Genoa: formula del prestito e risparmio Napoli",
-     "trattativa",
-     "2026-12-23T14:27+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, Lucca verso il Genoa: addio a gennaio, ma il Grifone non ha ancora chiuso",
-     "trattativa",
-     "2026-12-23T17:26+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, Lucca verso il Genoa: prestito secco fino a giugno e ritorno in estate",
-     "trattativa",
-     "2026-12-23T19:38+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Mastantuono",
    "club": "fiorentina",
    "verso": "Real Madrid",
@@ -8901,28 +8797,6 @@
      "Scoppia il caso Mastantuono: contatti tra Fiorentina e Real Madrid, addio anticipato",
      "trattativa",
      "2026-12-23T20:08+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Scamacca",
-   "club": "atalanta",
-   "verso": "roma",
-   "stato": "voce",
-   "testo": "Calciomercato Roma, piace Scamacca: l’Atalanta apre alla cessione a gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNC1DckVYY09xeU9uX2Q4aUlVNkw2NmVPcEZDWHhuOFpCRG5hVEZSdmZQa1BBVmlGVGpNOTJhVXREMlhDUElORk1pUHVMNmxOWm1RUVdYeU5IMmhwVVp5VkhoYV9iMkh6bkUzVnIzNy01U1JjNmpoMlF6bURtUGxpTWpKRFlKUXp6Y2lrdXZ6Y0huVjhXTEVmWVVnYWpubWVLaThVVmYxWl9YZEF6MzhsQg?oc=5",
-   "sito": "Siamo la Roma",
-   "data": "23/12",
-   "iso": "2026-12-23T21:56+00:00",
-   "fid": 2137,
-   "nf": 1,
-   "f": [
-    [
-     "Siamo la Roma",
-     "Calciomercato Roma, piace Scamacca: l’Atalanta apre alla cessione a gennaio",
-     "voce",
-     "2026-12-23T21:56+00:00"
     ]
    ],
    "auto": true
@@ -8987,46 +8861,6 @@
      "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
      "trattativa",
      "2026-12-23T17:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Yildiz",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "voce",
-   "testo": "Yildiz-PSG, sondaggio per il talento della Juventus",
-   "fonte": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YMlYtXzd5UkRETC1iN3VJSEFiSmlFS214ZzNzb0RYeldLY1puSEE3ZGNDZk4xOUJfbnFrNDU5Rk1zZWRfYk9DVGVlNXNCVTNVMVI1eFlsdy1uUjEyYksxRU52THBxS1NXd0U0UWU2X0VSUkgyZDBNeU9FSQ?oc=5",
-   "sito": "Europacalcio",
-   "data": "23/12",
-   "iso": "2026-12-23T19:05+00:00",
-   "fid": 6434,
-   "nf": 4,
-   "f": [
-    [
-     "Top Scommesse",
-     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
-     "trattativa",
-     "2026-12-23T13:04+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
-     "voce",
-     "2026-12-23T16:10+00:00"
-    ],
-    [
-     "Calciomercato.it",
-     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
-     "voce",
-     "2026-12-23T18:02+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Yildiz-PSG, sondaggio per il talento della Juventus",
-     "voce",
-     "2026-12-23T19:05+00:00"
     ]
    ],
    "auto": true
@@ -9214,52 +9048,6 @@
    "auto": true
   },
   {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXVRejJNOExJY2pDZ3p5YlZ4N2dRendBUzZxcm02MFpaczNMcWpacFl0N21ubkNXRnBhYXQ5dE1VTkhKUzgyZk5iY3FPQTNXNXpZbk16VFlYRHBxWEUtOWswa0hXQ3VkbklYbnJjM2NuNWU4RnlVMjNHdUVVcXNKQmFRQjBjdEl6aEF6M2RhQW1uWWc?oc=5",
-   "sito": "Passione Inter",
-   "data": "24/12",
-   "iso": "2026-12-24T05:31+00:00",
-   "fid": 2194,
-   "nf": 4,
-   "f": [
-    [
-     "FC Inter 1908",
-     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
-     "rinnovo",
-     "2026-12-20T18:33+00:00"
-    ],
-    [
-     "Inter News 24",
-     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
-     "rinnovo",
-     "2026-12-20T19:15+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-     "rinnovo",
-     "2026-12-22T11:10+00:00"
-    ],
-    [
-     "Inter News 24",
-     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-     "rinnovo",
-     "2026-12-23T19:09+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scalvini",
    "club": "atalanta",
    "verso": "rinnovo",
@@ -9346,70 +9134,6 @@
    "auto": true
   },
   {
-   "chi": "De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
-   "fonte": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDFwODNvdDMyZnN0VnBGRDZNNmhTNUJ4enNsVVNESlhrN0dPQVNLMVlsQ012TzE3dG9jSVpQTGdPYXZhbEJQTDFYUk9TaHRod3RVWUJ0UFVlUjZEYWhoMlhhRmk1MDV0bU5ta3I3MEZTN2wwVkozaXZMWGNGTlg5cVNuR2JUNnZG?oc=5",
-   "sito": "MondoNapoli",
-   "data": "23/12",
-   "iso": "2026-12-23T20:06+00:00",
-   "fid": 2517,
-   "nf": 5,
-   "f": [
-    [
-     "AreaNapoli",
-     "Dall'Olanda: \"Il PSV vuole De Bruyne entro la fine del 2026\". L'offerta resta \"bassa\"",
-     "trattativa",
-     "2026-12-21T13:24+00:00"
-    ],
-    [
-     "News-Sports",
-     "Calciomercato Napoli, De Bruyne ai Saluti, è Fatta con il PSV! Ecco Quanto Incasseranno gli Azzurri",
-     "trattativa",
-     "2026-12-21T16:22+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli, De Bruyne verso il PSV: Romano parla di via libera a gennaio e accordo ai dettagli",
-     "trattativa",
-     "2026-12-21T18:41+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne-PSV, ci siamo! Dal Belgio: l'obiettivo è il ritiro di Marbella, le cifre dell'affare",
-     "trattativa",
-     "2026-12-22T14:10+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
-     "trattativa",
-     "2026-12-22T15:23+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
-     "trattativa",
-     "2026-12-22T20:51+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "De Bruyne, il PSV lo vuole per il 2 gennaio. Affare ai dettagli, quanto incassa il Napoli",
-     "trattativa",
-     "2026-12-23T12:30+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
-     "trattativa",
-     "2026-12-23T20:06+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Frendrup",
    "club": "genoa",
    "verso": "fiorentina",
@@ -9479,6 +9203,434 @@
      "L'Atalanta apre alla cessione di Scamacca e il Milan ci pensa: costi, tempistiche e la concorrenza in Serie A",
      "voce",
      "2026-12-24T07:25+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
+   "fonte": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUEVaNFAyTW1uQUlGLUlOTE4xNXBJSEVxd3p6MDJIZjVMQndlb2ZiN0FSbHExVllxNTlGVEFnaEI3dWp6N01oeXdKQ1dKelRRTFVJVUpFNE96bGVvUkowazd0Y2had2QtM3BOV3FTYWVUWF96NzRjbU9iX3ZGWWUtVXNaWU9mZzgyQ0VReQ?oc=5",
+   "sito": "Calcio News 24",
+   "data": "24/12",
+   "iso": "2026-12-24T11:15+00:00",
+   "fid": 2517,
+   "nf": 6,
+   "f": [
+    [
+     "News-Sports",
+     "Calciomercato Napoli, De Bruyne ai Saluti, è Fatta con il PSV! Ecco Quanto Incasseranno gli Azzurri",
+     "trattativa",
+     "2026-12-21T16:22+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Napoli, De Bruyne verso il PSV: Romano parla di via libera a gennaio e accordo ai dettagli",
+     "trattativa",
+     "2026-12-21T18:41+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, ci siamo! Dal Belgio: l'obiettivo è il ritiro di Marbella, le cifre dell'affare",
+     "trattativa",
+     "2026-12-22T14:10+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
+     "trattativa",
+     "2026-12-22T15:23+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
+     "trattativa",
+     "2026-12-22T20:51+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne, il PSV lo vuole per il 2 gennaio. Affare ai dettagli, quanto incassa il Napoli",
+     "trattativa",
+     "2026-12-23T12:30+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
+     "trattativa",
+     "2026-12-23T20:06+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
+     "trattativa",
+     "2026-12-24T11:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
+   "fonte": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObnpHQ0hTaUVjbld6NXMtQ2QxSWV2cEI5MlZWWWswME5oRXBVdlNNZnhhdGtyZm1TdHp4SzNPdlJldGxkamFnemQ4UzB6RjMxY3M2WTU4dzZaZUFIT2RMd09tVGducjJqTEFQb2dWRExOZUNfQXktek9jWklmME5xd3BaRVk0TUdjSGxZZWdHQlFaMFoyZS0zT3V3TkhFQk8xRVZ5ellCV0IxVVMta0p0NlctSTdlWG5YQnhjbVR0cmxiQQ?oc=5",
+   "sito": "Genoa Oggi",
+   "data": "24/12",
+   "iso": "2026-12-24T11:21+00:00",
+   "fid": 6215,
+   "nf": 4,
+   "f": [
+    [
+     "MondoNapoli",
+     "Lucca verso il Genoa: prestito secco fino a giugno, senza riscatto",
+     "trattativa",
+     "2026-12-22T12:13+00:00"
+    ],
+    [
+     "365Scores",
+     "Lucca verso il Genoa: prestito secco dal Napoli fino a giugno",
+     "trattativa",
+     "2026-12-22T14:01+00:00"
+    ],
+    [
+     "IlSussidiario.net",
+     "Calciomercato Napoli News | Un giovane torna alla base, Lucca verso il Genoa (oggi 22 dicembre 2026)",
+     "trattativa",
+     "2026-12-22T14:15+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Lucca verso il Genoa: formula del prestito e risparmio Napoli",
+     "trattativa",
+     "2026-12-23T14:27+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Calciomercato Napoli, Lucca verso il Genoa: addio a gennaio, ma il Grifone non ha ancora chiuso",
+     "trattativa",
+     "2026-12-23T17:26+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Calciomercato Napoli, Lucca verso il Genoa: prestito secco fino a giugno e ritorno in estate",
+     "trattativa",
+     "2026-12-23T19:38+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Napoli, Lucca verso il Genoa: contatti intensificati per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T09:33+00:00"
+    ],
+    [
+     "Genoa Oggi",
+     "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
+     "trattativa",
+     "2026-12-24T11:21+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "udinese",
+   "stato": "voce",
+   "testo": "Calciomercato Bologna, Dovbyk verso l'Udinese: Ioannidis e Zonneveld",
+   "fonte": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHBQUnF2SWdGS3RMazRJem5BWkIwTGRybGJaT3d0RXJuTjhMS3JfMFlpNWdtZkZMaEZFalY4LXNGVkxmWVVnazNzekFpSFVtMUNKWW5KaFhVNWJwcTNYZWhHRzBMVVJxa0dSOU5FbnIyUUVnTXpkSWp4NEVOd1FhYVpKNnZhajNRNjZCbVl0UkVVUXV3MHhxLXVmZnlLY3ZmMlJmV2JSc013eVYwNFFPdFptUQ?oc=5",
+   "sito": "Vu Nere Bologna",
+   "data": "24/12",
+   "iso": "2026-12-24T10:12+00:00",
+   "fid": 6675,
+   "nf": 5,
+   "f": [
+    [
+     "Forzaroma.info",
+     "Udinese, il ds Nani conferma l'interesse per Dovbyk: \"Un fuoriclasse, ma è uno dei tanti nomi\"",
+     "voce",
+     "2026-12-21T17:29+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Udinese, Nani cerca una punta per gennaio: Bonazzoli e Dovbyk tra i profili seguiti",
+     "voce",
+     "2026-12-21T21:23+00:00"
+    ],
+    [
+     "Calcio Bologna",
+     "Dt Udinese: \"Dovbyk un fuoriclasse, è in lista per gennaio\"",
+     "voce",
+     "2026-12-22T08:45+00:00"
+    ],
+    [
+     "FantaMaster",
+     "Udinese, non solo Dovbyk: Zanetti vuole un altro colpo dalla Roma",
+     "voce",
+     "2026-12-22T21:38+00:00"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, Dovbyk verso l'Udinese: Ioannidis e Zonneveld",
+     "trattativa",
+     "2026-12-24T10:12+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXVRejJNOExJY2pDZ3p5YlZ4N2dRendBUzZxcm02MFpaczNMcWpacFl0N21ubkNXRnBhYXQ5dE1VTkhKUzgyZk5iY3FPQTNXNXpZbk16VFlYRHBxWEUtOWswa0hXQ3VkbklYbnJjM2NuNWU4RnlVMjNHdUVVcXNKQmFRQjBjdEl6aEF6M2RhQW1uWWc?oc=5",
+   "sito": "Passione Inter",
+   "data": "24/12",
+   "iso": "2026-12-24T05:31+00:00",
+   "fid": 2194,
+   "nf": 4,
+   "f": [
+    [
+     "FC Inter 1908",
+     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
+     "rinnovo",
+     "2026-12-20T18:33+00:00"
+    ],
+    [
+     "Inter News 24",
+     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
+     "rinnovo",
+     "2026-12-20T19:15+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
+     "rinnovo",
+     "2026-12-22T11:10+00:00"
+    ],
+    [
+     "Inter News 24",
+     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+     "rinnovo",
+     "2026-12-23T19:09+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Yildiz",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "voce",
+   "testo": "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
+   "fonte": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlQyb0pJeVhKMzYtTFZiQzhEY2ZyWVpFbVBhYTJxYy1IV21NbDNuc0V5QWdOUWFYdV9XUGF3Ykk3enJWT1ZRZjZfSTJ5dGlKaklmdHFrX0dlYUJmR3RxUjFOVGxxU2VSTEY5MksyZG1peXV2WXVDd1Q2Rk9kLXI4T3psSDItQWxYRUNaX2toSnVDUk1jWXBuRVNrUXQ3MjNBV2IxOS1LZFJheG9fY1RNR0dwMkx2ZWZV?oc=5",
+   "sito": "Sisal",
+   "data": "24/12",
+   "iso": "2026-12-24T10:45+00:00",
+   "fid": 6434,
+   "nf": 5,
+   "f": [
+    [
+     "Top Scommesse",
+     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
+     "trattativa",
+     "2026-12-23T13:04+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
+     "voce",
+     "2026-12-23T16:10+00:00"
+    ],
+    [
+     "Calciomercato.it",
+     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
+     "voce",
+     "2026-12-23T18:02+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Yildiz-PSG, sondaggio per il talento della Juventus",
+     "voce",
+     "2026-12-23T19:05+00:00"
+    ],
+    [
+     "Sisal",
+     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
+     "voce",
+     "2026-12-24T10:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Scamacca",
+   "club": "atalanta",
+   "verso": "roma",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, Scamacca può lasciare l’Atalanta: giallorossi interessati. La situazione",
+   "fonte": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkttd3F3d1dsS041YXppdmw0UUZkaUNXMWRSMTIybWY2RGFfc1ZRVnNkWkE5cUFCallGMVBvQi1xMURlS2ZycS1oWktiR2tyVFhRcTFpN3J6V2VVcEI0X1RIR0hHcXJfRmpjX1R1ZXZkWXhHZ3FpYkpFUjd5V1BrLWxB?oc=5",
+   "sito": "Romanews.eu",
+   "data": "24/12",
+   "iso": "2026-12-24T09:30+00:00",
+   "fid": 2137,
+   "nf": 3,
+   "f": [
+    [
+     "Siamo la Roma",
+     "Calciomercato Roma, piace Scamacca: l’Atalanta apre alla cessione a gennaio",
+     "voce",
+     "2026-12-23T21:56+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Piace Scamacca per l'attacco",
+     "voce",
+     "2026-12-24T08:57+00:00"
+    ],
+    [
+     "Romanews.eu",
+     "Calciomercato Roma, Scamacca può lasciare l’Atalanta: giallorossi interessati. La situazione",
+     "voce",
+     "2026-12-24T09:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Aboukhlal",
+   "club": "torino",
+   "verso": "cremonese",
+   "stato": "voce",
+   "testo": "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
+   "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1Z0Wk4tSzY3V2w2OU5uX3lXbExDVnlwVHdBZW1aWFdJYWpSMXZMalJCdzNGckNKUzR3ZmRKV0dQLUdVcGZteUhNZGpJUVd3NC1nY3AwS0VYZHFOa0Z3ZzItS0JQbjdMbkJkSHVaS3ZfTnRMd1F1T3B4dEo5SWROaFdqTVlEb1RRaHc?oc=5",
+   "sito": "Cuore Toro",
+   "data": "24/12",
+   "iso": "2026-12-24T09:00+00:00",
+   "fid": 7183,
+   "nf": 2,
+   "f": [
+    [
+     "gazzettaGranata",
+     "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
+     "voce",
+     "2026-12-24T08:47+00:00"
+    ],
+    [
+     "Cuore Toro",
+     "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
+     "voce",
+     "2026-12-24T09:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Hermoso",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkwzbUJnRDR1emRHc0phX0M1LVBid1YwNXhXWXc3ZHFGVGRwbWFKZUVhb0xCbU5hbW5HcENwU3lVYnBwTFd6LTVIZ2N2VjFRNjRjU1NkSkV3WHZ2alp2SjdxVG5nTmQ3SFB0Z0FqZXBCaW1yR29SSkhJTkRjSmhnZEdoN1U4VFk0bHQ0WExkOHUxVFFIdWYwZjRNak84Ums?oc=5",
+   "sito": "Voce Giallorossa",
+   "data": "24/12",
+   "iso": "2026-12-24T09:33+00:00",
+   "fid": 4807,
+   "nf": 2,
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Roma, Hermoso ha scelto. Rinnovo biennale e firma già dopo Natale. D’Amico accelera anche per altri tre big",
+     "rinnovo",
+     "2026-12-24T09:08+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
+     "rinnovo",
+     "2026-12-24T09:33+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Esposito Se.",
+   "club": "sassuolo",
+   "verso": "torino",
+   "stato": "voce",
+   "testo": "Calciomercato Torino: Sebastiano Esposito resta un obiettivo",
+   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONFNiR1hkT0VSN2wwYUdWQkJGdHhudW9tdXgzVlpjZmpZQllTR1VsSkY4dFJobUEyUF9yb3d2T0dvNWZBRmFBN19RNDJuakhTYzg3T3N0TVhiVkVwNzQxRWgzUklUa21RcEZkb0ZLYjQya05qOENtNmVGNHhkQ2ZpSUlWYTVieHAtX0tIMkZYMUp4NF9lSlZRYlJqNUJaRWV0SHdQTndqdw?oc=5",
+   "sito": "Calcioline",
+   "data": "24/12",
+   "iso": "2026-12-24T10:11+00:00",
+   "fid": 4463,
+   "nf": 1,
+   "f": [
+    [
+     "Calcioline",
+     "Calciomercato Torino: Sebastiano Esposito resta un obiettivo",
+     "voce",
+     "2026-12-24T10:11+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Casadei",
+   "club": "torino",
+   "verso": "genoa",
+   "stato": "voce",
+   "testo": "Calciomercato Genoa: Casadei obiettivo in mezzo",
+   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNclFXNVYxdTJiWG8xTzd0dU1PR2lZaTAwZ3NWd3o2MGRmYWl4T09JczFaSkNTWVpmUWJoNEd6eHJ5R3RadWp4XzNPWjVrM3pCMEtnNjFkdFlxN182ZFQ5c0ZfSkhhMTUtRjRNYU96S3hITUg5U2JIbTJQLVpGaFJEMHROeGNXYmlQYWpZb0tFNjNvN2tqbVE?oc=5",
+   "sito": "Calcioline",
+   "data": "24/12",
+   "iso": "2026-12-24T11:12+00:00",
+   "fid": 5888,
+   "nf": 1,
+   "f": [
+    [
+     "Calcioline",
+     "Calciomercato Genoa: Casadei obiettivo in mezzo",
+     "voce",
+     "2026-12-24T11:12+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "Cesena",
+   "stato": "voce",
+   "testo": "Calciomercato Bologna, spunta Shpendi del Cesena: 12 gol in Serie B per il dopo Dovbyk",
+   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLS1nMExDQUZqTWJ1Y3FwaUpqUDA1Ql9VaVR0dFRPdWk3WTZJcUZ2U3hnejhaZHdsQVU5NG84OWNxemt5UXFUSzE3a2l4cUY0Uy12VUlQbG9NYk1JOENZcG53RFliZkhhVVB1NE0xQUkydkt1elBiWDNQcnE0NTl6NVVSbF9XQ2w2S0RSWFVHYVc3Rk94MjJkYXI5c0YtaGlGbkw0?oc=5",
+   "sito": "Vu Nere Bologna",
+   "data": "24/12",
+   "iso": "2026-12-24T11:39+00:00",
+   "fid": 6675,
+   "nf": 1,
+   "f": [
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, spunta Shpendi del Cesena: 12 gol in Serie B per il dopo Dovbyk",
+     "voce",
+     "2026-12-24T11:39+00:00"
     ]
    ],
    "auto": true
@@ -9991,10 +10143,6 @@
    "d": "2026-12-22T16:13+00:00",
    "f": [
     [
-     "懂球帝",
-     "Serie A, Oulai, Berardi e Juan Jesus squalificati: a Juan Jesus anche 1500 euro di multa"
-    ],
-    [
      "Corriere dello Sport",
      "Berardi salta l'Inter, Fiorentina senza Oulai per la Lazio: le decisioni del Giudice Sportivo"
     ],
@@ -10013,6 +10161,10 @@
     [
      "FC Inter 1908",
      "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter"
+    ],
+    [
+     "懂球帝",
+     "Berardi squalificato, salterà Sassuolo-Inter: tre stop e Lecce multato di 10000 euro"
     ]
    ],
    "nf": 6,
@@ -10105,10 +10257,6 @@
    "d": "2026-12-23T18:02+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Udinese, Davis ancora ai box: recupero più lungo del previsto, rientro a rischio fino a febbraio"
-    ],
-    [
      "TUTTOmercatoWEB",
      "Udinese, non arrivano segnali incoraggianti da Davis: l'attaccante può tornare a fine febbraio"
     ],
@@ -10127,9 +10275,13 @@
     [
      "Pazzi di Fanta",
      "Udinese, si allungano i tempi di recupero di Davis? Le ultime"
+    ],
+    [
+     "Gonfia la Rete",
+     "Udinese, Davis ancora ai box: il rientro slitta a febbraio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "dimarco|inter": {
@@ -10139,28 +10291,28 @@
    "d": "2026-12-24T08:31+00:00",
    "f": [
     [
-     "FC Inter News",
-     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
-    ],
-    [
-     "Fantapazz News",
-     "Inter, stop per Dimarco in Supercoppa: le condizioni dell’esterno"
-    ],
-    [
-     "SOS Fanta",
-     "FLASH - Inter, Dimarco sostituito all'intervallo in Supercoppa: il motivo dello stop e le sue condiz"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ],
     [
      "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
+     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
     ],
     [
-     "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+     "FantaMaster",
+     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ]
    ],
    "nf": 6,
@@ -10244,31 +10396,31 @@
    "d": "2026-12-24T08:15+00:00",
    "f": [
     [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "懂球帝",
-     "Milan, l'infortunio di Gila cambia il mercato: priorità al difensore, poi la caccia al numero 9"
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, infortunio Gila: il Dr. Berruto racconta l'operazione e il percorso di riabilitazione (ESCLUS"
-    ],
-    [
      "懂球帝",
      "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
     ],
     [
      "Tribuna.com",
      "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
+    ],
+    [
+     "MilanPress.it",
+     "Infortunio Gila, arriva la dedica della Curva Sud: \"Non mollare!\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA IN MILAN-COMO FA DISCUTERE! MARELLI SVELA L'ERRORE COMM"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -10547,14 +10699,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "Calciomercato",
-     "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
-    ],
-    [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
-    ],
-    [
      "SNAI sportnews",
      "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
     ],
@@ -10569,6 +10713,14 @@
     [
      "Sisal",
      "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Lazio, infortunio Taylor: è arrivato il primo verdetto"
+    ],
+    [
+     "La Lazio Siamo Noi",
+     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
     ]
    ],
    "nf": 5,
