@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-24T18:51:35+01:00",
+ "aggiornato": "2026-12-24T19:06:43+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8634,70 +8634,6 @@
    "auto": true
   },
   {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNTNhb1FfZmIwVmoyTHlLV2piMzZnOENQQzRSM2lXTXAzYXd4NnBVc1ZCRFZlYlBxZGtwZjlXNEcyTFlGaTdiTUxTU0kwMEtMd1ZjZFVwaHhhTjJkcG1pOGRhYnk0NW52eEdYdDlKOEtOT3k5UEJXZkJLSHlPbUprYV83Q3NnZ2VZcXUxX2g4R3RMYTl3UDdybVR4QVNwZ3h4NFhrTkZGVnZsVnQ2U2V4YURMN2VOSEFxeHh4S1VVczkzNm53ZU02MGRB?oc=5",
-   "sito": "Sassuolo News",
-   "data": "23/12",
-   "iso": "2026-12-23T17:30+00:00",
-   "fid": 5844,
-   "nf": 7,
-   "f": [
-    [
-     "CalcioNapoli24",
-     "Longo: \"Thorstvedt al Napoli, accordo trovato. Stanno provando ad anticiparne l'arrivo a gennaio\"",
-     "trattativa",
-     "2026-12-21T17:00+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
-     "trattativa",
-     "2026-12-21T17:09+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
-     "trattativa",
-     "2026-12-21T18:37+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
-     "trattativa",
-     "2026-12-21T18:57+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-     "trattativa",
-     "2026-12-22T19:40+00:00"
-    ],
-    [
-     "懂球帝",
-     "Napoli, offerta da 1,5 milioni al Sassuolo per Thorstvedt già a gennaio",
-     "trattativa",
-     "2026-12-22T20:02+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-     "trattativa",
-     "2026-12-22T21:43+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
-     "trattativa",
-     "2026-12-23T17:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Zhegrova",
    "club": "juventus",
    "verso": "Besiktas",
@@ -9196,96 +9132,6 @@
    "auto": true
   },
   {
-   "chi": "Scamacca",
-   "club": "atalanta",
-   "verso": "roma",
-   "stato": "voce",
-   "testo": "Calciomercato Roma, Scamacca può lasciare l’Atalanta: giallorossi interessati. La situazione",
-   "fonte": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkttd3F3d1dsS041YXppdmw0UUZkaUNXMWRSMTIybWY2RGFfc1ZRVnNkWkE5cUFCallGMVBvQi1xMURlS2ZycS1oWktiR2tyVFhRcTFpN3J6V2VVcEI0X1RIR0hHcXJfRmpjX1R1ZXZkWXhHZ3FpYkpFUjd5V1BrLWxB?oc=5",
-   "sito": "Romanews.eu",
-   "data": "24/12",
-   "iso": "2026-12-24T09:30+00:00",
-   "fid": 2137,
-   "nf": 3,
-   "f": [
-    [
-     "Siamo la Roma",
-     "Calciomercato Roma, piace Scamacca: l’Atalanta apre alla cessione a gennaio",
-     "voce",
-     "2026-12-23T21:56+00:00"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Piace Scamacca per l'attacco",
-     "voce",
-     "2026-12-24T08:57+00:00"
-    ],
-    [
-     "Romanews.eu",
-     "Calciomercato Roma, Scamacca può lasciare l’Atalanta: giallorossi interessati. La situazione",
-     "voce",
-     "2026-12-24T09:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Aboukhlal",
-   "club": "torino",
-   "verso": "cremonese",
-   "stato": "voce",
-   "testo": "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
-   "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1Z0Wk4tSzY3V2w2OU5uX3lXbExDVnlwVHdBZW1aWFdJYWpSMXZMalJCdzNGckNKUzR3ZmRKV0dQLUdVcGZteUhNZGpJUVd3NC1nY3AwS0VYZHFOa0Z3ZzItS0JQbjdMbkJkSHVaS3ZfTnRMd1F1T3B4dEo5SWROaFdqTVlEb1RRaHc?oc=5",
-   "sito": "Cuore Toro",
-   "data": "24/12",
-   "iso": "2026-12-24T09:00+00:00",
-   "fid": 7183,
-   "nf": 2,
-   "f": [
-    [
-     "gazzettaGranata",
-     "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
-     "voce",
-     "2026-12-24T08:47+00:00"
-    ],
-    [
-     "Cuore Toro",
-     "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
-     "voce",
-     "2026-12-24T09:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Hermoso",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
-   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkwzbUJnRDR1emRHc0phX0M1LVBid1YwNXhXWXc3ZHFGVGRwbWFKZUVhb0xCbU5hbW5HcENwU3lVYnBwTFd6LTVIZ2N2VjFRNjRjU1NkSkV3WHZ2alp2SjdxVG5nTmQ3SFB0Z0FqZXBCaW1yR29SSkhJTkRjSmhnZEdoN1U4VFk0bHQ0WExkOHUxVFFIdWYwZjRNak84Ums?oc=5",
-   "sito": "Voce Giallorossa",
-   "data": "24/12",
-   "iso": "2026-12-24T09:33+00:00",
-   "fid": 4807,
-   "nf": 2,
-   "f": [
-    [
-     "Rivista LA ROMA",
-     "Roma, Hermoso ha scelto. Rinnovo biennale e firma già dopo Natale. D’Amico accelera anche per altri tre big",
-     "rinnovo",
-     "2026-12-24T09:08+00:00"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
-     "rinnovo",
-     "2026-12-24T09:33+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Esposito Se.",
    "club": "sassuolo",
    "verso": "torino",
@@ -9347,70 +9193,6 @@
      "Calciomercato Bologna, spunta Shpendi del Cesena: 12 gol in Serie B per il dopo Dovbyk",
      "voce",
      "2026-12-24T11:39+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Tiago Gabriel",
-   "club": "lecce",
-   "verso": "milan",
-   "stato": "trattativa",
-   "testo": "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
-   "fonte": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdWEtampSRDRmMDREOUxfbHZ0cEZ3bjluSGx5MEwtcjNLQ2YzTmhmdWNzMnA2VHViVWQzRlV3cDg2LWhkYWVFWjBRczNZSTNTNEtaOFFCYmw5Y3d2SFNLdHBlMFFUUkN0a2w5Y3gxbnJzMVhIQVROUWttMkpSNDFtYVVSVWdlTmppYnVLcDJSenRmRUNCRWtTWUgybVdRLUNBNHZRRkZXd3lvSE5lbFk0dEZVd3Q3enFoSk1Wa05OSWRrOXBrTTg5RTRQUms0YzJLbDY4TDZIYzhTNUNrWG5qWHRiejRVVVA5RWfSAe8BQVVfeXFMTTVXRnVKVGFPOGJUZUNDSWdIbFphd2U4dkprLXlSUEMtSlFFZEpnbVJqUGkxRHhjdWg2YTNOZ1VIY1Q0R0Zqcm5oaGVtc3RyZXlXNEF3ZUhGeUxycjVGVURmSVJVb01RazJnbTg5dmtPa3B1SUZZS1p2RjkxWmJaT3BhM3RlbnNscjBkZGNVNGR4bGwyVzloUmdDVFF4VzZqZmJudzk5U3l6dGw2NzdnWE1lNUhGTzVlT2xDRVBSM3pPNVNwUzJOSmxLZkV0N1phVWtxRHRranB3WV9XZWJCVVlRdllTLTJMc1V6XzFzeEU?oc=5",
-   "sito": "Pianeta Milan",
-   "data": "24/12",
-   "iso": "2026-12-24T13:45+00:00",
-   "fid": 6989,
-   "nf": 5,
-   "f": [
-    [
-     "Tuttosport",
-     "Calciomercato Milan: Tiago Gabriel in pole, ma il casting è caldo",
-     "trattativa",
-     "2026-12-22T08:24+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Calciomercato Milan, Tiago Gabriel torna di moda: contatto con il Lecce, ecco quanto costa",
-     "trattativa",
-     "2026-12-22T12:30+00:00"
-    ],
-    [
-     "Radio Rossonera",
-     "Milan, Tiago Gabriel in pole per la difesa: il ruolo di Mendes e l'ipotesi di scambio col Lecce",
-     "trattativa",
-     "2026-12-23T09:21+00:00"
-    ],
-    [
-     "Tuttosport",
-     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
-     "trattativa",
-     "2026-12-23T09:39+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
-     "trattativa",
-     "2026-12-24T07:39+00:00"
-    ],
-    [
-     "Radio Rossonera",
-     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
-     "trattativa",
-     "2026-12-24T08:08+00:00"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
-     "trattativa",
-     "2026-12-24T08:31+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
-     "trattativa",
-     "2026-12-24T13:45+00:00"
     ]
    ],
    "auto": true
@@ -9530,70 +9312,6 @@
    "auto": true
   },
   {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-   "fonte": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNRGFlNnFuMTNjX3hsTzIxR0c4MTFzeWFfUlRUZmtzS1dTX1VMZXlFSjhHaHNFTW5FZG1UZnBBTzJqZnpuWHZjajlRLWdPOVBpdzdvNzFYX0NQVzJ1VVZpaEw3WTBUbTR2VnhreHI2eVhOaEI5V0ptc2lyY1E0ZmduTWxGdnVZZy1hcjJ6RDAycVRYUDdIUjdySEdILWtwT0NGazdSWmcyMG1FLVhyQkFTV2ZzczUxa2oxRkwzbEkyTWlpUVo2bkJpa2pWZkhrSGkwb2xYR3gzelE2R0JIX0VTQmhoa3ZhWXR5aTFTcVhwX2J0dXNpU2VGQ3duUWdtcXhLNjRvcjBEaVJXcnBKZ191NkVn?oc=5",
-   "sito": "Eurosport.it",
-   "data": "24/12",
-   "iso": "2026-12-24T14:12+00:00",
-   "fid": 2194,
-   "nf": 5,
-   "f": [
-    [
-     "FC Inter 1908",
-     "Inter, regalo di Natale: trovato l'accordo per il rinnovo di Calhanoglu, i dettagli",
-     "rinnovo",
-     "2026-12-20T18:33+00:00"
-    ],
-    [
-     "Inter News 24",
-     "Trovato l'accordo per il rinnovo di Hakan Calhanoglu con l'Inter: tutti i dettagli di cifre e durata",
-     "rinnovo",
-     "2026-12-20T19:15+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-     "rinnovo",
-     "2026-12-22T11:10+00:00"
-    ],
-    [
-     "Inter News 24",
-     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-     "rinnovo",
-     "2026-12-23T19:09+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
-     "rinnovo",
-     "2026-12-24T12:01+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Palmisani",
    "club": "frosinone",
    "verso": "juventus",
@@ -9697,34 +9415,6 @@
      "Si complica la pista Raimondo, il Bologna pronto a riprenderlo e valorizzarlo",
      "voce",
      "2026-12-24T11:50+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Biraghi",
-   "club": "torino",
-   "verso": "lecce",
-   "stato": "voce",
-   "testo": "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i pugliesi",
-   "fonte": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95YzdoYmR1eWY1a0ZfRWlJRTluY3NadG5WVl9ZMi03OTE2WWFuWWFzRW5RZEhGMHpRSXZRek4wQ3RzNDlhMGJNRGRVOG1GVTlzN3NTYWJRSkd3bjlTMEVJSXRXVV96RzBENE1Fa21HTGNXejJJ?oc=5",
-   "sito": "Calcio News 24",
-   "data": "24/12",
-   "iso": "2026-12-24T14:39+00:00",
-   "fid": 252,
-   "nf": 1,
-   "f": [
-    [
-     "懂球帝",
-     "Serie A: Schira: Cristiano Biraghi potrebbe lasciare il Torino a gennaio 2027 dopo aver rifiutato il Lecce la scorsa est",
-     "sfumata",
-     "2026-12-23T23:00+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
-     "trattativa",
-     "2026-12-24T14:39+00:00"
     ]
    ],
    "auto": true
@@ -9869,6 +9559,394 @@
      "Venezia, Dany Mota nel mirino: il Monza deve coprire un disavanzo",
      "voce",
      "2026-12-24T14:48+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Calciomercato Sassuolo, il Napoli accelera per Thorstvedt: previsto un contatto tra i club",
+   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkxkd21GUVpBY25qbnFhMjlzSzJ0TFVqR255eTVTaUFJS2toVHByYkxNU01rdFM3SVpyZ2JwUWQ5Mk03WGFBVDY3emNkbk9kTGFhV3ByREFnUjZiZS1tYkd5WmxxSzNxU2RCOTZrNVdjZmJlNTdrWmhHOEtick5xMkQ5Ui1BMGVzUmpNRlI5bmhyOHZtb29WUXpJVEN2SFNUVjNLSjB4bmpfakdtUFF5LUp1anhUUUpGblpOdVYzRkRhdHN3QTduZDJn?oc=5",
+   "sito": "Sassuolo News",
+   "data": "24/12",
+   "iso": "2026-12-24T17:40+00:00",
+   "fid": 5844,
+   "nf": 6,
+   "f": [
+    [
+     "MondoNapoli",
+     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
+     "trattativa",
+     "2026-12-21T17:09+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
+     "trattativa",
+     "2026-12-21T18:37+00:00"
+    ],
+    [
+     "Tu Futbolero",
+     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
+     "trattativa",
+     "2026-12-21T18:57+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
+     "trattativa",
+     "2026-12-22T19:40+00:00"
+    ],
+    [
+     "懂球帝",
+     "Napoli, offerta da 1,5 milioni al Sassuolo per Thorstvedt già a gennaio",
+     "trattativa",
+     "2026-12-22T20:02+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+     "trattativa",
+     "2026-12-22T21:43+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
+     "trattativa",
+     "2026-12-23T17:30+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, il Napoli accelera per Thorstvedt: previsto un contatto tra i club",
+     "trattativa",
+     "2026-12-24T17:40+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Tiago Gabriel",
+   "club": "lecce",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Il Milan rompe gli indugi per Tiago Gabriel: pronta una prima offerta, ma il Lecce chiede di più",
+   "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT19Jci1ieW5CdGswZmFmWUF2QkZQdVJpclo1N2tBWGhrQm5sSlg2S2lIVHlkWWJqa3BIODhrX1NEZ0FhMUUzWFA1b25LVVhsM1ZTSGdCbkFIMFVydGhpWU5wQVA0VUdiTHl6ZTZ5TVYxRkxiZ2Z0c3NTUnQ1d2ZvVUExX1h1WTcwSHZLcjVlU05iY3RfZDVxUGoyZnp5R1VRX0dnNnNybVB0bzRDa3RCQXVyUzJBZDRlY2dQRU9HdklUVC0wSjMzNFRiUUFBeUxtLTlr0gHYAUFVX3lxTE43V2loT1lLc2lFVTJFXzlibVF4SDdWRFdHMGtVdER0cHZmMGVNY3EyRURQb1dUNjFGVDFaU1JjbXJUMnd4UkpGaUxITHdNNlY0aGdMNmc5TGtieVZtNEdIN3c4VEh6Q04xZ2h1WFlEb2NvU19lMUYxb1E3WndiTWc3OUVoUmJuUXBPeG5xZVZJaUJGa0Nyc2lDdU4wV3lydjE4WDNfNzE0SEVNdVFlUHpBN1plTkExblU0UGU1bUZTUGV4dHk3dGIxMWQ3M3p3YlZZaWRMeTNNZg?oc=5",
+   "sito": "Il Milanista",
+   "data": "24/12",
+   "iso": "2026-12-24T14:28+00:00",
+   "fid": 6989,
+   "nf": 7,
+   "f": [
+    [
+     "Radio Rossonera",
+     "Milan, Tiago Gabriel in pole per la difesa: il ruolo di Mendes e l'ipotesi di scambio col Lecce",
+     "trattativa",
+     "2026-12-23T09:21+00:00"
+    ],
+    [
+     "Tuttosport",
+     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
+     "trattativa",
+     "2026-12-23T09:39+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
+     "trattativa",
+     "2026-12-24T07:39+00:00"
+    ],
+    [
+     "AllMilan.it",
+     "Milan-Tiago Gabriel, nuovi contatti: si lavora alla prima offerta",
+     "trattativa",
+     "2026-12-24T07:44+00:00"
+    ],
+    [
+     "Radio Rossonera",
+     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
+     "trattativa",
+     "2026-12-24T08:08+00:00"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
+     "trattativa",
+     "2026-12-24T08:31+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
+     "trattativa",
+     "2026-12-24T13:45+00:00"
+    ],
+    [
+     "Il Milanista",
+     "Il Milan rompe gli indugi per Tiago Gabriel: pronta una prima offerta, ma il Lecce chiede di più",
+     "trattativa",
+     "2026-12-24T14:28+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
+   "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWZSaV9CUkFlWkRpb3Q5eHhGTmpOSFNoNGJ3X3FxNS12b1ZaZ3FybEF2bGpYYTVMMVpPa1hNYUFXMHI1REpDdEFFZWllSy01WWNyOVhOMzlsclUyUXYtb09oWXh1dDJiZmkzOG1LZE5EQkMxZVJUeExBX0VpS3BIblhZX0l5WVV0UW1GZmx3aEdDT2kxVWJ2S1hGOC1Ib2ZJRkVOOUhyZUJrUWJ0dVY5SG1rdTAtcHZKb1dwa0oxVDZSMW0tVjNObWJOVXU?oc=5",
+   "sito": "Sportal.it",
+   "data": "24/12",
+   "iso": "2026-12-24T16:28+00:00",
+   "fid": 2194,
+   "nf": 5,
+   "f": [
+    [
+     "Lottomatica.Sport",
+     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
+     "rinnovo",
+     "2026-12-22T11:10+00:00"
+    ],
+    [
+     "Inter News 24",
+     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+     "rinnovo",
+     "2026-12-23T19:09+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
+     "rinnovo",
+     "2026-12-24T12:01+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Sportal.it",
+     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
+     "rinnovo",
+     "2026-12-24T16:28+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Biraghi",
+   "club": "torino",
+   "verso": "lecce",
+   "stato": "voce",
+   "testo": "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i pugliesi",
+   "fonte": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95YzdoYmR1eWY1a0ZfRWlJRTluY3NadG5WVl9ZMi03OTE2WWFuWWFzRW5RZEhGMHpRSXZRek4wQ3RzNDlhMGJNRGRVOG1GVTlzN3NTYWJRSkd3bjlTMEVJSXRXVV96RzBENE1Fa21HTGNXejJJ?oc=5",
+   "sito": "Calcio News 24",
+   "data": "24/12",
+   "iso": "2026-12-24T14:39+00:00",
+   "fid": 252,
+   "nf": 2,
+   "f": [
+    [
+     "懂球帝",
+     "Serie A: Schira: Cristiano Biraghi potrebbe lasciare il Torino a gennaio 2027 dopo aver rifiutato il Lecce la scorsa est",
+     "sfumata",
+     "2026-12-23T23:00+00:00"
+    ],
+    [
+     "gazzettaGranata",
+     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
+     "trattativa",
+     "2026-12-24T14:37+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
+     "trattativa",
+     "2026-12-24T14:39+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Aboukhlal",
+   "club": "torino",
+   "verso": "cremonese",
+   "stato": "voce",
+   "testo": "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
+   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR052SjBqT25iTUNjQ3pGdDBoOUdLYmtsQkpwbF84bWRVRVRwaDFEazNQQlhVTjZKTDBKajVZdVNad0R2bVJNdVVBM19nTGMwUW8wa1pzM1ZTUVRwemozSldjZkNRUzQ4cDU3amNJTU1FMmt0dGgwSnhSS0huNzRpZXVvVjJWbkpleDVEbWF3bEhrRnRIdzdCYjhqQkZWSWZrWFdfZzRocURXZw?oc=5",
+   "sito": "gazzettaGranata",
+   "data": "24/12",
+   "iso": "2026-12-24T10:20+00:00",
+   "fid": 7183,
+   "nf": 2,
+   "f": [
+    [
+     "Cuore Toro",
+     "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
+     "voce",
+     "2026-12-24T09:00+00:00"
+    ],
+    [
+     "gazzettaGranata",
+     "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
+     "voce",
+     "2026-12-24T10:20+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Scamacca",
+   "club": "atalanta",
+   "verso": "roma",
+   "stato": "voce",
+   "testo": "Roma, interesse per Scamacca: l'Atalanta valuta la cessione",
+   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQelNpcUpHcVlaZDRnVVpPSGpHSnZZYTZWMnNOcFJacHJmd040T3RSZmEwM2QwN0tpSG9YdDRYT3dNT0owNDVoblppUXlJdmVqMDdrWHhYUUFQOElGYWdXS2hQV193UFpnU19UUTdDWHUybGdYUWowNmZPWHZza04xV040Q2Fid2RGRHByMXJvQlg2eTFHNlE?oc=5",
+   "sito": "RadioRoma.it",
+   "data": "24/12",
+   "iso": "2026-12-24T10:04+00:00",
+   "fid": 2137,
+   "nf": 4,
+   "f": [
+    [
+     "Siamo la Roma",
+     "Calciomercato Roma, piace Scamacca: l’Atalanta apre alla cessione a gennaio",
+     "voce",
+     "2026-12-23T21:56+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Piace Scamacca per l'attacco",
+     "voce",
+     "2026-12-24T08:57+00:00"
+    ],
+    [
+     "Romanews.eu",
+     "Calciomercato Roma, Scamacca può lasciare l’Atalanta: giallorossi interessati. La situazione",
+     "voce",
+     "2026-12-24T09:30+00:00"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, interesse per Scamacca: l'Atalanta valuta la cessione",
+     "voce",
+     "2026-12-24T10:04+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Hermoso",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkwzbUJnRDR1emRHc0phX0M1LVBid1YwNXhXWXc3ZHFGVGRwbWFKZUVhb0xCbU5hbW5HcENwU3lVYnBwTFd6LTVIZ2N2VjFRNjRjU1NkSkV3WHZ2alp2SjdxVG5nTmQ3SFB0Z0FqZXBCaW1yR29SSkhJTkRjSmhnZEdoN1U4VFk0bHQ0WExkOHUxVFFIdWYwZjRNak84Ums?oc=5",
+   "sito": "Voce Giallorossa",
+   "data": "24/12",
+   "iso": "2026-12-24T15:11+00:00",
+   "fid": 4807,
+   "nf": 2,
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Roma, Hermoso ha scelto. Rinnovo biennale e firma già dopo Natale. D’Amico accelera anche per altri tre big",
+     "rinnovo",
+     "2026-12-24T09:08+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
+     "rinnovo",
+     "2026-12-24T15:11+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Scamacca",
+   "club": "atalanta",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Calciomercato, Scamacca in uscita dall’Atalanta: il Napoli è sempre interessato (Romano)",
+   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGFYVGFJUmtLVDNsTGVHdnlEQkd6bVRpYjlpc19LTTZUX3hHbFloMUdjQm5JX1RSV0pXYkVKUTIxZVZhbVZUS1J6OWlCREdCTFlFcUd6NElIR2kzazItZ3dNcWlQdzBaTkVuZEltSXZDQlNGMzNBS2s3cFZHbWdyeHdtSzVJUlNCeHozb2Rlc1k3Y3piTUNVOUpUUHVtSUp0emhramp5LW5lWGZyenJHMDM0TnBBZDlQaUZJ?oc=5",
+   "sito": "ilNapolista",
+   "data": "24/12",
+   "iso": "2026-12-24T11:49+00:00",
+   "fid": 2137,
+   "nf": 1,
+   "f": [
+    [
+     "ilNapolista",
+     "Calciomercato, Scamacca in uscita dall’Atalanta: il Napoli è sempre interessato (Romano)",
+     "voce",
+     "2026-12-24T11:49+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Bremer",
+   "club": "juventus",
+   "verso": "Manchester United",
+   "stato": "voce",
+   "testo": "Juventus, United su Bremer: servono almeno 50 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEt3WnBWSFE1N2RlQ2s4SmZaWDZST0ltdGd6NEg5emQwTTdNWnowNTVQTUVFaXdFRmVLd1FYZ09pME9yUExCZFNUVzJuY1FwTVdnSUQ2NjBFQ01lSUVYN1FHc3c4YzdIRXJmRXBGT2NnelBBTk5nNDVZaWVqWEc0Q3kzRTFoZ3VheW5YRFZRZkkwaWdBWVE?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "24/12",
+   "iso": "2026-12-24T12:00+00:00",
+   "fid": 2788,
+   "nf": 1,
+   "f": [
+    [
+     "Tifo Juventus",
+     "Juventus, United su Bremer: servono almeno 50 milioni",
+     "voce",
+     "2026-12-24T12:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mancini",
+   "club": "roma",
+   "verso": "lecce",
+   "stato": "voce",
+   "testo": "Allenatore Lecce, Bonucci a un passo dalla panchina, ma serve il sì di Mancini: l’incredulità dei tifosi salentini",
+   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVHliemItc1hBdThuU0w5YUtha0ZfYzhqZmhWNnNTMzRnOXVlT3hlVkNtNlg2VHRidTNKZkZrRTJJelVKT1QzOElkRTZIV1BBeS1ibVZYQXlYT01sSnI1ZzJORmd0Y2l4SEQwOTh5RGpHNUxRSUljeTBiZE9sYWwxV0tKYjBHd9IBjAFBVV95cUxOVWdTNmRHWXZzdlJFaXF4dUh4N0F3ZmFSMnNzdFlLaGhvcXhrUThBdWRuemZCNnFobV9hSjFSaU1zM2gwRmR3SnJKeHRJVkg4aGhLSVg4QmdJaHoxMnRqZ0F1a2FkSThSNWdKQmNvX05kNmNVNVBMbklaS3BMYVFLM2h3Q3VEb3JBNG45ZA?oc=5",
+   "sito": "Virgilio",
+   "data": "24/12",
+   "iso": "2026-12-24T16:04+00:00",
+   "fid": 2296,
+   "nf": 1,
+   "f": [
+    [
+     "Virgilio",
+     "Allenatore Lecce, Bonucci a un passo dalla panchina, ma serve il sì di Mancini: l’incredulità dei tifosi salentini",
+     "trattativa",
+     "2026-12-24T16:04+00:00"
     ]
    ],
    "auto": true
@@ -10526,31 +10604,31 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "FLASH| Dimarco fuori per infortunio nell'intervallo di Inter-Lazio: le condizioni"
-    ],
-    [
-     "FantaMaster",
-     "FLASH | Inter-Lazio, infortunio Dimarco e out all’intervallo: le sue condizioni"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
-    ],
-    [
-     "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
-    ],
-    [
      "Fantamagazine",
      "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
     [
      "Passione Inter",
      "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+    ],
+    [
+     "Calciomercato.it",
+     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "doekhi|lazio": {
@@ -10631,31 +10709,31 @@
    "d": "2026-12-24T15:36+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila in Milan-Como fa discutere! Marelli svela l'errore commesso da Marinelli: \"Anda"
-    ],
-    [
-     "Milan News 24",
-     "La rivelazione di Fabrizio Romano: «Ecco chi vuole il Milan per sostituire Gila dopo il suo infortun"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
     ],
     [
      "Milan News",
      "Ordine propone: “Ho una suggestione, infortunio Gila? Milan, fai come con Kjaer nel 2021”"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista italiano: l'infortunio di Gila è una perdita enorme, il Milan deve muoversi a i"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
+    ],
+    [
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -10977,14 +11055,6 @@
    "d": "2026-12-23T15:15+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Lazio, infortunio Taylor: è arrivato il primo verdetto"
-    ],
-    [
-     "La Lazio Siamo Noi",
-     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
-    ],
-    [
      "Calciomercato",
      "Inter-Lazio, infortunio per Taylor: cosa è successo, le sue condizioni"
     ],
@@ -10999,9 +11069,17 @@
     [
      "Lazio News 24",
      "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
+    ],
+    [
+     "DAZN",
+     "Infortunio Taylor in Supercoppa: cosa è successo contro l’Inter"
+    ],
+    [
+     "Sisal",
+     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "thuram|juventus": {
@@ -11055,6 +11133,20 @@
    ],
    "nf": 3,
    "k0": "out"
+  },
+  "wesley|roma": {
+   "k": "ok",
+   "t": "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-23T05:06+00:00",
+   "f": [
+    [
+     "Roma Giallorossa",
+     "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
   }
  },
  "ko_prec": {
