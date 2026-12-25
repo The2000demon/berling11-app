@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T01:36:58+01:00",
+ "aggiornato": "2026-12-25T01:50:41+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10747,10 +10747,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
-    ],
-    [
      "Calciomercato.it",
      "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ],
@@ -10769,6 +10765,10 @@
     [
      "Fantamagazine",
      "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
+    ],
+    [
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ]
    ],
    "nf": 6,
@@ -10855,14 +10855,6 @@
    "d": "2026-12-24T22:15+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
-     "Milan News",
-     "Ordine propone: “Ho una suggestione, infortunio Gila? Milan, fai come con Kjaer nel 2021”"
-    ],
-    [
      "Tribuna.com",
      "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
     ],
@@ -10877,9 +10869,17 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -11296,18 +11296,19 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "ok",
-   "t": "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini",
-   "s": "Roma Giallorossa",
-   "d": "2026-12-23T05:06+00:00",
+   "k": "dub",
+   "t": "Roma, oggi gli esami di Wesley: rischio di un mese di stop",
+   "s": "TeleRadioStereo",
+   "d": "2026-12-24T23:01+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, Wesley recupera in tempi record: pronto per il Frosinone, è lui il primo regalo di Gasperini"
+     "TeleRadioStereo",
+     "Roma, oggi gli esami di Wesley: rischio di un mese di stop"
     ]
    ],
    "nf": 1,
-   "k0": "ok"
+   "k0": "out",
+   "dc": 1
   }
  },
  "ko_prec": {
