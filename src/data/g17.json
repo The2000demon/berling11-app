@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T00:37:01+01:00",
+ "aggiornato": "2026-12-26T00:50:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11070,9 +11070,9 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Inter, 70 partite saltate per infortuni: allarme fascia sinistra con Dimarco e Augusto",
-   "s": "Passione Inter",
-   "d": "2026-12-25T12:31+00:00",
+   "t": "Inter, emergenza senza fine: 70 partite saltate per infortunio. Le ultime su Dimarco e Augusto",
+   "s": "FC Inter 1908",
+   "d": "2026-12-25T12:00+00:00",
    "f": [
     [
      "Chiamarsi Bomber",
@@ -11166,33 +11166,33 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco",
-   "s": "Bottadiculo",
-   "d": "2026-12-25T20:18+00:00",
+   "t": "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\"",
+   "s": "Tribuna.com",
+   "d": "2026-12-25T22:23+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ],
     [
      "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ]
    ],
    "nf": 6,
@@ -11281,6 +11281,20 @@
     ]
    ],
    "nf": 5,
+   "k0": "dub"
+  },
+  "locatelli|juventus": {
+   "k": "dub",
+   "t": "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!",
+   "s": "Tutto Juve",
+   "d": "2026-12-25T23:45+00:00",
+   "f": [
+    [
+     "Tutto Juve",
+     "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "mandas|lazio": {
