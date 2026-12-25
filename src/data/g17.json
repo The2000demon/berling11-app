@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T10:28:04+01:00",
+ "aggiornato": "2026-12-25T10:41:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10888,37 +10888,18 @@
   },
   "doekhi|lazio": {
    "k": "dub",
-   "t": "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida",
-   "s": "Tu Futbolero",
-   "d": "2026-12-23T15:15+00:00",
+   "t": "Lazio, il ko di Doekhi disegna l'undici anti-Inter: le scelte di Gattuso",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-24T02:12+00:00",
    "f": [
     [
-     "Lazionews.eu",
-     "Infortunio Doekhi, l’olandese verso il forfait: ecco le ultime"
-    ],
-    [
-     "FantaMaster",
-     "Lazio, Gattuso: “Infortunio per Doekhi, le sue condizioni. Io nella storia del club? La mia vittoria"
-    ],
-    [
-     "Lazio News 24",
-     "Gattuso in ansia per Doekhi: il difensore è in dubbio per la finale di Supercoppa contro l’Inter"
-    ],
-    [
-     "La Lazio Siamo Noi",
-     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
-    ],
-    [
-     "Tu Futbolero",
-     "Doekhi in dubbio per la finale di Supercoppa con l'Inter"
-    ],
-    [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
+     "TUTTOmercatoWEB",
+     "Lazio, il ko di Doekhi disegna l'undici anti-Inter: le scelte di Gattuso"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "esposito|sassuolo": {
    "k": "ok",
@@ -10967,28 +10948,28 @@
    "d": "2026-12-25T08:54+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
      "Barzacom",
      "Milan, allarme in difesa: caccia al sostituto di Gila"
     ],
     [
      "Sportmediaset",
      "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
+    ],
+    [
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "Napoli Magazine",
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+    ],
+    [
+     "Milan News",
+     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
     ]
    ],
    "nf": 6,
