@@ -395,14 +395,16 @@ const SV=DATA.svincolati||[];
    se nel club un altro ne ha tirati almeno 2 più di lui, il rigorista ora è l'altro; senza ordine di Leghe vale chi ne ha tirati di più (almeno 2, senza pari) */
 const rgN=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const RIGK=(()=>{const S=DATA.seriea||{},C=S.cols||[],ix=k=>C.indexOf(k),IC={};for(const k in CODE)IC[CODE[k]]=k;const n=rgN;
-  const rows=(S.p||[]).map(x=>({fid:x[0],nome:x[1],club:IC[x[3]]||'',t:ix('rigt')>=0?(x[ix('rigt')]||0):0}));const byF={};rows.forEach(r=>byF[r.fid]=r);
+  const rows=(S.p||[]).map(x=>({fid:x[0],nome:x[1],club:IC[x[3]]||'',t:(ix('rigt')>=0?x[ix('rigt')]:x[ix('rig')])||0}));const byF={};rows.forEach(r=>byF[r.fid]=r);
   const lg=new Set();[...(DATA.giocatori||[]),...SV].forEach(q=>{if(q.rig===1)lg.add(n(q.nome)+'|'+q.club)});const SC=(DATA.lega||{}).schede||{};for(const f in SC)if(SC[f].rig===1&&byF[f])lg.add(n(byF[f].nome)+'|'+byF[f].club);
-  const club={};rows.forEach(r=>(club[r.club]=club[r.club]||[]).push(r));const out=new Set();
+  const club={};rows.forEach(r=>(club[r.club]=club[r.club]||[]).push(r));const out=new Set(),dec=new Set();
   for(const c in club){const L=club[c].sort((a,b)=>b.t-a.t);const L1=L.find(r=>lg.has(n(r.nome)+'|'+c));const top=L[0];
-    if(L1&&!(top!==L1&&top.t>=L1.t+2))out.add(n(L1.nome)+'|'+c);else if(top&&top.t>=2&&(!L[1]||L[1].t<top.t))out.add(n(top.nome)+'|'+c)}
-  return out})();
-function isRig(nome,club){return RIGK.has(rgN(nome)+'|'+club)}
-[...(DATA.giocatori||[]),...SV].forEach(q=>{q.rig=isRig(q.nome,q.club)?1:(q.rig===1?2:q.rig)});
+    if(L1&&!(top!==L1&&top.t>=L1.t+2)){out.add(n(L1.nome)+'|'+c);dec.add(c)}else if(top&&top.t>=2&&(!L[1]||L[1].t<top.t)){out.add(n(top.nome)+'|'+c);dec.add(c)}}
+  Object.assign(out,{dec,lg,byF});return out})();
+function isRig(nome,club){const k=rgN(nome)+'|'+club;return RIGK.dec.has(club)?RIGK.has(k):RIGK.lg.has(k)}
+/* allinea l'ordine di Leghe alla correzione: il nuovo primo prende 1, l'ex primo prende il numero del nuovo (niente due "2°"); club senza listone restano come sono */
+{const Q=[...(DATA.giocatori||[]),...SV],by={};Q.forEach(q=>{if(RIGK.dec.has(q.club))(by[q.club]=by[q.club]||[]).push(q)});
+ for(const c in by){const L=by[c],n1=L.find(q=>isRig(q.nome,c)),v=n1&&n1.rig!==1?n1.rig:0;if(n1)n1.rig=1;L.filter(q=>q.rig===1&&q!==n1).forEach(q=>q.rig=v||2)}}
 const rank=t=>DATA.classifica.indexOf(t);
 const HOMEI='<svg class="hm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 1 7.4l1 1.2 1.2-1V14.4h3.6v-4h2.4v4h3.6V7.6l1.2 1 1-1.2z" fill="currentColor"/></svg>';
 const match=club=>DATA.partite.find(m=>m.casa===club||m.trasf===club);
@@ -822,7 +824,7 @@ function sheetX(fid){const Lg=DATA.lega;let team=null,e=null;for(const S of Lg.s
   d.showModal();d.querySelector(".x").onclick=()=>d.close()}
 function sheet(id,isSv){const p=isSv?SV.find(s=>s.id===id):byId[id];if(!p)return;const d=document.getElementById('dlg');const oi=isSv?null:rank(p.opp);
   const sub=isSv?`Svincolato · ${esc(p.club[0].toUpperCase()+p.club.slice(1))} · Q.att. ${p.qa}`:`${p.home?'In casa contro':'In trasferta a'} ${esc(CODE[p.opp])} (${oi+1}ª in classifica) · ${esc(day(p.m.ko))}`;
-  d.innerHTML=`<div class="dh">${face(p,'c')}<div style="padding-bottom:14px"><span class="rl r${p.r}">${p.r}</span> ${crest(p.club)}<h3>${esc(p.nome)}</h3><div>${sub}</div></div><button class="x" aria-label="Chiudi">×</button></div>
+  d.innerHTML=`<div class="dh">${face(p,'c')}<div style="padding-bottom:14px"><span class="rl r${p.r}">${p.r}</span> ${crest(p.club)}<h3>${esc(p.nome)}${p.rig===1?' <span class="tag rig">RIG</span>':''}</h3><div>${sub}</div></div><button class="x" aria-label="Chiudi">×</button></div>
   <div class="db"><div class="stats"><div><b>${p.p}%</b><span>prob.</span></div><div><b>${fmt(isSv?p.ev:myVal(p))}</b><span>punti a giornata</span></div><div><b>${fmt(p.v)}</b><span>fv atteso</span></div><div><b>${p.r==='P'?'—':pc(p.pg)}</b><span>segna</span></div><div><b>${pc(p.pb)}</b><span>${p.r==='P'?'porta imbattuta':'gol o assist'}</span></div><div><b>${p.g} / ${fmt(p.xg)}</b><span>gol / xG</span></div><div><b>${p.a} / ${fmt(p.xa)}</b><span>assist / xA</span></div><div><b>${fmt(p.fm)}</b><span>fantamedia</span></div></div>
   ${p.ult5?`<p class="uu"><b>Ultime 5 giornate:</b> ${ult(p)}${(F=>F?` <span class="note">media voto ${fmt(F.mv)}, fantamedia ${fmt(F.fv)}</span>`:'')(form(p))}</p>`:''}
   <p class="uu"><b>Prossime partite:</b> ${oppChips(p.club)}</p><p>${esc(isSv?p.nota:String(p.news||'').replace(/\s*\(\d+%\)/,''))}</p>${isSv&&p.merc?`<p><b>Mercato:</b> ${esc(p.merc)}</p>`:''}<p class="note">${p.g>p.xg+2?'Possibile calo. ':p.xg>p.g+1.5?'Gol in arrivo. ':''}${p.rig?'Rigorista '+p.rig+'°. ':''}</p>
@@ -997,7 +999,7 @@ function vsWhy(T,U,team,opp,on,winAt,pAt){const q=(a,x)=>{const b=Array.from(a).
   else if(hard.length||easy.length)add('Calendario',`${easy.length?`partite facili per ${list(easy.slice(0,3).map(x=>nm(x.o)+' con '+esc(CODE[x.a]||x.a)))}`:''}${easy.length&&hard.length?'; ':''}${hard.length?`difficili per ${list(hard.slice(0,3).map(x=>nm(x.o)+' con '+esc(CODE[x.a]||x.a)))}`:''}.`);
   else add('Calendario','nessuna partita particolarmente facile o difficile.');
   // 4. bonus e rigori
-  const xg=play.filter(o=>o.r!=='P').reduce((a,o)=>a+(o.lg||0)*o.pr*o.f,0);const rig=play.filter(o=>{const q2=o.id&&byId[o.id];const K=o.fid!=null&&(DATA.lega.schede||{})[o.fid];return (q2&&q2.rig===1)||(K&&K.rig===1)}).map(nm);
+  const xg=play.filter(o=>o.r!=='P').reduce((a,o)=>a+(o.lg||0)*o.pr*o.f,0);const rig=play.filter(o=>{const q2=o.id&&byId[o.id];const K=o.fid!=null&&(DATA.lega.schede||{})[o.fid];if(q2)return q2.rig===1;const R=K&&RIGK.byF[o.fid];return R?isRig(R.nome,R.club):!!(K&&K.rig===1)}).map(nm);
   add('Bonus',`${tuoi} titolari valgono circa ${fmt(xg)} gol attesi${rig.length?`, con ${list(rig)} sui rigori`:', senza un primo rigorista'}. Ogni gol vale +3: 2-3 bonus fanno la differenza.`);
   // 5. stagione
   if(avg!=null)add('Stagione',`in media fa ${fmt(avg)} a giornata${lg!=null?` (la lega ${fmt(lg)})`:''}${Math.abs(T.mean-avg)>3?(T.mean>avg?': questa volta il calendario è più favorevole del solito':': questa volta ha più assenze o partite difficili del solito'):''}.`);
