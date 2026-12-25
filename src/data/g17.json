@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T05:48:03+01:00",
+ "aggiornato": "2026-12-25T06:01:51+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10753,10 +10753,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
-    ],
-    [
      "Fantamagazine",
      "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
@@ -10775,6 +10771,10 @@
     [
      "StadioSport.it",
      "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+    ],
+    [
+     "Tribuna.com",
+     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
     ]
    ],
    "nf": 6,
@@ -10854,45 +10854,11 @@
    "nf": 4,
    "k0": "ok"
   },
-  "gila|milan": {
-   "k": "dub",
-   "t": "Milan, allarme in difesa: caccia al sostituto di Gila",
-   "s": "Barzacom",
-   "d": "2026-12-24T22:15+00:00",
-   "f": [
-    [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
-     "Tribuna.com",
-     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
-    ]
-   ],
-   "nf": 5,
-   "k0": "dub"
-  },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Gazzetta - Gonçalves a parte, ma punta la Lazio. Segnali positivi da Pongracic",
-   "s": "LaViola.it",
-   "d": "2026-12-23T07:08+00:00",
+   "t": "Un 2026 in panchina: i numeri dell'annus horribilis di Pedro Gonçalves e le ultime sul suo infortunio",
+   "s": "Firenze Viola",
+   "d": "2026-12-23T06:00+00:00",
    "f": [
     [
      "Firenze Viola",
