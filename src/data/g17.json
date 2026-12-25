@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T22:59:01+01:00",
+ "aggiornato": "2026-12-25T23:14:14+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9652,92 +9652,6 @@
    "auto": true
   },
   {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0NtRFZaeGt5M0NSYUtIbkNGMHFiRGY0Z1NYdVROQUFTck5yU0toXzZjNnBZbFVCLVFBbW1nNlpYRkFNbHVGWGdrUUpyQkJNN2xYN25lTEVDc1k3eXhUMWJNNXFiN0ZvdzBoeFBFYzI4RjFYNnBfallvTXVkX1RaYklsY0I2eWVwNkk4R2pWbkVoT2RFMTRGOTRSVGwwak5fbFFuRi1yVXl6R1ND?oc=5",
-   "sito": "Bottadiculo",
-   "data": "24/12",
-   "iso": "2026-12-24T17:53+00:00",
-   "fid": 536,
-   "nf": 2,
-   "f": [
-    [
-     "AreaNapoli",
-     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
-     "voce",
-     "2026-12-24T07:28+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
-     "voce",
-     "2026-12-24T12:45+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Politano nel mirino del Besiktas: offerta fino al 2029",
-     "trattativa",
-     "2026-12-24T14:22+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-     "trattativa",
-     "2026-12-24T17:53+00:00"
-    ],
-    [
-     "GoldBetlive",
-     "Calciomercato, Politano è finito nel mirino del Besiktas: l’offerta per il Napoli",
-     "voce",
-     "2026-12-24T18:29+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Politano, tentazione Besiktas? Schira: \"Contratto fino al 2029 e stipendio più alto\"",
-     "voce",
-     "2026-12-25T09:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Cambiaghi",
-   "club": "bologna",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb19sbWhrc2tYSFZJR1J6WXpUMjB6X3c3aS1tWFotY2ZTaVo3dTJvaGNfdkNzMkwzOFprUGtfaDg4RVYzS29RT292NE5wNXpjcWpNSlUxVEJlVEdOY3RRT2pnclVZbDl2SUh6Slh0NTE0dXVkOWYzay1xNXdVdHJGTGVfMXZOV3ZRaDVUbGZQNHV1N25xVzFMNUVnbWd3RU5FMGJn?oc=5",
-   "sito": "Notizie Napoli Calcio",
-   "data": "24/12",
-   "iso": "2026-12-24T20:22+00:00",
-   "fid": 4436,
-   "nf": 2,
-   "f": [
-    [
-     "Vu Nere Bologna",
-     "Calciomercato Bologna, il Napoli punta Cambiaghi: contatti con gli agenti, i rossoblù chiedono almeno 25 milioni",
-     "trattativa",
-     "2026-12-24T14:10+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
-     "trattativa",
-     "2026-12-24T20:22+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Calciomercato Napoli, occhi su Cambiaghi: la posizione del Bologna e del giocatore",
-     "voce",
-     "2026-12-24T23:15+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Mastantuono",
    "club": "fiorentina",
    "verso": "Real Madrid",
@@ -10361,6 +10275,132 @@
      "Gatti, non solo il Napoli: spunta una pista estera per il difensore della Juventus",
      "voce",
      "2026-12-25T18:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0NtRFZaeGt5M0NSYUtIbkNGMHFiRGY0Z1NYdVROQUFTck5yU0toXzZjNnBZbFVCLVFBbW1nNlpYRkFNbHVGWGdrUUpyQkJNN2xYN25lTEVDc1k3eXhUMWJNNXFiN0ZvdzBoeFBFYzI4RjFYNnBfallvTXVkX1RaYklsY0I2eWVwNkk4R2pWbkVoT2RFMTRGOTRSVGwwak5fbFFuRi1yVXl6R1ND?oc=5",
+   "sito": "Bottadiculo",
+   "data": "24/12",
+   "iso": "2026-12-24T17:53+00:00",
+   "fid": 536,
+   "nf": 2,
+   "f": [
+    [
+     "AreaNapoli",
+     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
+     "voce",
+     "2026-12-24T07:28+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
+     "voce",
+     "2026-12-24T12:45+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Politano nel mirino del Besiktas: offerta fino al 2029",
+     "trattativa",
+     "2026-12-24T14:22+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+     "trattativa",
+     "2026-12-24T17:53+00:00"
+    ],
+    [
+     "GoldBetlive",
+     "Calciomercato, Politano è finito nel mirino del Besiktas: l’offerta per il Napoli",
+     "voce",
+     "2026-12-24T18:29+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, tentazione Besiktas? Schira: \"Contratto fino al 2029 e stipendio più alto\"",
+     "voce",
+     "2026-12-25T09:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cambiaghi",
+   "club": "bologna",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb19sbWhrc2tYSFZJR1J6WXpUMjB6X3c3aS1tWFotY2ZTaVo3dTJvaGNfdkNzMkwzOFprUGtfaDg4RVYzS29RT292NE5wNXpjcWpNSlUxVEJlVEdOY3RRT2pnclVZbDl2SUh6Slh0NTE0dXVkOWYzay1xNXdVdHJGTGVfMXZOV3ZRaDVUbGZQNHV1N25xVzFMNUVnbWd3RU5FMGJn?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "24/12",
+   "iso": "2026-12-24T20:22+00:00",
+   "fid": 4436,
+   "nf": 2,
+   "f": [
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, il Napoli punta Cambiaghi: contatti con gli agenti, i rossoblù chiedono almeno 25 milioni",
+     "trattativa",
+     "2026-12-24T14:10+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
+     "trattativa",
+     "2026-12-24T20:22+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Calciomercato Napoli, occhi su Cambiaghi: la posizione del Bologna e del giocatore",
+     "voce",
+     "2026-12-24T23:15+00:00"
+    ],
+    [
+     "Fantapazz News",
+     "Napoli, Cambiaghi resta nel mirino: il Bologna fissa il prezzo",
+     "voce",
+     "2026-12-25T20:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Palma",
+   "club": "udinese",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
+   "fonte": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT2dwTm1IcFJIV0RqZ09ib0daMDJ6RjV2eTg1dWhlb245SlJsY1hzX0tFZnFnS0FwMUVLdXE3MkowMkFGM25RQ3dUQWtTMjFMbVFlNEdxUFl6R1lnQ05WVm9wMmw4djVjMGZ5RGdkRkZEME84SkFNaHlydHhGcTVWdFdzUnBmVVRtb1g0OUM0VFByYnF0aEtsU09EOUxwcXgwSXpvMGJfSGhZQXAxSDZyZ1hBN19QaERUNDFXeTVOUVJOT1VhRGw5RHBoeDZ4ZTNTc09hbkZaLXFsYWpTWGc?oc=5",
+   "sito": "Calciomercato",
+   "data": "25/12",
+   "iso": "2026-12-25T21:37+00:00",
+   "fid": 6925,
+   "nf": 3,
+   "f": [
+    [
+     "Spazio Milan",
+     "Milan, Palma tra i difensori seguiti: c’è il sondaggio",
+     "voce",
+     "2026-12-25T19:33+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, informazioni per Matteo Palma: interesse per il difensore dell’Udinese",
+     "voce",
+     "2026-12-25T21:18+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
+     "voce",
+     "2026-12-25T21:37+00:00"
     ]
    ],
    "auto": true
@@ -11012,16 +11052,20 @@
   },
   "di lorenzo|napoli": {
    "k": "dub",
-   "t": "Di Lorenzo in dubbio e cinque assenti a Parma: il nodo difesa del Napoli di Allegri",
-   "s": "Spazio Napoli",
-   "d": "2026-12-24T18:05+00:00",
+   "t": "Napoli, emergenza infortuni verso Parma: Di Lorenzo in dubbio, cinque assenti sicuri",
+   "s": "Il Napoli Online",
+   "d": "2026-12-25T22:00+00:00",
    "f": [
     [
      "Spazio Napoli",
      "Di Lorenzo in dubbio e cinque assenti a Parma: il nodo difesa del Napoli di Allegri"
+    ],
+    [
+     "Il Napoli Online",
+     "Napoli, emergenza infortuni verso Parma: Di Lorenzo in dubbio, cinque assenti sicuri"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "dimarco|inter": {
@@ -11127,28 +11171,28 @@
    "d": "2026-12-25T20:18+00:00",
    "f": [
     [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ],
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "Milan News",
+     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ],
     [
      "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ]
    ],
    "nf": 6,
@@ -11268,20 +11312,6 @@
    "nf": 1,
    "k0": "out",
    "dc": 1
-  },
-  "milinkovic savic|napoli": {
-   "k": "dub",
-   "t": "Milinkovic-Savic, guaio muscolare alla coscia sinistra: gli esami confermano l’infortunio",
-   "s": "Radio Kiss Kiss",
-   "d": "2026-12-23T23:15+00:00",
-   "f": [
-    [
-     "Radio Kiss Kiss",
-     "Milinkovic-Savic, guaio muscolare alla coscia sinistra: gli esami confermano l’infortunio"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "mina|cagliari": {
    "k": "dub",
