@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T09:59:04+01:00",
+ "aggiornato": "2026-12-25T10:12:50+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10759,10 +10759,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Calciomercato.it",
-     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
-    ],
-    [
      "StadioSport.it",
      "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ],
@@ -10781,6 +10777,10 @@
     [
      "FC Inter News",
      "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ]
    ],
    "nf": 6,
@@ -10862,22 +10862,10 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\"",
-   "s": "Milan News",
-   "d": "2026-12-25T08:40+00:00",
+   "t": "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»",
+   "s": "Tu Futbolero",
+   "d": "2026-12-25T08:54+00:00",
    "f": [
-    [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
@@ -10889,9 +10877,21 @@
     [
      "Milan News",
      "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
