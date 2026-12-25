@@ -399,6 +399,15 @@ function fcr(n,big){if(!n)return'';const S=((DATA.lega||{}).stemmi||{})[n];const
 const P=DATA.giocatori, byId=Object.fromEntries(P.map(p=>[p.id,p]));
 if(!P.length)break APP;
 const SV=DATA.svincolati||[];
+/* rigoristi dalle statistiche pubbliche: in ogni club è rigorista chi ha tirato più rigori in stagione (almeno 2, senza pari).
+   Se la fonte non dà i rigori tirati, si usano quelli segnati. Si aggiorna da solo con le statistiche. */
+const rgN=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const RIGK=(()=>{const S=DATA.seriea||{},C=S.cols||[],ix=k=>C.indexOf(k),IC={};for(const k in CODE)IC[CODE[k]]=k;
+  const t=x=>{const a=ix('rigt')>=0?x[ix('rigt')]:null;return (a!=null?a:x[ix('rig')])||0};const club={};
+  (S.p||[]).forEach(x=>{const c=IC[x[ix('sq')]]||'';(club[c]=club[c]||[]).push({nome:x[ix('nome')],t:t(x)})});const out=new Set();
+  for(const c in club){const L=club[c].sort((a,b)=>b.t-a.t);if(L[0]&&L[0].t>=2&&(!L[1]||L[1].t<L[0].t))out.add(rgN(L[0].nome)+'|'+c)}return out})();
+function isRig(nome,club){return RIGK.has(rgN(nome)+'|'+club)}
+[...P,...SV].forEach(q=>q.rig=isRig(q.nome,q.club)?1:0);
 const rank=t=>DATA.classifica.indexOf(t);
 const HOMEI='<svg class="hm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 1 7.4l1 1.2 1.2-1V14.4h3.6v-4h2.4v4h3.6V7.6l1.2 1 1-1.2z" fill="currentColor"/></svg>';
 const match=club=>DATA.partite.find(m=>m.casa===club||m.trasf===club);
@@ -724,7 +733,7 @@ function lstRows(){if(LSTR)return LSTR;const S=DATA.seriea||{};const C=S.cols||[
     o.ev=me?myVal(me):sv?sv.ev:fvD(o.r,o.club,o.fid,null,o.nome).g;
     o.nf=me?newsFlag(me):sv?newsFlag(sv):null;o.mv_=MV['f'+o.fid]||MV[nrm(surnameOf(o.nome))+'|'+o.club]||null;if(o.mv_&&o.mv_.verso===o.club)o.mv_=null;return o})}
 /* etichette accanto al nome: infortunio/squalifica dalle notizie, trasferimento */
-function lstTags(o){let s='';const me=o.pid&&byId[o.pid];const f=o.nf;if(me)s+=statoTag(me);else if(f)s+=f.k==='out'?`<span class="tag out" title="${esc(f.t)}">${/squalific|espuls/.test(nrmN(f.t))?'SQUALIF.':'INFORT.'}</span>`:`<span class="tag dub" title="${esc(f.t)}">A RISCHIO</span>`;
+function lstTags(o){let s=isRig(o.nome,o.club)?'<span class="tag rig">RIG</span>':'';const me=o.pid&&byId[o.pid];const f=o.nf;if(me)s+=statoTag(me);else if(f)s+=f.k==='out'?`<span class="tag out" title="${esc(f.t)}">${/squalific|espuls/.test(nrmN(f.t))?'SQUALIF.':'INFORT.'}</span>`:`<span class="tag dub" title="${esc(f.t)}">A RISCHIO</span>`;
   const m=o.mv_;if(m){const to=CODE[m.verso]||(m.verso==='estero'?'ESTERO':String(m.verso).split(/[ ,]/)[0].toUpperCase().slice(0,7));s+=`<span class="tag mov" title="${esc(m.testo||'')}">→ ${esc(to)}${m.stato==='ufficiale'?'':' ?'}</span>`}
   return s}
 function lstCols(){return LSC.filter(([k])=>!(DATA.seriea&&DATA.seriea.base&&['fm','mv','tit','pv','gs','rp','amm','esp'].includes(k))).filter(([k])=>LST.r==='P'?!['gol','ass','rig'].includes(k):!['gs','rp'].includes(k))}
