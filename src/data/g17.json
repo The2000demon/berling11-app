@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T16:42:46+01:00",
+ "aggiornato": "2026-12-25T16:58:07+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8540,28 +8540,6 @@
    "auto": true
   },
   {
-   "chi": "Cutrone",
-   "club": "monza",
-   "verso": "Sampdoria",
-   "stato": "voce",
-   "testo": "Calciomercato Sampdoria, Cutrone nel mirino per gennaio: la situazione del Monza può favorire l’operazione",
-   "fonte": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVJ6VDhreWNod0MxbDVEeklkazhPS1dzd0ZzXzJSRDVkSWJJanJsRUo4WFdUTGJXWlAzSF9NdTFRQ214V2J4Z1lyajZuSGp0UDc1SGxUSGpCb3hLa0d2elJzU3VZWWlIdmxkN0RVZVZwSnhIRmpXNm15cm5tZGJqYkdrc0tkNDZfa0NWQkM3WVBvdw?oc=5",
-   "sito": "Sampdoria News 24",
-   "data": "23/12",
-   "iso": "2026-12-23T18:30+00:00",
-   "fid": 2155,
-   "nf": 1,
-   "f": [
-    [
-     "Sampdoria News 24",
-     "Calciomercato Sampdoria, Cutrone nel mirino per gennaio: la situazione del Monza può favorire l’operazione",
-     "voce",
-     "2026-12-23T18:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Piccoli",
    "club": "bologna",
    "verso": "Salernitana",
@@ -8579,28 +8557,6 @@
      "Salernitana, Piccoli avvia l’escrow: Wise senza offerta ufficiale",
      "trattativa",
      "2026-12-23T18:38+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Zhegrova",
-   "club": "juventus",
-   "verso": "Besiktas",
-   "stato": "voce",
-   "testo": "Juve, Zhegrova nel mirino del Besiktas: il nodo formula",
-   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ0pKYlFVREg1NVVycFpsTzBBcU5wZFJvUGdQNGY4aEJCTFFGOTlUN0hlM2FzODdXSHpHbWFsaXdWYmJRbXZBSU5uVzk1blBndGxCRWtPZzQwWlAybXVIX3dxajQ3NnR5MXhWeDhfRDc1NkZmX2Y2a0ZINlpXai05c3FYNnFkRkF5WXhEa0tXdGctSkVrZ3VCaw?oc=5",
-   "sito": "Tifo Juventus",
-   "data": "23/12",
-   "iso": "2026-12-23T14:00+00:00",
-   "fid": 5761,
-   "nf": 1,
-   "f": [
-    [
-     "Tifo Juventus",
-     "Juve, Zhegrova nel mirino del Besiktas: il nodo formula",
-     "voce",
-     "2026-12-23T14:00+00:00"
     ]
    ],
    "auto": true
@@ -9544,70 +9500,6 @@
    "auto": true
   },
   {
-   "chi": "Tiago Gabriel",
-   "club": "lecce",
-   "verso": "milan",
-   "stato": "trattativa",
-   "testo": "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
-   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVBJcTEwRFpEQVF0WlpQZ21kTGtNZDNiWWtISFl5eEZDdmRYTnFZNHhzcHEyQ1NqZ2lGM1phLVNBRHptYWxVd1pjV2Y0NzE3Uy0tNkNLY0lTbnp1WC1oNEhmbjhRUTltVFkwUDRrR0YxTmxHMlNkWmNBcnJMSDM3cTJHR3lmSkVoLTdvUHNIYk51aW93OThEVk14QmNNVGVXNHFN?oc=5",
-   "sito": "DiariodelWeb.it",
-   "data": "24/12",
-   "iso": "2026-12-24T19:55+00:00",
-   "fid": 6989,
-   "nf": 8,
-   "f": [
-    [
-     "Tuttosport",
-     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
-     "trattativa",
-     "2026-12-23T09:39+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
-     "trattativa",
-     "2026-12-24T07:39+00:00"
-    ],
-    [
-     "AllMilan.it",
-     "Milan-Tiago Gabriel, nuovi contatti: si lavora alla prima offerta",
-     "trattativa",
-     "2026-12-24T07:44+00:00"
-    ],
-    [
-     "Radio Rossonera",
-     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
-     "trattativa",
-     "2026-12-24T08:08+00:00"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
-     "trattativa",
-     "2026-12-24T08:31+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
-     "trattativa",
-     "2026-12-24T13:45+00:00"
-    ],
-    [
-     "Il Milanista",
-     "Il Milan rompe gli indugi per Tiago Gabriel: pronta una prima offerta, ma il Lecce chiede di più",
-     "trattativa",
-     "2026-12-24T14:28+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
-     "trattativa",
-     "2026-12-24T19:55+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Yildiz",
    "club": "juventus",
    "verso": "PSG",
@@ -9744,70 +9636,6 @@
    "auto": true
   },
   {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnh6bG9RX3FPTXFlNVVyWjV0ajF6WXJaVEZCR2VySTBLSEotRTJhVEtLeUlCWXhVaDVqTkRDbTgxYTBmbjUwVWo1eUFMaWlEcFREdEZUQlJOSlpBTEE0Z0p1QnZ0NFRXM1BfeHJXV0toNDgzU3lxWFhsV2pCMmxmODlEdVNtNmg1NHhvR3RiZmk3Ul83M3M4bFVtM2tvQXhCbk1BTS1Bd0dNWndaZGphRFJmYl81TE9YbWlLanRIRkZhRVHSAcgBQVVfeXFMTl8tWGtpRDZhTk01dEJiYWZNTUoydU5Qd0w4Z1FfcWtWaWMxZjFDOG1JLTF5YXY0ZGx4ZkFpQmYwUjZsM0tYVllKOUpmTk8zZVZFSFNzMm1BdDNmeVd6QzRQazI5RnVXX1dvYTdkQ2RGYkhQYWJoY3U5WU11bDRhTkZmcVVheGVHbG40TVgzNFlBTTZHUEVZOHBKc1l1U2MyVzcxR0pOaXE2RGdXMGFfMlREajNleFNxU1JaMmFNdnhJRk5pbWlWNlk?oc=5",
-   "sito": "Calcio Napoli 1926",
-   "data": "25/12",
-   "iso": "2026-12-25T09:00+00:00",
-   "fid": 6215,
-   "nf": 6,
-   "f": [
-    [
-     "CalcioNapoli24",
-     "Lucca ha intensificato i contatti con il Genoa, club in pole position per accoglierlo",
-     "trattativa",
-     "2026-12-24T09:15+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli, Lucca verso il Genoa: contatti intensificati per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T09:33+00:00"
-    ],
-    [
-     "Genoa Oggi",
-     "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
-     "trattativa",
-     "2026-12-24T11:21+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T20:25+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
-     "trattativa",
-     "2026-12-24T20:45+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
-     "trattativa",
-     "2026-12-25T07:09+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
-     "trattativa",
-     "2026-12-25T08:20+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
-     "trattativa",
-     "2026-12-25T09:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Rrahmani",
    "club": "napoli",
    "verso": "Besiktas",
@@ -9883,28 +9711,6 @@
      "Calciomercato Roma, retroscena Moreira: offerti fino a 35 milioni, poi il Milan ha rilanciato fino a 65",
      "trattativa",
      "2026-12-25T08:52+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Zhegrova",
-   "club": "juventus",
-   "verso": "lazio",
-   "stato": "voce",
-   "testo": "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
-   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUtWRHBWbFRXNU42aHFCaWJLaEN6VUc5SzhXLTVSQk9td1lId1ZmS2J1MlF4bGVPZkR2cEVBMTJPZHBpazlhUHYwRzBGckxuVXBMNVI5ci1XUHlzSmlVNVRaSE9HUmxYdFd0aElPM2ZPVTM3Wl9IZ2xMb3dTcEdpc3J0dHJIYWpWWEFkcmxqbFk2eXVnZzlIakExX2JFUXJ5S0FKTGpvUDDSAa4BQVVfeXFMTnRRR1Y2U0paNXVoYXlhVDlXaXlhX3F2b1R5QzBwZHlkYkdyN3NCeVlMUlhLN21GSVdCZlAxdDVmWW5JNm55TlVWaElobmxsY1h2bEd2dlVoWndlLURLTjhJbHJ3TUpTZmsxdEdmYlpJYktYQ09IZGpmVU5mZy1qZlFiM0Z1d2psX2Nld1Q3RUV2eHpfOHR0cnRfQldMR01UTVp3UFE2QzRYSEcyMDln?oc=5",
-   "sito": "Calciomercato.it",
-   "data": "25/12",
-   "iso": "2026-12-25T08:33+00:00",
-   "fid": 5761,
-   "nf": 1,
-   "f": [
-    [
-     "Calciomercato.it",
-     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
-     "voce",
-     "2026-12-25T08:33+00:00"
     ]
    ],
    "auto": true
@@ -10035,70 +9841,6 @@
      "De Bruyne verso il PSV: sarebbero offerti 5 milioni, il Napoli ne chiederebbe 7",
      "trattativa",
      "2026-12-24T21:38+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
-   "fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLThnUTZwY1p4YVV4YW03Rk0yQlc5NW9jWDFmNV9FRDA0NXZzN2Y5U2RMenZnMW9BTThmNDEwcGFraEdJdFhrWDE2LTBXbVFSdDdrZkpZb180Q2RnXzNqSVYxTTNvblNsbHRMUG5Ea01hRjBRbE9sOXVMRkJGNkppaXRhRmVMakxqbVdzZzZ3SHZXMzFzZVpRWkxQN2JQSEI3bGJfMWFpZlViR0NYb1R1NTB6ckRNS0s5ZlJSVQ?oc=5",
-   "sito": "CalcioStyle",
-   "data": "25/12",
-   "iso": "2026-12-25T11:00+00:00",
-   "fid": 2194,
-   "nf": 5,
-   "f": [
-    [
-     "Inter News 24",
-     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-     "rinnovo",
-     "2026-12-23T19:09+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
-     "rinnovo",
-     "2026-12-24T12:01+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Sportal.it",
-     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
-     "rinnovo",
-     "2026-12-24T16:28+00:00"
-    ],
-    [
-     "CalcioStyle",
-     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
-     "rinnovo",
-     "2026-12-25T11:00+00:00"
     ]
    ],
    "auto": true
@@ -10235,6 +9977,332 @@
      "Calciomercato Roma, Mourinho punta Koné: il Real Madrid pensa al francese, ma D'Amico non vuole cederlo",
      "voce",
      "2026-12-25T10:21+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnh6bG9RX3FPTXFlNVVyWjV0ajF6WXJaVEZCR2VySTBLSEotRTJhVEtLeUlCWXhVaDVqTkRDbTgxYTBmbjUwVWo1eUFMaWlEcFREdEZUQlJOSlpBTEE0Z0p1QnZ0NFRXM1BfeHJXV0toNDgzU3lxWFhsV2pCMmxmODlEdVNtNmg1NHhvR3RiZmk3Ul83M3M4bFVtM2tvQXhCbk1BTS1Bd0dNWndaZGphRFJmYl81TE9YbWlLanRIRkZhRVHSAcgBQVVfeXFMTl8tWGtpRDZhTk01dEJiYWZNTUoydU5Qd0w4Z1FfcWtWaWMxZjFDOG1JLTF5YXY0ZGx4ZkFpQmYwUjZsM0tYVllKOUpmTk8zZVZFSFNzMm1BdDNmeVd6QzRQazI5RnVXX1dvYTdkQ2RGYkhQYWJoY3U5WU11bDRhTkZmcVVheGVHbG40TVgzNFlBTTZHUEVZOHBKc1l1U2MyVzcxR0pOaXE2RGdXMGFfMlREajNleFNxU1JaMmFNdnhJRk5pbWlWNlk?oc=5",
+   "sito": "Calcio Napoli 1926",
+   "data": "25/12",
+   "iso": "2026-12-25T09:00+00:00",
+   "fid": 6215,
+   "nf": 7,
+   "f": [
+    [
+     "MondoNapoli",
+     "Napoli, Lucca verso il Genoa: contatti intensificati per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T09:33+00:00"
+    ],
+    [
+     "Genoa Oggi",
+     "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
+     "trattativa",
+     "2026-12-24T11:21+00:00"
+    ],
+    [
+     "Napoli Magazine",
+     "MERCATO - Schira: \"Genoa, Lucca in prestito per 6 mesi a un passo, i rossoblù sono pronti a coprire l'intero ingaggio de",
+     "trattativa",
+     "2026-12-24T20:17+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T20:25+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
+     "trattativa",
+     "2026-12-24T20:45+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
+     "trattativa",
+     "2026-12-25T07:09+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
+     "trattativa",
+     "2026-12-25T08:20+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
+     "trattativa",
+     "2026-12-25T09:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Tiago Gabriel",
+   "club": "lecce",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
+   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVBJcTEwRFpEQVF0WlpQZ21kTGtNZDNiWWtISFl5eEZDdmRYTnFZNHhzcHEyQ1NqZ2lGM1phLVNBRHptYWxVd1pjV2Y0NzE3Uy0tNkNLY0lTbnp1WC1oNEhmbjhRUTltVFkwUDRrR0YxTmxHMlNkWmNBcnJMSDM3cTJHR3lmSkVoLTdvUHNIYk51aW93OThEVk14QmNNVGVXNHFN?oc=5",
+   "sito": "DiariodelWeb.it",
+   "data": "24/12",
+   "iso": "2026-12-24T19:55+00:00",
+   "fid": 6989,
+   "nf": 8,
+   "f": [
+    [
+     "Calciomercato",
+     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
+     "trattativa",
+     "2026-12-24T07:39+00:00"
+    ],
+    [
+     "AllMilan.it",
+     "Milan-Tiago Gabriel, nuovi contatti: si lavora alla prima offerta",
+     "trattativa",
+     "2026-12-24T07:44+00:00"
+    ],
+    [
+     "Radio Rossonera",
+     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
+     "trattativa",
+     "2026-12-24T08:08+00:00"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
+     "trattativa",
+     "2026-12-24T08:31+00:00"
+    ],
+    [
+     "Sempre Milan",
+     "Milan, prima offerta per Tiago Gabriel: pronti 20 milioni",
+     "trattativa",
+     "2026-12-24T10:22+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
+     "trattativa",
+     "2026-12-24T13:45+00:00"
+    ],
+    [
+     "Il Milanista",
+     "Il Milan rompe gli indugi per Tiago Gabriel: pronta una prima offerta, ma il Lecce chiede di più",
+     "trattativa",
+     "2026-12-24T14:28+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
+     "trattativa",
+     "2026-12-24T19:55+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "Besiktas",
+   "stato": "voce",
+   "testo": "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW9qVmZZb21CNmdzMFFMWHdISDRUZ2VCR1JzcGZlbUQzOFhLUDdLMGZZWlJBVUxYVHZuTTFNbmp3YUkzanB0Vl9na0ZkQ0dRTUhZV0x4bUVuVkNDcVBqUmQzeVlDSWlBOGg4QjlENWt1MHNHWEJwOUhmLVJVYlVvS1JiQ05tSDZqWk1hSDRYSHdEaDduMDNTdXl6bThxMzczNW9CUEM3dko?oc=5",
+   "sito": "TUTTOmercatoWEB",
+   "data": "24/12",
+   "iso": "2026-12-24T06:08+00:00",
+   "fid": 5761,
+   "nf": 2,
+   "f": [
+    [
+     "Tifo Juventus",
+     "Juve, Zhegrova nel mirino del Besiktas: il nodo formula",
+     "voce",
+     "2026-12-23T14:00+00:00"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
+     "voce",
+     "2026-12-24T06:08+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cutrone",
+   "club": "monza",
+   "verso": "Sampdoria",
+   "stato": "voce",
+   "testo": "Calciomercato Sampdoria, Patrick Cutrone si può fare ma va trovata la formula. Due ipotesi di proposta presentate da Fredberg e Branco al Monza",
+   "fonte": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQmlKMllBQXJnMGk5TmlmeTNrLUxoSG9tZ3IwUW1qZXRsZHlTMjRpM1VkZUdvRzFpUmVzeFJTU1FLc3ZNenlYdl9BaVhNZW81OGdwZUR5V3hnZW8zRko2NFFELXRNMEFOMVk0MXljRTFSeTBVV0VMZGVzb1pqelFDNFVFSkNHOFExQVlPVWtjMkhpRW91M2hiTE9OOEFoSm9oVmVtZVQySUFJN0ZUaXBvWmRreTFHR2JmR0tJU3YxY3JmSTVaRWdkLUhuNF9nSTJtSXFkZnpiN2p0UEJBdWtxNlFTS19XV1dKNEp3YmNyRkx6ekpHS0lHbGlqVTRmQQ?oc=5",
+   "sito": "Club Doria 46",
+   "data": "25/12",
+   "iso": "2026-12-25T14:45+00:00",
+   "fid": 2155,
+   "nf": 2,
+   "f": [
+    [
+     "Sampdoria News 24",
+     "Calciomercato Sampdoria, Cutrone nel mirino per gennaio: la situazione del Monza può favorire l’operazione",
+     "voce",
+     "2026-12-23T18:30+00:00"
+    ],
+    [
+     "Club Doria 46",
+     "Calciomercato Sampdoria, Patrick Cutrone si può fare ma va trovata la formula. Due ipotesi di proposta presentate da Fre",
+     "trattativa",
+     "2026-12-25T14:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
+   "fonte": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFpOWW9HWXRBVjkwd0xvR2RyN3pVUEo3UzRUT3RncjhmQ0hkT2x4VV9NemRpbkYzdEtmVkxfcndTa1V6WTBMcjRiZUNXZnhGRWpkYjlTQW1haHhRbU1ZejFZYmZ5T2JEQTJDTXhfOFlIQ3JKWGt5eEU4TW4zd1l1Nkc4QTBrY05xQkcwTmRvdnFqQ3Z0RlQxSkJn?oc=5",
+   "sito": "Notizie Inter",
+   "data": "25/12",
+   "iso": "2026-12-25T13:49+00:00",
+   "fid": 2194,
+   "nf": 5,
+   "f": [
+    [
+     "Passione Inter",
+     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
+     "rinnovo",
+     "2026-12-24T12:01+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Sportal.it",
+     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
+     "rinnovo",
+     "2026-12-24T16:28+00:00"
+    ],
+    [
+     "CalcioStyle",
+     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
+     "rinnovo",
+     "2026-12-25T11:00+00:00"
+    ],
+    [
+     "Notizie Inter",
+     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
+     "rinnovo",
+     "2026-12-25T13:49+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mandas",
+   "club": "lazio",
+   "verso": "inter",
+   "stato": "voce",
+   "testo": "Inter, occhi su Mandas: la Lazio vuole oltre 40-50 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlY5X2pKVTI2WUh4eEFFSkJmWjJqQmVVaVA2b0pKdENrTlRkbE10ZVFXTU0tSy1BSFZQcl9tRUNtYXQzRXlmVV8zM3pBMTE3cHdGWkVYcmFQZkpqbnZZNG1GSXp6SnZNOEVZMzNpNTdqdFpVa1hEOVdPbVU0Z2RRTTZqU1lOMDhu?oc=5",
+   "sito": "Notizie Inter",
+   "data": "24/12",
+   "iso": "2026-12-24T17:41+00:00",
+   "fid": 6482,
+   "nf": 1,
+   "f": [
+    [
+     "Notizie Inter",
+     "Inter, occhi su Mandas: la Lazio vuole oltre 40-50 milioni",
+     "voce",
+     "2026-12-24T17:41+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "lazio",
+   "stato": "voce",
+   "testo": "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zX2V1ME9ud3lMa0xKOUhTTGNYSktnT2FmYlprWmlqTFFxZ1JOTTZCRWc5NjNYT0JUMlhwd0M4SzRHSlRpdTNRWHYyMGxEZ2hycjFDdUxKTjg1QlRMZGpfa1NCZ3Y?oc=5",
+   "sito": "Lazionews.eu",
+   "data": "25/12",
+   "iso": "2026-12-25T12:46+00:00",
+   "fid": 5761,
+   "nf": 2,
+   "f": [
+    [
+     "Calciomercato.it",
+     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
+     "voce",
+     "2026-12-25T08:33+00:00"
+    ],
+    [
+     "Lazionews.eu",
+     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
+     "voce",
+     "2026-12-25T12:46+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dodò",
+   "club": "fiorentina",
+   "verso": "Atletico Madrid",
+   "stato": "voce",
+   "testo": "Fiorentina, incontro tra gli agenti di Dodò e l'Atletico Madrid: ecco cosa frena la trattativa",
+   "fonte": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaG9XYXN0bTREU1dKci1WdzA1RjdodjV2LS1vTWYxUm91Q1c5a3N4NFV2Ujh2T2JnT21nN2FPekxValhHZDEyNEJoU0JWcktzTFBwMGdUNDhqXzFsQ0NKSks3cHVFZGxla08tX0lKYTl0Y3FkclduanhNa0dxTTJiNVkzbzRKUHJaVjdTRFV2cGRQVlBHaWhldzVEOWtpbUR0TkM3S1VCdFh0MC1EQlBaazVpLU92WXhuc29ENHltQ1Qyanp2eG9VRmpYcXNmcXViVU1WeWZaQWNUSVNBdzhNdi1ha3M?oc=5",
+   "sito": "Calciomercato",
+   "data": "25/12",
+   "iso": "2026-12-25T14:01+00:00",
+   "fid": 5885,
+   "nf": 2,
+   "f": [
+    [
+     "FiorentinaNews.com",
+     "Romano: \"L'Atletico Madrid deve ancora decidere su Dodô. Ritorno di Chiesa in viola? Pista non calda\"",
+     "voce",
+     "2026-12-25T11:38+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Fiorentina, incontro tra gli agenti di Dodò e l'Atletico Madrid: ecco cosa frena la trattativa",
+     "trattativa",
+     "2026-12-25T14:01+00:00"
     ]
    ],
    "auto": true
@@ -10979,31 +11047,31 @@
    "d": "2026-12-25T12:30+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
      "Barzacom",
      "Milan, allarme in difesa: caccia al sostituto di Gila"
     ],
     [
      "Sportmediaset",
      "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Napoli Magazine",
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+    ],
+    [
+     "Milan News",
+     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
