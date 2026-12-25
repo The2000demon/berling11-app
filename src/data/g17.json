@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T07:54:21+01:00",
+ "aggiornato": "2026-12-25T08:08:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10759,10 +10759,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "FC Inter News",
-     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
-    ],
-    [
      "Passione Inter",
      "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ],
@@ -10781,6 +10777,10 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
+    ],
+    [
+     "Fantamagazine",
+     "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ]
    ],
    "nf": 6,
@@ -10867,10 +10867,6 @@
    "d": "2026-12-24T22:15+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
      "Romanews.eu",
      "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
     ],
@@ -10889,27 +10885,13 @@
     [
      "Barzacom",
      "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila cambia il futuro di Tomori? Spunta l'ipotesi rinnovo col Milan, le ultime"
     ]
    ],
    "nf": 5,
-   "k0": "dub"
-  },
-  "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Gazzetta - Gonçalves a parte, ma punta la Lazio. Segnali positivi da Pongracic",
-   "s": "LaViola.it",
-   "d": "2026-12-23T07:08+00:00",
-   "f": [
-    [
-     "Firenze Viola",
-     "Un 2026 in panchina: i numeri dell'annus horribilis di Pedro Gonçalves e le ultime sul suo infortuni"
-    ],
-    [
-     "LaViola.it",
-     "Gazzetta - Gonçalves a parte, ma punta la Lazio. Segnali positivi da Pongracic"
-    ]
-   ],
-   "nf": 2,
    "k0": "dub"
   },
   "hermoso|roma": {
