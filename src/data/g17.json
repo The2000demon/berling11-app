@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T19:57:32+01:00",
+ "aggiornato": "2026-12-25T20:12:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8912,34 +8912,6 @@
    "auto": true
   },
   {
-   "chi": "Gatti",
-   "club": "juventus",
-   "verso": "napoli",
-   "stato": "voce",
-   "testo": "Gatti al Napoli a gennaio? Spunta la verità. La volontà del giocatore e la posizione della Juventus",
-   "fonte": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oa1hXTGV1eGFhZV9YS1pZcG12M1V1QS0yMEpKVHh3dURDTzNCbVFOWHEzeFZfWU9SYjhoRTZRTWtiaDhrZkR0d1VoXzFrT1RKOW9ZYzlpa3dZOVBrNHhMRDR4NmFvaHlIMVJoWUNtcG1ldw?oc=5",
-   "sito": "Juventus News 24",
-   "data": "24/12",
-   "iso": "2026-12-24T13:30+00:00",
-   "fid": 5831,
-   "nf": 1,
-   "f": [
-    [
-     "Juventus News 24",
-     "Calciomercato Juve: il Napoli pensa a Gatti. Pazza idea scambio",
-     "voce",
-     "2026-12-22T10:20+00:00"
-    ],
-    [
-     "Juventus News 24",
-     "Gatti al Napoli a gennaio? Spunta la verità. La volontà del giocatore e la posizione della Juventus",
-     "voce",
-     "2026-12-24T13:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Palmisani",
    "club": "frosinone",
    "verso": "juventus",
@@ -9380,40 +9352,6 @@
    "auto": true
   },
   {
-   "chi": "Biraghi",
-   "club": "torino",
-   "verso": "lecce",
-   "stato": "voce",
-   "testo": "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i pugliesi",
-   "fonte": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNEJEaDVLQ2t0cVVjREtvRS1sNUFOakd5Yjg5Y3dwcE50cmdkZ002QU1TQ0JNUmdtV0VFWHVjVmt4WHQxbjRsX29objJWRE8xMTlBNmVLQnE4UGJQLS01NWxjS2lsYkp5VEFSWXZaR2ZlRUthd0tWUXh3Q3lDOHVPRkp1ai1pRzdlNG14MktmRjY2UTVyUHRzakowaEI4eDVuWGdPQmZzNS1jVlhUUVpQNjZzMTNOVjFqMVQ1LUNQRHZvc0c4SzZVMUVjcF9sRGtEUmZlajBqMGxzMFZ5VGNoYnIybUo3NDNFUkRITnZyRQ?oc=5",
-   "sito": "gazzettaGranata",
-   "data": "24/12",
-   "iso": "2026-12-24T15:01+00:00",
-   "fid": 252,
-   "nf": 2,
-   "f": [
-    [
-     "懂球帝",
-     "Serie A: Schira: Cristiano Biraghi potrebbe lasciare il Torino a gennaio 2027 dopo aver rifiutato il Lecce la scorsa est",
-     "sfumata",
-     "2026-12-23T23:00+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
-     "trattativa",
-     "2026-12-24T14:39+00:00"
-    ],
-    [
-     "gazzettaGranata",
-     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
-     "trattativa",
-     "2026-12-24T15:01+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Obric",
    "club": "atalanta",
    "verso": "Arezzo",
@@ -9500,58 +9438,6 @@
    "auto": true
   },
   {
-   "chi": "Yildiz",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "voce",
-   "testo": "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
-   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlFfdG8tN0d2RmdCN29MQ3dqemlNZ1kzWjVMU2l4ck8wYzV4Rk56SEhzQ19GcFFNak5uWU14RFBfVm1nUVBXVWhoc2ZOblRQeThlbFJPOXc0bDhwcm5VZHMyblJCdDhFb3F2aEFDc2xmZTh5bXV1X1VCTjRZLXBQS0ZKeThBcWxVWVkxQ3FfekVxMEpxbnMwZDFvVl9mM1JzR0xOSTRB?oc=5",
-   "sito": "DiariodelWeb.it",
-   "data": "24/12",
-   "iso": "2026-12-24T19:55+00:00",
-   "fid": 6434,
-   "nf": 6,
-   "f": [
-    [
-     "Top Scommesse",
-     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
-     "trattativa",
-     "2026-12-23T13:04+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
-     "voce",
-     "2026-12-23T16:10+00:00"
-    ],
-    [
-     "Calciomercato.it",
-     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
-     "voce",
-     "2026-12-23T18:02+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Yildiz-PSG, sondaggio per il talento della Juventus",
-     "voce",
-     "2026-12-23T19:05+00:00"
-    ],
-    [
-     "Sisal",
-     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
-     "voce",
-     "2026-12-24T10:45+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
-     "voce",
-     "2026-12-24T19:55+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Aboukhlal",
    "club": "torino",
    "verso": "cremonese",
@@ -9603,86 +9489,6 @@
      "Rinnovo McTominay, servirebbero 6 milioni netti a stagione. E l’ipotesi del bonus alla firma",
      "rinnovo",
      "2026-12-24T15:56+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Bremer",
-   "club": "juventus",
-   "verso": "Manchester United",
-   "stato": "voce",
-   "testo": "Sondaggio del Manchester United per Bremer, la Juventus dice no: il brasiliano è fondamentale per Spalletti",
-   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaHR6T204aVFndjZySnM1dHBMVGdVdVhnMUlTX1R3eVVRcmJqeEEybFYwNnhSS3pfSVVidEtaMFNrTDQ0cU5ncUg4OUEzQWMySHFSUDFZN0VTd2wta3FyV2x4UW42eW1hOE1jb2Z6RmVuSzBYelpvTDF1QjNyR1h5Mm9XYWU5VTZlMnVWdTF4bDFxd0h5SUhZWmxzS2xQRm85NTVnYXp2X2dFalBpdFpDZ3BCRzVMcnRhSkI4ZEpJb0xCZjJhc1E?oc=5",
-   "sito": "Tutto Juve",
-   "data": "25/12",
-   "iso": "2026-12-25T05:45+00:00",
-   "fid": 2788,
-   "nf": 2,
-   "f": [
-    [
-     "Tifo Juventus",
-     "Juventus, United su Bremer: servono almeno 50 milioni",
-     "voce",
-     "2026-12-24T12:00+00:00"
-    ],
-    [
-     "Tutto Juve",
-     "Sondaggio del Manchester United per Bremer, la Juventus dice no: il brasiliano è fondamentale per Spalletti",
-     "voce",
-     "2026-12-25T05:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "sfumata",
-   "testo": "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
-   "fonte": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMEg5S1MxbGhVVDc1Q0tLYV9wamNOUDZlZHRiczI4US1QcHVKTFBmYS13ZUFKOGFpOHdaV19MNV9lSEtDTzNCNllHN2NxQUVxamxQUlo0cmdnU3JpNGVINUJtX1JsaDFhUUJubTl6ZGZTanlhZVVhYzNIMkpVMk43RTlSazhkLVNGbXZSaDNQdVJkQ2JNUzhGc1ZLLUc4VGRWUnFFZmNrWUliYkpXcTh3Ry1yOUF4dzZXZmU4WGV2OXBVMFZpZVBEOG9tWk94SEdqaWtFemhwZlg5cDkyVjdV?oc=5",
-   "sito": "AreaNapoli",
-   "data": "25/12",
-   "iso": "2026-12-25T08:44+00:00",
-   "fid": 4409,
-   "nf": 2,
-   "f": [
-    [
-     "Gianluca Di Marzio",
-     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
-     "voce",
-     "2026-12-21T11:46+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Il Mio Napoli",
-     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
-     "voce",
-     "2026-12-21T22:06+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:07+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
-     "sfumata",
-     "2026-12-25T08:44+00:00"
     ]
    ],
    "auto": true
@@ -10110,34 +9916,6 @@
    "auto": true
   },
   {
-   "chi": "Zhegrova",
-   "club": "juventus",
-   "verso": "Besiktas",
-   "stato": "voce",
-   "testo": "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
-   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW9qVmZZb21CNmdzMFFMWHdISDRUZ2VCR1JzcGZlbUQzOFhLUDdLMGZZWlJBVUxYVHZuTTFNbmp3YUkzanB0Vl9na0ZkQ0dRTUhZV0x4bUVuVkNDcVBqUmQzeVlDSWlBOGg4QjlENWt1MHNHWEJwOUhmLVJVYlVvS1JiQ05tSDZqWk1hSDRYSHdEaDduMDNTdXl6bThxMzczNW9CUEM3dko?oc=5",
-   "sito": "TUTTOmercatoWEB",
-   "data": "24/12",
-   "iso": "2026-12-24T06:08+00:00",
-   "fid": 5761,
-   "nf": 2,
-   "f": [
-    [
-     "Tifo Juventus",
-     "Juve, Zhegrova nel mirino del Besiktas: il nodo formula",
-     "voce",
-     "2026-12-23T14:00+00:00"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
-     "voce",
-     "2026-12-24T06:08+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Cutrone",
    "club": "monza",
    "verso": "Sampdoria",
@@ -10161,70 +9939,6 @@
      "Calciomercato Sampdoria, Patrick Cutrone si può fare ma va trovata la formula. Due ipotesi di proposta presentate da Fre",
      "trattativa",
      "2026-12-25T14:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
-   "fonte": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFpOWW9HWXRBVjkwd0xvR2RyN3pVUEo3UzRUT3RncjhmQ0hkT2x4VV9NemRpbkYzdEtmVkxfcndTa1V6WTBMcjRiZUNXZnhGRWpkYjlTQW1haHhRbU1ZejFZYmZ5T2JEQTJDTXhfOFlIQ3JKWGt5eEU4TW4zd1l1Nkc4QTBrY05xQkcwTmRvdnFqQ3Z0RlQxSkJn?oc=5",
-   "sito": "Notizie Inter",
-   "data": "25/12",
-   "iso": "2026-12-25T13:49+00:00",
-   "fid": 2194,
-   "nf": 5,
-   "f": [
-    [
-     "Passione Inter",
-     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
-     "rinnovo",
-     "2026-12-24T12:01+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Sportal.it",
-     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
-     "rinnovo",
-     "2026-12-24T16:28+00:00"
-    ],
-    [
-     "CalcioStyle",
-     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
-     "rinnovo",
-     "2026-12-25T11:00+00:00"
-    ],
-    [
-     "Notizie Inter",
-     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
-     "rinnovo",
-     "2026-12-25T13:49+00:00"
     ]
    ],
    "auto": true
@@ -10303,6 +10017,350 @@
      "Fiorentina, incontro tra gli agenti di Dodò e l'Atletico Madrid: ecco cosa frena la trattativa",
      "trattativa",
      "2026-12-25T14:01+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Ekhator",
+   "club": "juventus",
+   "verso": "genoa",
+   "stato": "voce",
+   "testo": "Genoa, possibile ritorno di Ekhator: si valuta il prestito dalla Juventus",
+   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFl2LUpUVmRtSEQ1aFIyOGVIOVVLTUxNZDBkUGhnNkthQUNuREVEYmFWb3RXOTRkWW9VdDl1cElGQzJySHJmdksyZERCT3FyYnpabDU5ZWdIYmxuUXVMdEQybG9Za2kzVlQwQTlDU0psUXhJejhmandheFZQY0JFNDlLN0NJQmZuVzZ5NmFzbnExQk9QWWRRYndnUmo2dkRzck00d1Vn?oc=5",
+   "sito": "Tutto Juve",
+   "data": "22/12",
+   "iso": "2026-12-22T22:30+00:00",
+   "fid": 6822,
+   "nf": 1,
+   "f": [
+    [
+     "Tutto Juve",
+     "Genoa, possibile ritorno di Ekhator: si valuta il prestito dalla Juventus",
+     "voce",
+     "2026-12-22T22:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "Besiktas",
+   "stato": "voce",
+   "testo": "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW9qVmZZb21CNmdzMFFMWHdISDRUZ2VCR1JzcGZlbUQzOFhLUDdLMGZZWlJBVUxYVHZuTTFNbmp3YUkzanB0Vl9na0ZkQ0dRTUhZV0x4bUVuVkNDcVBqUmQzeVlDSWlBOGg4QjlENWt1MHNHWEJwOUhmLVJVYlVvS1JiQ05tSDZqWk1hSDRYSHdEaDduMDNTdXl6bThxMzczNW9CUEM3dko?oc=5",
+   "sito": "TUTTOmercatoWEB",
+   "data": "24/12",
+   "iso": "2026-12-24T06:08+00:00",
+   "fid": 5761,
+   "nf": 3,
+   "f": [
+    [
+     "SetteCalcio",
+     "Edon Zhegrova e la Juventus: il Besiktas pensa al prestito, la soglia è 10,1 milioni",
+     "voce",
+     "2026-12-23T13:00+00:00"
+    ],
+    [
+     "Tifo Juventus",
+     "Juve, Zhegrova nel mirino del Besiktas: il nodo formula",
+     "voce",
+     "2026-12-23T14:00+00:00"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
+     "voce",
+     "2026-12-24T06:08+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Yildiz",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "voce",
+   "testo": "Yildiz, sondaggio PSG e muro Juventus: cosa cambia per Spalletti e le uscite",
+   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2RjQVJndUEzRFM0Vk9xbVJySmsxWnpHbkF5R3ZwcFEyZzM5VXRIYlJsZWJtRDBwWDQ5Z1E1aWlicGZMVTZXTF9BSkVpdW9IRUlJVmoyU2thbk9xdzJIVFhmV29nekJkT1I5blZtcnhlWW04Z2JSMlBXOU5PMjdfX3JSOWVaZ3BIbzZwT01GRTRWLVk?oc=5",
+   "sito": "SpazioJ",
+   "data": "25/12",
+   "iso": "2026-12-25T12:00+00:00",
+   "fid": 6434,
+   "nf": 7,
+   "f": [
+    [
+     "Top Scommesse",
+     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
+     "trattativa",
+     "2026-12-23T13:04+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
+     "voce",
+     "2026-12-23T16:10+00:00"
+    ],
+    [
+     "Calciomercato.it",
+     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
+     "voce",
+     "2026-12-23T18:02+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Yildiz-PSG, sondaggio per il talento della Juventus",
+     "voce",
+     "2026-12-23T19:05+00:00"
+    ],
+    [
+     "Sisal",
+     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
+     "voce",
+     "2026-12-24T10:45+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
+     "voce",
+     "2026-12-24T19:55+00:00"
+    ],
+    [
+     "SpazioJ",
+     "Yildiz, sondaggio PSG e muro Juventus: cosa cambia per Spalletti e le uscite",
+     "voce",
+     "2026-12-25T12:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSzBTaHVFMXJ4WWh1aFA3SWRnaUJVQUhZOGMxNlFiWkNPSm8yQ2ZtOG1JZlh5UVdpZEVzT2R4V2x5dmsyZ2N5QjA4M3Jvb0dIUTl5SzFlR0NMMFV1QVl5UjVuakZBMjRTRDZTdFhqbV9BWWttZGxkT0hDV2VxRFFSWEpqamZDY0QzVGUyVi1PMEJDWWFwY0x3azBJSkstZEVXNXlUWElmQXZpa0dvWE5scGhubFlUZkxJVFJyenVGc0h0NzJBaGpDeVZqSQ?oc=5",
+   "sito": "Gonfia la Rete",
+   "data": "23/12",
+   "iso": "2026-12-23T13:40+00:00",
+   "fid": 4409,
+   "nf": 2,
+   "f": [
+    [
+     "Gianluca Di Marzio",
+     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
+     "voce",
+     "2026-12-21T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
+     "trattativa",
+     "2026-12-21T12:46+00:00"
+    ],
+    [
+     "Il Mio Napoli",
+     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
+     "voce",
+     "2026-12-21T22:06+00:00"
+    ],
+    [
+     "Gonfia la Rete",
+     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+     "trattativa",
+     "2026-12-23T13:40+00:00"
+    ],
+    [
+     "Napoli ZON",
+     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
+     "smentita",
+     "2026-12-23T22:07+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
+     "sfumata",
+     "2026-12-25T08:44+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Dalla Turchia: \"Rrahmani-Besiktas, l'accordo c'è. La cifra che vuole il Napoli\"",
+     "voce",
+     "2026-12-25T18:56+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Inter, Calhanoglu rinnova: firma a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQlh5ZlJKcE5NUGw0Vmp0eEtETmZ2U25ncDAtSi1SSDZJYjRKQ0ZCamhUODhJU3ZyUDh6LTNiUDhfdTgzQzFVWWdnX09OUGVsU1c1VFU3c2dhSmZoc1NrcWlWVHB4aTJlSmdEa1Bvd1VnTllwYmgyLVhla05yRFRSVg?oc=5",
+   "sito": "StadioSport.it",
+   "data": "25/12",
+   "iso": "2026-12-25T17:28+00:00",
+   "fid": 2194,
+   "nf": 6,
+   "f": [
+    [
+     "Passione Inter",
+     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
+     "rinnovo",
+     "2026-12-24T12:01+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Sportal.it",
+     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
+     "rinnovo",
+     "2026-12-24T16:28+00:00"
+    ],
+    [
+     "CalcioStyle",
+     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
+     "rinnovo",
+     "2026-12-25T11:00+00:00"
+    ],
+    [
+     "Notizie Inter",
+     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
+     "rinnovo",
+     "2026-12-25T13:49+00:00"
+    ],
+    [
+     "notizie-inter.it",
+     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
+     "rinnovo",
+     "2026-12-25T17:27+00:00"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Calhanoglu rinnova: firma a gennaio",
+     "rinnovo",
+     "2026-12-25T17:28+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Bremer",
+   "club": "juventus",
+   "verso": "Manchester United",
+   "stato": "voce",
+   "testo": "Sondaggio del Manchester United per Bremer, la Juventus dice no: il brasiliano è fondamentale per Spalletti",
+   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaHR6T204aVFndjZySnM1dHBMVGdVdVhnMUlTX1R3eVVRcmJqeEEybFYwNnhSS3pfSVVidEtaMFNrTDQ0cU5ncUg4OUEzQWMySHFSUDFZN0VTd2wta3FyV2x4UW42eW1hOE1jb2Z6RmVuSzBYelpvTDF1QjNyR1h5Mm9XYWU5VTZlMnVWdTF4bDFxd0h5SUhZWmxzS2xQRm85NTVnYXp2X2dFalBpdFpDZ3BCRzVMcnRhSkI4ZEpJb0xCZjJhc1E?oc=5",
+   "sito": "Tutto Juve",
+   "data": "25/12",
+   "iso": "2026-12-25T05:45+00:00",
+   "fid": 2788,
+   "nf": 3,
+   "f": [
+    [
+     "Bottadiculo",
+     "Bremer, contatti con il Manchester United: la Juventus chiede almeno 50 milioni",
+     "trattativa",
+     "2026-12-24T09:13+00:00"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, United su Bremer: servono almeno 50 milioni",
+     "voce",
+     "2026-12-24T12:00+00:00"
+    ],
+    [
+     "Tutto Juve",
+     "Sondaggio del Manchester United per Bremer, la Juventus dice no: il brasiliano è fondamentale per Spalletti",
+     "voce",
+     "2026-12-25T05:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Biraghi",
+   "club": "torino",
+   "verso": "lecce",
+   "stato": "trattativa",
+   "testo": "Lecce, nuovi contatti con il Torino per Biraghi: si valuta il prestito",
+   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTNOUE1wNzVieDZNUmMxTVFMMlNyV3hudWNqcklQU21YS2VJcGZXYVBoVDl0dnVYQlMtbUVuOGVueGpxSEpveVFwUzlCWXkxWDBkVm9xLUlnZHBfdExzdjZkRzNMSWhXTjdpOFlrMmtyMFBseThYWHpfeUp4N2t4UFBrNDhudGNtM2VUTzVhd1NZQVh0VFZxdzUzWEg?oc=5",
+   "sito": "Bottadiculo",
+   "data": "24/12",
+   "iso": "2026-12-24T16:48+00:00",
+   "fid": 252,
+   "nf": 2,
+   "f": [
+    [
+     "懂球帝",
+     "Serie A: Schira: Cristiano Biraghi potrebbe lasciare il Torino a gennaio 2027 dopo aver rifiutato il Lecce la scorsa est",
+     "sfumata",
+     "2026-12-23T23:00+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
+     "trattativa",
+     "2026-12-24T14:39+00:00"
+    ],
+    [
+     "gazzettaGranata",
+     "Mercato Lecce, rispunta Biraghi per la fascia sinistra. Il punto sulla trattativa e perché sarebbe il nome giusto per i ",
+     "trattativa",
+     "2026-12-24T15:01+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Lecce, nuovi contatti con il Torino per Biraghi: si valuta il prestito",
+     "trattativa",
+     "2026-12-24T16:48+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Gatti",
+   "club": "juventus",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Gatti, non solo il Napoli: spunta una pista estera per il difensore della Juventus",
+   "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1Y5amgzTnFjeVZjdkZBNlNrTm82aXZFNFJQendJTGNVbE1YQmlCS1I5b2dlZFlyVkZlcWd4ZWRFUWVxc3RKSjJ2T0UyYnZleDdUSVRrVFlBM1lkeVNFODNlWDduZGtCSlBwSkZPblBtQVRGbTRSNGdyTXRQSW4tQ1hrcUVmcEdpOVR6Vk1tY0hDaEtZcEFzV3pWWFFtemp0Qm1JUEJQSmNkYVU?oc=5",
+   "sito": "Tutto Napoli",
+   "data": "25/12",
+   "iso": "2026-12-25T18:45+00:00",
+   "fid": 5831,
+   "nf": 2,
+   "f": [
+    [
+     "Juventus News 24",
+     "Calciomercato Juve: il Napoli pensa a Gatti. Pazza idea scambio",
+     "voce",
+     "2026-12-22T10:20+00:00"
+    ],
+    [
+     "Juventus News 24",
+     "Gatti al Napoli a gennaio? Spunta la verità. La volontà del giocatore e la posizione della Juventus",
+     "voce",
+     "2026-12-24T13:30+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Gatti, non solo il Napoli: spunta una pista estera per il difensore della Juventus",
+     "voce",
+     "2026-12-25T18:45+00:00"
     ]
    ],
    "auto": true
@@ -11069,28 +11127,28 @@
    "d": "2026-12-25T12:30+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
-    ],
-    [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
      "Tu Futbolero",
      "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ],
     [
      "Milan News 24",
      "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
     ]
    ],
    "nf": 6,
@@ -11408,6 +11466,20 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "svilar|roma": {
+   "k": "dub",
+   "t": "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-25T19:08+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "taylor|lazio": {
    "k": "dub",
