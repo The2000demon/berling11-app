@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T22:17:17+01:00",
+ "aggiornato": "2026-12-25T22:31:24+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11127,28 +11127,28 @@
    "d": "2026-12-25T20:18+00:00",
    "f": [
     [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ],
     [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ],
     [
      "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
     ],
     [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
     ],
     [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ]
    ],
    "nf": 6,
@@ -11467,20 +11467,6 @@
    "nf": 1,
    "k0": "out"
   },
-  "svilar|roma": {
-   "k": "dub",
-   "t": "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-25T19:08+00:00",
-   "f": [
-    [
-     "TUTTOmercatoWEB",
-     "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "taylor|lazio": {
    "k": "dub",
    "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
@@ -11493,36 +11479,6 @@
     ]
    ],
    "nf": 1,
-   "k0": "dub"
-  },
-  "thuram|juventus": {
-   "k": "dub",
-   "t": "Juventus, infortunio Thuram: novità sul rientro",
-   "s": "SNAI sportnews",
-   "d": "2026-12-24T08:09+00:00",
-   "f": [
-    [
-     "Juventus News 24",
-     "Infortunio Thuram, il francese vede la luce in fondo al tunnel: c'è la data del possibile rientro! C"
-    ],
-    [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «INFORTUNIO THURAM, SI AVVICINA IL RITORNO IN CAMPO! DUE DATE CERCHIATE SUL C"
-    ],
-    [
-     "Tribuna.com",
-     "Infortunio Thuram, si avvicina il ritorno in campo! Due date cerchiate sul calendario della Juventus"
-    ],
-    [
-     "Tribuna.com",
-     "Infortunio Thuram, si avvicina il ritorno in campo: due date cerchiate sul calendario della Juventus"
-    ],
-    [
-     "SNAI sportnews",
-     "Juventus, infortunio Thuram: novità sul rientro"
-    ]
-   ],
-   "nf": 4,
    "k0": "dub"
   },
   "vergara|napoli": {
@@ -11551,7 +11507,7 @@
    "k": "dub",
    "t": "Roma, oggi gli esami di Wesley: rischio di un mese di stop",
    "s": "TeleRadioStereo",
-   "d": "2026-12-24T23:01+00:00",
+   "d": "2026-12-25T20:15+00:00",
    "f": [
     [
      "TeleRadioStereo",
