@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T19:02:16+01:00",
+ "aggiornato": "2026-12-25T19:16:09+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11002,16 +11002,20 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Una settimana per ritrovare energie: col Sassuolo può tornare titolare Esposito",
-   "s": "L'Interista",
-   "d": "2026-12-24T15:00+00:00",
+   "t": "Napoli, Esposito è tornato titolare: 174 minuti e due vittorie",
+   "s": "Napolissimo.it",
+   "d": "2026-12-25T18:11+00:00",
    "f": [
     [
      "L'Interista",
      "Una settimana per ritrovare energie: col Sassuolo può tornare titolare Esposito"
+    ],
+    [
+     "Napolissimo.it",
+     "Napoli, Esposito è tornato titolare: 174 minuti e due vittorie"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "ok"
   },
   "ferguson|bologna": {
@@ -11061,31 +11065,31 @@
    "d": "2026-12-25T12:30+00:00",
    "f": [
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
      "Napoli Magazine",
      "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
     [
      "Milan News",
      "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -11109,16 +11113,20 @@
   },
   "hien|atalanta": {
    "k": "out",
-   "t": "Atalanta, Hien ancora ai box: recupero in ritardo. Spunta l'ipotesi Amad Diallo",
-   "s": "Fantamagazine",
-   "d": "2026-12-24T17:01+00:00",
+   "t": "Atalanta, Hien ancora ai box: spunta l’ipotesi di un ritorno di Amad Diallo",
+   "s": "Atalanta Oggi",
+   "d": "2026-12-24T19:32+00:00",
    "f": [
     [
      "Fantamagazine",
      "Atalanta, Hien ancora ai box: recupero in ritardo. Spunta l'ipotesi Amad Diallo"
+    ],
+    [
+     "Atalanta Oggi",
+     "Atalanta, Hien ancora ai box: spunta l’ipotesi di un ritorno di Amad Diallo"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "out"
   },
   "kean|como": {
