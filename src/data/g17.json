@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T04:09:39+01:00",
+ "aggiornato": "2026-12-25T04:24:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9424,34 +9424,6 @@
    "auto": true
   },
   {
-   "chi": "Aboukhlal",
-   "club": "torino",
-   "verso": "cremonese",
-   "stato": "voce",
-   "testo": "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
-   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR052SjBqT25iTUNjQ3pGdDBoOUdLYmtsQkpwbF84bWRVRVRwaDFEazNQQlhVTjZKTDBKajVZdVNad0R2bVJNdVVBM19nTGMwUW8wa1pzM1ZTUVRwemozSldjZkNRUzQ4cDU3amNJTU1FMmt0dGgwSnhSS0huNzRpZXVvVjJWbkpleDVEbWF3bEhrRnRIdzdCYjhqQkZWSWZrWFdfZzRocURXZw?oc=5",
-   "sito": "gazzettaGranata",
-   "data": "24/12",
-   "iso": "2026-12-24T10:20+00:00",
-   "fid": 7183,
-   "nf": 2,
-   "f": [
-    [
-     "Cuore Toro",
-     "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
-     "voce",
-     "2026-12-24T09:00+00:00"
-    ],
-    [
-     "gazzettaGranata",
-     "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
-     "voce",
-     "2026-12-24T10:20+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scamacca",
    "club": "atalanta",
    "verso": "roma",
@@ -9536,186 +9508,6 @@
    "auto": true
   },
   {
-   "chi": "Tiago Gabriel",
-   "club": "lecce",
-   "verso": "milan",
-   "stato": "trattativa",
-   "testo": "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
-   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVBJcTEwRFpEQVF0WlpQZ21kTGtNZDNiWWtISFl5eEZDdmRYTnFZNHhzcHEyQ1NqZ2lGM1phLVNBRHptYWxVd1pjV2Y0NzE3Uy0tNkNLY0lTbnp1WC1oNEhmbjhRUTltVFkwUDRrR0YxTmxHMlNkWmNBcnJMSDM3cTJHR3lmSkVoLTdvUHNIYk51aW93OThEVk14QmNNVGVXNHFN?oc=5",
-   "sito": "DiariodelWeb.it",
-   "data": "24/12",
-   "iso": "2026-12-24T19:52+00:00",
-   "fid": 6989,
-   "nf": 8,
-   "f": [
-    [
-     "Tuttosport",
-     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
-     "trattativa",
-     "2026-12-23T09:39+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
-     "trattativa",
-     "2026-12-24T07:39+00:00"
-    ],
-    [
-     "AllMilan.it",
-     "Milan-Tiago Gabriel, nuovi contatti: si lavora alla prima offerta",
-     "trattativa",
-     "2026-12-24T07:44+00:00"
-    ],
-    [
-     "Radio Rossonera",
-     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
-     "trattativa",
-     "2026-12-24T08:08+00:00"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
-     "trattativa",
-     "2026-12-24T08:31+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
-     "trattativa",
-     "2026-12-24T13:45+00:00"
-    ],
-    [
-     "Il Milanista",
-     "Il Milan rompe gli indugi per Tiago Gabriel: pronta una prima offerta, ma il Lecce chiede di più",
-     "trattativa",
-     "2026-12-24T14:28+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
-     "trattativa",
-     "2026-12-24T19:52+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rabiot",
-   "club": "milan",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Il rinnovo di Rabiot è sempre più vicino: le novità",
-   "fonte": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObDZiVDRucEk2ZjZVaDNONlc0ZDRfWjFzTnh1VjZyTloxMFAwaUFnaFFoYV9IS3RhTXlOanlNb2plUGhiczRSbDN4UU5pSExCVExUOWl1TUViSEpCZ0hlSnZvSFlnUmVNRWhlc25jTFFGNEZQYTVjVDA5VWpmZ0dvWW1oSFR2OXI1NDJNQ3JsYw?oc=5",
-   "sito": "Spazio Milan",
-   "data": "24/12",
-   "iso": "2026-12-24T18:30+00:00",
-   "fid": 2379,
-   "nf": 6,
-   "f": [
-    [
-     "Calciomercato",
-     "Milan, nuovo contatto con l'agente di Rabiot: Cardinale accelera sul rinnovo del centrocampista francese",
-     "rinnovo",
-     "2026-12-21T11:31+00:00"
-    ],
-    [
-     "Calciomercato.it",
-     "Milan, vicinissimo il rinnovo di Rabiot: che cifre",
-     "rinnovo",
-     "2026-12-22T10:56+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Rabiot, rinnovo a un passo: il Milan prepara un contratto da top player",
-     "rinnovo",
-     "2026-12-23T11:30+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan-Rabiot, ritorno lampo e rinnovo: cifre e dettagli del nuovo contratto",
-     "rinnovo",
-     "2026-12-24T10:56+00:00"
-    ],
-    [
-     "Pianeta Milan",
-     "Calciomercato Milan, rinnovo Rabiot ad un passo: cifre, dettagli e quando può arrivare l'annuncio",
-     "rinnovo",
-     "2026-12-24T12:00+00:00"
-    ],
-    [
-     "www.lottomatica.sport",
-     "Calciomercato Milan, rinnovo di Rabiot rimandato al 2027: le cifre in ballo",
-     "rinnovo",
-     "2026-12-24T12:51+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Milan-Rabiot, le cifre del rinnovo: oltre 5 milioni più bonus fino al 2031",
-     "rinnovo",
-     "2026-12-24T13:48+00:00"
-    ],
-    [
-     "Spazio Milan",
-     "Il rinnovo di Rabiot è sempre più vicino: le novità",
-     "rinnovo",
-     "2026-12-24T18:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Yildiz",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "voce",
-   "testo": "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
-   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlFfdG8tN0d2RmdCN29MQ3dqemlNZ1kzWjVMU2l4ck8wYzV4Rk56SEhzQ19GcFFNak5uWU14RFBfVm1nUVBXVWhoc2ZOblRQeThlbFJPOXc0bDhwcm5VZHMyblJCdDhFb3F2aEFDc2xmZTh5bXV1X1VCTjRZLXBQS0ZKeThBcWxVWVkxQ3FfekVxMEpxbnMwZDFvVl9mM1JzR0xOSTRB?oc=5",
-   "sito": "DiariodelWeb.it",
-   "data": "24/12",
-   "iso": "2026-12-24T19:52+00:00",
-   "fid": 6434,
-   "nf": 6,
-   "f": [
-    [
-     "Top Scommesse",
-     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
-     "trattativa",
-     "2026-12-23T13:04+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
-     "voce",
-     "2026-12-23T16:10+00:00"
-    ],
-    [
-     "Calciomercato.it",
-     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
-     "voce",
-     "2026-12-23T18:02+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Yildiz-PSG, sondaggio per il talento della Juventus",
-     "voce",
-     "2026-12-23T19:05+00:00"
-    ],
-    [
-     "Sisal",
-     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
-     "voce",
-     "2026-12-24T10:45+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
-     "voce",
-     "2026-12-24T19:52+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Politano",
    "club": "napoli",
    "verso": "Besiktas",
@@ -9779,28 +9571,6 @@
      "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
      "trattativa",
      "2026-12-24T20:22+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "McTominay",
-   "club": "napoli",
-   "verso": "rinnovo",
-   "stato": "voce",
-   "testo": "McTominay, per il rinnovo servirebbero 6 milioni netti più un bonus alla firma",
-   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2FiR2Jka3B2bjRWd2tFelR3T3Z0VE5pYTRkQndDVm5CbTBvdzlSSldDYzFxWWxoR1UtSXdhMWdMdUhxUG9BZFpuN0syT1N6cTFDU21UTTlzUTc5RlYwYXF3dkNYWW1JclhnU2NPeXVmc3dMOU1fdWZuNTZvb0phTkZkMVRPVFRTdndQMVBZcDhiT3VRZjJzUg?oc=5",
-   "sito": "MondoNapoli",
-   "data": "24/12",
-   "iso": "2026-12-24T15:56+00:00",
-   "fid": 4777,
-   "nf": 1,
-   "f": [
-    [
-     "MondoNapoli",
-     "McTominay, per il rinnovo servirebbero 6 milioni netti più un bonus alla firma",
-     "rinnovo",
-     "2026-12-24T15:56+00:00"
     ]
    ],
    "auto": true
@@ -10077,6 +9847,242 @@
      "Obrić-Arezzo, la trattativa può chiudersi già lunedì 28",
      "trattativa",
      "2026-12-24T21:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rabiot",
+   "club": "milan",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Il rinnovo di Rabiot è sempre più vicino: le novità",
+   "fonte": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObDZiVDRucEk2ZjZVaDNONlc0ZDRfWjFzTnh1VjZyTloxMFAwaUFnaFFoYV9IS3RhTXlOanlNb2plUGhiczRSbDN4UU5pSExCVExUOWl1TUViSEpCZ0hlSnZvSFlnUmVNRWhlc25jTFFGNEZQYTVjVDA5VWpmZ0dvWW1oSFR2OXI1NDJNQ3JsYw?oc=5",
+   "sito": "Spazio Milan",
+   "data": "24/12",
+   "iso": "2026-12-24T18:30+00:00",
+   "fid": 2379,
+   "nf": 6,
+   "f": [
+    [
+     "Calciomercato.it",
+     "Milan, vicinissimo il rinnovo di Rabiot: che cifre",
+     "rinnovo",
+     "2026-12-22T10:56+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Rabiot, rinnovo a un passo: il Milan prepara un contratto da top player",
+     "rinnovo",
+     "2026-12-23T11:30+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan-Rabiot, ritorno lampo e rinnovo: cifre e dettagli del nuovo contratto",
+     "rinnovo",
+     "2026-12-24T10:56+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, rinnovo Rabiot ad un passo: cifre, dettagli e quando può arrivare l'annuncio",
+     "rinnovo",
+     "2026-12-24T12:00+00:00"
+    ],
+    [
+     "www.lottomatica.sport",
+     "Calciomercato Milan, rinnovo di Rabiot rimandato al 2027: le cifre in ballo",
+     "rinnovo",
+     "2026-12-24T12:51+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Milan, rinnovo di Rabiot rimandato al 2027: le cifre in ballo",
+     "rinnovo",
+     "2026-12-24T12:51+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan-Rabiot, le cifre del rinnovo: oltre 5 milioni più bonus fino al 2031",
+     "rinnovo",
+     "2026-12-24T13:48+00:00"
+    ],
+    [
+     "Spazio Milan",
+     "Il rinnovo di Rabiot è sempre più vicino: le novità",
+     "rinnovo",
+     "2026-12-24T18:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Tiago Gabriel",
+   "club": "lecce",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
+   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVBJcTEwRFpEQVF0WlpQZ21kTGtNZDNiWWtISFl5eEZDdmRYTnFZNHhzcHEyQ1NqZ2lGM1phLVNBRHptYWxVd1pjV2Y0NzE3Uy0tNkNLY0lTbnp1WC1oNEhmbjhRUTltVFkwUDRrR0YxTmxHMlNkWmNBcnJMSDM3cTJHR3lmSkVoLTdvUHNIYk51aW93OThEVk14QmNNVGVXNHFN?oc=5",
+   "sito": "DiariodelWeb.it",
+   "data": "24/12",
+   "iso": "2026-12-24T19:55+00:00",
+   "fid": 6989,
+   "nf": 8,
+   "f": [
+    [
+     "Tuttosport",
+     "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
+     "trattativa",
+     "2026-12-23T09:39+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan, per Tiago Gabriel pronta un'offerta da 20 milioni di euro al Lecce: altri 60 milioni per un attaccante",
+     "trattativa",
+     "2026-12-24T07:39+00:00"
+    ],
+    [
+     "AllMilan.it",
+     "Milan-Tiago Gabriel, nuovi contatti: si lavora alla prima offerta",
+     "trattativa",
+     "2026-12-24T07:44+00:00"
+    ],
+    [
+     "Radio Rossonera",
+     "Il Milan rompe gli indugi per Tiago Gabriel: offerti 20 milioni al Lecce",
+     "trattativa",
+     "2026-12-24T08:08+00:00"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Milan, parte l'operazione Tiago Gabriel: l'offerta al Lecce, il rapporto con Jorge Mendes, le alternative",
+     "trattativa",
+     "2026-12-24T08:31+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Milan Top News: pronta l'offerta per Tiago Gabriel, nodo Singo-Endrick e l'idea Kovačić subito",
+     "trattativa",
+     "2026-12-24T13:45+00:00"
+    ],
+    [
+     "Il Milanista",
+     "Il Milan rompe gli indugi per Tiago Gabriel: pronta una prima offerta, ma il Lecce chiede di più",
+     "trattativa",
+     "2026-12-24T14:28+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Lecce, Tiago Gabriel e il Milan: perché il contratto pesa più delle cifre",
+     "trattativa",
+     "2026-12-24T19:55+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Yildiz",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "voce",
+   "testo": "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
+   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlFfdG8tN0d2RmdCN29MQ3dqemlNZ1kzWjVMU2l4ck8wYzV4Rk56SEhzQ19GcFFNak5uWU14RFBfVm1nUVBXVWhoc2ZOblRQeThlbFJPOXc0bDhwcm5VZHMyblJCdDhFb3F2aEFDc2xmZTh5bXV1X1VCTjRZLXBQS0ZKeThBcWxVWVkxQ3FfekVxMEpxbnMwZDFvVl9mM1JzR0xOSTRB?oc=5",
+   "sito": "DiariodelWeb.it",
+   "data": "24/12",
+   "iso": "2026-12-24T19:55+00:00",
+   "fid": 6434,
+   "nf": 6,
+   "f": [
+    [
+     "Top Scommesse",
+     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
+     "trattativa",
+     "2026-12-23T13:04+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
+     "voce",
+     "2026-12-23T16:10+00:00"
+    ],
+    [
+     "Calciomercato.it",
+     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
+     "voce",
+     "2026-12-23T18:02+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Yildiz-PSG, sondaggio per il talento della Juventus",
+     "voce",
+     "2026-12-23T19:05+00:00"
+    ],
+    [
+     "Sisal",
+     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
+     "voce",
+     "2026-12-24T10:45+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
+     "voce",
+     "2026-12-24T19:55+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Aboukhlal",
+   "club": "torino",
+   "verso": "cremonese",
+   "stato": "voce",
+   "testo": "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
+   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR052SjBqT25iTUNjQ3pGdDBoOUdLYmtsQkpwbF84bWRVRVRwaDFEazNQQlhVTjZKTDBKajVZdVNad0R2bVJNdVVBM19nTGMwUW8wa1pzM1ZTUVRwemozSldjZkNRUzQ4cDU3amNJTU1FMmt0dGgwSnhSS0huNzRpZXVvVjJWbkpleDVEbWF3bEhrRnRIdzdCYjhqQkZWSWZrWFdfZzRocURXZw?oc=5",
+   "sito": "gazzettaGranata",
+   "data": "24/12",
+   "iso": "2026-12-24T09:20+00:00",
+   "fid": 7183,
+   "nf": 2,
+   "f": [
+    [
+     "Cuore Toro",
+     "Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese",
+     "voce",
+     "2026-12-24T09:00+00:00"
+    ],
+    [
+     "gazzettaGranata",
+     "Calciomercato Torino: Aboukhlal verso l’addio, piace Barbieri della Cremonese",
+     "voce",
+     "2026-12-24T09:20+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "McTominay",
+   "club": "napoli",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "Rinnovo McTominay, servirebbero 6 milioni netti a stagione. E l’ipotesi del bonus alla firma",
+   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2FiR2Jka3B2bjRWd2tFelR3T3Z0VE5pYTRkQndDVm5CbTBvdzlSSldDYzFxWWxoR1UtSXdhMWdMdUhxUG9BZFpuN0syT1N6cTFDU21UTTlzUTc5RlYwYXF3dkNYWW1JclhnU2NPeXVmc3dMOU1fdWZuNTZvb0phTkZkMVRPVFRTdndQMVBZcDhiT3VRZjJzUg?oc=5",
+   "sito": "MondoNapoli",
+   "data": "24/12",
+   "iso": "2026-12-24T15:56+00:00",
+   "fid": 4777,
+   "nf": 1,
+   "f": [
+    [
+     "MondoNapoli",
+     "McTominay, per il rinnovo servirebbero 6 milioni netti più un bonus alla firma",
+     "rinnovo",
+     "2026-12-24T15:56+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Rinnovo McTominay, servirebbero 6 milioni netti a stagione. E l’ipotesi del bonus alla firma",
+     "rinnovo",
+     "2026-12-24T15:56+00:00"
     ]
    ],
    "auto": true
@@ -10747,10 +10753,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
-    ],
-    [
      "Fantamagazine",
      "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
@@ -10769,6 +10771,10 @@
     [
      "StadioSport.it",
      "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+    ],
+    [
+     "Tribuna.com",
+     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
     ]
    ],
    "nf": 6,
@@ -10855,10 +10861,6 @@
    "d": "2026-12-24T22:15+00:00",
    "f": [
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
     ],
@@ -10877,9 +10879,13 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
