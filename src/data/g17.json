@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T14:52:08+01:00",
+ "aggiornato": "2026-12-25T15:05:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10947,6 +10947,20 @@
    "k0": "out",
    "dc": 1
   },
+  "esposito|sassuolo": {
+   "k": "ok",
+   "t": "Una settimana per ritrovare energie: col Sassuolo può tornare titolare Esposito",
+   "s": "L'Interista",
+   "d": "2026-12-24T15:00+00:00",
+   "f": [
+    [
+     "L'Interista",
+     "Una settimana per ritrovare energie: col Sassuolo può tornare titolare Esposito"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
+  },
   "gabbia|milan": {
    "k": "ok",
    "t": "Infortunati Milan, quando rientrano Rabiot e Gabbia nel calendario di gennaio",
@@ -10980,31 +10994,31 @@
    "d": "2026-12-25T12:30+00:00",
    "f": [
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
      "Napoli Magazine",
      "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
     [
      "Milan News",
      "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
