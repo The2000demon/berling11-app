@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T02:32:31+01:00",
+ "aggiornato": "2026-12-25T02:46:20+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10747,10 +10747,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
-    ],
-    [
      "Fantamagazine",
      "Dimarco verso il forfait: i tempi di recupero e i sostituti nell'Inter"
     ],
@@ -10769,6 +10765,10 @@
     [
      "StadioSport.it",
      "Inter, Chivu furioso: campo disastroso, Dimarco ko"
+    ],
+    [
+     "Tribuna.com",
+     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
     ]
    ],
    "nf": 6,
@@ -10850,9 +10850,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, allarme in difesa: caccia al sostituto di Gila",
-   "s": "Barzacom",
-   "d": "2026-12-24T22:15+00:00",
+   "t": "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila",
+   "s": "Romanews.eu",
+   "d": "2026-12-24T08:15+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -11077,11 +11077,15 @@
   "nzola|cagliari": {
    "k": "dub",
    "t": "Nzola tra gol e stop fisici: Cagliari vigile sul mercato",
-   "s": "www.cagliaricalcio-news.it",
+   "s": "https://www.cagliaricalcio-news.it/",
    "d": "2026-12-24T19:36+00:00",
    "f": [
     [
      "www.cagliaricalcio-news.it",
+     "Nzola tra gol e stop fisici: Cagliari vigile sul mercato"
+    ],
+    [
+     "https://www.cagliaricalcio-news.it/",
      "Nzola tra gol e stop fisici: Cagliari vigile sul mercato"
     ]
    ],
