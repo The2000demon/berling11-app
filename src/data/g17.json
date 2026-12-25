@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T16:15:03+01:00",
+ "aggiornato": "2026-12-25T16:28:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10932,24 +10932,6 @@
    "nf": 5,
    "k0": "dub"
   },
-  "doekhi|lazio": {
-   "k": "dub",
-   "t": "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida",
-   "s": "Tu Futbolero",
-   "d": "2026-12-23T15:15+00:00",
-   "f": [
-    [
-     "La Lazio Siamo Noi",
-     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
-    ],
-    [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
-    ]
-   ],
-   "nf": 2,
-   "k0": "dub"
-  },
   "esposito|sassuolo": {
    "k": "ok",
    "t": "Una settimana per ritrovare energie: col Sassuolo può tornare titolare Esposito",
@@ -10997,31 +10979,31 @@
    "d": "2026-12-25T12:30+00:00",
    "f": [
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
      "Napoli Magazine",
      "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
     [
      "Milan News",
      "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -11332,40 +11314,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "taylor|lazio": {
-   "k": "dub",
-   "t": "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida",
-   "s": "Tu Futbolero",
-   "d": "2026-12-23T15:15+00:00",
-   "f": [
-    [
-     "Sisal",
-     "Lazio, infortunio per Taylor in Supercoppa: le sue condizioni e quando torna"
-    ],
-    [
-     "FantaMaster",
-     "Lazio, infortunio Taylor: è arrivato il primo verdetto"
-    ],
-    [
-     "SNAI sportnews",
-     "Lazio, infortunio Taylor: le sue condizioni e quando rientra"
-    ],
-    [
-     "La Lazio Siamo Noi",
-     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
-    ],
-    [
-     "Lazio News 24",
-     "Infortunio Taylor, la Lazio trattiene il fiato dopo la Supercoppa: cosa è successo e quando si saprà"
-    ],
-    [
-     "Tu Futbolero",
-     "Fiorentina-Lazio: Doekhi e Taylor in dubbio per la sfida"
-    ]
-   ],
-   "nf": 5,
-   "k0": "dub"
   },
   "thuram|juventus": {
    "k": "dub",
