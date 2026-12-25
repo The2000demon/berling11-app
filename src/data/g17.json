@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T08:49:33+01:00",
+ "aggiornato": "2026-12-25T09:03:20+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10759,10 +10759,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
-    ],
-    [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «COSA FILTRA SULLO STOP DI DIMARCO? LE PRIME INDISCREZIONI SUL TERZINO DELL'I"
     ],
@@ -10781,6 +10777,10 @@
     [
      "Calciomercato.it",
      "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
     ]
    ],
    "nf": 6,
@@ -10867,10 +10867,6 @@
    "d": "2026-12-24T22:15+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
      "Barzacom",
      "Milan, allarme in difesa: caccia al sostituto di Gila"
     ],
@@ -10889,9 +10885,13 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -11206,6 +11206,20 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "sarr|juventus": {
+   "k": "dub",
+   "t": "Verso la Samp: Suslov out, in dubbio Sarr, Le Borgne ed Ekuban",
+   "s": "Calcio Hellas",
+   "d": "2026-12-23T10:25+00:00",
+   "f": [
+    [
+     "Calcio Hellas",
+     "Verso la Samp: Suslov out, in dubbio Sarr, Le Borgne ed Ekuban"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "taylor|lazio": {
    "k": "dub",
