@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T13:27:53+01:00",
+ "aggiornato": "2026-12-25T13:43:05+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8584,28 +8584,6 @@
    "auto": true
   },
   {
-   "chi": "Mastantuono",
-   "club": "fiorentina",
-   "verso": "Real Madrid",
-   "stato": "voce",
-   "testo": "Scoppia il caso Mastantuono: contatti tra Fiorentina e Real Madrid, addio anticipato",
-   "fonte": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSlhJamtjMEphTl9rdWhHS08xRVZpbld5NkhORzlLVzY1VmdmaGgwZ2s2V2U2QWZuYmFCRGh6akpnNzQ1RkR6cWI2SjdpWmVWVzFmZU5iZmhyOUdONlRuT1VvMWRpUXRfWmU1NjlpLWx0c3NDVGVWZFVNRVBOU3Z0RGtuVDJQb3VVWE84R3ZuYnpraXIwUFI3eTJ3QzNjTHNIbDVpOHBSNkRhTl9ldk8wX3NoejRmUy1LdjVneDdZekFaUkdnUy03MklxOGFmSGNsdUVtT3JTbHFqUkN5eFhtYzJlRFlwT0haMGt1OU1Sdld0cHAx?oc=5",
-   "sito": "Football Addict",
-   "data": "23/12",
-   "iso": "2026-12-23T20:08+00:00",
-   "fid": 7078,
-   "nf": 1,
-   "f": [
-    [
-     "Football Addict",
-     "Scoppia il caso Mastantuono: contatti tra Fiorentina e Real Madrid, addio anticipato",
-     "trattativa",
-     "2026-12-23T20:08+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Zhegrova",
    "club": "juventus",
    "verso": "Besiktas",
@@ -8833,70 +8811,6 @@
      "L'Atalanta apre alla cessione di Scamacca e il Milan ci pensa: costi, tempistiche e la concorrenza in Serie A",
      "voce",
      "2026-12-24T07:25+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
-   "fonte": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUEVaNFAyTW1uQUlGLUlOTE4xNXBJSEVxd3p6MDJIZjVMQndlb2ZiN0FSbHExVllxNTlGVEFnaEI3dWp6N01oeXdKQ1dKelRRTFVJVUpFNE96bGVvUkowazd0Y2had2QtM3BOV3FTYWVUWF96NzRjbU9iX3ZGWWUtVXNaWU9mZzgyQ0VReQ?oc=5",
-   "sito": "Calcio News 24",
-   "data": "24/12",
-   "iso": "2026-12-24T11:15+00:00",
-   "fid": 2517,
-   "nf": 6,
-   "f": [
-    [
-     "News-Sports",
-     "Calciomercato Napoli, De Bruyne ai Saluti, è Fatta con il PSV! Ecco Quanto Incasseranno gli Azzurri",
-     "trattativa",
-     "2026-12-21T16:22+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli, De Bruyne verso il PSV: Romano parla di via libera a gennaio e accordo ai dettagli",
-     "trattativa",
-     "2026-12-21T18:41+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne-PSV, ci siamo! Dal Belgio: l'obiettivo è il ritiro di Marbella, le cifre dell'affare",
-     "trattativa",
-     "2026-12-22T14:10+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
-     "trattativa",
-     "2026-12-22T15:23+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
-     "trattativa",
-     "2026-12-22T20:51+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "De Bruyne, il PSV lo vuole per il 2 gennaio. Affare ai dettagli, quanto incassa il Napoli",
-     "trattativa",
-     "2026-12-23T12:30+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
-     "trattativa",
-     "2026-12-23T20:06+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
-     "trattativa",
-     "2026-12-24T11:15+00:00"
     ]
    ],
    "auto": true
@@ -9314,70 +9228,6 @@
    "auto": true
   },
   {
-   "chi": "Calhanoglu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
-   "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWZSaV9CUkFlWkRpb3Q5eHhGTmpOSFNoNGJ3X3FxNS12b1ZaZ3FybEF2bGpYYTVMMVpPa1hNYUFXMHI1REpDdEFFZWllSy01WWNyOVhOMzlsclUyUXYtb09oWXh1dDJiZmkzOG1LZE5EQkMxZVJUeExBX0VpS3BIblhZX0l5WVV0UW1GZmx3aEdDT2kxVWJ2S1hGOC1Ib2ZJRkVOOUhyZUJrUWJ0dVY5SG1rdTAtcHZKb1dwa0oxVDZSMW0tVjNObWJOVXU?oc=5",
-   "sito": "Sportal.it",
-   "data": "24/12",
-   "iso": "2026-12-24T16:28+00:00",
-   "fid": 2194,
-   "nf": 5,
-   "f": [
-    [
-     "Lottomatica.Sport",
-     "Inter, rinnovo di Calhanoglu sempre più vicino: due incontri con l'agente, si lavora alla fumata bianca",
-     "rinnovo",
-     "2026-12-22T11:10+00:00"
-    ],
-    [
-     "Inter News 24",
-     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
-     "rinnovo",
-     "2026-12-23T19:09+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
-     "rinnovo",
-     "2026-12-24T05:31+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
-     "rinnovo",
-     "2026-12-24T12:01+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Sportal.it",
-     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
-     "rinnovo",
-     "2026-12-24T16:28+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scamacca",
    "club": "atalanta",
    "verso": "roma",
@@ -9435,74 +9285,6 @@
      "Calciomercato, Scamacca in uscita dall’Atalanta: il Napoli è sempre interessato (Romano)",
      "voce",
      "2026-12-24T11:49+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0NtRFZaeGt5M0NSYUtIbkNGMHFiRGY0Z1NYdVROQUFTck5yU0toXzZjNnBZbFVCLVFBbW1nNlpYRkFNbHVGWGdrUUpyQkJNN2xYN25lTEVDc1k3eXhUMWJNNXFiN0ZvdzBoeFBFYzI4RjFYNnBfallvTXVkX1RaYklsY0I2eWVwNkk4R2pWbkVoT2RFMTRGOTRSVGwwak5fbFFuRi1yVXl6R1ND?oc=5",
-   "sito": "Bottadiculo",
-   "data": "24/12",
-   "iso": "2026-12-24T17:53+00:00",
-   "fid": 536,
-   "nf": 2,
-   "f": [
-    [
-     "AreaNapoli",
-     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
-     "voce",
-     "2026-12-24T07:28+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
-     "voce",
-     "2026-12-24T12:45+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Politano nel mirino del Besiktas: offerta fino al 2029",
-     "trattativa",
-     "2026-12-24T14:22+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-     "trattativa",
-     "2026-12-24T17:53+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Cambiaghi",
-   "club": "bologna",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb19sbWhrc2tYSFZJR1J6WXpUMjB6X3c3aS1tWFotY2ZTaVo3dTJvaGNfdkNzMkwzOFprUGtfaDg4RVYzS29RT292NE5wNXpjcWpNSlUxVEJlVEdOY3RRT2pnclVZbDl2SUh6Slh0NTE0dXVkOWYzay1xNXdVdHJGTGVfMXZOV3ZRaDVUbGZQNHV1N25xVzFMNUVnbWd3RU5FMGJn?oc=5",
-   "sito": "Notizie Napoli Calcio",
-   "data": "24/12",
-   "iso": "2026-12-24T20:22+00:00",
-   "fid": 4436,
-   "nf": 2,
-   "f": [
-    [
-     "Vu Nere Bologna",
-     "Calciomercato Bologna, il Napoli punta Cambiaghi: contatti con gli agenti, i rossoblù chiedono almeno 25 milioni",
-     "trattativa",
-     "2026-12-24T14:10+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
-     "trattativa",
-     "2026-12-24T20:22+00:00"
     ]
    ],
    "auto": true
@@ -10189,6 +9971,270 @@
      "Calciomercato Cagliari, rispunta l'idea Colpani per gennaio",
      "voce",
      "2026-12-25T09:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne verso il PSV: sarebbero offerti 5 milioni, il Napoli ne chiederebbe 7",
+   "fonte": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcjNBbFlNRjFFcERTcFBmZ2U4UXdPZDR4ZXBfZWNWVkNzSzVITUtVTVpxWm1GUjdMRDVUNVFyeFNtNmVObDRrYjYyZFRYU0c0c0FuQ0I5dmlIdEs0Tmg3RV9GN1lIWk9UZGk2ZURWQU8tTlM2clhRRGtWVXFSbGtpUjZTWGRCWVhsYVY1d3pDNlRKMTA5VEc1VXBR?oc=5",
+   "sito": "MondoNapoli",
+   "data": "24/12",
+   "iso": "2026-12-24T21:38+00:00",
+   "fid": 2517,
+   "nf": 5,
+   "f": [
+    [
+     "MondoNapoli",
+     "Napoli, De Bruyne verso il PSV: Romano parla di via libera a gennaio e accordo ai dettagli",
+     "trattativa",
+     "2026-12-21T18:41+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, ci siamo! Dal Belgio: l'obiettivo è il ritiro di Marbella, le cifre dell'affare",
+     "trattativa",
+     "2026-12-22T14:10+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
+     "trattativa",
+     "2026-12-22T15:23+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
+     "trattativa",
+     "2026-12-22T20:51+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne, il PSV lo vuole per il 2 gennaio. Affare ai dettagli, quanto incassa il Napoli",
+     "trattativa",
+     "2026-12-23T12:30+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
+     "trattativa",
+     "2026-12-23T20:06+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
+     "trattativa",
+     "2026-12-24T11:15+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne verso il PSV: sarebbero offerti 5 milioni, il Napoli ne chiederebbe 7",
+     "trattativa",
+     "2026-12-24T21:38+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Calhanoglu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
+   "fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLThnUTZwY1p4YVV4YW03Rk0yQlc5NW9jWDFmNV9FRDA0NXZzN2Y5U2RMenZnMW9BTThmNDEwcGFraEdJdFhrWDE2LTBXbVFSdDdrZkpZb180Q2RnXzNqSVYxTTNvblNsbHRMUG5Ea01hRjBRbE9sOXVMRkJGNkppaXRhRmVMakxqbVdzZzZ3SHZXMzFzZVpRWkxQN2JQSEI3bGJfMWFpZlViR0NYb1R1NTB6ckRNS0s5ZlJSVQ?oc=5",
+   "sito": "CalcioStyle",
+   "data": "25/12",
+   "iso": "2026-12-25T11:00+00:00",
+   "fid": 2194,
+   "nf": 5,
+   "f": [
+    [
+     "Inter News 24",
+     "L’Inter accelera sui rinnovi. Calhanoglu il primo, poi verranno chiusi altri tre dossier",
+     "rinnovo",
+     "2026-12-23T19:09+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu rinnova con l'Inter: intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Rinnovo di Calhanoglu all’Inter: due incontri già fatti, intesa sempre più vicina",
+     "rinnovo",
+     "2026-12-24T05:31+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Calhanoglu sempre più vicino al rinnovo con l’Inter: le cifre dell’accordo",
+     "rinnovo",
+     "2026-12-24T12:01+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoğlu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
+     "rinnovo",
+     "2026-12-24T14:12+00:00"
+    ],
+    [
+     "Sportal.it",
+     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
+     "rinnovo",
+     "2026-12-24T16:28+00:00"
+    ],
+    [
+     "CalcioStyle",
+     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
+     "rinnovo",
+     "2026-12-25T11:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0NtRFZaeGt5M0NSYUtIbkNGMHFiRGY0Z1NYdVROQUFTck5yU0toXzZjNnBZbFVCLVFBbW1nNlpYRkFNbHVGWGdrUUpyQkJNN2xYN25lTEVDc1k3eXhUMWJNNXFiN0ZvdzBoeFBFYzI4RjFYNnBfallvTXVkX1RaYklsY0I2eWVwNkk4R2pWbkVoT2RFMTRGOTRSVGwwak5fbFFuRi1yVXl6R1ND?oc=5",
+   "sito": "Bottadiculo",
+   "data": "24/12",
+   "iso": "2026-12-24T17:53+00:00",
+   "fid": 536,
+   "nf": 2,
+   "f": [
+    [
+     "AreaNapoli",
+     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
+     "voce",
+     "2026-12-24T07:28+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
+     "voce",
+     "2026-12-24T12:45+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Politano nel mirino del Besiktas: offerta fino al 2029",
+     "trattativa",
+     "2026-12-24T14:22+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+     "trattativa",
+     "2026-12-24T17:53+00:00"
+    ],
+    [
+     "GoldBetlive",
+     "Calciomercato, Politano è finito nel mirino del Besiktas: l’offerta per il Napoli",
+     "voce",
+     "2026-12-24T18:29+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, tentazione Besiktas? Schira: \"Contratto fino al 2029 e stipendio più alto\"",
+     "voce",
+     "2026-12-25T09:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cambiaghi",
+   "club": "bologna",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb19sbWhrc2tYSFZJR1J6WXpUMjB6X3c3aS1tWFotY2ZTaVo3dTJvaGNfdkNzMkwzOFprUGtfaDg4RVYzS29RT292NE5wNXpjcWpNSlUxVEJlVEdOY3RRT2pnclVZbDl2SUh6Slh0NTE0dXVkOWYzay1xNXdVdHJGTGVfMXZOV3ZRaDVUbGZQNHV1N25xVzFMNUVnbWd3RU5FMGJn?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "24/12",
+   "iso": "2026-12-24T20:22+00:00",
+   "fid": 4436,
+   "nf": 2,
+   "f": [
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, il Napoli punta Cambiaghi: contatti con gli agenti, i rossoblù chiedono almeno 25 milioni",
+     "trattativa",
+     "2026-12-24T14:10+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Napoli su Cambiaghi, contatti avviati: il Bologna chiede 25 milioni",
+     "trattativa",
+     "2026-12-24T20:22+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Calciomercato Napoli, occhi su Cambiaghi: la posizione del Bologna e del giocatore",
+     "voce",
+     "2026-12-24T23:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mastantuono",
+   "club": "fiorentina",
+   "verso": "Real Madrid",
+   "stato": "trattativa",
+   "testo": "Fiorentina, prestito di Mastantuono in bilico: contatti con il Real Madrid",
+   "fonte": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOUkwNE5rbWxOWXFDeVF3TmkyNl9tSnVpcjB0UHZXZnpZbXlYbTZuaU9nTWJOb0tldXZTRzFLa1p4Ti1NLXJFRjhoYUFzY2MxakFSTDJsdzMyRFVlLW1kbmd6RzlVcl93SVBJa2NldUZLelllWGloMlhwWkJqbHA3eGxQX0lsWnFJR2k0a2JMUlpPU3I0U2U5S0JsREdRN25pV3c?oc=5",
+   "sito": "Bottadiculo",
+   "data": "24/12",
+   "iso": "2026-12-24T15:43+00:00",
+   "fid": 7078,
+   "nf": 2,
+   "f": [
+    [
+     "Football Addict",
+     "Scoppia il caso Mastantuono: contatti tra Fiorentina e Real Madrid, addio anticipato",
+     "trattativa",
+     "2026-12-23T20:08+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Fiorentina, prestito di Mastantuono in bilico: contatti con il Real Madrid",
+     "trattativa",
+     "2026-12-24T15:43+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Konè M.",
+   "club": "roma",
+   "verso": "Real Madrid",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, Mourinho punta Koné: il Real Madrid pensa al francese, ma D'Amico non vuole cederlo",
+   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamJwZjc2aW1XNjBSUnpuTTZsYzI5OXBRTm05aFN2cnJQZ3Fwd1JPcWg5YnZRT1pmdUZVZ3BmNTV6Y0Nld0tiYzhSSVM4TGJMamU5b3p5Zlp6WXRQU3BiWUdRQk1qT2cxVEZiSDVhYm1Od3R4YTladi1GWkpnenpOOUJ2NWROMG1TV0ZycmlPZGlERmFwTEFSaTh5NGdScWtUY2J3R3BvNFRNTmJCRVR2R3FTcXNLT2lMYU0wbTMyR0tCc21odFE?oc=5",
+   "sito": "SoloLaRoma",
+   "data": "25/12",
+   "iso": "2026-12-25T10:21+00:00",
+   "fid": 5589,
+   "nf": 1,
+   "f": [
+    [
+     "SoloLaRoma",
+     "Calciomercato Roma, Mourinho punta Koné: il Real Madrid pensa al francese, ma D'Amico non vuole cederlo",
+     "voce",
+     "2026-12-25T10:21+00:00"
     ]
    ],
    "auto": true
@@ -10943,26 +10989,10 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»",
-   "s": "Tu Futbolero",
-   "d": "2026-12-25T08:54+00:00",
+   "t": "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del difensore spagnolo",
+   "s": "Milan News 24",
+   "d": "2026-12-25T12:30+00:00",
    "f": [
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
     [
      "Napoli Magazine",
      "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
@@ -10970,9 +11000,25 @@
     [
      "Milan News",
      "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
