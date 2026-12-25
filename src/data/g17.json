@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-25T10:12:50+01:00",
+ "aggiornato": "2026-12-25T10:28:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8742,52 +8742,6 @@
    "auto": true
   },
   {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSzBTaHVFMXJ4WWh1aFA3SWRnaUJVQUhZOGMxNlFiWkNPSm8yQ2ZtOG1JZlh5UVdpZEVzT2R4V2x5dmsyZ2N5QjA4M3Jvb0dIUTl5SzFlR0NMMFV1QVl5UjVuakZBMjRTRDZTdFhqbV9BWWttZGxkT0hDV2VxRFFSWEpqamZDY0QzVGUyVi1PMEJDWWFwY0x3azBJSkstZEVXNXlUWElmQXZpa0dvWE5scGhubFlUZkxJVFJyenVGc0h0NzJBaGpDeVZqSQ?oc=5",
-   "sito": "Gonfia la Rete",
-   "data": "23/12",
-   "iso": "2026-12-23T13:40+00:00",
-   "fid": 4409,
-   "nf": 2,
-   "f": [
-    [
-     "Gianluca Di Marzio",
-     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
-     "voce",
-     "2026-12-21T11:46+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Il Mio Napoli",
-     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
-     "voce",
-     "2026-12-21T22:06+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:07+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scalvini",
    "club": "atalanta",
    "verso": "rinnovo",
@@ -9604,28 +9558,6 @@
    "auto": true
   },
   {
-   "chi": "Moreira",
-   "club": "milan",
-   "verso": "roma",
-   "stato": "voce",
-   "testo": "Retroscena Moreira: la Roma è stata la prima a provarci con un'offerta da 30-35 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTDVMYXdUdjQtbVNwdkI3dzRZekl1YTVQbkRHTXcySF81ejdsNnVXeWwzaXU1a2RYZHdKZjVfcXBvbE54N1FuRzU3OTNXdDN0R2gtblIxM053NmU4LWdBelktOUliX1YzNUNjLTVlRDBtWjJSMVRPUkI4R0Y5cjZzc1ppdlNHMktCb1ZVdTZlZnNTU0l6Nm42akVpaGJ6RzlwVUhkVEdUb0xjMllINEpnYWlzcw?oc=5",
-   "sito": "LaRoma24",
-   "data": "24/12",
-   "iso": "2026-12-24T18:04+00:00",
-   "fid": 6372,
-   "nf": 1,
-   "f": [
-    [
-     "LaRoma24",
-     "Retroscena Moreira: la Roma è stata la prima a provarci con un'offerta da 30-35 milioni",
-     "trattativa",
-     "2026-12-24T18:04+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Lucca",
    "club": "napoli",
    "verso": "cagliari",
@@ -9641,70 +9573,6 @@
     [
      "Tutto Cagliari",
      "Stefano Lai sui contatti tra Cagliari e Napoli per Lucca. \"Il problema è l'ingaggio\"",
-     "trattativa",
-     "2026-12-24T20:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
-   "fonte": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1QyQjlwY0t1MXY1QzBRVE5TellSa2ZyTG5QckZmamFTdlRNQTltSnA4VHhaMGo4M08zOVB2WUYxQTJ6VnBoZ2xtVG13Rnk2UUtmLVZydk9QQTh5clY3cmp0OFNJQk9saWNnWEdCWlAyMmRKVDdRZ1M5Sk5EUFJPYklmeDBnQ1J5aGtzSm00LWhqa2RkdU92X2lWOW0wYWlsbC1QYkRvcG45cjlRRGdORDlqSDhjY3J5?oc=5",
-   "sito": "Tutto Napoli",
-   "data": "24/12",
-   "iso": "2026-12-24T20:45+00:00",
-   "fid": 6215,
-   "nf": 5,
-   "f": [
-    [
-     "Notizie Napoli Calcio",
-     "Lucca verso il Genoa: formula del prestito e risparmio Napoli",
-     "trattativa",
-     "2026-12-23T14:27+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, Lucca verso il Genoa: addio a gennaio, ma il Grifone non ha ancora chiuso",
-     "trattativa",
-     "2026-12-23T17:26+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, Lucca verso il Genoa: prestito secco fino a giugno e ritorno in estate",
-     "trattativa",
-     "2026-12-23T19:38+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Lucca ha intensificato i contatti con il Genoa, club in pole position per accoglierlo",
-     "trattativa",
-     "2026-12-24T09:15+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli, Lucca verso il Genoa: contatti intensificati per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T09:33+00:00"
-    ],
-    [
-     "Genoa Oggi",
-     "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
-     "trattativa",
-     "2026-12-24T11:21+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T20:25+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
      "trattativa",
      "2026-12-24T20:45+00:00"
     ]
@@ -10089,6 +9957,238 @@
      "Sondaggio del Manchester United per Bremer, la Juventus dice no: il brasiliano è fondamentale per Spalletti",
      "voce",
      "2026-12-25T05:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnh6bG9RX3FPTXFlNVVyWjV0ajF6WXJaVEZCR2VySTBLSEotRTJhVEtLeUlCWXhVaDVqTkRDbTgxYTBmbjUwVWo1eUFMaWlEcFREdEZUQlJOSlpBTEE0Z0p1QnZ0NFRXM1BfeHJXV0toNDgzU3lxWFhsV2pCMmxmODlEdVNtNmg1NHhvR3RiZmk3Ul83M3M4bFVtM2tvQXhCbk1BTS1Bd0dNWndaZGphRFJmYl81TE9YbWlLanRIRkZhRVHSAcgBQVVfeXFMTl8tWGtpRDZhTk01dEJiYWZNTUoydU5Qd0w4Z1FfcWtWaWMxZjFDOG1JLTF5YXY0ZGx4ZkFpQmYwUjZsM0tYVllKOUpmTk8zZVZFSFNzMm1BdDNmeVd6QzRQazI5RnVXX1dvYTdkQ2RGYkhQYWJoY3U5WU11bDRhTkZmcVVheGVHbG40TVgzNFlBTTZHUEVZOHBKc1l1U2MyVzcxR0pOaXE2RGdXMGFfMlREajNleFNxU1JaMmFNdnhJRk5pbWlWNlk?oc=5",
+   "sito": "Calcio Napoli 1926",
+   "data": "25/12",
+   "iso": "2026-12-25T09:00+00:00",
+   "fid": 6215,
+   "nf": 6,
+   "f": [
+    [
+     "CalcioNapoli24",
+     "Lucca ha intensificato i contatti con il Genoa, club in pole position per accoglierlo",
+     "trattativa",
+     "2026-12-24T09:15+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Napoli, Lucca verso il Genoa: contatti intensificati per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T09:33+00:00"
+    ],
+    [
+     "Genoa Oggi",
+     "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
+     "trattativa",
+     "2026-12-24T11:21+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T20:25+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
+     "trattativa",
+     "2026-12-24T20:45+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
+     "trattativa",
+     "2026-12-25T07:09+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
+     "trattativa",
+     "2026-12-25T08:20+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
+     "trattativa",
+     "2026-12-25T09:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "sfumata",
+   "testo": "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
+   "fonte": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMEg5S1MxbGhVVDc1Q0tLYV9wamNOUDZlZHRiczI4US1QcHVKTFBmYS13ZUFKOGFpOHdaV19MNV9lSEtDTzNCNllHN2NxQUVxamxQUlo0cmdnU3JpNGVINUJtX1JsaDFhUUJubTl6ZGZTanlhZVVhYzNIMkpVMk43RTlSazhkLVNGbXZSaDNQdVJkQ2JNUzhGc1ZLLUc4VGRWUnFFZmNrWUliYkpXcTh3Ry1yOUF4dzZXZmU4WGV2OXBVMFZpZVBEOG9tWk94SEdqaWtFemhwZlg5cDkyVjdV?oc=5",
+   "sito": "AreaNapoli",
+   "data": "25/12",
+   "iso": "2026-12-25T08:44+00:00",
+   "fid": 4409,
+   "nf": 2,
+   "f": [
+    [
+     "Gianluca Di Marzio",
+     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
+     "voce",
+     "2026-12-21T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
+     "trattativa",
+     "2026-12-21T12:46+00:00"
+    ],
+    [
+     "Il Mio Napoli",
+     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
+     "voce",
+     "2026-12-21T22:06+00:00"
+    ],
+    [
+     "Gonfia la Rete",
+     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+     "trattativa",
+     "2026-12-23T13:40+00:00"
+    ],
+    [
+     "Napoli ZON",
+     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
+     "smentita",
+     "2026-12-23T22:07+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
+     "sfumata",
+     "2026-12-25T08:44+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Moreira",
+   "club": "milan",
+   "verso": "roma",
+   "stato": "trattativa",
+   "testo": "Calciomercato Roma, retroscena Moreira: offerti fino a 35 milioni, poi il Milan ha rilanciato fino a 65",
+   "fonte": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXlKWC16VDNWWlR3NV8wMmRkUXFPSUhDOFU1UFBFRmd4NW94SWRlMEpyQ1ctemZxd3F6ZVRaQXM3UG5mcUFkNk5RbEhob2xwMzBaRFNGRm5HRFYwYmFsZm1NQ2t6Tlhxei1wb19td1pCTnRSSlBDSzBHaXViWjFuZFhaN1ZPVjRYUzUyNk10TzkzcFhrblphVW9WT3pFV0JzSnpMT0RaN095X21hS1lpZlRlZTl6QUhQd1pOWHBpaV9RdVFsc1hwci1nVDl0b0FOUndYTw?oc=5",
+   "sito": "Rivista LA ROMA",
+   "data": "25/12",
+   "iso": "2026-12-25T08:52+00:00",
+   "fid": 6372,
+   "nf": 2,
+   "f": [
+    [
+     "LaRoma24",
+     "Retroscena Moreira: la Roma è stata la prima a provarci con un'offerta da 30-35 milioni",
+     "trattativa",
+     "2026-12-24T18:04+00:00"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Calciomercato Roma, retroscena Moreira: offerti fino a 35 milioni, poi il Milan ha rilanciato fino a 65",
+     "trattativa",
+     "2026-12-25T08:52+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "lazio",
+   "stato": "voce",
+   "testo": "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUtWRHBWbFRXNU42aHFCaWJLaEN6VUc5SzhXLTVSQk9td1lId1ZmS2J1MlF4bGVPZkR2cEVBMTJPZHBpazlhUHYwRzBGckxuVXBMNVI5ci1XUHlzSmlVNVRaSE9HUmxYdFd0aElPM2ZPVTM3Wl9IZ2xMb3dTcEdpc3J0dHJIYWpWWEFkcmxqbFk2eXVnZzlIakExX2JFUXJ5S0FKTGpvUDDSAa4BQVVfeXFMTnRRR1Y2U0paNXVoYXlhVDlXaXlhX3F2b1R5QzBwZHlkYkdyN3NCeVlMUlhLN21GSVdCZlAxdDVmWW5JNm55TlVWaElobmxsY1h2bEd2dlVoWndlLURLTjhJbHJ3TUpTZmsxdEdmYlpJYktYQ09IZGpmVU5mZy1qZlFiM0Z1d2psX2Nld1Q3RUV2eHpfOHR0cnRfQldMR01UTVp3UFE2QzRYSEcyMDln?oc=5",
+   "sito": "Calciomercato.it",
+   "data": "25/12",
+   "iso": "2026-12-25T08:33+00:00",
+   "fid": 5761,
+   "nf": 1,
+   "f": [
+    [
+     "Calciomercato.it",
+     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
+     "voce",
+     "2026-12-25T08:33+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Isaksen",
+   "club": "lazio",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "Isaksen corteggiato, Lotito vuole blindarlo: la Lazio preme per il rinnovo",
+   "fonte": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0X09PUHR6SjQ5UWJEdWpOOUZQSzEyRC0xODhwam5HR3ZVUlhDaFNFY3Ixd1lmTXRFa1hjTGd2RE53SFBrejVvcThKRU9hd2FRSmlKN1A4UEc2VHUxRDh4bXBrQXlaMGlhaWRMMnptN2h5RHM?oc=5",
+   "sito": "Lazionews.eu",
+   "data": "25/12",
+   "iso": "2026-12-25T08:38+00:00",
+   "fid": 6398,
+   "nf": 1,
+   "f": [
+    [
+     "Lazionews.eu",
+     "Isaksen corteggiato, Lotito vuole blindarlo: la Lazio preme per il rinnovo",
+     "rinnovo",
+     "2026-12-25T08:38+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Antov",
+   "club": "monza",
+   "verso": "cremonese",
+   "stato": "voce",
+   "testo": "Cremonese, trattativa con il Monza per il ritorno di Antov",
+   "fonte": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeXU0aXJMYmpjOUdwUFhxRkxNVnFlb0tpRHZqemI4czEtZGU1VXlSaXN4aElEMUtqekw2WG1XalBxVUphSU91S096bGdVZkhMR001X1JjMDZYRnh3YWt2cnUwYS0yYlFZSWIwMUtNa2hTcWo4cVcxV2RqTUZxeUJDMGl5c201Q2xGbVpYdHBB?oc=5",
+   "sito": "Bottadiculo",
+   "data": "25/12",
+   "iso": "2026-12-25T08:48+00:00",
+   "fid": 5399,
+   "nf": 1,
+   "f": [
+    [
+     "Bottadiculo",
+     "Cremonese, trattativa con il Monza per il ritorno di Antov",
+     "trattativa",
+     "2026-12-25T08:48+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Colpani",
+   "club": "monza",
+   "verso": "cagliari",
+   "stato": "voce",
+   "testo": "Calciomercato Cagliari, rispunta l'idea Colpani per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1RiWk1aN0MxOWZMSXVVeUNhTVNJek5lXzVKQ0N3ZEZoMHFHeXc2QnpYR19YeGdOWmtlV2V1c1U2a2xuNXFVVHZaLWRhWTAxcE9pMlVjOTdGaTZqZUdRMUFBaTdPNGw5ZG9FdW01d3ZTTWRnWVFTcktheDROUU1wY25LZHkxRkN5TTlVT2Q3ZkVrSDFxeWxGYWZVZl9hUQ?oc=5",
+   "sito": "Tutto Cagliari",
+   "data": "25/12",
+   "iso": "2026-12-25T09:15+00:00",
+   "fid": 5878,
+   "nf": 1,
+   "f": [
+    [
+     "Tutto Cagliari",
+     "Calciomercato Cagliari, rispunta l'idea Colpani per gennaio",
+     "voce",
+     "2026-12-25T09:15+00:00"
     ]
    ],
    "auto": true
@@ -10759,10 +10859,6 @@
    "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "StadioSport.it",
-     "Inter, Chivu furioso: campo disastroso, Dimarco ko"
-    ],
-    [
      "Tribuna.com",
      "Cosa filtra sullo stop di Dimarco? Le prime indiscrezioni sul terzino dell'Inter in vista del Sassuo"
     ],
@@ -10781,6 +10877,10 @@
     [
      "Passione Inter",
      "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+    ],
+    [
+     "Calciomercato.it",
+     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ]
    ],
    "nf": 6,
@@ -10868,18 +10968,6 @@
    "f": [
     [
      "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «LA CURVA SUD È CON GILA! STRISCIONE D'INCORAGGIAMENTO PER IL DIFENSORE DEL M"
-    ],
-    [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ],
     [
@@ -10889,9 +10977,21 @@
     [
      "Tu Futbolero",
      "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "hermoso|roma": {
