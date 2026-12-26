@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T19:18:03+01:00",
+ "aggiornato": "2026-12-26T20:40:36+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11448,6 +11448,20 @@
    "nf": 5,
    "k0": "dub"
   },
+  "doekhi|lazio": {
+   "k": "dub",
+   "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
+   "s": "La Lazio Siamo Noi",
+   "d": "2026-12-26T19:33+00:00",
+   "f": [
+    [
+     "La Lazio Siamo Noi",
+     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "esposito|sassuolo": {
    "k": "ok",
    "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
@@ -11776,16 +11790,20 @@
   },
   "taylor|lazio": {
    "k": "dub",
-   "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
-   "s": "Lazionews.eu",
-   "d": "2026-12-25T18:22+00:00",
+   "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
+   "s": "La Lazio Siamo Noi",
+   "d": "2026-12-26T19:33+00:00",
    "f": [
     [
      "Lazionews.eu",
      "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette"
+    ],
+    [
+     "La Lazio Siamo Noi",
+     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "thuram|juventus": {
