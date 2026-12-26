@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T01:18:23+01:00",
+ "aggiornato": "2026-12-26T01:32:17+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11069,38 +11069,26 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Inter, 70 partite saltate per infortuni: allarme fascia sinistra con Dimarco e Augusto",
-   "s": "Passione Inter",
-   "d": "2026-12-25T12:31+00:00",
+   "k": "out",
+   "t": "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?",
+   "s": "Calciomercato.it",
+   "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "Chiamarsi Bomber",
-     "Infortunio Dimarco, la decisione dell’Inter dopo il problema muscoltare accusato contro la Lazio"
-    ],
-    [
-     "L'Interista",
-     "Infortunio Dimarco: dopo Spence e C. Augusto continua l'emergenza sulle fasce"
-    ],
-    [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
-    ],
-    [
-     "L'Interista",
-     "Dimarco infortunato, la Premier su Thuram? Le top news delle 20"
-    ],
-    [
-     "FC Inter 1908",
-     "Inter, emergenza senza fine: 70 partite saltate per infortunio. Le ultime su Dimarco e Augusto"
+     "FC Inter News",
+     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
     ],
     [
      "Passione Inter",
-     "Inter, 70 partite saltate per infortuni: allarme fascia sinistra con Dimarco e Augusto"
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+    ],
+    [
+     "Calciomercato.it",
+     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 3,
+   "k0": "out"
   },
   "esposito|sassuolo": {
    "k": "ok",
@@ -11166,36 +11154,36 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco",
-   "s": "Bottadiculo",
-   "d": "2026-12-25T20:18+00:00",
+   "t": "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\"",
+   "s": "Tribuna.com",
+   "d": "2026-12-25T21:57+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
     ],
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "Milan News",
+     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ],
     [
      "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
