@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T14:24:50+01:00",
+ "aggiornato": "2026-12-26T14:40:11+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8077,28 +8077,6 @@
    "auto": true
   },
   {
-   "chi": "Nkunku",
-   "club": "milan",
-   "verso": "Lipsia",
-   "stato": "voce",
-   "testo": "Milan, Nkunku ti fa ricco! Al Lipsia è tornato bomber, i tedeschi pensano al riscatto: la trattativa",
-   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2luT19kNmltM2RMQWFOMGdvNmg1Ny1jTnFLUmFmVllMTjYweWtWZDJjeUYtQUplemVYY2g0VzBuRE5CbHl5NFRZYlJLUEozNC1ZY2x5X0hiaThOc0F1WDc4V2N2WWptQ1JqVzZWV0M0YjdwUWFpRkpET2tHcUt6c0ViYjNWTU9jM0J2Nm1nYjktRFd0Y0xiY2lkVmLSAaIBQVVfeXFMUHRuSGZkemNXcnFIdk1qWkcwcTYxaGxDUk03VGpmQkVMNW5sckpjUmpuWDdRelFDWW1pOVYxeVlWem9QLWpDME1NMGRFakwyYVpMdlN6OENZN3RKRzhreGd3dkRjRGlPeXRkR3N5Z01hN2JGQWdGWTIyMUhiRy16OVNJODBtZGkwaU9vVlVOcHlRMlFpM3M5VlJwYzcwMmt1aEl3?oc=5",
-   "sito": "La Gazzetta dello Sport",
-   "data": "22/12",
-   "iso": "2026-12-22T18:27+00:00",
-   "fid": 4728,
-   "nf": 1,
-   "f": [
-    [
-     "La Gazzetta dello Sport",
-     "Milan, Nkunku ti fa ricco! Al Lipsia è tornato bomber, i tedeschi pensano al riscatto: la trattativa",
-     "trattativa",
-     "2026-12-22T18:27+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Zaniolo",
    "club": "udinese",
    "verso": "juventus",
@@ -9030,70 +9008,6 @@
    "auto": true
   },
   {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Calciomercato Sassuolo, il Napoli accelera per Thorstvedt: previsto un contatto tra i club",
-   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMkxkd21GUVpBY25qbnFhMjlzSzJ0TFVqR255eTVTaUFJS2toVHByYkxNU01rdFM3SVpyZ2JwUWQ5Mk03WGFBVDY3emNkbk9kTGFhV3ByREFnUjZiZS1tYkd5WmxxSzNxU2RCOTZrNVdjZmJlNTdrWmhHOEtick5xMkQ5Ui1BMGVzUmpNRlI5bmhyOHZtb29WUXpJVEN2SFNUVjNLSjB4bmpfakdtUFF5LUp1anhUUUpGblpOdVYzRkRhdHN3QTduZDJn?oc=5",
-   "sito": "Sassuolo News",
-   "data": "24/12",
-   "iso": "2026-12-24T17:40+00:00",
-   "fid": 5844,
-   "nf": 6,
-   "f": [
-    [
-     "MondoNapoli",
-     "Thorstvedt al Napoli già a gennaio: per Longo accordo trovato",
-     "trattativa",
-     "2026-12-21T17:09+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Napoli-Thorstvedt, è fatta: \"Si prova ad anticipare il suo arrivo già a gennaio\"",
-     "trattativa",
-     "2026-12-21T18:37+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
-     "trattativa",
-     "2026-12-21T18:57+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
-     "trattativa",
-     "2026-12-22T19:40+00:00"
-    ],
-    [
-     "懂球帝",
-     "Napoli, offerta da 1,5 milioni al Sassuolo per Thorstvedt già a gennaio",
-     "trattativa",
-     "2026-12-22T20:02+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
-     "trattativa",
-     "2026-12-22T21:43+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
-     "trattativa",
-     "2026-12-23T17:30+00:00"
-    ],
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, il Napoli accelera per Thorstvedt: previsto un contatto tra i club",
-     "trattativa",
-     "2026-12-24T17:40+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scamacca",
    "club": "atalanta",
    "verso": "roma",
@@ -9768,34 +9682,6 @@
    "auto": true
   },
   {
-   "chi": "Zhegrova",
-   "club": "juventus",
-   "verso": "lazio",
-   "stato": "voce",
-   "testo": "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zX2V1ME9ud3lMa0xKOUhTTGNYSktnT2FmYlprWmlqTFFxZ1JOTTZCRWc5NjNYT0JUMlhwd0M4SzRHSlRpdTNRWHYyMGxEZ2hycjFDdUxKTjg1QlRMZGpfa1NCZ3Y?oc=5",
-   "sito": "Lazionews.eu",
-   "data": "25/12",
-   "iso": "2026-12-25T12:46+00:00",
-   "fid": 5761,
-   "nf": 2,
-   "f": [
-    [
-     "Calciomercato.it",
-     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
-     "voce",
-     "2026-12-25T08:33+00:00"
-    ],
-    [
-     "Lazionews.eu",
-     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
-     "voce",
-     "2026-12-25T12:46+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Ekhator",
    "club": "juventus",
    "verso": "genoa",
@@ -10082,58 +9968,6 @@
    "auto": true
   },
   {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ0NtRFZaeGt5M0NSYUtIbkNGMHFiRGY0Z1NYdVROQUFTck5yU0toXzZjNnBZbFVCLVFBbW1nNlpYRkFNbHVGWGdrUUpyQkJNN2xYN25lTEVDc1k3eXhUMWJNNXFiN0ZvdzBoeFBFYzI4RjFYNnBfallvTXVkX1RaYklsY0I2eWVwNkk4R2pWbkVoT2RFMTRGOTRSVGwwak5fbFFuRi1yVXl6R1ND?oc=5",
-   "sito": "Bottadiculo",
-   "data": "24/12",
-   "iso": "2026-12-24T17:53+00:00",
-   "fid": 536,
-   "nf": 2,
-   "f": [
-    [
-     "AreaNapoli",
-     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
-     "voce",
-     "2026-12-24T07:28+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
-     "voce",
-     "2026-12-24T12:45+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Politano nel mirino del Besiktas: offerta fino al 2029",
-     "trattativa",
-     "2026-12-24T14:22+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-     "trattativa",
-     "2026-12-24T17:53+00:00"
-    ],
-    [
-     "GoldBetlive",
-     "Calciomercato, Politano è finito nel mirino del Besiktas: l’offerta per il Napoli",
-     "voce",
-     "2026-12-24T18:29+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Politano, tentazione Besiktas? Schira: \"Contratto fino al 2029 e stipendio più alto\"",
-     "voce",
-     "2026-12-25T09:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Cambiaghi",
    "club": "bologna",
    "verso": "napoli",
@@ -10169,40 +10003,6 @@
      "Napoli, Cambiaghi resta nel mirino: il Bologna fissa il prezzo",
      "voce",
      "2026-12-25T20:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Palma",
-   "club": "udinese",
-   "verso": "milan",
-   "stato": "voce",
-   "testo": "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
-   "fonte": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT2dwTm1IcFJIV0RqZ09ib0daMDJ6RjV2eTg1dWhlb245SlJsY1hzX0tFZnFnS0FwMUVLdXE3MkowMkFGM25RQ3dUQWtTMjFMbVFlNEdxUFl6R1lnQ05WVm9wMmw4djVjMGZ5RGdkRkZEME84SkFNaHlydHhGcTVWdFdzUnBmVVRtb1g0OUM0VFByYnF0aEtsU09EOUxwcXgwSXpvMGJfSGhZQXAxSDZyZ1hBN19QaERUNDFXeTVOUVJOT1VhRGw5RHBoeDZ4ZTNTc09hbkZaLXFsYWpTWGc?oc=5",
-   "sito": "Calciomercato",
-   "data": "25/12",
-   "iso": "2026-12-25T21:37+00:00",
-   "fid": 6925,
-   "nf": 3,
-   "f": [
-    [
-     "Spazio Milan",
-     "Milan, Palma tra i difensori seguiti: c’è il sondaggio",
-     "voce",
-     "2026-12-25T19:33+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, informazioni per Matteo Palma: interesse per il difensore dell’Udinese",
-     "voce",
-     "2026-12-25T21:18+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
-     "voce",
-     "2026-12-25T21:37+00:00"
     ]
    ],
    "auto": true
@@ -10436,28 +10236,6 @@
    "auto": true
   },
   {
-   "chi": "Aurelio",
-   "club": "cagliari",
-   "verso": "Sampdoria",
-   "stato": "voce",
-   "testo": "Giuseppe Aurelio torna nel mirino della Sampdoria per gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEtKN2oxemt5Z1diVHAyZkFJdzI1RXNyLXV6SjhBZzF0cnoyOTlyUWRTa3Npcy1Db1ljS0x6UExQX21lTzV5ZnFBenFLcHFSYzR6bk1XX1JpMHl1UU5vc3R3MnFqWTVzaVU4b2F0S3pXZDFsaE9KWHVLY3A0WmxtSTFXZElobzNNUWJNd0N1RGRMWFZqS2U1bG9mektVeEpq?oc=5",
-   "sito": "Tu Futbolero",
-   "data": "26/12",
-   "iso": "2026-12-26T10:02+00:00",
-   "fid": 7548,
-   "nf": 1,
-   "f": [
-    [
-     "Tu Futbolero",
-     "Giuseppe Aurelio torna nel mirino della Sampdoria per gennaio",
-     "voce",
-     "2026-12-26T10:02+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Provstgaard",
    "club": "lazio",
    "verso": "inter",
@@ -10481,6 +10259,308 @@
      "Provstgaard-Inter, Romano: nessuna trattativa in corso",
      "smentita",
      "2026-12-26T10:31+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Nkunku",
+   "club": "milan",
+   "verso": "Lipsia",
+   "stato": "trattativa",
+   "testo": "Calciomercato Milan, tesoretto in arrivo dalla Germania: il RB Lipsia accelera per Nkunku",
+   "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamtBWHA3UkpUR09IX2M2Z0Y5SklGbnJLdWMzY2hQY01WdVg4bjJKWElRNmF0TTRGZ0xCN0FIMHl1bmhZdE8xejZ0d3J6TzJVVzlFNEtTcDZ3a3g0TjdhejBydU4wVjJ6Mm53SkRVMzVtbU9mUEF2bDFtU2swRG41bXNRbVZueHYtLUN4VHNMSENTaU94bHNYeTY1SUpveWltSmp0Z2trTHVOYnJNRm85QzB4bk1UUFhGUnJXMkFndGVna2hKc3dXbDVsT1BqOS1pTXfSAdcBQVVfeXFMTTZfNXRCWHNIclpTa3ZBOGhLbEFUekFTWlpnM193VlR3N0RtdmhEd1FkdHZjNmhnaTk2aXJrT1BkNl9rcFdXOENZVWFQRjlJSnRhXzBmbmMwSGlyTTNmbjJpMUZmOTZObm9MX3ZWUG8weXkyeERPaFZCdk12UlVMUmhUTENvMFUtWHhUOUg1UFNIQUNHRnVDcmZSSklOUGhxeXZvTHYxdE1rYm9WampDMXVBTFpmUzVJNnpreHRRUE9ER0ktMi1iTFhHRThxeFM0d25BQVlxZUk?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "23/12",
+   "iso": "2026-12-23T14:00+00:00",
+   "fid": 4728,
+   "nf": 2,
+   "f": [
+    [
+     "La Gazzetta dello Sport",
+     "Milan, Nkunku ti fa ricco! Al Lipsia è tornato bomber, i tedeschi pensano al riscatto: la trattativa",
+     "trattativa",
+     "2026-12-22T18:27+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, tesoretto in arrivo dalla Germania: il RB Lipsia accelera per Nkunku",
+     "trattativa",
+     "2026-12-23T14:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Napoli, Thorstvedt costa 4-5 milioni: avanti anche la trattativa per André",
+   "fonte": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWpSLU9zeERBazloOWt2QTdhMGJkS2VITHIyTXIzMEdybDUyTklma2hnSHh1UElNLUt3NmFQTWdjdXoxb2lheGkwUFA5X1pEd2ZWQThDVnBoNmFrWm9oUjhxQmY5WDFYb2duazBkTDJqM0g0RWY5d1hsZVpWNEJ3NDgwTFZjQUlzVG1ubnB1NC1OQ1Y3cVpmYk9fekN1UW4wT3c?oc=5",
+   "sito": "Bottadiculo",
+   "data": "26/12",
+   "iso": "2026-12-26T12:48+00:00",
+   "fid": 5844,
+   "nf": 6,
+   "f": [
+    [
+     "Tu Futbolero",
+     "Thorstvedt, c'è l'accordo col Napoli: gennaio o luglio?",
+     "trattativa",
+     "2026-12-21T18:57+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Thorstvedt al Napoli, Manna prova a chiudere subito. Offerta al Sassuolo",
+     "trattativa",
+     "2026-12-22T19:40+00:00"
+    ],
+    [
+     "懂球帝",
+     "Napoli, offerta da 1,5 milioni al Sassuolo per Thorstvedt già a gennaio",
+     "trattativa",
+     "2026-12-22T20:02+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, offerta al Sassuolo per Thorstvedt: Manna prova ad anticipare l’arrivo",
+     "trattativa",
+     "2026-12-22T21:43+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, Napoli avanti per Thorstvedt: intesa sull'ingaggio e offerta per gennaio",
+     "trattativa",
+     "2026-12-23T17:30+00:00"
+    ],
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, il Napoli accelera per Thorstvedt: previsto un contatto tra i club",
+     "trattativa",
+     "2026-12-24T17:40+00:00"
+    ],
+    [
+     "DirettaCalcioMercato",
+     "Napoli, doppia trattativa a centrocampo: si prosegue per André, mentre il Sassuolo vuole trattenere Thorstvedt",
+     "trattativa",
+     "2026-12-26T12:25+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, Thorstvedt costa 4-5 milioni: avanti anche la trattativa per André",
+     "trattativa",
+     "2026-12-26T12:48+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbHdud09qQjNNcTNHemtkeEtGV3JKQVdHdnYzTm9YcGUxMVYzU3U4SGxMUE9ZSkotanlmc3Q4RkpLTlNKLXo3MkxHUU9xRHdGdXlnelFRcHJFcm5TSVgySVdNUXNEZmEzY2dEbXBJX25MSlA1NGl3T0xNRVhzZl9rYk9iSy1ZM0M5THhzX3lEUmtzaFlnQ3p3LTF2OUhaSDNaaEFHdkNSdC0?oc=5",
+   "sito": "Tutto Napoli",
+   "data": "26/12",
+   "iso": "2026-12-26T12:53+00:00",
+   "fid": 536,
+   "nf": 3,
+   "f": [
+    [
+     "AreaNapoli",
+     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
+     "voce",
+     "2026-12-24T07:28+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
+     "voce",
+     "2026-12-24T12:45+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Politano nel mirino del Besiktas: offerta fino al 2029",
+     "trattativa",
+     "2026-12-24T14:22+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+     "trattativa",
+     "2026-12-24T17:53+00:00"
+    ],
+    [
+     "GoldBetlive",
+     "Calciomercato, Politano è finito nel mirino del Besiktas: l’offerta per il Napoli",
+     "voce",
+     "2026-12-24T18:29+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, tentazione Besiktas? Schira: \"Contratto fino al 2029 e stipendio più alto\"",
+     "voce",
+     "2026-12-25T09:45+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
+     "trattativa",
+     "2026-12-26T12:53+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Romagnoli",
+   "club": "lazio",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Calciomercato Milan, suggestione Romagnoli per la difesa: Pellegatti conferma i contatti",
+   "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWRHZmdWRUZwdVRBdVRFbHdIVHp2Rl9oajl6TzBwTTRBb1ZxeE1MOWZfYjhHTTNINVl0TktlVlA0YUJ2U0pPTlhHS3YwbUIwUU1RcWg0OUQydVZqelluaG5tTUsxb29CLU9HUlRvMTA3MTQzQjg2YzFvTHc3a0lBNGU3aWZPOVpkWm5HTVhDMzBMMkh5VnhrdFBmd2F3d2I0WjRLQ3VTeWlJdFhpT2ZJcGItamZrWmsydEJiM3FKcVZvenI5M1VYVNIBzgFBVV95cUxQNWR4N0E2S0tHenhISks4b3kzOHBsZ0tQa01Zc3FWWWFQc2dTWVkwalZrQllrNFhkR1lwWDFYeXhsUkF5ckZxRUJoQXZKM0VoLTlxTnRNcjhPR2h5ZVFjeWlWdDhtb0xweFVYVW16TkhuUGhEQ1dIa3Y3Y0J2OXZ0RFNHWHZMZFMwRHk4bTdLa0xjQk9hamMtMXpNMGRYZmgxQzFOMHJlWDBUd2I1WjBNVzVFME1NVmJSWHoyQ0hTS2Yza0dyRkhlUzZWcEpCUQ?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "24/12",
+   "iso": "2026-12-24T14:45+00:00",
+   "fid": 460,
+   "nf": 1,
+   "f": [
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, suggestione Romagnoli per la difesa: Pellegatti conferma i contatti",
+     "trattativa",
+     "2026-12-24T14:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "lazio",
+   "stato": "voce",
+   "testo": "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
+   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVVFMNm43UVdWNHdYdmR3UjBQbTlpd2paMmxrV1l5X0dMU1ViREwyUFc3NS1yODJOdzVrdWZfc3F2clBseDhITkFaWnFKMVVWYnVta3c5WFRfT0QxMWNCZ3Z3R2hyMnBEUllWaVRxZ2ozQVpGTXdEbEMzZ2s1OHFvbmppRTd2TmlkZ09pYzFaQXBrbXYzeWNnWUhUS3VnWGhLUGlFbDZIWkFQS19yTG84dDVNY0wzZHJMd2dEOFdoX0ZCUmc?oc=5",
+   "sito": "Since1900",
+   "data": "26/12",
+   "iso": "2026-12-26T10:42+00:00",
+   "fid": 5761,
+   "nf": 3,
+   "f": [
+    [
+     "Calciomercato.it",
+     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
+     "voce",
+     "2026-12-25T08:33+00:00"
+    ],
+    [
+     "Lazionews.eu",
+     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
+     "voce",
+     "2026-12-25T12:46+00:00"
+    ],
+    [
+     "Since1900",
+     "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
+     "voce",
+     "2026-12-26T10:42+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Palma",
+   "club": "udinese",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Milan, sondaggio per Palma: l’Udinese valuta il difensore 30 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczFoVnA5R1dEVTJ6MzlIZ1R6UVlVcFlCdldyd2w2UHZkYi1Lc05vVXdFX1pUeUdDaFpGbTI3YUEtaEhMOXdFamE5cHhLUFVBaWc4VGJCcUU5MHIzbWoxR2FtSHU1eDBiVDY5NGFmOEJFV3VNTER1TzNrdEN2YjB3OXg0d05rZURpenhiRHQ4WERrcGFKcnZUcg?oc=5",
+   "sito": "Bottadiculo",
+   "data": "26/12",
+   "iso": "2026-12-26T12:28+00:00",
+   "fid": 6925,
+   "nf": 4,
+   "f": [
+    [
+     "Spazio Milan",
+     "Milan, Palma tra i difensori seguiti: c’è il sondaggio",
+     "voce",
+     "2026-12-25T19:33+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, informazioni per Matteo Palma: interesse per il difensore dell’Udinese",
+     "voce",
+     "2026-12-25T21:18+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
+     "voce",
+     "2026-12-25T21:37+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Milan, Amorim chiede un rinforzo in difesa: idea Palma dell’Udinese",
+     "voce",
+     "2026-12-26T11:41+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, sondaggio per Palma: l’Udinese valuta il difensore 30 milioni",
+     "voce",
+     "2026-12-26T12:28+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Aurelio",
+   "club": "cagliari",
+   "verso": "Sampdoria",
+   "stato": "voce",
+   "testo": "Torna di moda Aurelio! D’Angelo può essere la chiave per il colpo di gennaio della Sampdoria",
+   "fonte": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjbVBBVnZwYkQ2TS1aQ1BNWHpSNXdZVDRmdi1QcmdsbHkxNjhTQ3ZsSXBkRzZRdmh3emFvemVkT1hlTWpUVjRiQnhEMGFmTklFSVlfNnRXSEFnOEFnNElWWUNsdEE5TVRRTnFhUnFkT0ZORTdEYldMcEltb0pqUQ?oc=5",
+   "sito": "Sampdoria News 24",
+   "data": "26/12",
+   "iso": "2026-12-26T12:10+00:00",
+   "fid": 7548,
+   "nf": 2,
+   "f": [
+    [
+     "Tu Futbolero",
+     "Giuseppe Aurelio torna nel mirino della Sampdoria per gennaio",
+     "voce",
+     "2026-12-26T10:02+00:00"
+    ],
+    [
+     "Sampdoria News 24",
+     "Torna di moda Aurelio! D’Angelo può essere la chiave per il colpo di gennaio della Sampdoria",
+     "voce",
+     "2026-12-26T12:10+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lang",
+   "club": "napoli",
+   "verso": "Galatasaray",
+   "stato": "voce",
+   "testo": "Napoli, Lang non è sul mercato: il Galatasaray ci pensa, ma serve un'offerta irrinunciabile",
+   "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDA1UVdvU2FpT0RDai1pU2MwdVdQUVc5QWdCOFhmSTVIRkRzZ0ljRWIyV3RZUnBPMHQ1b3NNRlgtdHJSUkEwSWNpdHBUMWxVSS1KNmVXcTNHUzQ4NndQVy1IYUlNSXczaXRCZVZKR2JScWduX3NyeFRpUEc2S3hWYUFzMEJRVWxiQmZ4dXlsZXhNUG43VjZHcVVGZ0lZdDQ5QlRXbFNmc05vcTd5REFPNE1BMGdUenZ4UDlKNTAtbmRuVUljSzlhLXQ5NnVodC1GNTA0?oc=5",
+   "sito": "Gonfia la Rete",
+   "data": "26/12",
+   "iso": "2026-12-26T13:15+00:00",
+   "fid": 7120,
+   "nf": 1,
+   "f": [
+    [
+     "Gonfia la Rete",
+     "Napoli, Lang non è sul mercato: il Galatasaray ci pensa, ma serve un'offerta irrinunciabile",
+     "trattativa",
+     "2026-12-26T13:15+00:00"
     ]
    ],
    "auto": true
@@ -11256,21 +11336,6 @@
    "nf": 2,
    "k0": "dub"
   },
-  "gabbia|milan": {
-   "k": "dub",
-   "t": "Infortunati Milan, quando rientrano Rabiot e Gabbia nel calendario di gennaio",
-   "s": "Spazio Milan",
-   "d": "2026-12-24T20:30+00:00",
-   "f": [
-    [
-     "Spazio Milan",
-     "Infortunati Milan, quando rientrano Rabiot e Gabbia nel calendario di gennaio"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok",
-   "dc": 1
-  },
   "gila|milan": {
    "k": "dub",
    "t": "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMBIATO I PIANI PER LUI\"",
@@ -11278,28 +11343,28 @@
    "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
-    ],
-    [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
-     "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
-    ],
-    [
      "Milan News 24",
      "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ],
     [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "www.agenziagiornalisticaopinione.it",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
    "nf": 6,
@@ -11486,21 +11551,6 @@
    "nf": 1,
    "k0": "out"
   },
-  "rabiot|milan": {
-   "k": "dub",
-   "t": "Infortunati Milan, quando rientrano Rabiot e Gabbia nel calendario di gennaio",
-   "s": "Spazio Milan",
-   "d": "2026-12-24T20:30+00:00",
-   "f": [
-    [
-     "Spazio Milan",
-     "Infortunati Milan, quando rientrano Rabiot e Gabbia nel calendario di gennaio"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok",
-   "dc": 1
-  },
   "raimondo|frosinone": {
    "k": "out",
    "t": "Bologna, Raimondo può tornare a gennaio: possibile stop anticipato al prestito al Frosinone",
@@ -11592,9 +11642,9 @@
   },
   "vergara|napoli": {
    "k": "out",
-   "t": "Napoli, rientro Vergara: quando torna dall’infortunio, i tempi di recupero",
-   "s": "Videoinformazioni",
-   "d": "2026-12-22T15:04+00:00",
+   "t": "Vergara, lesione al bicipite femorale: rientro a fine gennaio",
+   "s": "Tu Futbolero",
+   "d": "2026-12-26T13:11+00:00",
    "f": [
     [
      "AreaNapoli",
@@ -11607,9 +11657,13 @@
     [
      "Videoinformazioni",
      "Napoli, rientro Vergara: quando torna dall’infortunio, i tempi di recupero"
+    ],
+    [
+     "Tu Futbolero",
+     "Vergara, lesione al bicipite femorale: rientro a fine gennaio"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "out"
   },
   "wesley|roma": {
