@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T02:13:46+01:00",
+ "aggiornato": "2026-12-26T02:28:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10404,6 +10404,28 @@
     ]
    ],
    "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "fiorentina",
+   "stato": "voce",
+   "testo": "Thorstvedt, pressing della Fiorentina ad agosto: il Sassuolo non vuole cederlo a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDY5NDYwWFVqWE5JT0h4NWk2el9aWXJ5d0l1dURUdDNvdmdSY2VUWWEtbjVGZUtmdnZvXzVodVBCMkR1bXJZN0dfbnEwTG1HdTVHbnltWWo1a2J4SlJET2Z5NkMzcVlqeXFCTURiRmtkb0d3ZjN2d3MxVlpieHMzUUI2enNGaEczZzVucWRORzNmVHVtVlBINGVJX2RBa21rTnpTeTMzeE1VQkhyVGtCUjNoX2c?oc=5",
+   "sito": "Bottadiculo",
+   "data": "25/12",
+   "iso": "2026-12-25T21:28+00:00",
+   "fid": 5844,
+   "nf": 1,
+   "f": [
+    [
+     "Bottadiculo",
+     "Thorstvedt, pressing della Fiorentina ad agosto: il Sassuolo non vuole cederlo a gennaio",
+     "voce",
+     "2026-12-25T21:28+00:00"
+    ]
+   ],
+   "auto": true
   }
  ],
  "regole": {
@@ -11155,31 +11177,31 @@
    "d": "2026-12-25T21:57+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+     "Romanews.eu",
+     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
+    ],
+    [
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "Milan News",
+     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ],
     [
      "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -11600,7 +11622,7 @@
  "letture": {
   "probabili": "2026-12-23",
   "notizie": "2026-12-26",
-  "mercato": "2026-12-25",
+  "mercato": "2026-12-26",
   "listone": "2026-12-23"
  },
  "ind_prob": [
