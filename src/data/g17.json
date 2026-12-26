@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T09:16:15+01:00",
+ "aggiornato": "2026-12-26T09:46:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11112,22 +11112,22 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?",
-   "s": "Calciomercato.it",
-   "d": "2026-12-24T17:30+00:00",
+   "k": "dub",
+   "t": "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio",
+   "s": "Passione Inter",
+   "d": "2026-12-25T12:31+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+     "FC Inter 1908",
+     "Inter, emergenza senza fine: 70 partite saltate per infortunio. Le ultime su Dimarco e Augusto"
     ],
     [
-     "Calciomercato.it",
-     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
+     "Passione Inter",
+     "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio"
     ]
    ],
    "nf": 2,
-   "k0": "out"
+   "k0": "dub"
   },
   "esposito|sassuolo": {
    "k": "ok",
@@ -11192,22 +11192,38 @@
    "k0": "ok"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Milan, emergenza in difesa dopo il KO di Gila: Di Marzio suggerisce un'altra pista italiana oltre a Tiago Gabriel",
-   "s": "Tribuna.com",
-   "d": "2026-12-25T15:23+00:00",
+   "k": "dub",
+   "t": "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMBIATO I PIANI PER LUI\"",
+   "s": "www.agenziagiornalisticaopinione.it",
+   "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "Planetwin365 news",
-     "Gila ko, Maignan contro l’arbitro dopo Milan-Como: “Se faceva il suo lavoro…”"
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+    ],
+    [
+     "Napoli Magazine",
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ],
     [
      "Tribuna.com",
-     "Milan, emergenza in difesa dopo il KO di Gila: Di Marzio suggerisce un'altra pista italiana oltre a "
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "www.agenziagiornalisticaopinione.it",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 6,
+   "k0": "dub"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -11433,6 +11449,20 @@
    ],
    "nf": 2,
    "k0": "out"
+  },
+  "ramos|milan": {
+   "k": "dub",
+   "t": "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai centravanti\"",
+   "s": "Milan News",
+   "d": "2026-12-25T22:48+00:00",
+   "f": [
+    [
+     "Milan News",
+     "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "rrahmani|napoli": {
    "k": "dub",
