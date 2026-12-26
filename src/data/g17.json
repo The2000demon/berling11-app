@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T19:04:10+01:00",
+ "aggiornato": "2026-12-26T19:18:03+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11398,9 +11398,9 @@
   },
   "di lorenzo|napoli": {
    "k": "dub",
-   "t": "Napoli, emergenza infortuni verso Parma: Di Lorenzo in dubbio, cinque assenti sicuri",
-   "s": "Il Napoli Online",
-   "d": "2026-12-25T22:00+00:00",
+   "t": "Parma-Napoli, Di Lorenzo in dubbio e otto assenti: la difesa di Allegri al Tardini",
+   "s": "Spazio Napoli",
+   "d": "2026-12-26T18:10+00:00",
    "f": [
     [
      "Spazio Napoli",
@@ -11409,6 +11409,10 @@
     [
      "Il Napoli Online",
      "Napoli, emergenza infortuni verso Parma: Di Lorenzo in dubbio, cinque assenti sicuri"
+    ],
+    [
+     "Spazio Napoli",
+     "Parma-Napoli, Di Lorenzo in dubbio e otto assenti: la difesa di Allegri al Tardini"
     ]
    ],
    "nf": 2,
