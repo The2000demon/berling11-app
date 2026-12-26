@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T11:22:54+01:00",
+ "aggiornato": "2026-12-26T11:38:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8077,28 +8077,6 @@
    "auto": true
   },
   {
-   "chi": "Provstgaard",
-   "club": "lazio",
-   "verso": "inter",
-   "stato": "voce",
-   "testo": "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
-   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2ZRNmpIcTYzOTRpbWFneldMUWlqamZJVVNqT19QQWE3Vmw5endWWTdnNFNza2MyVUYzbWxUN2ZzTUViT2lsZUE0N19zdTd4SDFsTmtCaFUzZWtodXFkMUZ0MU5fWWExZUo5cXpjOHNfdFBmdGZaQk50VkZ1Y2NHTkJUOURRZFR1SUZsNnVZMGs0U2p6Z3BDbEs0V0pNNlk?oc=5",
-   "sito": "L'Interista",
-   "data": "22/12",
-   "iso": "2026-12-22T18:00+00:00",
-   "fid": 7012,
-   "nf": 1,
-   "f": [
-    [
-     "L'Interista",
-     "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
-     "trattativa",
-     "2026-12-22T18:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Nkunku",
    "club": "milan",
    "verso": "Lipsia",
@@ -8732,46 +8710,6 @@
    "auto": true
   },
   {
-   "chi": "Scamacca",
-   "club": "atalanta",
-   "verso": "milan",
-   "stato": "trattativa",
-   "testo": "Milan, spunta Scamacca per l'attacco! L'Atalanta apre alle offerte già a gennaio: l'indiscrezione",
-   "fonte": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5cEhFNEMzUGt0UDFuQ2J6Zk5mUFZNREdpSFZQZ3NTbVQzVUlsQVNuZ3ZRaTVreEZ3blRUZnpXdU9oWnpGbHJJSUh1bzRFVC1XZzdsY0dYd1ZPLXRGZk5FZl9VMlJteWtMRUZzeGN0U0k2Nl9C?oc=5",
-   "sito": "Milan News 24",
-   "data": "23/12",
-   "iso": "2026-12-23T21:24+00:00",
-   "fid": 2137,
-   "nf": 2,
-   "f": [
-    [
-     "Pianeta Milan",
-     "Calciomercato Milan, occasione Scamacca a gennaio! L'Atalanta apre all'addio: cifre e concorrenza",
-     "trattativa",
-     "2026-12-21T06:30+00:00"
-    ],
-    [
-     "Zazoom Social News",
-     "Calciomercato Milan occasione Scamacca a gennaio! L' Atalanta apre all' addio | cifre e concorrenza",
-     "trattativa",
-     "2026-12-21T06:37+00:00"
-    ],
-    [
-     "Milan News 24",
-     "Milan, spunta Scamacca per l'attacco! L'Atalanta apre alle offerte già a gennaio: l'indiscrezione",
-     "trattativa",
-     "2026-12-23T21:24+00:00"
-    ],
-    [
-     "Milan News 24",
-     "L'Atalanta apre alla cessione di Scamacca e il Milan ci pensa: costi, tempistiche e la concorrenza in Serie A",
-     "voce",
-     "2026-12-24T07:25+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Dovbyk",
    "club": "bologna",
    "verso": "udinese",
@@ -9324,34 +9262,6 @@
    "auto": true
   },
   {
-   "chi": "Hermoso",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
-   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkwzbUJnRDR1emRHc0phX0M1LVBid1YwNXhXWXc3ZHFGVGRwbWFKZUVhb0xCbU5hbW5HcENwU3lVYnBwTFd6LTVIZ2N2VjFRNjRjU1NkSkV3WHZ2alp2SjdxVG5nTmQ3SFB0Z0FqZXBCaW1yR29SSkhJTkRjSmhnZEdoN1U4VFk0bHQ0WExkOHUxVFFIdWYwZjRNak84Ums?oc=5",
-   "sito": "Voce Giallorossa",
-   "data": "24/12",
-   "iso": "2026-12-24T09:41+00:00",
-   "fid": 4807,
-   "nf": 2,
-   "f": [
-    [
-     "Rivista LA ROMA",
-     "Roma, Hermoso ha scelto. Rinnovo biennale e firma già dopo Natale. D’Amico accelera anche per altri tre big",
-     "rinnovo",
-     "2026-12-24T09:08+00:00"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
-     "rinnovo",
-     "2026-12-24T09:41+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Obric",
    "club": "atalanta",
    "verso": "Arezzo",
@@ -9886,34 +9796,6 @@
    "auto": true
   },
   {
-   "chi": "Dodò",
-   "club": "fiorentina",
-   "verso": "Atletico Madrid",
-   "stato": "voce",
-   "testo": "Fiorentina, incontro tra gli agenti di Dodò e l'Atletico Madrid: ecco cosa frena la trattativa",
-   "fonte": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaG9XYXN0bTREU1dKci1WdzA1RjdodjV2LS1vTWYxUm91Q1c5a3N4NFV2Ujh2T2JnT21nN2FPekxValhHZDEyNEJoU0JWcktzTFBwMGdUNDhqXzFsQ0NKSks3cHVFZGxla08tX0lKYTl0Y3FkclduanhNa0dxTTJiNVkzbzRKUHJaVjdTRFV2cGRQVlBHaWhldzVEOWtpbUR0TkM3S1VCdFh0MC1EQlBaazVpLU92WXhuc29ENHltQ1Qyanp2eG9VRmpYcXNmcXViVU1WeWZaQWNUSVNBdzhNdi1ha3M?oc=5",
-   "sito": "Calciomercato",
-   "data": "25/12",
-   "iso": "2026-12-25T14:01+00:00",
-   "fid": 5885,
-   "nf": 2,
-   "f": [
-    [
-     "FiorentinaNews.com",
-     "Romano: \"L'Atletico Madrid deve ancora decidere su Dodô. Ritorno di Chiesa in viola? Pista non calda\"",
-     "voce",
-     "2026-12-25T11:38+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Fiorentina, incontro tra gli agenti di Dodò e l'Atletico Madrid: ecco cosa frena la trattativa",
-     "trattativa",
-     "2026-12-25T14:01+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Ekhator",
    "club": "juventus",
    "verso": "genoa",
@@ -10023,64 +9905,6 @@
      "Yildiz, sondaggio PSG e muro Juventus: cosa cambia per Spalletti e le uscite",
      "voce",
      "2026-12-25T12:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSzBTaHVFMXJ4WWh1aFA3SWRnaUJVQUhZOGMxNlFiWkNPSm8yQ2ZtOG1JZlh5UVdpZEVzT2R4V2x5dmsyZ2N5QjA4M3Jvb0dIUTl5SzFlR0NMMFV1QVl5UjVuakZBMjRTRDZTdFhqbV9BWWttZGxkT0hDV2VxRFFSWEpqamZDY0QzVGUyVi1PMEJDWWFwY0x3azBJSkstZEVXNXlUWElmQXZpa0dvWE5scGhubFlUZkxJVFJyenVGc0h0NzJBaGpDeVZqSQ?oc=5",
-   "sito": "Gonfia la Rete",
-   "data": "23/12",
-   "iso": "2026-12-23T13:40+00:00",
-   "fid": 4409,
-   "nf": 2,
-   "f": [
-    [
-     "Gianluca Di Marzio",
-     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
-     "voce",
-     "2026-12-21T11:46+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Il Mio Napoli",
-     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
-     "voce",
-     "2026-12-21T22:06+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:07+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
-     "sfumata",
-     "2026-12-25T08:44+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Dalla Turchia: \"Rrahmani-Besiktas, l'accordo c'è. La cifra che vuole il Napoli\"",
-     "voce",
-     "2026-12-25T18:56+00:00"
     ]
    ],
    "auto": true
@@ -10429,6 +10253,234 @@
      "Inter, occhi su Mandas: la Lazio vuole oltre 40-50 milioni",
      "voce",
      "2026-12-24T17:41+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Scamacca",
+   "club": "atalanta",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Milan, accelerata per Scamacca: contatto con l’agente, possibile addio all’Atalanta già a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTFURjlZNU1sN3F4WENUdmV3SXJsX29tZVNOVkNvVTh3QjFMajdxZW5PX25yUXRjZ09rWmhFYVgyeTJ3b1FIMGdwZTNUZkdiNU5MZkVsSjl5MzEyejN0RkNJVnF0Z1phcDljbktsM1k4VG10UXliaTd6bXdYMExpd1lqV3NTb3BoSGZ2SGFxUXh5cUNRb3g0?oc=5",
+   "sito": "Milan News 24",
+   "data": "26/12",
+   "iso": "2026-12-26T10:15+00:00",
+   "fid": 2137,
+   "nf": 2,
+   "f": [
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, occasione Scamacca a gennaio! L'Atalanta apre all'addio: cifre e concorrenza",
+     "trattativa",
+     "2026-12-21T06:30+00:00"
+    ],
+    [
+     "Zazoom Social News",
+     "Calciomercato Milan occasione Scamacca a gennaio! L' Atalanta apre all' addio | cifre e concorrenza",
+     "trattativa",
+     "2026-12-21T06:37+00:00"
+    ],
+    [
+     "Milan News 24",
+     "Milan, spunta Scamacca per l'attacco! L'Atalanta apre alle offerte già a gennaio: l'indiscrezione",
+     "trattativa",
+     "2026-12-23T21:24+00:00"
+    ],
+    [
+     "Milan News 24",
+     "L'Atalanta apre alla cessione di Scamacca e il Milan ci pensa: costi, tempistiche e la concorrenza in Serie A",
+     "voce",
+     "2026-12-24T07:25+00:00"
+    ],
+    [
+     "Milan News 24",
+     "Calciomercato Milan, accelerata per Scamacca: contatto con l’agente, possibile addio all’Atalanta già a gennaio",
+     "trattativa",
+     "2026-12-26T10:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
+   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRUJ5dGViOGV6dS1sbHd5cE1wZFlUUksybWNFX0tvSzd3QU9ZN3Q2d0k3MU45RGt2TkVIcDFtLUIzYTZJM08zdnc3UW9uTnhpaUpMczhXMVZpWGl3MENDQURycEJOWGRiT09jaUxCNmhPVGNRSFd5NTQ4a240TUpvbUc0QkVWTnRlUEIyak56NzV6VXNmRFFMaVpTbVh2UU8tQVNjU1dHVGVwNnY5ZUpCWDlGMDNvdFFhczYtc20tUFdndnpibkE?oc=5",
+   "sito": "CalcioNapoli24",
+   "data": "26/12",
+   "iso": "2026-12-26T09:40+00:00",
+   "fid": 4409,
+   "nf": 3,
+   "f": [
+    [
+     "Gianluca Di Marzio",
+     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
+     "voce",
+     "2026-12-21T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
+     "trattativa",
+     "2026-12-21T12:46+00:00"
+    ],
+    [
+     "Il Mio Napoli",
+     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
+     "voce",
+     "2026-12-21T22:06+00:00"
+    ],
+    [
+     "Gonfia la Rete",
+     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+     "trattativa",
+     "2026-12-23T13:40+00:00"
+    ],
+    [
+     "Napoli ZON",
+     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
+     "smentita",
+     "2026-12-23T22:07+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
+     "sfumata",
+     "2026-12-25T08:44+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Dalla Turchia: \"Rrahmani-Besiktas, l'accordo c'è. La cifra che vuole il Napoli\"",
+     "voce",
+     "2026-12-25T18:56+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
+     "trattativa",
+     "2026-12-26T09:40+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Hermoso",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Hermoso, un 2026 di rinascita: nel nuovo anno è attesa la firma sul rinnovo",
+   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN29waTkybGRRS1BNX2dPVnFFZWQzbmdfOThESU10QUJzQXk3ZDBuYXNQYmxvTUthcTZ3d2pGamVoWmY3VUdPZmJyMEE5Z0ZHb01RRDhsaVpudmU0cHdySDZpUm9OR0NYREVKTU82S04wWW1EeDR5S3NDM3NfWUNQN25TYzVZdjlTMlBoT0FQTzlVWldf?oc=5",
+   "sito": "Voce Giallorossa",
+   "data": "25/12",
+   "iso": "2026-12-25T07:23+00:00",
+   "fid": 4807,
+   "nf": 2,
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Roma, Hermoso ha scelto. Rinnovo biennale e firma già dopo Natale. D’Amico accelera anche per altri tre big",
+     "rinnovo",
+     "2026-12-24T09:08+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Il punto sui rinnovi, Hermoso vicino alla firma",
+     "rinnovo",
+     "2026-12-24T09:41+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Hermoso, un 2026 di rinascita: nel nuovo anno è attesa la firma sul rinnovo",
+     "rinnovo",
+     "2026-12-25T07:23+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dodò",
+   "club": "fiorentina",
+   "verso": "Atletico Madrid",
+   "stato": "trattativa",
+   "testo": "Dodò-Atletico Madrid l’incontro c’è stato. Ecco il punto sulla trattativa",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkV1cEFUajd1bzZBaU5QcHRvY1RMeVpMWXJyY0l1OHNjd2pWQXA2cXFQTDZ2N01BSUZCb09fSHNNUW9mODdXS3J1S2hUT0MxMzQ0aXI3am5JQjQ3MHRxUlFoUXVxdnctWjRKYjNsTWxjWU9hZHpqWGVsYjVLWlo1Z0dEdUd4SFlXZHVJV180WDAzbVBRWlFHRmFfU0NxRlU?oc=5",
+   "sito": "FiorentinaUno",
+   "data": "26/12",
+   "iso": "2026-12-26T09:23+00:00",
+   "fid": 5885,
+   "nf": 2,
+   "f": [
+    [
+     "FiorentinaNews.com",
+     "Romano: \"L'Atletico Madrid deve ancora decidere su Dodô. Ritorno di Chiesa in viola? Pista non calda\"",
+     "voce",
+     "2026-12-25T11:38+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Fiorentina, incontro tra gli agenti di Dodò e l'Atletico Madrid: ecco cosa frena la trattativa",
+     "trattativa",
+     "2026-12-25T14:01+00:00"
+    ],
+    [
+     "FiorentinaUno",
+     "Dodò-Atletico Madrid l’incontro c’è stato. Ecco il punto sulla trattativa",
+     "trattativa",
+     "2026-12-26T09:23+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Aurelio",
+   "club": "cagliari",
+   "verso": "Sampdoria",
+   "stato": "voce",
+   "testo": "Giuseppe Aurelio torna nel mirino della Sampdoria per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEtKN2oxemt5Z1diVHAyZkFJdzI1RXNyLXV6SjhBZzF0cnoyOTlyUWRTa3Npcy1Db1ljS0x6UExQX21lTzV5ZnFBenFLcHFSYzR6bk1XX1JpMHl1UU5vc3R3MnFqWTVzaVU4b2F0S3pXZDFsaE9KWHVLY3A0WmxtSTFXZElobzNNUWJNd0N1RGRMWFZqS2U1bG9mektVeEpq?oc=5",
+   "sito": "Tu Futbolero",
+   "data": "26/12",
+   "iso": "2026-12-26T10:02+00:00",
+   "fid": 7548,
+   "nf": 1,
+   "f": [
+    [
+     "Tu Futbolero",
+     "Giuseppe Aurelio torna nel mirino della Sampdoria per gennaio",
+     "voce",
+     "2026-12-26T10:02+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Provstgaard",
+   "club": "lazio",
+   "verso": "inter",
+   "stato": "voce",
+   "testo": "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2ZRNmpIcTYzOTRpbWFneldMUWlqamZJVVNqT19QQWE3Vmw5endWWTdnNFNza2MyVUYzbWxUN2ZzTUViT2lsZUE0N19zdTd4SDFsTmtCaFUzZWtodXFkMUZ0MU5fWWExZUo5cXpjOHNfdFBmdGZaQk50VkZ1Y2NHTkJUOURRZFR1SUZsNnVZMGs0U2p6Z3BDbEs0V0pNNlk?oc=5",
+   "sito": "L'Interista",
+   "data": "22/12",
+   "iso": "2026-12-22T18:00+00:00",
+   "fid": 7012,
+   "nf": 1,
+   "f": [
+    [
+     "L'Interista",
+     "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
+     "trattativa",
+     "2026-12-22T18:00+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Provstgaard-Inter, Romano: nessuna trattativa in corso",
+     "smentita",
+     "2026-12-26T10:31+00:00"
     ]
    ],
    "auto": true
@@ -11202,28 +11254,28 @@
    "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+     "Tu Futbolero",
+     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
     ],
     [
      "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ],
     [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ],
     [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "www.agenziagiornalisticaopinione.it",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
    "nf": 6,
