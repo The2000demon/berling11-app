@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T17:39:26+01:00",
+ "aggiornato": "2026-12-26T17:54:33+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9142,40 +9142,6 @@
    "auto": true
   },
   {
-   "chi": "Esposito Se.",
-   "club": "sassuolo",
-   "verso": "napoli",
-   "stato": "trattativa",
-   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
-   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
-   "sito": "Tutto Cagliari",
-   "data": "22/12",
-   "iso": "2026-12-22T20:45+00:00",
-   "fid": 4463,
-   "nf": 2,
-   "f": [
-    [
-     "Mundo Napoli Sport 24",
-     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
-     "trattativa",
-     "2026-12-22T13:30+00:00"
-    ],
-    [
-     "Tutto Cagliari",
-     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
-     "trattativa",
-     "2026-12-22T20:45+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli su Esposito per gennaio: Tuttosport vede il Sassuolo al riscatto da 11 milioni",
-     "voce",
-     "2026-12-24T16:27+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Obric",
    "club": "atalanta",
    "verso": "Arezzo",
@@ -9341,28 +9307,6 @@
      "Calciomercato Roma, retroscena Moreira: offerti fino a 35 milioni, poi il Milan ha rilanciato fino a 65",
      "trattativa",
      "2026-12-25T08:52+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Isaksen",
-   "club": "lazio",
-   "verso": "rinnovo",
-   "stato": "voce",
-   "testo": "Isaksen corteggiato, Lotito vuole blindarlo: la Lazio preme per il rinnovo",
-   "fonte": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0X09PUHR6SjQ5UWJEdWpOOUZQSzEyRC0xODhwam5HR3ZVUlhDaFNFY3Ixd1lmTXRFa1hjTGd2RE53SFBrejVvcThKRU9hd2FRSmlKN1A4UEc2VHUxRDh4bXBrQXlaMGlhaWRMMnptN2h5RHM?oc=5",
-   "sito": "Lazionews.eu",
-   "data": "25/12",
-   "iso": "2026-12-25T08:38+00:00",
-   "fid": 6398,
-   "nf": 1,
-   "f": [
-    [
-     "Lazionews.eu",
-     "Isaksen corteggiato, Lotito vuole blindarlo: la Lazio preme per il rinnovo",
-     "rinnovo",
-     "2026-12-25T08:38+00:00"
     ]
    ],
    "auto": true
@@ -10236,34 +10180,6 @@
    "auto": true
   },
   {
-   "chi": "Provstgaard",
-   "club": "lazio",
-   "verso": "inter",
-   "stato": "voce",
-   "testo": "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
-   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2ZRNmpIcTYzOTRpbWFneldMUWlqamZJVVNqT19QQWE3Vmw5endWWTdnNFNza2MyVUYzbWxUN2ZzTUViT2lsZUE0N19zdTd4SDFsTmtCaFUzZWtodXFkMUZ0MU5fWWExZUo5cXpjOHNfdFBmdGZaQk50VkZ1Y2NHTkJUOURRZFR1SUZsNnVZMGs0U2p6Z3BDbEs0V0pNNlk?oc=5",
-   "sito": "L'Interista",
-   "data": "22/12",
-   "iso": "2026-12-22T18:00+00:00",
-   "fid": 7012,
-   "nf": 1,
-   "f": [
-    [
-     "L'Interista",
-     "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
-     "trattativa",
-     "2026-12-22T18:00+00:00"
-    ],
-    [
-     "Passione Inter",
-     "Provstgaard-Inter, Romano: nessuna trattativa in corso",
-     "smentita",
-     "2026-12-26T10:31+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Nkunku",
    "club": "milan",
    "verso": "Lipsia",
@@ -10356,64 +10272,6 @@
    "auto": true
   },
   {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
-   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbHdud09qQjNNcTNHemtkeEtGV3JKQVdHdnYzTm9YcGUxMVYzU3U4SGxMUE9ZSkotanlmc3Q4RkpLTlNKLXo3MkxHUU9xRHdGdXlnelFRcHJFcm5TSVgySVdNUXNEZmEzY2dEbXBJX25MSlA1NGl3T0xNRVhzZl9rYk9iSy1ZM0M5THhzX3lEUmtzaFlnQ3p3LTF2OUhaSDNaaEFHdkNSdC0?oc=5",
-   "sito": "Tutto Napoli",
-   "data": "26/12",
-   "iso": "2026-12-26T12:53+00:00",
-   "fid": 536,
-   "nf": 3,
-   "f": [
-    [
-     "AreaNapoli",
-     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
-     "voce",
-     "2026-12-24T07:28+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
-     "voce",
-     "2026-12-24T12:45+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Politano nel mirino del Besiktas: offerta fino al 2029",
-     "trattativa",
-     "2026-12-24T14:22+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-     "trattativa",
-     "2026-12-24T17:53+00:00"
-    ],
-    [
-     "GoldBetlive",
-     "Calciomercato, Politano è finito nel mirino del Besiktas: l’offerta per il Napoli",
-     "voce",
-     "2026-12-24T18:29+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Politano, tentazione Besiktas? Schira: \"Contratto fino al 2029 e stipendio più alto\"",
-     "voce",
-     "2026-12-25T09:45+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
-     "trattativa",
-     "2026-12-26T12:53+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Romagnoli",
    "club": "lazio",
    "verso": "milan",
@@ -10431,86 +10289,6 @@
      "Calciomercato Milan, suggestione Romagnoli per la difesa: Pellegatti conferma i contatti",
      "trattativa",
      "2026-12-24T14:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Zhegrova",
-   "club": "juventus",
-   "verso": "lazio",
-   "stato": "voce",
-   "testo": "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
-   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVVFMNm43UVdWNHdYdmR3UjBQbTlpd2paMmxrV1l5X0dMU1ViREwyUFc3NS1yODJOdzVrdWZfc3F2clBseDhITkFaWnFKMVVWYnVta3c5WFRfT0QxMWNCZ3Z3R2hyMnBEUllWaVRxZ2ozQVpGTXdEbEMzZ2s1OHFvbmppRTd2TmlkZ09pYzFaQXBrbXYzeWNnWUhUS3VnWGhLUGlFbDZIWkFQS19yTG84dDVNY0wzZHJMd2dEOFdoX0ZCUmc?oc=5",
-   "sito": "Since1900",
-   "data": "26/12",
-   "iso": "2026-12-26T10:42+00:00",
-   "fid": 5761,
-   "nf": 3,
-   "f": [
-    [
-     "Calciomercato.it",
-     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
-     "voce",
-     "2026-12-25T08:33+00:00"
-    ],
-    [
-     "Lazionews.eu",
-     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
-     "voce",
-     "2026-12-25T12:46+00:00"
-    ],
-    [
-     "Since1900",
-     "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
-     "voce",
-     "2026-12-26T10:42+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Palma",
-   "club": "udinese",
-   "verso": "milan",
-   "stato": "voce",
-   "testo": "Milan, sondaggio per Palma: l’Udinese valuta il difensore 30 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczFoVnA5R1dEVTJ6MzlIZ1R6UVlVcFlCdldyd2w2UHZkYi1Lc05vVXdFX1pUeUdDaFpGbTI3YUEtaEhMOXdFamE5cHhLUFVBaWc4VGJCcUU5MHIzbWoxR2FtSHU1eDBiVDY5NGFmOEJFV3VNTER1TzNrdEN2YjB3OXg0d05rZURpenhiRHQ4WERrcGFKcnZUcg?oc=5",
-   "sito": "Bottadiculo",
-   "data": "26/12",
-   "iso": "2026-12-26T12:28+00:00",
-   "fid": 6925,
-   "nf": 4,
-   "f": [
-    [
-     "Spazio Milan",
-     "Milan, Palma tra i difensori seguiti: c’è il sondaggio",
-     "voce",
-     "2026-12-25T19:33+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, informazioni per Matteo Palma: interesse per il difensore dell’Udinese",
-     "voce",
-     "2026-12-25T21:18+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
-     "voce",
-     "2026-12-25T21:37+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Milan, Amorim chiede un rinforzo in difesa: idea Palma dell’Udinese",
-     "voce",
-     "2026-12-26T11:41+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, sondaggio per Palma: l’Udinese valuta il difensore 30 milioni",
-     "voce",
-     "2026-12-26T12:28+00:00"
     ]
    ],
    "auto": true
@@ -10561,6 +10339,380 @@
      "Napoli, Lang non è sul mercato: il Galatasaray ci pensa, ma serve un'offerta irrinunciabile",
      "trattativa",
      "2026-12-26T13:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni\"",
+   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUp6MTVVaE16WkhYbndwT1VXVmR3RlUxUnF2UUoxUDV5MDFCTHQ4Szd6QnJFTVJ5UkctYTBNdzRMTlp4cnlzZlkxR1NPc2x4eDBVanNhWGFHMjlnNWNITGVUZkUyNk1CYmhVclJGUDJvMnBTM2I5elE5aGNqdWhpaVAwczNhb25ZSjFIaVp1amN6NW4wNnBVa0llRnUwVGxFOUNTS1kxQWw0QTNzcHlwd2tDZnBNQmV5UmZJclhsRWxHTWVteXpDUEZR?oc=5",
+   "sito": "CalcioNapoli24",
+   "data": "26/12",
+   "iso": "2026-12-26T14:21+00:00",
+   "fid": 536,
+   "nf": 5,
+   "f": [
+    [
+     "AreaNapoli",
+     "Il Besiktas punta anche Politano: il club turco pensa al doppio colpo",
+     "voce",
+     "2026-12-24T07:28+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano nel mirino del Besiktas: Manna avrebbe già il sostituto",
+     "voce",
+     "2026-12-24T12:45+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Politano nel mirino del Besiktas: offerta fino al 2029",
+     "trattativa",
+     "2026-12-24T14:22+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+     "trattativa",
+     "2026-12-24T17:53+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
+     "trattativa",
+     "2026-12-26T12:53+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, dalla Turchia: \"Trattativa avviata ufficialmente, c'è anche il Mongeblach\"",
+     "trattativa",
+     "2026-12-26T13:20+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Politano-Besiktas: offerta di due anni e mezzo, le cifre. Il Napoli riflette (anche) sull'erede",
+     "trattativa",
+     "2026-12-26T14:15+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni",
+     "trattativa",
+     "2026-12-26T14:21+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Esposito Se.",
+   "club": "sassuolo",
+   "verso": "napoli",
+   "stato": "trattativa",
+   "testo": "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWpLWGRBMU1IbmNtWnJVaGMxbzJjejdZVXpVZWJEekEzb2kzRTVjWGNlZjBYN1VLTU9Xb2x1TjRTWFZSM2IxRDJzaGI0SHk3NHdBNmZTM3dXSUdjNEdjVnpldHM5azg3Snp0WVlySDU4T19LMVlvb0M4WmZCTVY3YXhkZTY2OG00OV9HMDdNQ2VGMW9TV3A3NWxaOTR5bG1mU01sdU5mTUlvdXFZVGVMMjF2NVlBNmtSY2tKMEZR?oc=5",
+   "sito": "Tutto Cagliari",
+   "data": "22/12",
+   "iso": "2026-12-22T20:45+00:00",
+   "fid": 4463,
+   "nf": 2,
+   "f": [
+    [
+     "Mundo Napoli Sport 24",
+     "Napoli, Sebastiano Esposito sempre più vicino: trattativa in dirittura d’arrivo",
+     "trattativa",
+     "2026-12-22T13:30+00:00"
+    ],
+    [
+     "Tutto Cagliari",
+     "Radio Kiss Kiss Napoli: \"Sebastiano Esposito ad un passo. Decisivi i rapporti con Giuffredi\"",
+     "trattativa",
+     "2026-12-22T20:45+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Napoli su Esposito per gennaio: Tuttosport vede il Sassuolo al riscatto da 11 milioni",
+     "voce",
+     "2026-12-24T16:27+00:00"
+    ],
+    [
+     "Tutto Cagliari",
+     "Napoli, Cerchione rivela: \"Sebastiano Esposito è il primo obiettivo per gennaio, la pista non è sfumata\"",
+     "sfumata",
+     "2026-12-26T15:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "lazio",
+   "stato": "voce",
+   "testo": "Lazio, piace Zhegrova ma non ci sono trattative",
+   "fonte": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DOW0tUVE1WnJTYzhrVVlnWU5pem9keDAzaTBtNF9BLVJKZTFtdGFuZ0ZSWXpXWVlGWHNrX1hzZzM5WTFUQzR3YUtDcWxfYXdxMW9RUnFQREU3cTRvZmRUY3J2UEVaLVdmN0hXRUhqTHBoZTBh?oc=5",
+   "sito": "Fantapazz News",
+   "data": "26/12",
+   "iso": "2026-12-26T16:34+00:00",
+   "fid": 5761,
+   "nf": 4,
+   "f": [
+    [
+     "Calciomercato.it",
+     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
+     "voce",
+     "2026-12-25T08:33+00:00"
+    ],
+    [
+     "Lazionews.eu",
+     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
+     "voce",
+     "2026-12-25T12:46+00:00"
+    ],
+    [
+     "Since1900",
+     "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
+     "voce",
+     "2026-12-26T10:42+00:00"
+    ],
+    [
+     "Fantapazz News",
+     "Lazio, piace Zhegrova ma non ci sono trattative",
+     "trattativa",
+     "2026-12-26T16:34+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Isaksen",
+   "club": "lazio",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Lazio, Isaksen sempre più centrale nel progetto: pronto il rinnovo fino al 2031",
+   "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVFpSGxodC1wNmpkUzZtMDJUMXhJQi1XVXhTakg4ckZRclAweFdEbkh4cE5DRWNYUy11Um4wNmU5S1BScnNPZVMxQXJqVTBFWFJ5LTRIUUJxUzZRWk0zUWNCUklyNUZ2Z1hJU19kNFhIdTZRYkdFYW52anBkZ0t1TU52MjdmUTM5Y2tOcWRoN3F3SnEya01KdzNtMktvbUlwclc4S25zUGZ0S0xCM2ctVXRaMVQ3ek0?oc=5",
+   "sito": "Solo la Lazio",
+   "data": "26/12",
+   "iso": "2026-12-26T15:30+00:00",
+   "fid": 6398,
+   "nf": 2,
+   "f": [
+    [
+     "Lazionews.eu",
+     "Isaksen corteggiato, Lotito vuole blindarlo: la Lazio preme per il rinnovo",
+     "rinnovo",
+     "2026-12-25T08:38+00:00"
+    ],
+    [
+     "Solo la Lazio",
+     "Lazio, Isaksen sempre più centrale nel progetto: pronto il rinnovo fino al 2031",
+     "rinnovo",
+     "2026-12-26T15:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Palma",
+   "club": "udinese",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Milan, sondaggio per Palma: l’Udinese lo valuta 30 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmZCSDhIUWFjZDFsbXFhMncwQVo3UjNKZTVncnhCSVV6azVJQXJ5WmZTNkpiVWlYQjFzeXZqLVNzb1lYY0FNZ0dDNXV2b0Y3MXBXUVNXOEhHWmZSNGp3UkFEWU8xaV8ydFJmLVROTkJxR3QzRl9LM2F4Y1ZWaFpwT1Jld0RuaG9fUEc4?oc=5",
+   "sito": "Bottadiculo",
+   "data": "26/12",
+   "iso": "2026-12-26T14:43+00:00",
+   "fid": 6925,
+   "nf": 5,
+   "f": [
+    [
+     "Spazio Milan",
+     "Milan, Palma tra i difensori seguiti: c’è il sondaggio",
+     "voce",
+     "2026-12-25T19:33+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, informazioni per Matteo Palma: interesse per il difensore dell’Udinese",
+     "voce",
+     "2026-12-25T21:18+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Milan, sondaggio per Matteo Palma: la situazione e quanto costa il difensore dell'Udinese",
+     "voce",
+     "2026-12-25T21:37+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Milan, Amorim chiede un rinforzo in difesa: idea Palma dell’Udinese",
+     "voce",
+     "2026-12-26T11:41+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, sondaggio per Palma: l’Udinese valuta il difensore 30 milioni",
+     "voce",
+     "2026-12-26T12:28+00:00"
+    ],
+    [
+     "IlSussidiario.net",
+     "Calciomercato Milan news | Matteo Palma, obiettivo giovane per la difesa rossonera! (oggi 26 dicembre 2026)",
+     "voce",
+     "2026-12-26T13:47+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, sondaggio per Palma: l’Udinese lo valuta 30 milioni",
+     "voce",
+     "2026-12-26T14:43+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Theate",
+   "club": "bologna",
+   "verso": "juventus",
+   "stato": "voce",
+   "testo": "Calciomercato Juventus, occhi su Theate: i numeri del difensore belga e perché piace ai bianconeri",
+   "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3ptWV93X0ZLMVlVWkd1Z1BPUkZtdEJ4ZUNZcVpMeDNXTmo2LXBUQkVVOWFjMi1NQVdpMHNpbTBNYnNad09NeDNoQ2h5Vm5MNDdBalM0NUZ5dEJuSElRZGY2Zm54eTBwWmdsOTFaR1VqUnhsN2ZVRE1SeTBWOVBfOWpKWnNCX0tZX0EwdXEyMXBMTW5VLWFEQnFhMGxmUjdOdjBkWG5mejdsZ2xkYzBZejEtRndEU0gzbmQySENLQWtIU19zMURkVHhubENNenVjOUE?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "26/12",
+   "iso": "2026-12-26T09:00+00:00",
+   "fid": 5675,
+   "nf": 1,
+   "f": [
+    [
+     "Tifo Juventus",
+     "Calciomercato Juventus, occhi su Theate: i numeri del difensore belga e perché piace ai bianconeri",
+     "voce",
+     "2026-12-26T09:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Theate",
+   "club": "bologna",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Theate nel mirino delle big, anche il Napoli interessato al centrale del Bologna",
+   "fonte": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUDRNY1FtenlSb215a3gybTE3OGhSaEFPaVNTQkFleFNha0tmMWdneEJOalZfbnh6b3lBdkVtdmNNU2NlbFQtaTBHQ0ZWdnVCMXZCTkUwSzZuaXJnZmxxQkt5em9vekpqQ0RrZVNiY01haVFoSWkwSmtEMDcwck40al8zZE9RMlVyZG5BNE1TX2V3UXZmNTI3T2pDYlFlcWhXa3lrY0lrMjVDUDlKdnNXbnJOcjB3MmhkX3ZIZ1ZvV1NTMWdlYkxzaHg3bw?oc=5",
+   "sito": "AreaNapoli",
+   "data": "26/12",
+   "iso": "2026-12-26T12:34+00:00",
+   "fid": 5675,
+   "nf": 1,
+   "f": [
+    [
+     "AreaNapoli",
+     "Theate nel mirino delle big, anche il Napoli interessato al centrale del Bologna",
+     "voce",
+     "2026-12-26T12:34+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Jones C.",
+   "club": "inter",
+   "verso": "Aston Villa",
+   "stato": "voce",
+   "testo": "Live calciomercato | Inter: occhio all'Aston Villa, vuole Curtis Jones",
+   "fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWlYMXBaVWZNcGNRcWNxbFpBbVJ0dEx1TU1tazdvRnhtUVFoZXJfT0lEQXhsUHRxeXEzeGFybmY0QU82ZDJjOUlzREUtWkoyWEpyNUxUd3VNZ3dOSzlMVU5rYnRJMWVlMC1KdUpHSTU5YWdBV1BhQXZWRlItR2hqRHNoeDdoc2tWbTJ1QTkweVRveWhiM1h6a3JoMA?oc=5",
+   "sito": "Barzacom",
+   "data": "26/12",
+   "iso": "2026-12-26T13:00+00:00",
+   "fid": 5172,
+   "nf": 1,
+   "f": [
+    [
+     "Barzacom",
+     "Live calciomercato | Inter: occhio all'Aston Villa, vuole Curtis Jones",
+     "voce",
+     "2026-12-26T13:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Bakola",
+   "club": "sassuolo",
+   "verso": "Al Hilal",
+   "stato": "voce",
+   "testo": "Calciomercato Sassuolo, sirene arabe per Bakola: Simone Inzaghi lo vorrebbe all'Al-Hilal",
+   "fonte": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNXFfcVVpOXNxVWZPUjg1REVWbWpUMl9tYjlXSFNVT01iYlZIQmZQYk9seFFwRUl5UThYTTE2QXAxaFVIa2xKVVJtZTVWaE4weU5fRUpEZzJqc0lqRkFFVFF6X3dYMmV1dXhybkczdG5ra3Q5cWd4S05DeE1OVE9teFpHekNDYVh2Ni1MNWlKUVFtenlfUS1mNDJzLWlwcXI4OVQ0YTRBX1V1VEwxQnhGbldpRDlQWTJCcnlFUWUtNW50aWlBVzFITTRoYnBsdw?oc=5",
+   "sito": "Sassuolo News",
+   "data": "26/12",
+   "iso": "2026-12-26T14:02+00:00",
+   "fid": 7036,
+   "nf": 1,
+   "f": [
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, sirene arabe per Bakola: Simone Inzaghi lo vorrebbe all'Al-Hilal",
+     "voce",
+     "2026-12-26T14:02+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kvernadze",
+   "club": "frosinone",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "Kvernadze, il Frosinone accelera sul rinnovo: nel mirino la clausola da 4 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNU1fQnZEbWtPVUt1akRsYXNlQTVJaWtWTGFLaEFZWVMyV1l5X2xJc0hCMmduTVBjMThUb21HcVoxTW51czZ2cXM2OEJyemlSdmo4ZHBxQnZZcnc0WmdjVDN1dmc1VndMckNUdVI5X0htdHRYdWQ0Ym1IODFjUm04QmhXTVVsSEI3dHFUam14T3VZVUU4SkdRdUZRWDBydWZ6MTdxYnFSWmFnMnlSUmhydnotREZaVzE1TVFNVlhGaw?oc=5",
+   "sito": "Gonfia la Rete",
+   "data": "26/12",
+   "iso": "2026-12-26T14:05+00:00",
+   "fid": 6204,
+   "nf": 1,
+   "f": [
+    [
+     "Gonfia la Rete",
+     "Kvernadze, il Frosinone accelera sul rinnovo: nel mirino la clausola da 4 milioni",
+     "rinnovo",
+     "2026-12-26T14:05+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Provstgaard",
+   "club": "lazio",
+   "verso": "inter",
+   "stato": "trattativa",
+   "testo": "Romano fa chiarezza su Provstgaard: «Non c'è assolutamente trattativa o discorso in piedi con l'Inter\"",
+   "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDVpVmw1NjFremlZRkhtX3F3NFdZd2FZTEViWng5dkpQQkZBVWdLcEVoa3EwQ2Q0Q3MxbDcxSG84NjU3NnRtRm5sb0ZnNk9mYVNUMWo4LUl4UG9uSHpwRWR2WG1hVW9Makk1UkJ4ckp5SGJwbmpJZ2NFQWRuZFpMbGRSVlNmTWVJZDlXd0ZDNDFqODhfeHZvZ3JhcENqRklhT0dEdkhYY0dvZmprS09rd1E5ZGFockRuRC0tOXNIWDM?oc=5",
+   "sito": "Tutto Cagliari",
+   "data": "26/12",
+   "iso": "2026-12-26T16:45+00:00",
+   "fid": 7012,
+   "nf": 2,
+   "f": [
+    [
+     "L'Interista",
+     "Inter, Provstgaard resta il grande obiettivo: due difensori offerti",
+     "trattativa",
+     "2026-12-22T18:00+00:00"
+    ],
+    [
+     "Passione Inter",
+     "Provstgaard-Inter, Romano: nessuna trattativa in corso",
+     "smentita",
+     "2026-12-26T10:31+00:00"
+    ],
+    [
+     "Tutto Cagliari",
+     "Romano fa chiarezza su Provstgaard: «Non c'è assolutamente trattativa o discorso in piedi con l'Inter\"",
+     "trattativa",
+     "2026-12-26T16:45+00:00"
     ]
    ],
    "auto": true
@@ -11347,18 +11499,6 @@
    "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
-    ],
-    [
      "Sportmediaset",
      "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
     ],
@@ -11369,6 +11509,18 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "Milan News",
+     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ]
    ],
    "nf": 6,
