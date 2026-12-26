@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T15:49:01+01:00",
+ "aggiornato": "2026-12-26T16:02:48+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11347,31 +11347,31 @@
    "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
      "Milan News 24",
      "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ],
     [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Napoli Magazine",
+     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -11615,6 +11615,20 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "svilar|roma": {
+   "k": "dub",
+   "t": "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-25T19:08+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "taylor|lazio": {
    "k": "dub",
