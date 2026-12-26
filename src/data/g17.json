@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T13:00:55+01:00",
+ "aggiornato": "2026-12-26T13:15:49+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11210,9 +11210,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
-   "s": "Telenord",
-   "d": "2026-12-26T11:31+00:00",
+   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
+   "s": "Sampdoria News 24",
+   "d": "2026-12-26T11:32+00:00",
    "f": [
     [
      "L'Interista",
@@ -11225,9 +11225,13 @@
     [
      "Telenord",
      "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Vers"
+    ],
+    [
+     "Sampdoria News 24",
+     "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchi"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "ok"
   },
   "ferguson|bologna": {
@@ -11281,31 +11285,31 @@
    "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
-     "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ],
     [
      "Tribuna.com",
-     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
+    ],
+    [
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "www.agenziagiornalisticaopinione.it",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
