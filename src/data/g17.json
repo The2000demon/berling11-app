@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T09:02:27+01:00",
+ "aggiornato": "2026-12-26T09:16:15+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11112,22 +11112,22 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio",
-   "s": "Passione Inter",
-   "d": "2026-12-25T12:31+00:00",
+   "k": "out",
+   "t": "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?",
+   "s": "Calciomercato.it",
+   "d": "2026-12-24T17:30+00:00",
    "f": [
     [
-     "FC Inter 1908",
-     "Inter, emergenza senza fine: 70 partite saltate per infortunio. Le ultime su Dimarco e Augusto"
+     "Passione Inter",
+     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
     ],
     [
-     "Passione Inter",
-     "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio"
+     "Calciomercato.it",
+     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
     ]
    ],
    "nf": 2,
-   "k0": "dub"
+   "k0": "out"
   },
   "esposito|sassuolo": {
    "k": "ok",
@@ -11192,38 +11192,22 @@
    "k0": "ok"
   },
   "gila|milan": {
-   "k": "dub",
-   "t": "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\"",
+   "k": "out",
+   "t": "Milan, emergenza in difesa dopo il KO di Gila: Di Marzio suggerisce un'altra pista italiana oltre a Tiago Gabriel",
    "s": "Tribuna.com",
-   "d": "2026-12-25T21:57+00:00",
+   "d": "2026-12-25T15:23+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
+     "Planetwin365 news",
+     "Gila ko, Maignan contro l’arbitro dopo Milan-Como: “Se faceva il suo lavoro…”"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
-    ],
-    [
-     "Barzacom",
-     "Milan, allarme in difesa: caccia al sostituto di Gila"
-    ],
-    [
-     "Sportmediaset",
-     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "Tribuna.com",
+     "Milan, emergenza in difesa dopo il KO di Gila: Di Marzio suggerisce un'altra pista italiana oltre a "
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "hermoso|roma": {
    "k": "dub",
@@ -11279,36 +11263,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "kevin carlos|cagliari": {
-   "k": "dub",
-   "t": "Calciomercato Cagliari, perché il lavoro a parte di Kevin Carlos non decide il riscatto",
-   "s": "DiariodelWeb.it",
-   "d": "2026-12-24T08:08+00:00",
-   "f": [
-    [
-     "Centotrentuno",
-     "Cagliari, la ripresa degli allenamenti: personalizzato per Kevin Carlos, per Mina lesione al soleo"
-    ],
-    [
-     "DirettaFanta",
-     "Cagliari, lesione per Mina! Differenziato per Kevin Carlos: le ultime"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
-    ],
-    [
-     "Cagliari News 24",
-     "Kevin Carlos ancora a parte: il Cagliari spera di recuperarlo per il Genoa"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Cagliari, perché il lavoro a parte di Kevin Carlos non decide il riscatto"
-    ]
-   ],
-   "nf": 5,
-   "k0": "dub"
   },
   "locatelli|juventus": {
    "k": "dub",
@@ -11480,20 +11434,6 @@
    "nf": 2,
    "k0": "out"
   },
-  "ramos|milan": {
-   "k": "dub",
-   "t": "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai centravanti\"",
-   "s": "Milan News",
-   "d": "2026-12-25T22:48+00:00",
-   "f": [
-    [
-     "Milan News",
-     "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "rrahmani|napoli": {
    "k": "dub",
    "t": "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un preaccordo con Besiktas",
@@ -11546,20 +11486,6 @@
     [
      "Lazionews.eu",
      "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
-  "thuram|juventus": {
-   "k": "dub",
-   "t": "Juventus, infortunio Thuram: novità sul rientro",
-   "s": "SNAI sportnews",
-   "d": "2026-12-24T08:09+00:00",
-   "f": [
-    [
-     "SNAI sportnews",
-     "Juventus, infortunio Thuram: novità sul rientro"
     ]
    ],
    "nf": 1,
