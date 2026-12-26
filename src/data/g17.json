@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T01:32:17+01:00",
+ "aggiornato": "2026-12-26T01:46:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11069,26 +11069,22 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?",
-   "s": "Calciomercato.it",
-   "d": "2026-12-24T17:30+00:00",
+   "k": "dub",
+   "t": "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio",
+   "s": "Passione Inter",
+   "d": "2026-12-25T12:31+00:00",
    "f": [
     [
-     "FC Inter News",
-     "GdS - Emergenza infortuni: 14 giocatori ai box e 70 partite saltate. Attesa per Dimarco"
+     "FC Inter 1908",
+     "Inter, emergenza senza fine: 70 partite saltate per infortunio. Le ultime su Dimarco e Augusto"
     ],
     [
      "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
-    ],
-    [
-     "Calciomercato.it",
-     "Inter, piove sul bagnato per Chivu: Dimarco salta Lazio e Juve?"
+     "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio"
     ]
    ],
-   "nf": 3,
-   "k0": "out"
+   "nf": 2,
+   "k0": "dub"
   },
   "esposito|sassuolo": {
    "k": "ok",
@@ -11159,31 +11155,31 @@
    "d": "2026-12-25T21:57+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Ghilardi nel mirino del Milan dopo il grave infortunio di Gila"
-    ],
-    [
-     "Tribuna.com",
-     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
-    ],
-    [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «TASSOTTI SCETTICO SU TIAGO GABRIEL, L'EX MILAN DOPO L'INFORTUNIO DI GILA CON"
     ],
     [
      "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
     ],
     [
-     "Tribuna.com",
-     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
+    ],
+    [
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "hermoso|roma": {
