@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-26T13:29:39+01:00",
+ "aggiornato": "2026-12-26T13:43:27+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11203,9 +11203,13 @@
     [
      "Sassuolo News",
      "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "esposito|sassuolo": {
@@ -11285,31 +11289,31 @@
    "d": "2026-12-26T08:10+00:00",
    "f": [
     [
-     "www.agenziagiornalisticaopinione.it",
-     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ],
     [
-     "Milan News",
-     "Adani sull'infortunio di Gila: \"Uno così grave ci tocca personalmente, perché ferma la gioia\""
-    ],
-    [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
+     "Tribuna.com",
+     "Tassotti scettico su Tiago Gabriel, l'ex Milan dopo l'infortunio di Gila consiglia: \"Tomori una cert"
     ],
     [
      "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
+     "SKY - Mercato Milan, Ganiou è il nome più caldo per sostituire Gila dopo l'infortunio"
     ],
     [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+     "Barzacom",
+     "Milan, allarme in difesa: caccia al sostituto di Gila"
     ],
     [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+     "Sportmediaset",
+     "Gila, Natale in famiglia dopo l'infortunio: gli auguri sono social"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hermoso|roma": {
