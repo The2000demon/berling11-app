@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T23:06:45+01:00",
+ "aggiornato": "2026-12-28T00:01:49+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12126,7 +12126,7 @@
    "k": "dub",
    "t": "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse...",
    "s": "Toro News",
-   "d": "2026-12-27T19:35+00:00",
+   "d": "2026-12-27T16:00+00:00",
    "f": [
     [
      "Toro News",
@@ -12439,20 +12439,6 @@
    "nf": 1,
    "k0": "out"
   },
-  "locatelli|juventus": {
-   "k": "dub",
-   "t": "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!",
-   "s": "Tutto Juve",
-   "d": "2026-12-25T23:45+00:00",
-   "f": [
-    [
-     "Tutto Juve",
-     "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "mancini|roma": {
    "k": "dub",
    "t": "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina",
@@ -12643,20 +12629,6 @@
    "nf": 2,
    "k0": "out"
   },
-  "ramos|milan": {
-   "k": "dub",
-   "t": "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai centravanti\"",
-   "s": "Milan News",
-   "d": "2026-12-25T22:48+00:00",
-   "f": [
-    [
-     "Milan News",
-     "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "rrahmani|napoli": {
    "k": "dub",
    "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
@@ -12705,20 +12677,6 @@
     ]
    ],
    "nf": 3,
-   "k0": "dub"
-  },
-  "thuram|juventus": {
-   "k": "dub",
-   "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
-   "s": "Calciomercato.it",
-   "d": "2026-12-26T16:26+00:00",
-   "f": [
-    [
-     "Calciomercato.it",
-     "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve"
-    ]
-   ],
-   "nf": 1,
    "k0": "dub"
   },
   "vergara|napoli": {
@@ -12791,7 +12749,7 @@
  "ult5_g": 16,
  "letture": {
   "probabili": "2026-12-23",
-  "notizie": "2026-12-27",
+  "notizie": "2026-12-28",
   "mercato": "2026-12-27",
   "listone": "2026-12-23"
  },
