@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T15:52:03+01:00",
+ "aggiornato": "2026-12-27T16:05:53+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12018,9 +12018,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
-   "s": "Sampdoria News 24",
-   "d": "2026-12-26T11:32+00:00",
+   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
+   "s": "Telenord",
+   "d": "2026-12-26T11:31+00:00",
    "f": [
     [
      "L'Interista",
@@ -12044,9 +12044,9 @@
   },
   "ferguson|bologna": {
    "k": "dub",
-   "t": "Bologna, Stankovic idea per il centrocampo: l'infortunio di Ferguson spinge il mercato",
-   "s": "Fantamagazine",
-   "d": "2026-12-26T14:31+00:00",
+   "t": "Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-27T14:53+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -12059,21 +12059,21 @@
     [
      "Fantamagazine",
      "Bologna, Stankovic idea per il centrocampo: l'infortunio di Ferguson spinge il mercato"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimpiazzato numericamente\"",
-   "s": "Milan News",
-   "d": "2026-12-27T09:48+00:00",
+   "t": "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpiazzato\"",
+   "s": "Tribuna.com",
+   "d": "2026-12-27T10:52+00:00",
    "f": [
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
     [
      "Bottadiculo",
      "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
@@ -12093,9 +12093,13 @@
     [
      "Milan News",
      "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
+    ],
+    [
+     "Tribuna.com",
+     "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12203,6 +12207,32 @@
    "nf": 1,
    "k0": "dub"
   },
+  "mancini|roma": {
+   "k": "dub",
+   "t": "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina",
+   "s": "Voce Giallorossa",
+   "d": "2026-12-27T14:53+00:00",
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ]
+   ],
+   "nf": 3,
+   "k0": "dub"
+  },
   "mandas|lazio": {
    "k": "dub",
    "t": "Supercoppa alla Lazio, due gol di Isaksen e un super Mandas spediscono ko l’Inter. Gattuso sta mettendo sottosopra il calcio italiano",
@@ -12250,6 +12280,32 @@
     [
      "SOS Fanta",
      "Cagliari, il futuro di Mina è tutto da scrivere: dall'ultimo infortunio al mercato, lo scenario"
+    ]
+   ],
+   "nf": 3,
+   "k0": "dub"
+  },
+  "molina|roma": {
+   "k": "dub",
+   "t": "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina",
+   "s": "Voce Giallorossa",
+   "d": "2026-12-27T14:53+00:00",
+   "f": [
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ]
    ],
    "nf": 3,
