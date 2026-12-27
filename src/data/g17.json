@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T11:55:43+01:00",
+ "aggiornato": "2026-12-27T12:09:30+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11880,9 +11880,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
-   "s": "Telenord",
-   "d": "2026-12-26T11:31+00:00",
+   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
+   "s": "Sampdoria News 24",
+   "d": "2026-12-26T11:32+00:00",
    "f": [
     [
      "L'Interista",
@@ -11933,10 +11933,6 @@
    "d": "2026-12-27T09:48+00:00",
    "f": [
     [
-     "懂球帝",
-     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
-    ],
-    [
      "Milan News",
      "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ],
@@ -11955,6 +11951,10 @@
     [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
    "nf": 6,
@@ -12014,20 +12014,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "locatelli|juventus": {
-   "k": "dub",
-   "t": "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!",
-   "s": "Tutto Juve",
-   "d": "2026-12-25T23:45+00:00",
-   "f": [
-    [
-     "Tutto Juve",
-     "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "mandas|lazio": {
    "k": "dub",
