@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T07:00:17+01:00",
+ "aggiornato": "2026-12-27T07:27:51+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11622,6 +11622,21 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "comuzzo|torino": {
+   "k": "dub",
+   "t": "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\"",
+   "s": "Toro News",
+   "d": "2026-12-27T06:00+00:00",
+   "f": [
+    [
+     "Toro News",
+     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "davis|udinese": {
    "k": "out",
