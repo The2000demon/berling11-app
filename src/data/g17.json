@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T00:01:49+01:00",
+ "aggiornato": "2026-12-28T00:15:37+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12439,6 +12439,20 @@
    "nf": 1,
    "k0": "out"
   },
+  "locatelli|juventus": {
+   "k": "dub",
+   "t": "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!",
+   "s": "Tutto Juve",
+   "d": "2026-12-25T23:45+00:00",
+   "f": [
+    [
+     "Tutto Juve",
+     "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "mancini|roma": {
    "k": "dub",
    "t": "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina",
@@ -12677,6 +12691,20 @@
     ]
    ],
    "nf": 3,
+   "k0": "dub"
+  },
+  "thuram|juventus": {
+   "k": "dub",
+   "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
+   "s": "Calciomercato.it",
+   "d": "2026-12-26T16:26+00:00",
+   "f": [
+    [
+     "Calciomercato.it",
+     "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "vergara|napoli": {
