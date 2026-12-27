@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T16:49:15+01:00",
+ "aggiornato": "2026-12-27T17:03:03+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12225,10 +12225,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "懂球帝",
-     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
-    ],
-    [
      "Milan News",
      "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ],
@@ -12247,9 +12243,13 @@
     [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12359,18 +12359,10 @@
   },
   "mancini|roma": {
    "k": "dub",
-   "t": "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-27T14:58+00:00",
+   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
+   "s": "Il Messaggero",
+   "d": "2026-12-27T15:43+00:00",
    "f": [
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
     [
      "Gianluca Di Marzio",
      "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
@@ -12386,9 +12378,17 @@
     [
      "Rivista LA ROMA",
      "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12441,18 +12441,10 @@
   },
   "molina|roma": {
    "k": "dub",
-   "t": "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-27T14:58+00:00",
+   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
+   "s": "Il Messaggero",
+   "d": "2026-12-27T15:43+00:00",
    "f": [
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
     [
      "Gianluca Di Marzio",
      "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
@@ -12468,9 +12460,17 @@
     [
      "Rivista LA ROMA",
      "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -12520,6 +12520,20 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "pellegrini|roma": {
+   "k": "ok",
+   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
+   "s": "Il Messaggero",
+   "d": "2026-12-27T15:43+00:00",
+   "f": [
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
   },
   "pessina|monza": {
    "k": "ok",
@@ -12627,9 +12641,9 @@
   },
   "taylor|lazio": {
    "k": "dub",
-   "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
-   "s": "La Lazio Siamo Noi",
-   "d": "2026-12-27T08:33+00:00",
+   "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
+   "s": "Lazionews.eu",
+   "d": "2026-12-27T16:01+00:00",
    "f": [
     [
      "Lazionews.eu",
@@ -12684,22 +12698,22 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "dub",
-   "t": "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-27T15:08+00:00",
+   "k": "ok",
+   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
+   "s": "Il Messaggero",
+   "d": "2026-12-27T15:43+00:00",
    "f": [
     [
-     "Espressione24",
-     "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna"
+     "RomaToday",
+     "As Roma, si svuota l'infermeria. Quando rientrano Wesley, Mancini, Pellegrini e Molina"
     ],
     [
-     "TUTTOmercatoWEB",
-     "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
    "nf": 2,
-   "k0": "dub"
+   "k0": "ok"
   }
  },
  "ko_prec": {
