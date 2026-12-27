@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T14:01:06+01:00",
+ "aggiornato": "2026-12-27T14:14:56+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12018,9 +12018,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
-   "s": "Sampdoria News 24",
-   "d": "2026-12-26T11:32+00:00",
+   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
+   "s": "Telenord",
+   "d": "2026-12-26T11:31+00:00",
    "f": [
     [
      "L'Interista",
@@ -12071,10 +12071,6 @@
    "d": "2026-12-27T09:48+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
-    ],
-    [
      "Milan News 24",
      "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ],
@@ -12093,9 +12089,27 @@
     [
      "懂球帝",
      "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
+    ],
+    [
+     "Milan News",
+     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ]
    ],
    "nf": 6,
+   "k0": "dub"
+  },
+  "goncalves|fiorentina": {
+   "k": "dub",
+   "t": "Infortunio Goncalves: svelata la data del possibile ritorno in campo",
+   "s": "FantaMaster",
+   "d": "2026-12-27T13:03+00:00",
+   "f": [
+    [
+     "FantaMaster",
+     "Infortunio Goncalves: svelata la data del possibile ritorno in campo"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -12272,6 +12286,20 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "pessina|monza": {
+   "k": "ok",
+   "t": "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa",
+   "s": "Monza-News",
+   "d": "2026-12-27T12:57+00:00",
+   "f": [
+    [
+     "Monza-News",
+     "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
   },
   "raimondo|frosinone": {
    "k": "out",
