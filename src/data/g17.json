@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T15:10:37+01:00",
+ "aggiornato": "2026-12-27T15:24:26+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12018,9 +12018,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
-   "s": "Telenord",
-   "d": "2026-12-26T11:31+00:00",
+   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
+   "s": "Sampdoria News 24",
+   "d": "2026-12-26T11:32+00:00",
    "f": [
     [
      "L'Interista",
@@ -12099,18 +12099,22 @@
    "k0": "dub"
   },
   "goncalves|fiorentina": {
-   "k": "out",
-   "t": "Pedro Gonçalves ko: il rientro non prima di metà gennaio",
-   "s": "Tu Futbolero",
-   "d": "2026-12-27T13:26+00:00",
+   "k": "dub",
+   "t": "Goncalves si ferma per infortunio: i tempi di recupero",
+   "s": "Fantamagazine",
+   "d": "2026-12-27T14:14+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Pedro Gonçalves ko: il rientro non prima di metà gennaio"
+     "FantaMaster",
+     "Infortunio Goncalves: svelata la data del possibile ritorno in campo"
+    ],
+    [
+     "Fantamagazine",
+     "Goncalves si ferma per infortunio: i tempi di recupero"
     ]
    ],
-   "nf": 1,
-   "k0": "out"
+   "nf": 2,
+   "k0": "dub"
   },
   "hermoso|roma": {
    "k": "dub",
