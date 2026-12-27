@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T19:23:03+01:00",
+ "aggiornato": "2026-12-27T19:36:48+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12297,10 +12297,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
-    ],
-    [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ],
@@ -12319,9 +12315,13 @@
     [
      "Tribuna.com",
      "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
+    ],
+    [
+     "懂球帝",
+     "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
