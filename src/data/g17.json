@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T12:23:16+01:00",
+ "aggiornato": "2026-12-27T12:37:01+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11697,9 +11697,9 @@
   },
   "carlos augusto|inter": {
    "k": "ok",
-   "t": "Carlos Augusto recuperato: verso la convocazione con il Sassuolo",
-   "s": "Tu Futbolero",
-   "d": "2026-12-27T08:25+00:00",
+   "t": "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro",
+   "s": "Sassuolo News",
+   "d": "2026-12-27T11:28+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -11708,9 +11708,13 @@
     [
      "Tu Futbolero",
      "Carlos Augusto recuperato: verso la convocazione con il Sassuolo"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "ok"
   },
   "carnesecchi|atalanta": {
@@ -11810,9 +11814,9 @@
   },
   "di lorenzo|napoli": {
    "k": "dub",
-   "t": "️ PARMA-NAPOLI. Allegri in piena emergenza: in dubbio anche Di Lorenzo",
-   "s": "Azzurrissimo",
-   "d": "2026-12-27T09:01+00:00",
+   "t": "Napoli, il punto sull’infermeria: Di Lorenzo in dubbio, cinque assenti sicuri",
+   "s": "Parma Live",
+   "d": "2026-12-27T11:30+00:00",
    "f": [
     [
      "Spazio Napoli",
@@ -11829,9 +11833,13 @@
     [
      "Azzurrissimo",
      "️ PARMA-NAPOLI. Allegri in piena emergenza: in dubbio anche Di Lorenzo"
+    ],
+    [
+     "Parma Live",
+     "Napoli, il punto sull’infermeria: Di Lorenzo in dubbio, cinque assenti sicuri"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "dimarco|inter": {
@@ -11868,7 +11876,7 @@
    "k": "dub",
    "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
    "s": "La Lazio Siamo Noi",
-   "d": "2026-12-27T06:56+00:00",
+   "d": "2026-12-27T08:33+00:00",
    "f": [
     [
      "La Lazio Siamo Noi",
@@ -11880,9 +11888,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
-   "s": "Sampdoria News 24",
-   "d": "2026-12-26T11:32+00:00",
+   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
+   "s": "Telenord",
+   "d": "2026-12-26T11:31+00:00",
    "f": [
     [
      "L'Interista",
@@ -11933,10 +11941,6 @@
    "d": "2026-12-27T09:48+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
-    ],
-    [
      "Milan News 24",
      "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
     ],
@@ -11955,6 +11959,10 @@
     [
      "懂球帝",
      "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
+    ],
+    [
+     "Milan News",
+     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ]
    ],
    "nf": 6,
@@ -12200,7 +12208,7 @@
    "k": "dub",
    "t": "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio",
    "s": "La Lazio Siamo Noi",
-   "d": "2026-12-27T06:56+00:00",
+   "d": "2026-12-27T08:33+00:00",
    "f": [
     [
      "Lazionews.eu",
