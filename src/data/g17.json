@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T16:05:53+01:00",
+ "aggiornato": "2026-12-27T16:21:13+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7837,28 +7837,6 @@
    "auto": true
   },
   {
-   "chi": "Stones",
-   "club": "inter",
-   "verso": "Everton",
-   "stato": "voce",
-   "testo": "Non solo l'Everton su Stones: aumenta il numero delle pretendenti in Premier League. L'Inter valuta la cessione a gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlctRV9jNjgzOGxOQmdZVHVrYW5Nc0pPbktWWHphdVBJeWl5ME5NRXJ1SE42YURJTjNhbF9SUnRONDdfVkMzSXM5MGNjeFFOUXJtQWJnVV93R2NwcUFlTWZZVHN4eC1rMmZRbk90TGRDU1FBTko5UmhJQmxpYm5lbFlDSGdNeTJBbzR2ZGl6MWhZckdVOFhNSmlhenNSeHJmcWVNWWYtMEFENzUtX0lPQ2t3?oc=5",
-   "sito": "Inter News 24",
-   "data": "21/12",
-   "iso": "2026-12-21T13:12+00:00",
-   "fid": 2514,
-   "nf": 1,
-   "f": [
-    [
-     "Inter News 24",
-     "Non solo l'Everton su Stones: aumenta il numero delle pretendenti in Premier League. L'Inter valuta la cessione a gennai",
-     "voce",
-     "2026-12-21T13:12+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Luis Henrique",
    "club": "inter",
    "verso": "roma",
@@ -9076,70 +9054,6 @@
    "auto": true
   },
   {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnh6bG9RX3FPTXFlNVVyWjV0ajF6WXJaVEZCR2VySTBLSEotRTJhVEtLeUlCWXhVaDVqTkRDbTgxYTBmbjUwVWo1eUFMaWlEcFREdEZUQlJOSlpBTEE0Z0p1QnZ0NFRXM1BfeHJXV0toNDgzU3lxWFhsV2pCMmxmODlEdVNtNmg1NHhvR3RiZmk3Ul83M3M4bFVtM2tvQXhCbk1BTS1Bd0dNWndaZGphRFJmYl81TE9YbWlLanRIRkZhRVHSAcgBQVVfeXFMTl8tWGtpRDZhTk01dEJiYWZNTUoydU5Qd0w4Z1FfcWtWaWMxZjFDOG1JLTF5YXY0ZGx4ZkFpQmYwUjZsM0tYVllKOUpmTk8zZVZFSFNzMm1BdDNmeVd6QzRQazI5RnVXX1dvYTdkQ2RGYkhQYWJoY3U5WU11bDRhTkZmcVVheGVHbG40TVgzNFlBTTZHUEVZOHBKc1l1U2MyVzcxR0pOaXE2RGdXMGFfMlREajNleFNxU1JaMmFNdnhJRk5pbWlWNlk?oc=5",
-   "sito": "Calcio Napoli 1926",
-   "data": "25/12",
-   "iso": "2026-12-25T09:00+00:00",
-   "fid": 6215,
-   "nf": 7,
-   "f": [
-    [
-     "MondoNapoli",
-     "Napoli, Lucca verso il Genoa: contatti intensificati per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T09:33+00:00"
-    ],
-    [
-     "Genoa Oggi",
-     "Calciomercato Genoa, Lucca si avvicina: contatti intensificati con il Napoli per il prestito",
-     "trattativa",
-     "2026-12-24T11:21+00:00"
-    ],
-    [
-     "Napoli Magazine",
-     "MERCATO - Schira: \"Genoa, Lucca in prestito per 6 mesi a un passo, i rossoblù sono pronti a coprire l'intero ingaggio de",
-     "trattativa",
-     "2026-12-24T20:17+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T20:25+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
-     "trattativa",
-     "2026-12-24T20:45+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
-     "trattativa",
-     "2026-12-25T07:09+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
-     "trattativa",
-     "2026-12-25T08:20+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
-     "trattativa",
-     "2026-12-25T09:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Tiago Gabriel",
    "club": "lecce",
    "verso": "milan",
@@ -9431,28 +9345,6 @@
      "Napoli, Cambiaghi resta nel mirino: il Bologna fissa il prezzo",
      "voce",
      "2026-12-25T20:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Thorstvedt",
-   "club": "sassuolo",
-   "verso": "fiorentina",
-   "stato": "voce",
-   "testo": "Thorstvedt, pressing della Fiorentina ad agosto: il Sassuolo non vuole cederlo a gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDY5NDYwWFVqWE5JT0h4NWk2el9aWXJ5d0l1dURUdDNvdmdSY2VUWWEtbjVGZUtmdnZvXzVodVBCMkR1bXJZN0dfbnEwTG1HdTVHbnltWWo1a2J4SlJET2Z5NkMzcVlqeXFCTURiRmtkb0d3ZjN2d3MxVlpieHMzUUI2enNGaEczZzVucWRORzNmVHVtVlBINGVJX2RBa21rTnpTeTMzeE1VQkhyVGtCUjNoX2c?oc=5",
-   "sito": "Bottadiculo",
-   "data": "25/12",
-   "iso": "2026-12-25T21:28+00:00",
-   "fid": 5844,
-   "nf": 1,
-   "f": [
-    [
-     "Bottadiculo",
-     "Thorstvedt, pressing della Fiorentina ad agosto: il Sassuolo non vuole cederlo a gennaio",
-     "voce",
-     "2026-12-25T21:28+00:00"
     ]
    ],
    "auto": true
@@ -10060,34 +9952,6 @@
    "auto": true
   },
   {
-   "chi": "Cambiaghi",
-   "club": "bologna",
-   "verso": "roma",
-   "stato": "voce",
-   "testo": "Calciomercato Roma, occhi su Cambiaghi: primi contatti con il Bologna",
-   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGsxeFZZNS1pXzBQUERlSDRUSnpObGdpTXMtZV90WUg0Z3Rfajg0ZG5RTVhVY0FycllyeWRpT3FSbl9EM0xaWW9kSXNfckM2dmlOZlJwakdIcVlSaEZMQWg2WFRZVUpvVU9fNWJGRk1jVXgyelRMSXFkTGtxQWw4V3ByRUJrMTZLZnQ0a2plYUFYdFR6ZXc?oc=5",
-   "sito": "AllRoma",
-   "data": "26/12",
-   "iso": "2026-12-26T20:29+00:00",
-   "fid": 4436,
-   "nf": 2,
-   "f": [
-    [
-     "LaRoma24",
-     "Calciomercato Roma: chieste informazioni per Cambiaghi. Il Bologna non vuole cederlo",
-     "voce",
-     "2026-12-26T18:43+00:00"
-    ],
-    [
-     "AllRoma",
-     "Calciomercato Roma, occhi su Cambiaghi: primi contatti con il Bologna",
-     "trattativa",
-     "2026-12-26T20:29+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Malen",
    "club": "roma",
    "verso": "rinnovo",
@@ -10273,70 +10137,6 @@
      "Mandas, la scoperta della Lazio che fa impazzire l'Europa: da portiere di riserva a obiettivo di Inter, Real e Atletico",
      "voce",
      "2026-12-25T17:33+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "smentita",
-   "testo": "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjVka216RVVXZUprenptS3V3X1M1Sm5mMHl4WVQ1aUZWckRCZUZKTFp0ZXFCWFJYZnF1NTQ1QU5TSl9oSDZweE5aS3RZVUxyNk9YYWJUbEQwZDk2a3UyQjlrWUlhVGNLRXlQeS1EUGJwLVFhTWNnWWdHVm9wcnhEeG1OTXJaQ20yRFNNbXRXQ0JuR08wOGRzZg?oc=5",
-   "sito": "MondoNapoli",
-   "data": "27/12",
-   "iso": "2026-12-27T01:41+00:00",
-   "fid": 4409,
-   "nf": 3,
-   "f": [
-    [
-     "Gianluca Di Marzio",
-     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
-     "voce",
-     "2026-12-21T11:46+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Il Mio Napoli",
-     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
-     "voce",
-     "2026-12-21T22:06+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:07+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
-     "sfumata",
-     "2026-12-25T08:44+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
-     "trattativa",
-     "2026-12-26T09:40+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
-     "smentita",
-     "2026-12-27T01:41+00:00"
     ]
    ],
    "auto": true
@@ -10542,70 +10342,6 @@
    "auto": true
   },
   {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
-   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb085TERHRTM2TXJhSnJhOUpOT1Q5Vlg2NFEtQ1FLc0JRMXB6b0t2U1lUandwRllxWllGOVJDbVhpYXZaTWVuWlR2MGZQTjljSXU4dWo2SW5tU0RRdl9BRWZqckRLOUF3eVZuNC1nNjJmTS12ejV2N2VieldTcU5FZWkzSVdCa3ZIckNYcVI5Ym5jeDctVG5n?oc=5",
-   "sito": "MondoNapoli",
-   "data": "27/12",
-   "iso": "2026-12-27T07:57+00:00",
-   "fid": 536,
-   "nf": 5,
-   "f": [
-    [
-     "Tutto Napoli",
-     "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
-     "trattativa",
-     "2026-12-26T12:53+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, dalla Turchia: \"Trattativa avviata ufficialmente, c'è anche il Mongeblach\"",
-     "trattativa",
-     "2026-12-26T13:20+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Politano-Besiktas: offerta di due anni e mezzo, le cifre. Il Napoli riflette (anche) sull'erede",
-     "trattativa",
-     "2026-12-26T14:15+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni",
-     "trattativa",
-     "2026-12-26T14:21+00:00"
-    ],
-    [
-     "Napoli Network",
-     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
-     "trattativa",
-     "2026-12-26T18:48+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
-     "trattativa",
-     "2026-12-26T21:35+00:00"
-    ],
-    [
-     "Napoli Network",
-     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
-     "trattativa",
-     "2026-12-27T00:27+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
-     "trattativa",
-     "2026-12-27T07:57+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Isaksen",
    "club": "lazio",
    "verso": "rinnovo",
@@ -10663,34 +10399,6 @@
      "Cagliari, si cercano rinforzi anche sulla trequarti: Colpani nel mirino",
      "voce",
      "2026-12-27T08:05+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Lang",
-   "club": "napoli",
-   "verso": "Galatasaray",
-   "stato": "voce",
-   "testo": "Napoli, idea Yilmaz per gennaio: l'ala del Galatasaray sarebbe l'alternativa se parte Lang",
-   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHRzdHpuelZrdEdyUm1LdlRqVkp0Vm9sSTQ4VGM1bE5FVnk1a3ZMSmhxUFh0TldTTExXT3NNUUttTHN4c1g2b05RN0ZfYzZjZ2o4ZmJKYkRHWTZCT25jZHJXTUlIOUlnNTFrZXJJeUlhVjRxTVdLZ0ktcGhrZl9laF9pMlV2M2tOaGFDWjBmbU52dW1fTEdYVE9ZZmdWWDVf?oc=5",
-   "sito": "MondoNapoli",
-   "data": "27/12",
-   "iso": "2026-12-27T08:25+00:00",
-   "fid": 7120,
-   "nf": 2,
-   "f": [
-    [
-     "Gonfia la Rete",
-     "Napoli, Lang non è sul mercato: il Galatasaray ci pensa, ma serve un'offerta irrinunciabile",
-     "trattativa",
-     "2026-12-26T13:15+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Napoli, idea Yilmaz per gennaio: l'ala del Galatasaray sarebbe l'alternativa se parte Lang",
-     "voce",
-     "2026-12-27T08:25+00:00"
     ]
    ],
    "auto": true
@@ -10821,134 +10529,6 @@
      "Juventus, la fascia sinistra è una priorità: Bernasconi resta un obiettivo complicato",
      "voce",
      "2026-12-24T12:30+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "Calciomercato Napoli | De Bruyne-PSV a un passo: le cifre dell’affare",
-   "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnNneDFWSlRDWGZ6UHZ5a1FINVNFMzI3aHVVS0o3ZFA5YnF3X1VqZ0hiY0YwZ2lHMUEzTm1Jc1VRUGF5Qk5Vb3JqZUpVQklaU19RbVpNYl9STW11UGZ2aGN6VWFKMl9DZWpqeFJIam1qTXZCdXozVGJvWTZrS2dKS0wwRmFvdlBOb1FEdG81VGRwZzZuNkxoMENCalIxd002Um5nLUxvN1VGSlA0QjBkd2FCWEsyTmtZcFBwbzNEaw?oc=5",
-   "sito": "Lottomatica.Sport",
-   "data": "27/12",
-   "iso": "2026-12-27T11:21+00:00",
-   "fid": 2517,
-   "nf": 6,
-   "f": [
-    [
-     "https://tuttonapolicalcio.it/",
-     "De Bruyne, addio Napoli a gennaio: trattativa con il PSV",
-     "trattativa",
-     "2026-12-24T19:29+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne verso il PSV: sarebbero offerti 5 milioni, il Napoli ne chiederebbe 7",
-     "trattativa",
-     "2026-12-24T21:38+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, De Bruyne verso il Psv: contatto tra il papà e il club tra il 27 e il 29",
-     "trattativa",
-     "2026-12-26T16:21+00:00"
-    ],
-    [
-     "365Scores",
-     "De Bruyne verso il PSV: il Napoli chiede 7 milioni, incontro entro il 29",
-     "trattativa",
-     "2026-12-26T18:04+00:00"
-    ],
-    [
-     "Corriere dello Sport",
-     "De Bruyne al Psv, ci siamo: addio al Napoli a un passo, ore decisive",
-     "trattativa",
-     "2026-12-27T07:43+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "De Bruyne, il Napoli respinge la prima offerta del PSV: chiesti 7-8 milioni",
-     "sfumata",
-     "2026-12-27T09:48+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
-     "trattativa",
-     "2026-12-27T11:01+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Napoli | De Bruyne-PSV a un passo: le cifre dell’affare",
-     "trattativa",
-     "2026-12-27T11:21+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Yildiz",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "trattativa",
-   "testo": "Kenan Yildiz può diventare un uomo mercato: ma il PSG per prenderlo deve fare una mega offerta alla Juventus",
-   "fonte": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWUMxRTlIakY2SGN6VDZ0Um1CSzFqVXprcjJCZzBmQWJMdEdUYVA2ZEM1WHctVXJ3NTRpa09sVkxodkx5Sk1qMWlsSzBFZjV5NExNM1ZCQVFnVFVCektlYVVUSUdaSGVGNUhHYml2aXlHaWdZR3IwSng1WnJVVkhWc05yTVNwdl9rQ0ZMUldBYW8wYjZhUEpVTHd5aml3N09Lcm5kOVNrUDF3eG1weEhwSU1IY3V1ZnBRbG9YZmhla1lyejJHSkJhWmRua3prUUNNWUVrM2lIN1hWRVdP?oc=5",
-   "sito": "Fanpage",
-   "data": "27/12",
-   "iso": "2026-12-27T08:50+00:00",
-   "fid": 6434,
-   "nf": 7,
-   "f": [
-    [
-     "Top Scommesse",
-     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
-     "trattativa",
-     "2026-12-23T13:04+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
-     "voce",
-     "2026-12-23T16:10+00:00"
-    ],
-    [
-     "SetteCalcio",
-     "Calciomercato Juve: PSG su Yildiz, offerta da 80 milioni",
-     "trattativa",
-     "2026-12-27T05:15+00:00"
-    ],
-    [
-     "Eurosport.it",
-     "🗞 Assalto PSG a Yildiz: offerti 80 milioni, la Juve ne chiede 100!",
-     "trattativa",
-     "2026-12-27T06:45+00:00"
-    ],
-    [
-     "Juventus News 24",
-     "Yildiz, clamoroso: può andare via a gennaio. Il PSG prepara un'offerta da 80 milioni, la Juve lo valuta 100. Non è inced",
-     "trattativa",
-     "2026-12-27T07:29+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Clamoroso Juve, Yildiz può partire a gennaio per 100 milioni: il PSG ha pronta un'offerta da 80. Deciderà Elkann",
-     "trattativa",
-     "2026-12-27T07:50+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Juventus, Yildiz non è incedibile: contatto con il PSG, offerta pronta e la richiesta dei bianconeri. Ultima parola a El",
-     "trattativa",
-     "2026-12-27T08:21+00:00"
-    ],
-    [
-     "Fanpage",
-     "Kenan Yildiz può diventare un uomo mercato: ma il PSG per prenderlo deve fare una mega offerta alla Juventus",
-     "trattativa",
-     "2026-12-27T08:50+00:00"
     ]
    ],
    "auto": true
@@ -11090,28 +10670,6 @@
    "auto": true
   },
   {
-   "chi": "Ebosse",
-   "club": "udinese",
-   "verso": "torino",
-   "stato": "voce",
-   "testo": "Calciomercato Torino, difensori centrali: contatti per Ebosse",
-   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNREdhdnY2cWI4QV8wTllHejA1UnpSMTNCRjFtT1otRTVHb3pBUlJpVHFCbFZGME8wb2pFWmNYUlpqZUlfNjNDUk93dFpZUVFaRC1rZ2lIOFJ4TWZQbjJaU2l1MlREdG1ycFF3aC1Vc0xpVEl3bk9aSzlBQ0JGSGhFMERDU3ZCSkJaNG9ZbnZuaXBDd1ItRDFTN0dHQ1ZPX0pDMDljNzNRNTN2TXl0R1ZJeWRaODR3cm1VNmpsaFlYc3ZIcXpFNG12bmxVd3A5WVXSAdIBQVVfeXFMTXFlWU9FRGRaZVZjSzRYWnZfbndSbzM5NFBFdjhaMVBMSEo3M3lHQXpNT0lndzRFbWM4Z0N5b2h5RDUtVVB6d2ZyaklrSVJENFNvTXhUWVlBREgwZUdpTzR2MFY2Y3NNYThubTBXRzVuc2RFeHoxUVp1X1ZtRi1RUmxJcXcxaWt1VUdlbkx2Y1ZNQ2RadVBXcVdaU2dvdm5sSEk2enNsU0NXOW5NMmpHOHplSDJheGpqR1E1am9US2dmMGl4Z0E4U2haZDNwMGQyLS13?oc=5",
-   "sito": "Tuttosport",
-   "data": "27/12",
-   "iso": "2026-12-27T09:09+00:00",
-   "fid": 5994,
-   "nf": 1,
-   "f": [
-    [
-     "Tuttosport",
-     "Calciomercato Torino, difensori centrali: contatti per Ebosse",
-     "trattativa",
-     "2026-12-27T09:09+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Dybala",
    "club": "roma",
    "verso": "juventus",
@@ -11129,40 +10687,6 @@
      "CALCIOMERCATO | Dorgu, è sfida tra Roma e Juventus. E nella corsa al danese spunta il fattore Dybala",
      "voce",
      "2026-12-27T09:21+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Konè M.",
-   "club": "roma",
-   "verso": "Chelsea",
-   "stato": "voce",
-   "testo": "Calciomercato Roma - Trattativa col Chelsea: Gittens a gennaio in cambio di una prelazione per Koné",
-   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzRWM0gyRUhKSGFNQnlqbXJuZldLMl9SeWVCbUVrLW9rY2tCUkRlQmxvMmRZUF9pRXRIWC1ud05kQ2N5RnNlajZjRmY4dDZPTlU1eFVNTHIzWmctWVN2RG5uVUpMd2w2X3dGNkpRbVprUG9lU1VsbXFsdnNCVjd0Tkd0akRLNllwWlNVYS1CRXhXNGg0c3RjQmVnZDNpcE53QVVLUVpmaw?oc=5",
-   "sito": "Voce Giallorossa",
-   "data": "23/12",
-   "iso": "2026-12-23T07:06+00:00",
-   "fid": 5589,
-   "nf": 2,
-   "f": [
-    [
-     "Roma Giallorossa",
-     "AS ROMA NEWS h24, tutte le notizie minuto per minuto: torna di moda la pista Gittens, ma il Chelsea vuole Koné in estate",
-     "voce",
-     "2026-12-23T06:00+00:00"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Trattativa col Chelsea: Gittens a gennaio in cambio di una prelazione per Koné",
-     "trattativa",
-     "2026-12-23T07:06+00:00"
-    ],
-    [
-     "Forzaroma.info",
-     "Calciomercato, per Koné nessuna trattativa con il Chelsea. Roma, fredda la pista Abdelkarim",
-     "smentita",
-     "2026-12-27T10:35+00:00"
     ]
    ],
    "auto": true
@@ -11241,6 +10765,628 @@
      "Sassuolo, sirene arabe puntano Bakola: Pronta l’offerta che potrebbe portare il francese alla corte dell’ex Inter",
      "voce",
      "2026-12-27T11:43+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
+   "fonte": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDNDVGR3a2oyTHhFZjJ4RXdQVVZ5N0V3RVoyeHhMRFE4eEhXOVRUSGI4b1JiV1NPVzBzeS1jRXhBVjFTVEM4S3VqN2JBYmtmNkE3MGdEZjNIZ2FmcEtYYmt5eDRCVXJsc1pmanJNVEFsTVZQOXZ4OS1CTlJ5b3BkcG9EREFzTkRqSUZQdWNZb3JTcS1FLUp2eFBKQXA4X0NjeEVHSlBqamxmM2ZxbXpNT3BPdDdnNW9YRm5yaXIzZ2tmQ1JKdXdLdm4xbC1oQQ?oc=5",
+   "sito": "AreaNapoli",
+   "data": "27/12",
+   "iso": "2026-12-27T14:22+00:00",
+   "fid": 536,
+   "nf": 4,
+   "f": [
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, dalla Turchia: \"Trattativa avviata ufficialmente, c'è anche il Mongeblach\"",
+     "trattativa",
+     "2026-12-26T13:20+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Politano-Besiktas: offerta di due anni e mezzo, le cifre. Il Napoli riflette (anche) sull'erede",
+     "trattativa",
+     "2026-12-26T14:15+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni",
+     "trattativa",
+     "2026-12-26T14:21+00:00"
+    ],
+    [
+     "Napoli Network",
+     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
+     "trattativa",
+     "2026-12-26T18:48+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
+     "trattativa",
+     "2026-12-26T21:35+00:00"
+    ],
+    [
+     "Napoli Network",
+     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
+     "trattativa",
+     "2026-12-27T00:27+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
+     "trattativa",
+     "2026-12-27T13:36+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne-PSV, Sky: il Napoli aspetta l'offerta giusta, non prevista chiusura immediata",
+   "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFNDUnVJY2pwYjBMZXVJbmUwWWhDWkxjUU1Ea0dYaDI4RG04WUhGRGtHUEFfYi1kYnRNT2dmUmZON01CTURkdUlSX2xvNWdhUHBNWnQ3WHNNWWJxNzVvR2lEOG9VSURrMUNSR3UtdXhTY1BKaHFZcUwzeUdlTENpN0tlVWp0dFV2N3N4OWVadXRxQXFmU1djcTh4bnhiamx5UkJDV09DSmRCOW90bEN4eTZrUEs0Ym8?oc=5",
+   "sito": "Tutto Napoli",
+   "data": "27/12",
+   "iso": "2026-12-27T15:00+00:00",
+   "fid": 2517,
+   "nf": 5,
+   "f": [
+    [
+     "365Scores",
+     "De Bruyne verso il PSV: il Napoli chiede 7 milioni, incontro entro il 29",
+     "trattativa",
+     "2026-12-26T18:04+00:00"
+    ],
+    [
+     "Corriere dello Sport",
+     "De Bruyne al Psv, ci siamo: addio al Napoli a un passo, ore decisive",
+     "trattativa",
+     "2026-12-27T07:43+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "\"No, grazie\". il Napoli respinge l'offerta Psv per De Bruyne: atteso nuovo rilancio. Il belga attende solo la firma",
+     "sfumata",
+     "2026-12-27T09:15+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "De Bruyne, il Napoli respinge la prima offerta del PSV: chiesti 7-8 milioni",
+     "sfumata",
+     "2026-12-27T09:48+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
+     "trattativa",
+     "2026-12-27T11:01+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Dal Belgio - Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
+     "trattativa",
+     "2026-12-27T11:51+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Sky - De Bruyne al PSV, ufficialità rimandata: il Napoli attende ancora l'offerta giusta",
+     "trattativa",
+     "2026-12-27T13:45+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, Sky: il Napoli aspetta l'offerta giusta, non prevista chiusura immediata",
+     "trattativa",
+     "2026-12-27T15:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Yildiz",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "trattativa",
+   "testo": "Cessione Yildiz, PSG all’assalto con maxi offerta: la risposta della Juventus",
+   "fonte": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXZmalhlcmFGdlppWHZ6di1pSWI1N2Z5TTQ3VzhZLUJRZEZiWUdxUDE3R081VTJZWU9uUDFUNkxLd0N4dXFSZ2JTM1EwX2ZyanpNd0dhajVMZGRDSFBsSTJNQlJzY2hCZmN5VWdid3dNYlAyeTN4ZFByZE9kakg5aEZwOGMxNlE5cUQweG9FTQ?oc=5",
+   "sito": "FantaMaster",
+   "data": "27/12",
+   "iso": "2026-12-27T15:03+00:00",
+   "fid": 6434,
+   "nf": 8,
+   "f": [
+    [
+     "Top Scommesse",
+     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
+     "trattativa",
+     "2026-12-23T13:04+00:00"
+    ],
+    [
+     "SetteCalcio",
+     "Calciomercato Juve: PSG su Yildiz, offerta da 80 milioni",
+     "trattativa",
+     "2026-12-27T05:15+00:00"
+    ],
+    [
+     "Eurosport.it",
+     "🗞 Assalto PSG a Yildiz: offerti 80 milioni, la Juve ne chiede 100!",
+     "trattativa",
+     "2026-12-27T06:45+00:00"
+    ],
+    [
+     "Juventus News 24",
+     "Yildiz, clamoroso: può andare via a gennaio. Il PSG prepara un'offerta da 80 milioni, la Juve lo valuta 100. Non è inced",
+     "trattativa",
+     "2026-12-27T07:29+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Clamoroso Juve, Yildiz può partire a gennaio per 100 milioni: il PSG ha pronta un'offerta da 80. Deciderà Elkann",
+     "trattativa",
+     "2026-12-27T07:50+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Juventus, Yildiz non è incedibile: contatto con il PSG, offerta pronta e la richiesta dei bianconeri. Ultima parola a El",
+     "trattativa",
+     "2026-12-27T08:21+00:00"
+    ],
+    [
+     "Fanpage",
+     "Kenan Yildiz può diventare un uomo mercato: ma il PSG per prenderlo deve fare una mega offerta alla Juventus",
+     "trattativa",
+     "2026-12-27T08:50+00:00"
+    ],
+    [
+     "FantaMaster",
+     "Cessione Yildiz, PSG all’assalto con maxi offerta: la risposta della Juventus",
+     "trattativa",
+     "2026-12-27T15:03+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
+   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU5EYzFldG1qbUpLZG5wajRRd0VKbGZraGZ3Z2NjRWlsZFltZlA4S1ROeDNJb3dSZ2pNc0pRcWZOd0R4VnhTY3ZWRjF0ZnJIbEE2WjFVS3hrWWdGY0U3SlM2cGp4bllMQ1FRbFlxY0ZRMGw3UW9ZdEVWQnRkdXlYYzdObGU0SnREckNRUHJMSEpiLW9ueG5GclpmcEV0anBxSV9qLQ?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "27/12",
+   "iso": "2026-12-27T13:28+00:00",
+   "fid": 6215,
+   "nf": 8,
+   "f": [
+    [
+     "Napoli Magazine",
+     "MERCATO - Schira: \"Genoa, Lucca in prestito per 6 mesi a un passo, i rossoblù sono pronti a coprire l'intero ingaggio de",
+     "trattativa",
+     "2026-12-24T20:17+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T20:25+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
+     "trattativa",
+     "2026-12-24T20:45+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
+     "trattativa",
+     "2026-12-25T07:09+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
+     "trattativa",
+     "2026-12-25T08:20+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
+     "trattativa",
+     "2026-12-25T09:00+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Genoa, spunta Robinio Vaz: Lucca resta in pole",
+     "trattativa",
+     "2026-12-27T12:21+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
+     "trattativa",
+     "2026-12-27T13:28+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "smentita",
+   "testo": "Rrahmani, la pista Besiktas sarebbe in raffreddamento: nessuna offerta concreta al Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjVka216RVVXZUprenptS3V3X1M1Sm5mMHl4WVQ1aUZWckRCZUZKTFp0ZXFCWFJYZnF1NTQ1QU5TSl9oSDZweE5aS3RZVUxyNk9YYWJUbEQwZDk2a3UyQjlrWUlhVGNLRXlQeS1EUGJwLVFhTWNnWWdHVm9wcnhEeG1OTXJaQ20yRFNNbXRXQ0JuR08wOGRzZg?oc=5",
+   "sito": "MondoNapoli",
+   "data": "27/12",
+   "iso": "2026-12-27T09:08+00:00",
+   "fid": 4409,
+   "nf": 3,
+   "f": [
+    [
+     "Gianluca Di Marzio",
+     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
+     "voce",
+     "2026-12-21T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
+     "trattativa",
+     "2026-12-21T12:46+00:00"
+    ],
+    [
+     "Gonfia la Rete",
+     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+     "trattativa",
+     "2026-12-23T13:40+00:00"
+    ],
+    [
+     "Napoli ZON",
+     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
+     "smentita",
+     "2026-12-23T22:07+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
+     "sfumata",
+     "2026-12-25T08:44+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
+     "trattativa",
+     "2026-12-26T09:40+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
+     "smentita",
+     "2026-12-27T01:41+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Rrahmani, la pista Besiktas sarebbe in raffreddamento: nessuna offerta concreta al Napoli",
+     "smentita",
+     "2026-12-27T09:08+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lang",
+   "club": "napoli",
+   "verso": "Galatasaray",
+   "stato": "voce",
+   "testo": "Napoli, idea Yilmaz per gennaio: l'ala del Galatasaray sarebbe l'alternativa se parte Lang",
+   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHRzdHpuelZrdEdyUm1LdlRqVkp0Vm9sSTQ4VGM1bE5FVnk1a3ZMSmhxUFh0TldTTExXT3NNUUttTHN4c1g2b05RN0ZfYzZjZ2o4ZmJKYkRHWTZCT25jZHJXTUlIOUlnNTFrZXJJeUlhVjRxTVdLZ0ktcGhrZl9laF9pMlV2M2tOaGFDWjBmbU52dW1fTEdYVE9ZZmdWWDVf?oc=5",
+   "sito": "MondoNapoli",
+   "data": "27/12",
+   "iso": "2026-12-27T09:23+00:00",
+   "fid": 7120,
+   "nf": 2,
+   "f": [
+    [
+     "Gonfia la Rete",
+     "Napoli, Lang non è sul mercato: il Galatasaray ci pensa, ma serve un'offerta irrinunciabile",
+     "trattativa",
+     "2026-12-26T13:15+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Napoli, idea Yilmaz per gennaio: l'ala del Galatasaray sarebbe l'alternativa se parte Lang",
+     "voce",
+     "2026-12-27T09:23+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Ebosse",
+   "club": "udinese",
+   "verso": "torino",
+   "stato": "trattativa",
+   "testo": "Calciomercato Torino, difensori centrali: contatti per Ebosse",
+   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNREdhdnY2cWI4QV8wTllHejA1UnpSMTNCRjFtT1otRTVHb3pBUlJpVHFCbFZGME8wb2pFWmNYUlpqZUlfNjNDUk93dFpZUVFaRC1rZ2lIOFJ4TWZQbjJaU2l1MlREdG1ycFF3aC1Vc0xpVEl3bk9aSzlBQ0JGSGhFMERDU3ZCSkJaNG9ZbnZuaXBDd1ItRDFTN0dHQ1ZPX0pDMDljNzNRNTN2TXl0R1ZJeWRaODR3cm1VNmpsaFlYc3ZIcXpFNG12bmxVd3A5WVXSAdIBQVVfeXFMTXFlWU9FRGRaZVZjSzRYWnZfbndSbzM5NFBFdjhaMVBMSEo3M3lHQXpNT0lndzRFbWM4Z0N5b2h5RDUtVVB6d2ZyaklrSVJENFNvTXhUWVlBREgwZUdpTzR2MFY2Y3NNYThubTBXRzVuc2RFeHoxUVp1X1ZtRi1RUmxJcXcxaWt1VUdlbkx2Y1ZNQ2RadVBXcVdaU2dvdm5sSEk2enNsU0NXOW5NMmpHOHplSDJheGpqR1E1am9US2dmMGl4Z0E4U2haZDNwMGQyLS13?oc=5",
+   "sito": "Tuttosport",
+   "data": "27/12",
+   "iso": "2026-12-27T09:09+00:00",
+   "fid": 5994,
+   "nf": 2,
+   "f": [
+    [
+     "Cuore Toro",
+     "Calciomercato Torino, contatti per Ebosse: possibile ritorno dall'Udinese",
+     "trattativa",
+     "2026-12-26T14:28+00:00"
+    ],
+    [
+     "Tuttosport",
+     "Calciomercato Torino, difensori centrali: contatti per Ebosse",
+     "trattativa",
+     "2026-12-27T09:09+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cambiaghi",
+   "club": "bologna",
+   "verso": "roma",
+   "stato": "trattativa",
+   "testo": "Cambiaghi è un obiettivo della Roma: contatti con il Bologna anche in ottica estate",
+   "fonte": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSTlqMTR6cDZCZkVXTWZUVjdVNlFYMGVQSVpjSTlzZHE1Nk1rMDY2dGtSMFVzS1JrM0RBck5SRnFmX2s0ZEZZZ2dMbUVObVI0aEY2dVBkYVA2QWRDOUt6cDdyZ1hSS2ZrTWUtZnFkVkNRcUNpQWF1SS1JbTdyeXY0ckMwOWUxWENyTTFSaTlkam5PcUFYWktUNkt4Vk1hVEE4SkdDOGZlVzl0OE4teHAyNE5WVENSZ2t2MUFhX09n?oc=5",
+   "sito": "Siamo la Roma",
+   "data": "27/12",
+   "iso": "2026-12-27T13:26+00:00",
+   "fid": 4436,
+   "nf": 2,
+   "f": [
+    [
+     "LaRoma24",
+     "Calciomercato Roma: chieste informazioni per Cambiaghi. Il Bologna non vuole cederlo",
+     "voce",
+     "2026-12-26T18:43+00:00"
+    ],
+    [
+     "AllRoma",
+     "Calciomercato Roma, occhi su Cambiaghi: primi contatti con il Bologna",
+     "trattativa",
+     "2026-12-26T20:29+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Sondaggio per Cambiaghi, ma il Bologna non vuole cederlo",
+     "voce",
+     "2026-12-27T12:22+00:00"
+    ],
+    [
+     "Siamo la Roma",
+     "Cambiaghi è un obiettivo della Roma: contatti con il Bologna anche in ottica estate",
+     "trattativa",
+     "2026-12-27T13:26+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Konè M.",
+   "club": "roma",
+   "verso": "Chelsea",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, il punto prima del via: il Chelsea frena su Koné, torna Robinio Vaz. Fredda la pista Abdelkarim",
+   "fonte": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYTBXWDh3UVFDd1ZhTWJSWkhEQVV6RmczZ3l4STRZckpqT19JaVJzNWVHZ2FXWWMzd3RfUXdIZnA5TEQ2TTVpdUhkX05ORkhkTkxGc1BCRnVnRXY0bzhGeVRjZGFOcFd5aEZ3VXBnZHlLeXhZNW5IdnlMNW01UGF3MzI0em44bFVqOWdWR3hxMGt3SzJUTUNZR1dDNzk5RERTNmVZWkl0czhkdVNBWmMyYWt5d0NTQTdfY3JmYXpiWi0yeEJQVVg3YlVEcTZUX2JnNWxzam5rV3lXQmEtMlJiWmgtNFlLdTlnZVdKSmRSYmtKOWdCZkE?oc=5",
+   "sito": "Roma Giallorossa",
+   "data": "27/12",
+   "iso": "2026-12-27T10:31+00:00",
+   "fid": 5589,
+   "nf": 2,
+   "f": [
+    [
+     "Roma Giallorossa",
+     "AS ROMA NEWS h24, tutte le notizie minuto per minuto: torna di moda la pista Gittens, ma il Chelsea vuole Koné in estate",
+     "voce",
+     "2026-12-23T06:00+00:00"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Trattativa col Chelsea: Gittens a gennaio in cambio di una prelazione per Koné",
+     "trattativa",
+     "2026-12-23T07:06+00:00"
+    ],
+    [
+     "Roma Giallorossa",
+     "Calciomercato Roma, il punto prima del via: il Chelsea frena su Koné, torna Robinio Vaz. Fredda la pista Abdelkarim",
+     "voce",
+     "2026-12-27T10:31+00:00"
+    ],
+    [
+     "Forzaroma.info",
+     "Calciomercato, per Koné nessuna trattativa con il Chelsea. Roma, fredda la pista Abdelkarim",
+     "smentita",
+     "2026-12-27T10:35+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Ndour",
+   "club": "fiorentina",
+   "verso": "PSG",
+   "stato": "voce",
+   "testo": "Sondaggio per Ndour, la clausola del PSG complica l'affare",
+   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkJPX2JKSEppNEpVWnVrdnVoQ1hZV2VONDlza0Z6X05GQzdEM2lwYVl6eVVKTHMtYXlqS2g0QWJmZ1N0aTFPT3hZU0FVTDJmV3hvakRCWTVxMTdYWXVRWVYteUNKcHBZVk4zR242dG9seUc5eWE2YnpTaENTajBseTlrdTg0bDhCYU9JMW4yLXhBcFlKaVE?oc=5",
+   "sito": "Tutto Juve",
+   "data": "27/12",
+   "iso": "2026-12-27T12:45+00:00",
+   "fid": 6294,
+   "nf": 1,
+   "f": [
+    [
+     "Tutto Juve",
+     "Sondaggio per Ndour, la clausola del PSG complica l'affare",
+     "voce",
+     "2026-12-27T12:45+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Musah",
+   "club": "milan",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "Calciomercato Milan, svolta per Musah: da esubero a insostituibile di Amorim, pronto il rinnovo",
+   "fonte": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDV2aEpxMlZPWTI0TnpKRDhnLTE0dzVLNkNZMkJLMWg1VDJMeEZZTEFuZ0gySkZwbWt6ek42Wnd3dnJNMlZfbWdUTTViN1M2ZXNfZHlBakRGRGxLaDBPa2ZHZXBqdzR1T2x2VDc3Ni1CZ2s0YXlob3kwblNhMFZlZy1NSTdTR0V4WkFSYllpcmNWWGFLUnlEdW9pVnZuRDBqUlpPbkNMRE0zbTZmY1VvWHo3Rk05MHBBVzRjTTdJd2dsbXhMU2FOUzloUmNubWdfR3U0YXVvV1JFUQ?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "27/12",
+   "iso": "2026-12-27T13:00+00:00",
+   "fid": 5295,
+   "nf": 1,
+   "f": [
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, svolta per Musah: da esubero a insostituibile di Amorim, pronto il rinnovo",
+     "rinnovo",
+     "2026-12-27T13:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Cambiaso",
+   "club": "juventus",
+   "verso": "Atletico Madrid",
+   "stato": "voce",
+   "testo": "Perché la Juventus non vuole cedere Cambiaso all'Atletico Madrid: due motivi frenano l'affare",
+   "fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVi1iRFhjYmFSTXBEblNLRTRoTHFTbzdXNHFXZlB0TDI2Z3BuXzB3MGdpR3BEYWMwZGM0MWZweEtGSVZHcVU4UURuS28yYzlFZi1JV2hOelNTQXp3MXRRZmRMMlc1NnloZmRENUIwM3pTdlpKVVpXSnRIWVVBMnhBODE5RHVFdzNGU3NfdEVUS0xKVDI1SzdOT1Z6MA?oc=5",
+   "sito": "Juventus News 24",
+   "data": "27/12",
+   "iso": "2026-12-27T13:20+00:00",
+   "fid": 5520,
+   "nf": 1,
+   "f": [
+    [
+     "Juventus News 24",
+     "Perché la Juventus non vuole cedere Cambiaso all'Atletico Madrid: due motivi frenano l'affare",
+     "voce",
+     "2026-12-27T13:20+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Odgaard",
+   "club": "bologna",
+   "verso": "cagliari",
+   "stato": "voce",
+   "testo": "Calciomercato Bologna, il Cagliari pensa a Jens Odgaard: il danese nel mirino dei sardi",
+   "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeVM3SWNSclpZZVo0OTN2UEttb0RLbVhYTEoxRnBGZE4tUmdtRUd0aGVEZ2huTTZwc3RyYkplV2VvZ2xnQzNvZFFyeFh5WW14dEVmM3pMTE9wX1hUSURHek9VSU9iQVhSOERJNGxlN2R4SUNfaWktaFpVRzJodEVRd1E2YjlFRkFvOHFWQ0lFWTh1SUI4Xy14bms5aE9lU0dfQ1dFSUVVdkpQRGFDY2Y4UA?oc=5",
+   "sito": "1000 Cuori Rossoblu",
+   "data": "27/12",
+   "iso": "2026-12-27T13:26+00:00",
+   "fid": 2765,
+   "nf": 1,
+   "f": [
+    [
+     "1000 Cuori Rossoblu",
+     "Calciomercato Bologna, il Cagliari pensa a Jens Odgaard: il danese nel mirino dei sardi",
+     "voce",
+     "2026-12-27T13:26+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Thorstvedt",
+   "club": "sassuolo",
+   "verso": "fiorentina",
+   "stato": "voce",
+   "testo": "Thorstvedt, pressing della Fiorentina ad agosto: il Sassuolo non vuole cederlo a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDY5NDYwWFVqWE5JT0h4NWk2el9aWXJ5d0l1dURUdDNvdmdSY2VUWWEtbjVGZUtmdnZvXzVodVBCMkR1bXJZN0dfbnEwTG1HdTVHbnltWWo1a2J4SlJET2Z5NkMzcVlqeXFCTURiRmtkb0d3ZjN2d3MxVlpieHMzUUI2enNGaEczZzVucWRORzNmVHVtVlBINGVJX2RBa21rTnpTeTMzeE1VQkhyVGtCUjNoX2c?oc=5",
+   "sito": "Bottadiculo",
+   "data": "25/12",
+   "iso": "2026-12-25T21:28+00:00",
+   "fid": 5844,
+   "nf": 1,
+   "f": [
+    [
+     "Bottadiculo",
+     "Thorstvedt, pressing della Fiorentina ad agosto: il Sassuolo non vuole cederlo a gennaio",
+     "voce",
+     "2026-12-25T21:28+00:00"
+    ],
+    [
+     "FiorentinaUno",
+     "Thorstvedt-Fiorentina, retroscena di mercato: così è saltato tutto",
+     "sfumata",
+     "2026-12-27T14:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "roma",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, su Dovbyk c’è anche l’Espanyol. Pronta l’offerta",
+   "fonte": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGlEZVVvWkhSR0dKcEdkYWFGUG5HbU5hQl9CUHJVSFZHS0dqVk1YSXVwRVFJSEtId3RQRzV0Mm9yLVdVSVlnUU1NQ2FDLUxUbnRoZ0Y4TkM0VHo1VlZ1NUt4Y0VUUkpXVVZYVHZVZW9YdXlnQ1JvbGxnUVZDZVQzUThlMVhqZ1ZobTBHc2YzUXg?oc=5",
+   "sito": "AllRoma",
+   "data": "27/12",
+   "iso": "2026-12-27T14:43+00:00",
+   "fid": 6675,
+   "nf": 1,
+   "f": [
+    [
+     "AllRoma",
+     "Calciomercato Roma, su Dovbyk c’è anche l’Espanyol. Pronta l’offerta",
+     "voce",
+     "2026-12-27T14:43+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Stones",
+   "club": "inter",
+   "verso": "Everton",
+   "stato": "voce",
+   "testo": "TMW - L'Inter apre alla cessione di Stones: proseguono i contatti fra il suo entourage e l'Everton",
+   "fonte": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalZEYWh3X3FMWDVRTUljQU5ZNVVCa0VlLXJ4QUZoWWZfUjI2ajg5T2txUjBkb0NmOHZpN3FpSUtySkpXZE5ESVFUQjVXN1haN25WQ0lVQzRRZjRkMG9KTXZzT0Qwc2NnYWVSTl81bmc5UkJtUV9GV3lEajRhd1ZleHR0ZmRoUnI1bGNsRGFZLTJrZUVpOUZrOVdmM0h5QUo1aFozMHA0VThVSjFFeUNLazdqcw?oc=5",
+   "sito": "L'Interista",
+   "data": "27/12",
+   "iso": "2026-12-27T15:15+00:00",
+   "fid": 2514,
+   "nf": 2,
+   "f": [
+    [
+     "Inter News 24",
+     "Non solo l'Everton su Stones: aumenta il numero delle pretendenti in Premier League. L'Inter valuta la cessione a gennai",
+     "voce",
+     "2026-12-21T13:12+00:00"
+    ],
+    [
+     "L'Interista",
+     "TMW - L'Inter apre alla cessione di Stones: proseguono i contatti fra il suo entourage e l'Everton",
+     "trattativa",
+     "2026-12-27T15:15+00:00"
     ]
    ],
    "auto": true
@@ -12070,14 +12216,10 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpiazzato\"",
-   "s": "Tribuna.com",
-   "d": "2026-12-27T10:52+00:00",
+   "t": "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»",
+   "s": "懂球帝",
+   "d": "2026-12-27T14:59+00:00",
    "f": [
-    [
-     "Bottadiculo",
-     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
-    ],
     [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
@@ -12097,9 +12239,13 @@
     [
      "Tribuna.com",
      "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
+    ],
+    [
+     "懂球帝",
+     "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12161,20 +12307,6 @@
    "nf": 3,
    "k0": "out"
   },
-  "jones|inter": {
-   "k": "dub",
-   "t": "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione sul centrocampista",
-   "s": "Inter News 24",
-   "d": "2026-12-27T12:30+00:00",
-   "f": [
-    [
-     "Inter News 24",
-     "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione s"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "kean|como": {
    "k": "out",
    "t": "Como, quando torna Kean dall'infortunio: i nuovi tempi di recupero",
@@ -12209,9 +12341,9 @@
   },
   "mancini|roma": {
    "k": "dub",
-   "t": "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina",
-   "s": "Voce Giallorossa",
-   "d": "2026-12-27T14:53+00:00",
+   "t": "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte",
+   "s": "Corriere dello Sport",
+   "d": "2026-12-27T14:58+00:00",
    "f": [
     [
      "Rivista LA ROMA",
@@ -12228,9 +12360,17 @@
     [
      "Voce Giallorossa",
      "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12287,9 +12427,9 @@
   },
   "molina|roma": {
    "k": "dub",
-   "t": "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina",
-   "s": "Voce Giallorossa",
-   "d": "2026-12-27T14:53+00:00",
+   "t": "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a parte",
+   "s": "Corriere dello Sport",
+   "d": "2026-12-27T14:58+00:00",
    "f": [
     [
      "Rivista LA ROMA",
@@ -12306,9 +12446,17 @@
     [
      "Voce Giallorossa",
      "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -12522,22 +12670,22 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "out",
-   "t": "Roma Wesley-dipendente. Lo stop si è fatto sentire e detta il mercato",
-   "s": "Siamo la Roma",
-   "d": "2026-12-26T15:42+00:00",
+   "k": "dub",
+   "t": "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-27T15:08+00:00",
    "f": [
     [
-     "TeleRadioStereo",
-     "Roma, oggi gli esami di Wesley: rischio di un mese di stop"
+     "Espressione24",
+     "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna"
     ],
     [
-     "Siamo la Roma",
-     "Roma Wesley-dipendente. Lo stop si è fatto sentire e detta il mercato"
+     "TUTTOmercatoWEB",
+     "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
     ]
    ],
    "nf": 2,
-   "k0": "out"
+   "k0": "dub"
   }
  },
  "ko_prec": {
