@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T20:04:46+01:00",
+ "aggiornato": "2026-12-27T20:18:43+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12162,7 +12162,7 @@
    "k": "out",
    "t": "Calciomercato Napoli, Allegri torna al lavoro a Castel Volturno: ancora out De Bruyne, autorizzato dal club azzurro",
    "s": "Il Mattino",
-   "d": "2026-12-27T17:00+00:00",
+   "d": "2026-12-27T15:41+00:00",
    "f": [
     [
      "MondoNapoli",
@@ -12311,10 +12311,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "懂球帝",
-     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
-    ],
-    [
      "Milan News",
      "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ],
@@ -12333,9 +12329,13 @@
     [
      "Tribuna.com",
      "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
+    ],
+    [
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12678,20 +12678,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "svilar|roma": {
-   "k": "dub",
-   "t": "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-25T19:08+00:00",
-   "f": [
-    [
-     "TUTTOmercatoWEB",
-     "Paradosso in casa Roma: infortunio e due errori gravi, anche Svilar deve dare risposte"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "taylor|lazio": {
    "k": "dub",
