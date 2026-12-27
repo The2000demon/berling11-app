@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T17:03:03+01:00",
+ "aggiornato": "2026-12-27T17:17:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11973,9 +11973,9 @@
   },
   "carlos augusto|inter": {
    "k": "ok",
-   "t": "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro",
-   "s": "Sassuolo News",
-   "d": "2026-12-27T11:28+00:00",
+   "t": "Carlos Augusto torna ad allenarsi, Romano: \"Attesa la convocazione già contro il Sassuolo\"",
+   "s": "L'Interista",
+   "d": "2026-12-27T16:00+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -11988,9 +11988,13 @@
     [
      "Sassuolo News",
      "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro"
+    ],
+    [
+     "L'Interista",
+     "Carlos Augusto torna ad allenarsi, Romano: \"Attesa la convocazione già contro il Sassuolo\""
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "ok"
   },
   "carnesecchi|atalanta": {
@@ -12123,34 +12127,22 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio",
-   "s": "Sassuolo News",
-   "d": "2026-12-26T11:31+00:00",
+   "k": "out",
+   "t": "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu",
+   "s": "La Gazzetta dello Sport",
+   "d": "2026-12-27T16:08+00:00",
    "f": [
     [
-     "FC Inter 1908",
-     "Inter, emergenza senza fine: 70 partite saltate per infortunio. Le ultime su Dimarco e Augusto"
-    ],
-    [
      "Passione Inter",
-     "Inter, allarme fascia sinistra: Dimarco e Augusto a rischio"
+     "Dimarco e Carlos Augusto ko: Marello come soluzione d’emergenza sulla fascia sinistra"
     ],
     [
-     "Tribuna.com",
-     "Ansia Dimarco, c'è una data da cerchiare sul calendario e rebus Carlos Augusto: il punto sull'inferm"
-    ],
-    [
-     "Sassuolo News",
-     "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio"
-    ],
-    [
-     "懂球帝",
-     "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
+     "La Gazzetta dello Sport",
+     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -12225,10 +12217,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
      "Tribuna.com",
      "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
     ],
@@ -12247,9 +12235,13 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12364,18 +12356,6 @@
    "d": "2026-12-27T15:43+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
      "Rivista LA ROMA",
      "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
@@ -12386,9 +12366,21 @@
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12446,14 +12438,6 @@
    "d": "2026-12-27T15:43+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
@@ -12468,9 +12452,17 @@
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
