@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T22:09:53+01:00",
+ "aggiornato": "2026-12-27T22:25:10+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -8165,28 +8165,6 @@
      "Milan, Luka Modrić tenta Mateo Kovačić: la trattativa, lo stipendio e come potrebbe arrivare il croato del Manchester Ci",
      "voce",
      "2026-12-23T10:39+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Dovbyk",
-   "club": "bologna",
-   "verso": "Valencia",
-   "stato": "voce",
-   "testo": "Dovbyk apre al ritorno in Liga: il Valencia in pole",
-   "fonte": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaZHAtWHZ6VDU3VV94cEJDaUJmZDVoa0lYdlNkbzlaOVNZc183dkliS1ViUmtMbnhyYnV0QjBTMk1aTUQwWUxDamxnZ3VxZi0yaUdGR3NtZ1loX2tzOXVmY1E4bFZlSzhPa3I3WHg4dUN5TEhlQUVRNV9MWU8ydw?oc=5",
-   "sito": "Romanews.eu",
-   "data": "21/12",
-   "iso": "2026-12-21T08:00+00:00",
-   "fid": 6675,
-   "nf": 1,
-   "f": [
-    [
-     "Romanews.eu",
-     "Dovbyk apre al ritorno in Liga: il Valencia in pole",
-     "trattativa",
-     "2026-12-21T08:00+00:00"
     ]
    ],
    "auto": true
@@ -10600,70 +10578,6 @@
    "auto": true
   },
   {
-   "chi": "Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
-   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU5EYzFldG1qbUpLZG5wajRRd0VKbGZraGZ3Z2NjRWlsZFltZlA4S1ROeDNJb3dSZ2pNc0pRcWZOd0R4VnhTY3ZWRjF0ZnJIbEE2WjFVS3hrWWdGY0U3SlM2cGp4bllMQ1FRbFlxY0ZRMGw3UW9ZdEVWQnRkdXlYYzdObGU0SnREckNRUHJMSEpiLW9ueG5GclpmcEV0anBxSV9qLQ?oc=5",
-   "sito": "Notizie Napoli Calcio",
-   "data": "27/12",
-   "iso": "2026-12-27T13:28+00:00",
-   "fid": 6215,
-   "nf": 8,
-   "f": [
-    [
-     "Napoli Magazine",
-     "MERCATO - Schira: \"Genoa, Lucca in prestito per 6 mesi a un passo, i rossoblù sono pronti a coprire l'intero ingaggio de",
-     "trattativa",
-     "2026-12-24T20:17+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
-     "trattativa",
-     "2026-12-24T20:25+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
-     "trattativa",
-     "2026-12-24T20:45+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
-     "trattativa",
-     "2026-12-25T07:09+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
-     "trattativa",
-     "2026-12-25T08:20+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
-     "trattativa",
-     "2026-12-25T09:00+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Genoa, spunta Robinio Vaz: Lucca resta in pole",
-     "trattativa",
-     "2026-12-27T12:21+00:00"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
-     "trattativa",
-     "2026-12-27T13:28+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Rrahmani",
    "club": "napoli",
    "verso": "Besiktas",
@@ -11002,70 +10916,6 @@
    "auto": true
   },
   {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
-   "fonte": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDNDVGR3a2oyTHhFZjJ4RXdQVVZ5N0V3RVoyeHhMRFE4eEhXOVRUSGI4b1JiV1NPVzBzeS1jRXhBVjFTVEM4S3VqN2JBYmtmNkE3MGdEZjNIZ2FmcEtYYmt5eDRCVXJsc1pmanJNVEFsTVZQOXZ4OS1CTlJ5b3BkcG9EREFzTkRqSUZQdWNZb3JTcS1FLUp2eFBKQXA4X0NjeEVHSlBqamxmM2ZxbXpNT3BPdDdnNW9YRm5yaXIzZ2tmQ1JKdXdLdm4xbC1oQQ?oc=5",
-   "sito": "AreaNapoli",
-   "data": "27/12",
-   "iso": "2026-12-27T14:22+00:00",
-   "fid": 536,
-   "nf": 4,
-   "f": [
-    [
-     "AreaNapoli",
-     "Politano-Besiktas: offerta di due anni e mezzo, le cifre. Il Napoli riflette (anche) sull'erede",
-     "trattativa",
-     "2026-12-26T14:15+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni",
-     "trattativa",
-     "2026-12-26T14:21+00:00"
-    ],
-    [
-     "Napoli Network",
-     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
-     "trattativa",
-     "2026-12-26T18:48+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
-     "trattativa",
-     "2026-12-26T21:35+00:00"
-    ],
-    [
-     "Napoli Network",
-     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
-     "trattativa",
-     "2026-12-27T00:27+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
-     "trattativa",
-     "2026-12-27T13:36+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
-     "trattativa",
-     "2026-12-27T14:22+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
-     "trattativa",
-     "2026-12-27T14:22+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Tiago Gabriel",
    "club": "lecce",
    "verso": "milan",
@@ -11314,40 +11164,6 @@
    "auto": true
   },
   {
-   "chi": "Ebosse",
-   "club": "udinese",
-   "verso": "torino",
-   "stato": "trattativa",
-   "testo": "Calciomercato Torino, difensori centrali: contatti per Ebosse",
-   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNREdhdnY2cWI4QV8wTllHejA1UnpSMTNCRjFtT1otRTVHb3pBUlJpVHFCbFZGME8wb2pFWmNYUlpqZUlfNjNDUk93dFpZUVFaRC1rZ2lIOFJ4TWZQbjJaU2l1MlREdG1ycFF3aC1Vc0xpVEl3bk9aSzlBQ0JGSGhFMERDU3ZCSkJaNG9ZbnZuaXBDd1ItRDFTN0dHQ1ZPX0pDMDljNzNRNTN2TXl0R1ZJeWRaODR3cm1VNmpsaFlYc3ZIcXpFNG12bmxVd3A5WVXSAdIBQVVfeXFMTXFlWU9FRGRaZVZjSzRYWnZfbndSbzM5NFBFdjhaMVBMSEo3M3lHQXpNT0lndzRFbWM4Z0N5b2h5RDUtVVB6d2ZyaklrSVJENFNvTXhUWVlBREgwZUdpTzR2MFY2Y3NNYThubTBXRzVuc2RFeHoxUVp1X1ZtRi1RUmxJcXcxaWt1VUdlbkx2Y1ZNQ2RadVBXcVdaU2dvdm5sSEk2enNsU0NXOW5NMmpHOHplSDJheGpqR1E1am9US2dmMGl4Z0E4U2haZDNwMGQyLS13?oc=5",
-   "sito": "Tuttosport",
-   "data": "27/12",
-   "iso": "2026-12-27T09:09+00:00",
-   "fid": 5994,
-   "nf": 2,
-   "f": [
-    [
-     "Cuore Toro",
-     "Calciomercato Torino, contatti per Ebosse: possibile ritorno dall'Udinese",
-     "trattativa",
-     "2026-12-26T17:35+00:00"
-    ],
-    [
-     "SetteCalcio",
-     "Calciomercato Torino: Petrachi guarda in Svizzera per Cimignani e Njoh, spunta il ritorno di Ebosse",
-     "voce",
-     "2026-12-27T04:53+00:00"
-    ],
-    [
-     "Tuttosport",
-     "Calciomercato Torino, difensori centrali: contatti per Ebosse",
-     "trattativa",
-     "2026-12-27T09:09+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Dovbyk",
    "club": "bologna",
    "verso": "parma",
@@ -11394,40 +11210,6 @@
    "auto": true
   },
   {
-   "chi": "Vlasic",
-   "club": "torino",
-   "verso": "Zenit",
-   "stato": "voce",
-   "testo": "Vlasic piace allo Zenit, ma Petrachi frena la trattativa",
-   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXNlaFg2LW1TZzJuVXhfYjRDQ2RYMElGTldFcjBISXpseWdZc2FXck15S0xjZ2VZQnRWWkk5UzlUOU1FZGpTT2hiTlhZTmhIOWpvT0Zlc05lRUtzUWF0eEpaQjRoYzh3X2IwWnQwMWlzZVdreDVOOE9uUFA1YnhDc1JUN0l1MHFpbUd0cndMWTBhbm1XV3c?oc=5",
-   "sito": "Toro.it",
-   "data": "27/12",
-   "iso": "2026-12-27T11:51+00:00",
-   "fid": 5687,
-   "nf": 2,
-   "f": [
-    [
-     "gazzettaGranata",
-     "Vlasic piace allo Zenit, ma Petrachi frena la trattativa",
-     "trattativa",
-     "2026-12-27T11:21+00:00"
-    ],
-    [
-     "Toro.it",
-     "Vlasic piace allo Zenit, ma Petrachi frena la trattativa",
-     "trattativa",
-     "2026-12-27T11:51+00:00"
-    ],
-    [
-     "Toro News",
-     "Intrigo Vlasic: l'agente del croato apre allo Zenit, Petrachi smentisce",
-     "smentita",
-     "2026-12-27T16:58+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Solet",
    "club": "udinese",
    "verso": "inter",
@@ -11467,6 +11249,252 @@
      "Fiorentina, Pongracic torna in gruppo: obiettivo Lazio",
      "voce",
      "2026-12-27T17:18+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "trattativa",
+   "testo": "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
+   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU5EYzFldG1qbUpLZG5wajRRd0VKbGZraGZ3Z2NjRWlsZFltZlA4S1ROeDNJb3dSZ2pNc0pRcWZOd0R4VnhTY3ZWRjF0ZnJIbEE2WjFVS3hrWWdGY0U3SlM2cGp4bllMQ1FRbFlxY0ZRMGw3UW9ZdEVWQnRkdXlYYzdObGU0SnREckNRUHJMSEpiLW9ueG5GclpmcEV0anBxSV9qLQ?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "27/12",
+   "iso": "2026-12-27T13:28+00:00",
+   "fid": 6215,
+   "nf": 7,
+   "f": [
+    [
+     "MondoNapoli",
+     "Indiscrezione – Napoli, Lucca verso il Genoa: i rossoblù in pole per il prestito con diritto di riscatto",
+     "trattativa",
+     "2026-12-24T20:25+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Lucca-Genoa, ci siamo! Affare ad un passo: formula del trasferimento e dettagli",
+     "trattativa",
+     "2026-12-24T20:45+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Lucca-Napoli, è addio. L'attaccante giocherà al Genoa. Cifre e dettagli",
+     "trattativa",
+     "2026-12-25T07:09+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Lucca-Genoa ad un passo, Schira rivela \"formula e accordo col Napoli sullo stipendio\": i dettagli",
+     "trattativa",
+     "2026-12-25T08:20+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli",
+     "trattativa",
+     "2026-12-25T09:00+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Genoa, spunta Robinio Vaz: Lucca resta in pole",
+     "trattativa",
+     "2026-12-27T12:21+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Lucca-Genoa, Schira: \"Contatti diretti nelle ultime ore tra l'agente e il club ligure\"",
+     "trattativa",
+     "2026-12-27T13:00+00:00"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
+     "trattativa",
+     "2026-12-27T13:28+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
+   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb085TERHRTM2TXJhSnJhOUpOT1Q5Vlg2NFEtQ1FLc0JRMXB6b0t2U1lUandwRllxWllGOVJDbVhpYXZaTWVuWlR2MGZQTjljSXU4dWo2SW5tU0RRdl9BRWZqckRLOUF3eVZuNC1nNjJmTS12ejV2N2VieldTcU5FZWkzSVdCa3ZIckNYcVI5Ym5jeDctVG5n?oc=5",
+   "sito": "MondoNapoli",
+   "data": "27/12",
+   "iso": "2026-12-27T14:37+00:00",
+   "fid": 536,
+   "nf": 4,
+   "f": [
+    [
+     "Napoli Network",
+     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
+     "trattativa",
+     "2026-12-26T18:48+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
+     "trattativa",
+     "2026-12-26T21:35+00:00"
+    ],
+    [
+     "Napoli Network",
+     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
+     "trattativa",
+     "2026-12-27T00:27+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, il Besiktas offre ingaggio più alto: la posizione del giocatore e del Napoli",
+     "ufficiale",
+     "2026-12-27T08:40+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
+     "trattativa",
+     "2026-12-27T13:36+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
+     "trattativa",
+     "2026-12-27T14:37+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Ebosse",
+   "club": "udinese",
+   "verso": "torino",
+   "stato": "trattativa",
+   "testo": "Calciomercato Torino, difensori centrali: contatti per Ebosse",
+   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNREdhdnY2cWI4QV8wTllHejA1UnpSMTNCRjFtT1otRTVHb3pBUlJpVHFCbFZGME8wb2pFWmNYUlpqZUlfNjNDUk93dFpZUVFaRC1rZ2lIOFJ4TWZQbjJaU2l1MlREdG1ycFF3aC1Vc0xpVEl3bk9aSzlBQ0JGSGhFMERDU3ZCSkJaNG9ZbnZuaXBDd1ItRDFTN0dHQ1ZPX0pDMDljNzNRNTN2TXl0R1ZJeWRaODR3cm1VNmpsaFlYc3ZIcXpFNG12bmxVd3A5WVXSAdIBQVVfeXFMTXFlWU9FRGRaZVZjSzRYWnZfbndSbzM5NFBFdjhaMVBMSEo3M3lHQXpNT0lndzRFbWM4Z0N5b2h5RDUtVVB6d2ZyaklrSVJENFNvTXhUWVlBREgwZUdpTzR2MFY2Y3NNYThubTBXRzVuc2RFeHoxUVp1X1ZtRi1RUmxJcXcxaWt1VUdlbkx2Y1ZNQ2RadVBXcVdaU2dvdm5sSEk2enNsU0NXOW5NMmpHOHplSDJheGpqR1E1am9US2dmMGl4Z0E4U2haZDNwMGQyLS13?oc=5",
+   "sito": "Tuttosport",
+   "data": "27/12",
+   "iso": "2026-12-27T09:09+00:00",
+   "fid": 5994,
+   "nf": 2,
+   "f": [
+    [
+     "Cuore Toro",
+     "Calciomercato Torino, contatti per Ebosse: possibile ritorno dall'Udinese",
+     "trattativa",
+     "2026-12-26T19:05+00:00"
+    ],
+    [
+     "SetteCalcio",
+     "Calciomercato Torino: Petrachi guarda in Svizzera per Cimignani e Njoh, spunta il ritorno di Ebosse",
+     "voce",
+     "2026-12-27T04:53+00:00"
+    ],
+    [
+     "Tuttosport",
+     "Calciomercato Torino, difensori centrali: contatti per Ebosse",
+     "trattativa",
+     "2026-12-27T09:09+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Vlasic",
+   "club": "torino",
+   "verso": "Zenit",
+   "stato": "voce",
+   "testo": "Vlasic piace allo Zenit, ma Petrachi frena la trattativa",
+   "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXNlaFg2LW1TZzJuVXhfYjRDQ2RYMElGTldFcjBISXpseWdZc2FXck15S0xjZ2VZQnRWWkk5UzlUOU1FZGpTT2hiTlhZTmhIOWpvT0Zlc05lRUtzUWF0eEpaQjRoYzh3X2IwWnQwMWlzZVdreDVOOE9uUFA1YnhDc1JUN0l1MHFpbUd0cndMWTBhbm1XV3c?oc=5",
+   "sito": "Toro.it",
+   "data": "27/12",
+   "iso": "2026-12-27T11:51+00:00",
+   "fid": 5687,
+   "nf": 2,
+   "f": [
+    [
+     "Toro News",
+     "Intrigo Vlasic: l'agente del croato apre allo Zenit, Petrachi smentisce",
+     "smentita",
+     "2026-12-27T11:02+00:00"
+    ],
+    [
+     "gazzettaGranata",
+     "Vlasic piace allo Zenit, ma Petrachi frena la trattativa",
+     "trattativa",
+     "2026-12-27T11:21+00:00"
+    ],
+    [
+     "Toro.it",
+     "Vlasic piace allo Zenit, ma Petrachi frena la trattativa",
+     "trattativa",
+     "2026-12-27T11:51+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "Valencia",
+   "stato": "trattativa",
+   "testo": "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTM4WEJObnJHUE5nUWtKVDRQZ3RXNm90NDQ4eG1fa1hLT1o5dTQyb3RBSkhTQlVvcHpZdFBuUWdXNUxRUE0wZml0bTNaTVo3MXZxdTNkSGFKVkdXNDlZaTN1bnJPakh0Z043RDc3QnZnSTVBX0ZqdC1ITVV4LWxsNDdpcnN3Y09ianRlNTVhRWhua0ZQNGtZSVUwQ2ZCSG52cmJPWg?oc=5",
+   "sito": "Vu Nere Bologna",
+   "data": "27/12",
+   "iso": "2026-12-27T20:07+00:00",
+   "fid": 6675,
+   "nf": 2,
+   "f": [
+    [
+     "Romanews.eu",
+     "Dovbyk apre al ritorno in Liga: il Valencia in pole",
+     "trattativa",
+     "2026-12-21T08:00+00:00"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
+     "trattativa",
+     "2026-12-27T20:07+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "McTominay",
+   "club": "napoli",
+   "verso": "Trabzonspor",
+   "stato": "voce",
+   "testo": "McTominay, sondaggio del Trabzonspor: il Napoli chiede 30 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGowRVNLRkhsNThXdE5KaVQ2czV3WFE1dF8xNzh6cjdtS0xNamRmN2J5VUZRbXRfSjFEYWNYYlZHQ0JJY0ZWRHctOUhoX0dSS3VhNkl4Q2l4czhFNktxTnlkcTdreUpjRUc2WFVlekJZR1p4eHpmRjZNa0pWaF9FUE9TbkxkNUFPeVhveDJsS2hOTlZYMTFBb2U0amU1c0ZVM3pLSg?oc=5",
+   "sito": "Notizie Napoli Calcio",
+   "data": "27/12",
+   "iso": "2026-12-27T20:34+00:00",
+   "fid": 4777,
+   "nf": 1,
+   "f": [
+    [
+     "Notizie Napoli Calcio",
+     "McTominay, sondaggio del Trabzonspor: il Napoli chiede 30 milioni",
+     "voce",
+     "2026-12-27T20:34+00:00"
     ]
    ],
    "auto": true
