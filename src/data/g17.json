@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T22:25:10+01:00",
+ "aggiornato": "2026-12-27T22:38:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12235,22 +12235,30 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-27T16:09+00:00",
+   "k": "dub",
+   "t": "Dimarco infortunato: Chivu valuta le alternative per le fas…",
+   "s": "Passione Inter",
+   "d": "2026-12-27T21:31+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco e Carlos Augusto ko: Marello come soluzione d’emergenza sulla fascia sinistra"
+     "Tribuna.com",
+     "Ansia Dimarco, c'è una data da cerchiare sul calendario e rebus Carlos Augusto: il punto sull'inferm"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu"
+     "懂球帝",
+     "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco infortunato: Chivu valuta le alternative per le fas…"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 4,
+   "k0": "dub"
   },
   "doekhi|lazio": {
    "k": "dub",
