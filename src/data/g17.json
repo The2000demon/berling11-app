@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T20:18:43+01:00",
+ "aggiornato": "2026-12-27T20:32:30+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12210,7 +12210,7 @@
    "k": "out",
    "t": "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu",
    "s": "La Gazzetta dello Sport",
-   "d": "2026-12-27T16:08+00:00",
+   "d": "2026-12-27T16:09+00:00",
    "f": [
     [
      "Passione Inter",
@@ -12311,10 +12311,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
      "Tribuna.com",
      "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
     ],
@@ -12333,9 +12329,13 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
