@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T14:14:56+01:00",
+ "aggiornato": "2026-12-27T14:29:00+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12133,9 +12133,9 @@
   },
   "hien|atalanta": {
    "k": "out",
-   "t": "Atalanta, Hien ancora ai box: spunta l’ipotesi di un ritorno di Amad Diallo",
-   "s": "Atalanta Oggi",
-   "d": "2026-12-24T19:32+00:00",
+   "t": "Quando torna Hien? Condizioni e tempi di recupero",
+   "s": "DAZN",
+   "d": "2026-12-27T13:08+00:00",
    "f": [
     [
      "Fantamagazine",
@@ -12144,9 +12144,13 @@
     [
      "Atalanta Oggi",
      "Atalanta, Hien ancora ai box: spunta l’ipotesi di un ritorno di Amad Diallo"
+    ],
+    [
+     "DAZN",
+     "Quando torna Hien? Condizioni e tempi di recupero"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "jones|inter": {
