@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T10:03:52+01:00",
+ "aggiornato": "2026-12-27T10:17:57+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11616,6 +11616,21 @@
   "venezia": "Stroppa"
  },
  "news_inf": {
+  "akanji|inter": {
+   "k": "dub",
+   "t": "Dallo sfogo di Akanji al costo degli stop: un colpo d’infortunio",
+   "s": "Corriere dello Sport",
+   "d": "2026-12-27T08:52+00:00",
+   "f": [
+    [
+     "Corriere dello Sport",
+     "Dallo sfogo di Akanji al costo degli stop: un colpo d’infortunio"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "baturina|como": {
    "k": "dub",
    "t": "Mercato Como: Zirkzee, le alternative più una novità e un rinnovo. Baturina già out?",
@@ -11809,9 +11824,9 @@
   },
   "di lorenzo|napoli": {
    "k": "dub",
-   "t": "Parma-Napoli, Di Lorenzo in dubbio e otto assenti: la difesa di Allegri al Tardini",
-   "s": "Spazio Napoli",
-   "d": "2026-12-26T18:10+00:00",
+   "t": "️ PARMA-NAPOLI. Allegri in piena emergenza: in dubbio anche Di Lorenzo",
+   "s": "Azzurrissimo",
+   "d": "2026-12-27T09:01+00:00",
    "f": [
     [
      "Spazio Napoli",
@@ -11824,9 +11839,13 @@
     [
      "Spazio Napoli",
      "Parma-Napoli, Di Lorenzo in dubbio e otto assenti: la difesa di Allegri al Tardini"
+    ],
+    [
+     "Azzurrissimo",
+     "️ PARMA-NAPOLI. Allegri in piena emergenza: in dubbio anche Di Lorenzo"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   },
   "dimarco|inter": {
