@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T09:21:14+01:00",
+ "aggiornato": "2026-12-27T09:35:00+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11577,22 +11577,22 @@
    "dc": 1
   },
   "carlos augusto|inter": {
-   "k": "out",
-   "t": "Dimarco e Carlos Augusto ko: Marello come soluzione d’emergenza sulla fascia sinistra",
-   "s": "Passione Inter",
-   "d": "2026-12-26T10:02+00:00",
+   "k": "ok",
+   "t": "Carlos Augusto recuperato: verso la convocazione con il Sassuolo",
+   "s": "Tu Futbolero",
+   "d": "2026-12-27T08:25+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco out, Carlos Augusto ko: allarme fascia sinistra Int…"
+     "SOS Fanta",
+     "Inter, Carlos Augusto è ormai recuperato: va verso la convocazione col Sassuolo, come sarà gestito"
     ],
     [
-     "Passione Inter",
-     "Dimarco e Carlos Augusto ko: Marello come soluzione d’emergenza sulla fascia sinistra"
+     "Tu Futbolero",
+     "Carlos Augusto recuperato: verso la convocazione con il Sassuolo"
     ]
    ],
-   "nf": 1,
-   "k0": "out"
+   "nf": 2,
+   "k0": "ok"
   },
   "carnesecchi|atalanta": {
    "k": "dub",
@@ -12024,6 +12024,20 @@
    ],
    "nf": 2,
    "k0": "out"
+  },
+  "ramos|milan": {
+   "k": "dub",
+   "t": "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai centravanti\"",
+   "s": "Milan News",
+   "d": "2026-12-25T22:48+00:00",
+   "f": [
+    [
+     "Milan News",
+     "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "rrahmani|napoli": {
    "k": "dub",
