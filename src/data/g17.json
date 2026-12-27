@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T18:54:04+01:00",
+ "aggiornato": "2026-12-27T19:07:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12217,10 +12217,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
-    ],
-    [
      "懂球帝",
      "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»"
     ],
@@ -12239,9 +12235,13 @@
     [
      "懂球帝",
      "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
+    ],
+    [
+     "Milan News",
+     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12561,7 +12561,7 @@
    "k": "dub",
    "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
    "s": "Napoli Magazine",
-   "d": "2026-12-27T08:00+00:00",
+   "d": "2026-12-27T17:50+00:00",
    "f": [
     [
      "Napoli Magazine",
