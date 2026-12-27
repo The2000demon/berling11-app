@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T00:15:37+01:00",
+ "aggiornato": "2026-12-28T00:43:06+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12123,25 +12123,28 @@
    "k0": "out"
   },
   "comuzzo|torino": {
-   "k": "dub",
-   "t": "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse...",
-   "s": "Toro News",
-   "d": "2026-12-27T16:00+00:00",
+   "k": "ok",
+   "t": "Dopo l'espulsione di San Siro, Comuzzo pronto a tornare titolare col Torino: ecco come sta il classe 2005",
+   "s": "Firenze Viola",
+   "d": "2026-12-27T20:20+00:00",
    "f": [
     [
      "Toro News",
      "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse..."
+    ],
+    [
+     "Firenze Viola",
+     "Dopo l'espulsione di San Siro, Comuzzo pronto a tornare titolare col Torino: ecco come sta il classe"
     ]
    ],
-   "nf": 1,
-   "k0": "ok",
-   "dc": 1
+   "nf": 2,
+   "k0": "ok"
   },
   "davis|udinese": {
    "k": "out",
-   "t": "Che fine ha fatto Davis? I tempi di recupero per l'attaccante dell’Udinese e cosa fare al fantacalcio",
-   "s": "SOS Fanta",
-   "d": "2026-12-26T20:00+00:00",
+   "t": "Udinese, nuovo stop per Davis: rientro verso febbraio",
+   "s": "Europacalcio",
+   "d": "2026-12-26T10:39+00:00",
    "f": [
     [
      "Fantamagazine",
