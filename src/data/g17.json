@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T14:56:40+01:00",
+ "aggiornato": "2026-12-27T15:10:37+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12018,9 +12018,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
-   "s": "Sampdoria News 24",
-   "d": "2026-12-26T11:32+00:00",
+   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
+   "s": "Telenord",
+   "d": "2026-12-26T11:31+00:00",
    "f": [
     [
      "L'Interista",
@@ -12230,18 +12230,26 @@
    "dc": 1
   },
   "mina|cagliari": {
-   "k": "out",
-   "t": "Mina di nuovo ko e a un passo dalla cessione",
-   "s": "Tutto Cagliari",
-   "d": "2026-12-27T08:30+00:00",
+   "k": "dub",
+   "t": "Cagliari, il futuro di Mina è tutto da scrivere: dall'ultimo infortunio al mercato, lo scenario",
+   "s": "SOS Fanta",
+   "d": "2026-12-27T14:00+00:00",
    "f": [
     [
-     "Tutto Cagliari",
-     "Mina di nuovo ko e a un passo dalla cessione"
+     "Cagliari News 24",
+     "Terapie e prudenza per Mina dopo il problema al soleo. Quando tornerà a disposizione il colombiano?"
+    ],
+    [
+     "https://www.cagliaricalcio-news.it/",
+     "Mina lavora per il rientro: Genoa e Napoli a rischio, il Sassuolo nel mirino"
+    ],
+    [
+     "SOS Fanta",
+     "Cagliari, il futuro di Mina è tutto da scrivere: dall'ultimo infortunio al mercato, lo scenario"
     ]
    ],
-   "nf": 1,
-   "k0": "out"
+   "nf": 3,
+   "k0": "dub"
   },
   "moreira|milan": {
    "k": "dub",
