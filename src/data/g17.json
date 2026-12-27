@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T10:45:32+01:00",
+ "aggiornato": "2026-12-27T10:59:38+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11927,26 +11927,38 @@
    "k0": "dub"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Milan su Palma, chieste informazioni all’Udinese: la dirigenza accelera dopo il ko di Gila",
-   "s": "Tuttosport",
-   "d": "2026-12-26T17:41+00:00",
+   "k": "dub",
+   "t": "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimpiazzato numericamente\"",
+   "s": "Milan News",
+   "d": "2026-12-27T09:48+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «MILAN, EMERGENZA IN DIFESA DOPO IL KO DI GILA: DI MARZIO SUGGERISCE UN'ALTRA"
+     "Milan News 24",
+     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
     ],
     [
      "Tribuna.com",
-     "Milan, emergenza in difesa dopo il KO di Gila: Di Marzio suggerisce un'altra pista italiana oltre a "
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ],
     [
-     "Tuttosport",
-     "Milan su Palma, chieste informazioni all’Udinese: la dirigenza accelera dopo il ko di Gila"
+     "agenzia giornalistica opinione",
+     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
+    ],
+    [
+     "Milan News",
+     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 6,
+   "k0": "dub"
   },
   "hermoso|roma": {
    "k": "dub",
