@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T05:22:07+01:00",
+ "aggiornato": "2026-12-27T06:31:20+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11683,9 +11683,9 @@
   },
   "esposito|sassuolo": {
    "k": "ok",
-   "t": "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchina. Mercato? Non prenderemo un regista!»",
-   "s": "Sampdoria News 24",
-   "d": "2026-12-26T11:32+00:00",
+   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
+   "s": "Telenord",
+   "d": "2026-12-26T11:31+00:00",
    "f": [
     [
      "L'Interista",
@@ -11949,20 +11949,6 @@
    ],
    "nf": 2,
    "k0": "out"
-  },
-  "ramos|milan": {
-   "k": "dub",
-   "t": "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai centravanti\"",
-   "s": "Milan News",
-   "d": "2026-12-25T22:48+00:00",
-   "f": [
-    [
-     "Milan News",
-     "Eranio: \"Endrick è proprio un giocatore da Milan. Ramos? A parte Giroud non è andata granché bene ai"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "rrahmani|napoli": {
    "k": "dub",
