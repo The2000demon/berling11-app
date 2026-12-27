@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T16:35:25+01:00",
+ "aggiornato": "2026-12-27T16:49:15+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12076,16 +12076,20 @@
   },
   "de bruyne|napoli": {
    "k": "out",
-   "t": "Napoli, si riparte da Castel Volturno: Di Lorenzo da valutare, De Bruyne out per mercato",
-   "s": "MondoNapoli",
-   "d": "2026-12-26T12:21+00:00",
+   "t": "Calciomercato Napoli, Allegri torna al lavoro a Castel Volturno: ancora out De Bruyne, autorizzato dal club azzurro",
+   "s": "Il Mattino",
+   "d": "2026-12-27T15:41+00:00",
    "f": [
     [
      "MondoNapoli",
      "Napoli, si riparte da Castel Volturno: Di Lorenzo da valutare, De Bruyne out per mercato"
+    ],
+    [
+     "Il Mattino",
+     "Calciomercato Napoli, Allegri torna al lavoro a Castel Volturno: ancora out De Bruyne, autorizzato d"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "out"
   },
   "di lorenzo|napoli": {
@@ -12221,10 +12225,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
-    ],
-    [
      "懂球帝",
      "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
     ],
@@ -12243,9 +12243,13 @@
     [
      "Bottadiculo",
      "Milan, grave infortunio per Gila: si cerca un difensore, Forbs nel mirino per l’attacco"
+    ],
+    [
+     "Tribuna.com",
+     "L'infortunio di Gila allontana l'addio di Tomori? Moretto: \"Il Milan ha cambiato i piani per lui\""
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12360,10 +12364,6 @@
    "d": "2026-12-27T14:58+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
@@ -12382,9 +12382,13 @@
     [
      "Napoli Magazine",
      "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12442,10 +12446,6 @@
    "d": "2026-12-27T14:58+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
@@ -12464,9 +12464,13 @@
     [
      "Napoli Magazine",
      "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
