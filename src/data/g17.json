@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T06:45:06+01:00",
+ "aggiornato": "2026-12-27T07:00:17+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -9446,64 +9446,6 @@
    "auto": true
   },
   {
-   "chi": "Yildiz",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "voce",
-   "testo": "Yildiz, sondaggio PSG e muro Juventus: cosa cambia per Spalletti e le uscite",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2RjQVJndUEzRFM0Vk9xbVJySmsxWnpHbkF5R3ZwcFEyZzM5VXRIYlJsZWJtRDBwWDQ5Z1E1aWlicGZMVTZXTF9BSkVpdW9IRUlJVmoyU2thbk9xdzJIVFhmV29nekJkT1I5blZtcnhlWW04Z2JSMlBXOU5PMjdfX3JSOWVaZ3BIbzZwT01GRTRWLVk?oc=5",
-   "sito": "SpazioJ",
-   "data": "25/12",
-   "iso": "2026-12-25T12:00+00:00",
-   "fid": 6434,
-   "nf": 7,
-   "f": [
-    [
-     "Top Scommesse",
-     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
-     "trattativa",
-     "2026-12-23T13:04+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
-     "voce",
-     "2026-12-23T16:10+00:00"
-    ],
-    [
-     "Calciomercato.it",
-     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
-     "voce",
-     "2026-12-23T18:02+00:00"
-    ],
-    [
-     "Europacalcio",
-     "Yildiz-PSG, sondaggio per il talento della Juventus",
-     "voce",
-     "2026-12-23T19:05+00:00"
-    ],
-    [
-     "Sisal",
-     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
-     "voce",
-     "2026-12-24T10:45+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
-     "voce",
-     "2026-12-24T19:55+00:00"
-    ],
-    [
-     "SpazioJ",
-     "Yildiz, sondaggio PSG e muro Juventus: cosa cambia per Spalletti e le uscite",
-     "voce",
-     "2026-12-25T12:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Calhanoglu",
    "club": "inter",
    "verso": "rinnovo",
@@ -9738,34 +9680,6 @@
    "auto": true
   },
   {
-   "chi": "Mandas",
-   "club": "lazio",
-   "verso": "inter",
-   "stato": "voce",
-   "testo": "Inter, occhi su Mandas: la Lazio vuole oltre 40-50 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlY5X2pKVTI2WUh4eEFFSkJmWjJqQmVVaVA2b0pKdENrTlRkbE10ZVFXTU0tSy1BSFZQcl9tRUNtYXQzRXlmVV8zM3pBMTE3cHdGWkVYcmFQZkpqbnZZNG1GSXp6SnZNOEVZMzNpNTdqdFpVa1hEOVdPbVU0Z2RRTTZqU1lOMDhu?oc=5",
-   "sito": "Notizie Inter",
-   "data": "24/12",
-   "iso": "2026-12-24T17:41+00:00",
-   "fid": 6482,
-   "nf": 2,
-   "f": [
-    [
-     "Inter News 24",
-     "Mandas nel mirino dell'Inter, c'è concorrenza per il portiere della Lazio: il prezzo nel frattempo cresce",
-     "voce",
-     "2026-12-24T12:23+00:00"
-    ],
-    [
-     "Notizie Inter",
-     "Inter, occhi su Mandas: la Lazio vuole oltre 40-50 milioni",
-     "voce",
-     "2026-12-24T17:41+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scamacca",
    "club": "atalanta",
    "verso": "milan",
@@ -9807,70 +9721,6 @@
      "Calciomercato Milan, accelerata per Scamacca: contatto con l’agente, possibile addio all’Atalanta già a gennaio",
      "trattativa",
      "2026-12-26T10:15+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
-   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRUJ5dGViOGV6dS1sbHd5cE1wZFlUUksybWNFX0tvSzd3QU9ZN3Q2d0k3MU45RGt2TkVIcDFtLUIzYTZJM08zdnc3UW9uTnhpaUpMczhXMVZpWGl3MENDQURycEJOWGRiT09jaUxCNmhPVGNRSFd5NTQ4a240TUpvbUc0QkVWTnRlUEIyak56NzV6VXNmRFFMaVpTbVh2UU8tQVNjU1dHVGVwNnY5ZUpCWDlGMDNvdFFhczYtc20tUFdndnpibkE?oc=5",
-   "sito": "CalcioNapoli24",
-   "data": "26/12",
-   "iso": "2026-12-26T09:40+00:00",
-   "fid": 4409,
-   "nf": 3,
-   "f": [
-    [
-     "Gianluca Di Marzio",
-     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
-     "voce",
-     "2026-12-21T11:46+00:00"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Il Mio Napoli",
-     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
-     "voce",
-     "2026-12-21T22:06+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:07+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
-     "sfumata",
-     "2026-12-25T08:44+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Dalla Turchia: \"Rrahmani-Besiktas, l'accordo c'è. La cifra che vuole il Napoli\"",
-     "voce",
-     "2026-12-25T18:56+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
-     "trattativa",
-     "2026-12-26T09:40+00:00"
     ]
    ],
    "auto": true
@@ -10332,70 +10182,6 @@
    "auto": true
   },
   {
-   "chi": "De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "Calciomercato Napoli, De Bruyne verso il Psv: contatto tra il papà e il club tra il 27 e il 29",
-   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEE0anFpb3NaWFExQ1NhNVppWnE2ajAtaW8wTzUzaGw2bzlMb2hQSUhoMDN0WGFqNERwWktpelJrVzltdVlSV0NRbzYxcHVDMFJxS2xIUUtJVjlfdkdtOGhZZVlzSFVmQTBZTlpWT1NON2VqMVlBUHNvM0VZc0ZXcUpuMkpNY2tJZ3kzNEU2Z2JFTGhNcTRjWjdIMGY?oc=5",
-   "sito": "MondoNapoli",
-   "data": "26/12",
-   "iso": "2026-12-26T16:21+00:00",
-   "fid": 2517,
-   "nf": 5,
-   "f": [
-    [
-     "Bottadiculo",
-     "De Bruyne-PSV, trattativa avanzata: offerti 3 milioni più bonus al Napoli",
-     "trattativa",
-     "2026-12-22T15:23+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
-     "trattativa",
-     "2026-12-22T20:51+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "De Bruyne, il PSV lo vuole per il 2 gennaio. Affare ai dettagli, quanto incassa il Napoli",
-     "trattativa",
-     "2026-12-23T12:30+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
-     "trattativa",
-     "2026-12-23T20:06+00:00"
-    ],
-    [
-     "Calcio News 24",
-     "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
-     "trattativa",
-     "2026-12-24T11:15+00:00"
-    ],
-    [
-     "https://tuttonapolicalcio.it/",
-     "De Bruyne, addio Napoli a gennaio: trattativa con il PSV",
-     "trattativa",
-     "2026-12-24T19:29+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne verso il PSV: sarebbero offerti 5 milioni, il Napoli ne chiederebbe 7",
-     "trattativa",
-     "2026-12-24T21:38+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Calciomercato Napoli, De Bruyne verso il Psv: contatto tra il papà e il club tra il 27 e il 29",
-     "trattativa",
-     "2026-12-26T16:21+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Scamacca",
    "club": "atalanta",
    "verso": "Fenerbahce",
@@ -10513,70 +10299,6 @@
      "Noa Lang, torna di moda la pista Ajax: il Napoli fissa una condizione",
      "voce",
      "2026-12-26T19:44+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
-   "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWFJBbHBGM1R6eFpYZjFqUTJBdlh6QS0xQmY3Zy01RGRNckdRR0QyN3Q4akhnUVpqakstb3ZFTDdIRmk0dk5rRngyRWhTdFFkNlNGclcxbWg4M2pXeFhuN3JEUDhiMDFSSGRhSWlUQ2hMMkZQX3pfRkZLUHRXN1hBQWk2RWgyanJlbi1VSDYyRHRxZ0VaVjdBcmZCaFJ4cDZVUXZwUnln?oc=5",
-   "sito": "MondoNapoli",
-   "data": "26/12",
-   "iso": "2026-12-26T20:06+00:00",
-   "fid": 536,
-   "nf": 7,
-   "f": [
-    [
-     "Notizie Napoli Calcio",
-     "Politano nel mirino del Besiktas: offerta fino al 2029",
-     "trattativa",
-     "2026-12-24T14:22+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
-     "trattativa",
-     "2026-12-24T17:53+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
-     "trattativa",
-     "2026-12-26T12:53+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, dalla Turchia: \"Trattativa avviata ufficialmente, c'è anche il Mongeblach\"",
-     "trattativa",
-     "2026-12-26T13:20+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Politano-Besiktas: offerta di due anni e mezzo, le cifre. Il Napoli riflette (anche) sull'erede",
-     "trattativa",
-     "2026-12-26T14:15+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni",
-     "trattativa",
-     "2026-12-26T14:21+00:00"
-    ],
-    [
-     "Napoli Network",
-     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
-     "trattativa",
-     "2026-12-26T18:48+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
-     "trattativa",
-     "2026-12-26T20:06+00:00"
     ]
    ],
    "auto": true
@@ -10937,6 +10659,340 @@
      "Calciomercato Roma: Gittens resta un obiettivo. Nel taccuino di D'Amico ci sono anche Lang, Garnacho e Kevin",
      "voce",
      "2026-12-26T22:16+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Napoli, il Besiktas punta Politano: sondaggio e offerta",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2hZNVhDR3k0bkNBU2lMU2c0MjRlakstTnZGVkFiNkdoTGFvb0x5QzY1MmUtMzR3dkx1UDZGYnp2QU00NFZGNG8wSGhtUVFhdDBvMno4ZlY4OFdyTXZhN3A4ajJnQWs2WVRVYjFueHIxbWlmTEV3VHA5a3hJN1U0T2JnSWJZV21mSG9TeG5rZUVDOGtrVjBQU2VUVWY0SHVzS0VPak1fZzQ?oc=5",
+   "sito": "Napoli Network",
+   "data": "27/12",
+   "iso": "2026-12-27T00:27+00:00",
+   "fid": 536,
+   "nf": 6,
+   "f": [
+    [
+     "Bottadiculo",
+     "Besiktas, offerta a Politano fino al 2029: Italiano spinge per l’esterno del Napoli",
+     "trattativa",
+     "2026-12-24T17:53+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, non solo Besiktas: l'esterno ha una grossa offerta dalla Germania",
+     "trattativa",
+     "2026-12-26T12:53+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, dalla Turchia: \"Trattativa avviata ufficialmente, c'è anche il Mongeblach\"",
+     "trattativa",
+     "2026-12-26T13:20+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Politano-Besiktas: offerta di due anni e mezzo, le cifre. Il Napoli riflette (anche) sull'erede",
+     "trattativa",
+     "2026-12-26T14:15+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, Schira: \"Accordo con il calciatore fino al 2029: le cifre. Il Napoli apre alla cessione per 5 milioni",
+     "trattativa",
+     "2026-12-26T14:21+00:00"
+    ],
+    [
+     "Napoli Network",
+     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
+     "trattativa",
+     "2026-12-26T18:48+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
+     "trattativa",
+     "2026-12-26T21:35+00:00"
+    ],
+    [
+     "Napoli Network",
+     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
+     "trattativa",
+     "2026-12-27T00:27+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Yildiz",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "trattativa",
+   "testo": "Calciomercato Juve: PSG su Yildiz, offerta da 80 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTExwZVJxbF8zMVVfY0FnYVFTanlnNHBWMkp4WndwQUo3bDVxaWlIaTA0N0pnV3JkLTE4WDdINmZYeTdHNWFBVm0zUjhyTWdESmljSXJ2eXNwR3RrSmoyWVUxNnp2dzhOaDg2VU9CNWhnT05BSVNWUjluRG55S0lDWXhadkdGUnRtQUszQ0Y0a2ZHQk94bl96Nmdjb2ZGYUNHOXBLakNfc1ZvdGZNMkpqVFNSVEtBcEJUUS1qOC1LYw?oc=5",
+   "sito": "SetteCalcio",
+   "data": "27/12",
+   "iso": "2026-12-27T05:15+00:00",
+   "fid": 6434,
+   "nf": 2,
+   "f": [
+    [
+     "Top Scommesse",
+     "Calciomercato Juventus, il PSG si Informa su Yildiz: Serve un'Offerta da Oltre 75 Milioni 🏆",
+     "trattativa",
+     "2026-12-23T13:04+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "Assalto del PSG per Yildiz? La verità dietro l'interesse del club francese sulla stella della Juventus: ecco cosa è succ",
+     "voce",
+     "2026-12-23T16:10+00:00"
+    ],
+    [
+     "Calciomercato.it",
+     "Ahi Juve, nuovo sondaggio del Psg per Yildiz: la situazione",
+     "voce",
+     "2026-12-23T18:02+00:00"
+    ],
+    [
+     "Europacalcio",
+     "Yildiz-PSG, sondaggio per il talento della Juventus",
+     "voce",
+     "2026-12-23T19:05+00:00"
+    ],
+    [
+     "Sisal",
+     "Yildiz nel mirino del PSG: la Juventus fa muro, cosa può succedere",
+     "voce",
+     "2026-12-24T10:45+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Juventus, Yildiz e il PSG: la differenza tra un sondaggio e un’offerta",
+     "voce",
+     "2026-12-24T19:55+00:00"
+    ],
+    [
+     "SpazioJ",
+     "Yildiz, sondaggio PSG e muro Juventus: cosa cambia per Spalletti e le uscite",
+     "voce",
+     "2026-12-25T12:00+00:00"
+    ],
+    [
+     "SetteCalcio",
+     "Calciomercato Juve: PSG su Yildiz, offerta da 80 milioni",
+     "trattativa",
+     "2026-12-27T05:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne verso il PSV: il Napoli chiede 7 milioni, incontro entro il 29",
+   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2hFZWF6czFPSDZvX3lkWW9MNHNOaENCb0lwVXA2dVR6dW5sTDd2QjZRcHRENjZMem13VW5Ha0pQbGJzM0N1dG56aW8wblpPbElhaTlzSGJuSWxkM0lfdHA1Y1VadUNVS3IyOU5EX1AwVHBGVEZoSGxndFNlU3hWTkNUQ3JJWFFxSklxR0lpcFBEWkRCNWFrQW9YS3EySHpnVDNCQzJfU19lQ2tVR0hQelFlYzFLRDhwQ2Vj?oc=5",
+   "sito": "365Scores",
+   "data": "26/12",
+   "iso": "2026-12-26T18:04+00:00",
+   "fid": 2517,
+   "nf": 5,
+   "f": [
+    [
+     "MondoNapoli",
+     "De Bruyne verso il PSV: avrebbe già lasciato Napoli, trasferimento ormai a un passo",
+     "trattativa",
+     "2026-12-22T20:51+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne, il PSV lo vuole per il 2 gennaio. Affare ai dettagli, quanto incassa il Napoli",
+     "trattativa",
+     "2026-12-23T12:30+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne al PSV: 3 milioni più 2 di bonus, trattativa alle battute finali",
+     "trattativa",
+     "2026-12-23T20:06+00:00"
+    ],
+    [
+     "Calcio News 24",
+     "De Bruyne a un passo dal PSV: cosa manca per chiudere l'operazione, il Napoli ha già pronto il sostituto",
+     "trattativa",
+     "2026-12-24T11:15+00:00"
+    ],
+    [
+     "https://tuttonapolicalcio.it/",
+     "De Bruyne, addio Napoli a gennaio: trattativa con il PSV",
+     "trattativa",
+     "2026-12-24T19:29+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne verso il PSV: sarebbero offerti 5 milioni, il Napoli ne chiederebbe 7",
+     "trattativa",
+     "2026-12-24T21:38+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Calciomercato Napoli, De Bruyne verso il Psv: contatto tra il papà e il club tra il 27 e il 29",
+     "trattativa",
+     "2026-12-26T16:21+00:00"
+    ],
+    [
+     "365Scores",
+     "De Bruyne verso il PSV: il Napoli chiede 7 milioni, incontro entro il 29",
+     "trattativa",
+     "2026-12-26T18:04+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mandas",
+   "club": "lazio",
+   "verso": "inter",
+   "stato": "voce",
+   "testo": "Mandas, la scoperta della Lazio che fa impazzire l'Europa: da portiere di riserva a obiettivo di Inter, Real e Atletico",
+   "fonte": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNT212WWpvblpEVTdzSkpaQWtVV0g2bzIta1duYmp5UEVqbUhEX0RUNFpHaFhEMXJfQU5YbmdLdUNKMElFS0hpVXR2d1V5TGNERUZmeENvYi1yTWd5R0VNWjhxd29DOTUtQzF3MXlDNk5wV3FaQjFfZjFoRnZLbnJSdzdXVkhzR1JKajkwWTg3bTRLVW9HRXBJdnZJUFFCRWI0WnJrWUtyQlVOaHFPTFRXcms5VjNSZnVDS2hLX2NQekIxVkVsWGxQQlhROG80cFpDQm1MOG9UVEJuOUtVREQtV2szdjYxREJVcExTSjR1Sk1XaFZSbElXODlCcXFybHNlTDNQbWVmMzN5bjJJZHpSdTBlM0xTV3MzNlN4U05SWVJZaXFNMWc?oc=5",
+   "sito": "Football Addict",
+   "data": "25/12",
+   "iso": "2026-12-25T17:33+00:00",
+   "fid": 6482,
+   "nf": 3,
+   "f": [
+    [
+     "Inter News 24",
+     "Mandas nel mirino dell'Inter, c'è concorrenza per il portiere della Lazio: il prezzo nel frattempo cresce",
+     "voce",
+     "2026-12-24T12:23+00:00"
+    ],
+    [
+     "Notizie Inter",
+     "Inter, occhi su Mandas: la Lazio vuole oltre 40-50 milioni",
+     "voce",
+     "2026-12-24T17:41+00:00"
+    ],
+    [
+     "Football Addict",
+     "Mandas, la scoperta della Lazio che fa impazzire l'Europa: da portiere di riserva a obiettivo di Inter, Real e Atletico",
+     "voce",
+     "2026-12-25T17:33+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "smentita",
+   "testo": "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
+   "fonte": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjVka216RVVXZUprenptS3V3X1M1Sm5mMHl4WVQ1aUZWckRCZUZKTFp0ZXFCWFJYZnF1NTQ1QU5TSl9oSDZweE5aS3RZVUxyNk9YYWJUbEQwZDk2a3UyQjlrWUlhVGNLRXlQeS1EUGJwLVFhTWNnWWdHVm9wcnhEeG1OTXJaQ20yRFNNbXRXQ0JuR08wOGRzZg?oc=5",
+   "sito": "MondoNapoli",
+   "data": "27/12",
+   "iso": "2026-12-27T01:41+00:00",
+   "fid": 4409,
+   "nf": 3,
+   "f": [
+    [
+     "Gianluca Di Marzio",
+     "Napoli, attesa la prima offerta ufficiale del Besiktas per Rrahmani",
+     "voce",
+     "2026-12-21T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
+     "trattativa",
+     "2026-12-21T12:46+00:00"
+    ],
+    [
+     "Il Mio Napoli",
+     "Napoli, il Besiktas punta Rrahmani: attesa per la prima offerta ufficiale",
+     "voce",
+     "2026-12-21T22:06+00:00"
+    ],
+    [
+     "Gonfia la Rete",
+     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
+     "trattativa",
+     "2026-12-23T13:40+00:00"
+    ],
+    [
+     "Napoli ZON",
+     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
+     "smentita",
+     "2026-12-23T22:07+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
+     "sfumata",
+     "2026-12-25T08:44+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
+     "trattativa",
+     "2026-12-26T09:40+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
+     "smentita",
+     "2026-12-27T01:41+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "McTominay",
+   "club": "napoli",
+   "verso": "Galatasaray",
+   "stato": "voce",
+   "testo": "Napoli su Sara: avrebbe offerto 25 milioni al Galatasaray, che chiederebbe McTominay in scambio",
+   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUHdEeGpwQUtuZmtVRlZtbHdXZG0wVzVMNUhzUnE4ZUduYVI0UFRaTExjdWFBYWVQZDFsRGRzNGp2MXRRaS1PVnpXLXJuS0hBa1ZOWldPc0FGUEcyMUlhR3F1all5b0lSSXhuU2ljYTQxaU52WTlMTm9oTS1tLWM0SWk0eExncHFyR0VBRmVWYU9QS1NR?oc=5",
+   "sito": "MondoNapoli",
+   "data": "26/12",
+   "iso": "2026-12-26T19:22+00:00",
+   "fid": 4777,
+   "nf": 1,
+   "f": [
+    [
+     "MondoNapoli",
+     "Napoli su Sara: avrebbe offerto 25 milioni al Galatasaray, che chiederebbe McTominay in scambio",
+     "trattativa",
+     "2026-12-26T19:22+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Forson O.",
+   "club": "monza",
+   "verso": "Cesena",
+   "stato": "voce",
+   "testo": "Cesena, idea Forson per l’attacco: interesse per l’esterno del Monza",
+   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamV6ekxrck5ORFMwQlZ6dU8wbWo1b0R4TTg0VUNRQUt1UFVYYzJPMEYwYk10dnJ0bGFabkRxaVl0WW9fb25HbmxKZmp1SWtpY3JsLVkwVHN1UUtaSElveXhocFhCMnBYOGVQbXZHdjU2NXJNR2Z1bGxkOFZyWXdmUzJ5bDVYNVM2YmctU0JJYXdCZXFreUVr?oc=5",
+   "sito": "Bottadiculo",
+   "data": "26/12",
+   "iso": "2026-12-26T22:43+00:00",
+   "fid": 6592,
+   "nf": 1,
+   "f": [
+    [
+     "Bottadiculo",
+     "Cesena, idea Forson per l’attacco: interesse per l’esterno del Monza",
+     "voce",
+     "2026-12-26T22:43+00:00"
     ]
    ],
    "auto": true
