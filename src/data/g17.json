@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T22:38:54+01:00",
+ "aggiornato": "2026-12-27T23:06:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12064,21 +12064,6 @@
    "nf": 5,
    "k0": "out"
   },
-  "caprile|cagliari": {
-   "k": "dub",
-   "t": "Caprile sprona il Cagliari dopo il ko col Torino: “Torneremo più forti”",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-20T22:01+00:00",
-   "f": [
-    [
-     "https://www.cagliaricalcio-news.it/",
-     "Caprile sprona il Cagliari dopo il ko col Torino: “Torneremo più forti”"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
-  },
   "carlos augusto|inter": {
    "k": "ok",
    "t": "Carlos Augusto non si ferma nemmeno durante le vacanze: il brasiliano accelera per tornare a disposizione di Chivu! L'indizio social",
@@ -12701,18 +12686,26 @@
    "k0": "out"
   },
   "taylor|lazio": {
-   "k": "ok",
-   "t": "Sospiro di sollievo per Gattuso: Taylor torna in gruppo. Le ultime verso la Fiorentina",
-   "s": "Lazio News 24",
-   "d": "2026-12-27T21:01+00:00",
+   "k": "dub",
+   "t": "Infortunio Taylor: c’è già il verdetto per Fiorentina-Lazio, aggiornamenti Sutalo e Doekhi",
+   "s": "FantaMaster",
+   "d": "2026-12-27T21:49+00:00",
    "f": [
     [
-     "Lazio News 24",
-     "Sospiro di sollievo per Gattuso: Taylor torna in gruppo. Le ultime verso la Fiorentina"
+     "La Lazio Siamo Noi",
+     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+    ],
+    [
+     "Lazionews.eu",
+     "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Taylor: c’è già il verdetto per Fiorentina-Lazio, aggiornamenti Sutalo e Doekhi"
     ]
    ],
-   "nf": 1,
-   "k0": "ok"
+   "nf": 3,
+   "k0": "dub"
   },
   "thuram|juventus": {
    "k": "dub",
