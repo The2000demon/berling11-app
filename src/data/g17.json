@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T09:35:00+01:00",
+ "aggiornato": "2026-12-27T09:48:44+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11595,19 +11595,18 @@
    "k0": "ok"
   },
   "carnesecchi|atalanta": {
-   "k": "dub",
-   "t": "Atalanta, torna in campo il portiere ‘paratutto’. Carnesecchi: “Sto molto bene, dopo le feste dovremmo esserci”",
-   "s": "Il Giorno",
-   "d": "2026-12-26T11:09+00:00",
+   "k": "out",
+   "t": "Marco Carnesecchi vicino al rientro dopo le feste",
+   "s": "Tu Futbolero",
+   "d": "2026-12-27T08:44+00:00",
    "f": [
     [
-     "Il Giorno",
-     "Atalanta, torna in campo il portiere ‘paratutto’. Carnesecchi: “Sto molto bene, dopo le feste dovrem"
+     "Tu Futbolero",
+     "Marco Carnesecchi vicino al rientro dopo le feste"
     ]
    ],
    "nf": 1,
-   "k0": "ok",
-   "dc": 1
+   "k0": "out"
   },
   "chukwueze|milan": {
    "k": "out",
@@ -11926,38 +11925,18 @@
    "dc": 1
   },
   "mina|cagliari": {
-   "k": "dub",
-   "t": "Mina lavora per il rientro: Genoa e Napoli a rischio, il Sassuolo nel mirino",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-26T15:02+00:00",
+   "k": "out",
+   "t": "Mina di nuovo ko e a un passo dalla cessione",
+   "s": "Tutto Cagliari",
+   "d": "2026-12-27T08:30+00:00",
    "f": [
     [
-     "Genoa Oggi",
-     "Mina e Carlos a parte: il Cagliari verso la sfida contro il Genoa"
-    ],
-    [
-     "Bottadiculo",
-     "Cagliari, nuovo infortunio per Mina: Saio nel mirino per gennaio"
-    ],
-    [
-     "Tu Futbolero",
-     "Yerry Mina in dubbio: rischia tre partite con il Cagliari"
-    ],
-    [
-     "Cagliari News 24",
-     "Terapie e prudenza per Mina dopo il problema al soleo. Quando tornerà a disposizione il colombiano?"
-    ],
-    [
-     "www.cagliaricalcio-news.it",
-     "Mina lavora per il rientro: Genoa e Napoli a rischio, il Sassuolo nel mirino"
-    ],
-    [
-     "https://www.cagliaricalcio-news.it/",
-     "Mina lavora per il rientro: Genoa e Napoli a rischio, il Sassuolo nel mirino"
+     "Tutto Cagliari",
+     "Mina di nuovo ko e a un passo dalla cessione"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "out"
   },
   "moreira|milan": {
    "k": "dub",
