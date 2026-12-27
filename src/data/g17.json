@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T12:09:30+01:00",
+ "aggiornato": "2026-12-27T12:23:16+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -11933,10 +11933,6 @@
    "d": "2026-12-27T09:48+00:00",
    "f": [
     [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
      "Napoli Magazine",
      "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
@@ -11955,6 +11951,10 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
     ]
    ],
    "nf": 6,
@@ -12014,6 +12014,20 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "locatelli|juventus": {
+   "k": "dub",
+   "t": "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!",
+   "s": "Tutto Juve",
+   "d": "2026-12-25T23:45+00:00",
+   "f": [
+    [
+     "Tutto Juve",
+     "Pagelle 2026, Locatelli da sei e mezzo, l'infortunio è stato un peccato!"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "mandas|lazio": {
    "k": "dub",
