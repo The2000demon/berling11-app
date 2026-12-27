@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T18:40:17+01:00",
+ "aggiornato": "2026-12-27T18:54:04+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12217,10 +12217,6 @@
    "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
      "Tribuna.com",
      "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
     ],
@@ -12239,9 +12235,13 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -12559,18 +12559,17 @@
   },
   "rrahmani|napoli": {
    "k": "dub",
-   "t": "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un preaccordo con Besiktas",
-   "s": "Sport Napoli News",
-   "d": "2026-12-21T12:23+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T08:00+00:00",
    "f": [
     [
-     "Sport Napoli News",
-     "Rrahmani escluso da Napoli-Atalanta: Zazzaroni sostiene che Allegri lo abbia tenuto fuori per un pre"
+     "Napoli Magazine",
+     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
     ]
    ],
    "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "k0": "dub"
   },
   "saelemaekers|milan": {
    "k": "out",
