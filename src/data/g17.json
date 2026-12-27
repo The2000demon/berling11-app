@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T13:47:18+01:00",
+ "aggiornato": "2026-12-27T14:01:06+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12071,10 +12071,6 @@
    "d": "2026-12-27T09:48+00:00",
    "f": [
     [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
      "Napoli Magazine",
      "MILAN - Natale sorridente per Gila, il post social con la famiglia dopo il brutto infortunio"
     ],
@@ -12093,6 +12089,10 @@
     [
      "agenzia giornalistica opinione",
      "TRIBUNA.COM * SERIE A: «L'INFORTUNIO DI GILA ALLONTANA L'ADDIO DI TOMORI? MORETTO: \"IL MILAN HA CAMB"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Giornalista: il Milan propende per tenere Tomori dopo il grave infortunio di Gila"
     ]
    ],
    "nf": 6,
@@ -12134,6 +12134,20 @@
    ],
    "nf": 2,
    "k0": "out"
+  },
+  "jones|inter": {
+   "k": "dub",
+   "t": "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione sul centrocampista",
+   "s": "Inter News 24",
+   "d": "2026-12-27T12:30+00:00",
+   "f": [
+    [
+     "Inter News 24",
+     "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione s"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "kean|como": {
    "k": "out",
