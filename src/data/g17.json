@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T21:55:56+01:00",
+ "aggiornato": "2026-12-27T22:09:53+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12665,22 +12665,18 @@
    "k0": "out"
   },
   "taylor|lazio": {
-   "k": "dub",
-   "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
-   "s": "Lazionews.eu",
-   "d": "2026-12-27T19:02+00:00",
+   "k": "ok",
+   "t": "Sospiro di sollievo per Gattuso: Taylor torna in gruppo. Le ultime verso la Fiorentina",
+   "s": "Lazio News 24",
+   "d": "2026-12-27T21:01+00:00",
    "f": [
     [
-     "Lazionews.eu",
-     "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette"
-    ],
-    [
-     "La Lazio Siamo Noi",
-     "Fiorentina-Lazio, le probabili formazioni: Doekhi e Taylor in dubbio"
+     "Lazio News 24",
+     "Sospiro di sollievo per Gattuso: Taylor torna in gruppo. Le ultime verso la Fiorentina"
     ]
    ],
-   "nf": 2,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "ok"
   },
   "thuram|juventus": {
    "k": "dub",
