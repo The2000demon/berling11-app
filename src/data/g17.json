@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-27T14:29:00+01:00",
+ "aggiornato": "2026-12-27T14:42:50+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12099,18 +12099,18 @@
    "k0": "dub"
   },
   "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Infortunio Goncalves: svelata la data del possibile ritorno in campo",
-   "s": "FantaMaster",
-   "d": "2026-12-27T13:03+00:00",
+   "k": "out",
+   "t": "Pedro Gonçalves ko: il rientro non prima di metà gennaio",
+   "s": "Tu Futbolero",
+   "d": "2026-12-27T13:26+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Infortunio Goncalves: svelata la data del possibile ritorno in campo"
+     "Tu Futbolero",
+     "Pedro Gonçalves ko: il rientro non prima di metà gennaio"
     ]
    ],
    "nf": 1,
-   "k0": "dub"
+   "k0": "out"
   },
   "hermoso|roma": {
    "k": "dub",
