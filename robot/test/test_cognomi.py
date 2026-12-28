@@ -98,5 +98,15 @@ check(ri('Napoli, lesione per Di Lorenzo') == ['di lorenzo|napoli'], 'Di Lorenzo
 check(ri('Rafa Marín infortunato') == ['marin|napoli'], 'Rafa Marin %s' % ri('Rafa Marín infortunato'))
 for t, a, b in zip(TT, py, js):
     check([list(x) for x in a] == sorted(b), 'JS/Python diversi: %s | py %s js %s' % (t, a, b))
+# voci già salvate con una fonte che parla di un altro: la fonte si toglie, e la voce se resta senza fonti
+A.log = lambda *a: None
+iso = ora.isoformat(timespec='minutes')
+d = {'radiomercato': [
+    {'chi': 'Di Lorenzo', 'club': 'napoli', 'verso': 'rinnovo', 'stato': 'voce', 'testo': 'x', 'iso': iso, 'auto': True, 'nf': 1,
+     'f': [['x', 'Sampdoria, ufficiale il rinnovo di Lorenzo Insigne fino al 2028', 'rinnovo', iso, '']]},
+    {'chi': 'Lucca', 'club': 'napoli', 'verso': 'Real Sociedad', 'stato': 'voce', 'testo': 'Lucca, sondaggio della Real Sociedad', 'iso': iso, 'auto': True, 'nf': 1,
+     'f': [['x', 'Lucca, sondaggio della Real Sociedad', 'voce', iso, '']]}]}
+A.mercato(d, {'p': rows}, items=[])
+check([x['chi'] for x in d['radiomercato']] == ['Lucca'], 'pulizia voci salvate: %s' % d['radiomercato'])
 print('test_cognomi: %d errori' % err)
 sys.exit(1 if err else 0)

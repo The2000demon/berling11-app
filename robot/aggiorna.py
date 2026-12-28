@@ -1203,6 +1203,21 @@ def mercato(d, L, items=None):
             c = byn.get((nrm(surname(x['chi'])), x.get('club')), [])
             if len(c) == 1:
                 x['fid'] = c[0][0]
+    # fonti già salvate che parlano di un altro (prima del controllo del nome proprio: "il rinnovo di Lorenzo Insigne"
+    # finito su Di Lorenzo): si tolgono; se non ne resta nessuna, la voce sparisce
+    for x in list(RM):
+        if x.get('auto') and x.get('f') and x.get('chi'):
+            buone = [f for f in x['f'] if nome_coerente(f[1], x['chi'])]
+            if len(buone) == len(x['f']):
+                continue
+            log('mercato: tolte %d fonti che parlano di un altro da %s' % (len(x['f']) - len(buone), x['chi']))
+            if not buone:
+                RM.remove(x)
+                continue
+            if not any(f[1] == x.get('testo', '')[:120] for f in buone):
+                u = buone[-1]
+                x.update(testo=u[1], sito=u[0], fonte=u[4] if len(u) > 4 else '', iso=u[3], data=dt.datetime.fromisoformat(u[3]).strftime('%d/%m'))
+            x['f'] = buone
     # Regola delle fonti (vale per tutte le voci, anche quelle scritte a mano): uno stato certo (ufficiale, trattativa,
     # rinnovo, sfumata, smentita) serve che lo dicano almeno 2 fonti indipendenti, cioè siti diversi con titoli diversi,
     # oppure il sito ufficiale del club. Con una fonte sola resta SOLO VOCE.
