@@ -42,7 +42,8 @@ def cognome(nome):
 
 
 # nome della squadra su Wikidata -> chiave club, a parole intere ("Internazionale Milano" non è il Milan)
-CLUB_WD = {'inter': 'internazionale', 'verona': 'verona', 'milan': 'milan'}
+CLUB_WD = {'inter': 'internazionale', 'barcellona': 'barcelona', 'lipsia': 'leipzig', 'siviglia': 'sevilla',
+           'bayern monaco': 'bayern', 'atletico madrid': 'atletico'}
 
 
 def _get(params):
@@ -105,8 +106,12 @@ def cerca(nome, club, nasc, get):
     # il club deve comparire tra le squadre (P54), letto dai nomi delle squadre
     tid = sorted({_qid(c) for e in calc for c in _claims(e, 'P54') if _qid(c)})
     lab = etichette(tid, get) if tid else {}
-    parola = CLUB_WD.get(club, nrm(club))
-    ok = [e for e in calc if any(parola in nrm(lab.get(_qid(c), '')).split() for c in _claims(e, 'P54'))]
+    fr = nrm(CLUB_WD.get(nrm(club), club)).split()
+
+    def ha(nome_sq):  # le parole del club, di seguito e intere, nel nome della squadra ("real madrid", "rb leipzig")
+        w = nrm(nome_sq).split()
+        return any(w[i:i + len(fr)] == fr for i in range(len(w)))
+    ok = [e for e in calc if fr and any(ha(lab.get(_qid(c), '')) for c in _claims(e, 'P54'))]
     return (ok[0] if len(ok) == 1 else None), lab
 
 
@@ -238,9 +243,12 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
                         W.pop('nasc', None)
                     P.update(W)
                 P['t'] = int(adesso)
-            except Exception as ex:
+            except (OSError, ValueError) as ex:  # rete, Wikidata giù o risposta non JSON: riprova al prossimo giro
                 log('profilo %s non letto, Wikidata riprova al prossimo giro: %s' % (nome, str(ex)[:120]))
-                letti = MAXL  # rete o Wikidata giù: niente altri tentativi in questo giro
+                letti = MAXL  # niente altri tentativi in questo giro
+            except Exception as ex:  # dato strano di questo giocatore: lo segno e passo al successivo
+                log('profilo %s scartato: %s %s' % (nome, type(ex).__name__, str(ex)[:120]))
+                P['t'] = int(adesso)
         nuovi[k] = P  # l'età la calcola la pagina dalla data di nascita, così resta giusta senza riscrivere i dati
     d['profili'] = nuovi
     if letti:

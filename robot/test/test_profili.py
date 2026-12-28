@@ -126,6 +126,26 @@ def main():
     profili.aggiorna(d2, Lst, S, log=lambda *a: None, get=rotto, adesso=1_800_000_000)
     ok(d2['profili']['f10000123'].get('nasc') == '2006-02-01', 'rete rotta: tiene i dati di football-data')
     ok(len(NR) == 1, 'rete rotta: si ferma al primo errore (%d tentativi)' % len(NR))
+    # 7b) dato strano (non di rete): si segna e si passa al successivo
+    def strano(p):
+        if p['action'] == 'wbsearchentities' and p['search'] == 'Primo Strano':
+            raise KeyError('amount')
+        return get(p)
+    d3 = {'radiomercato': [{'chi': 'Primo Strano', 'club': 'inter'}, {'chi': 'Emanuele Rao', 'club': 'napoli'}]}
+    for g in range(3):
+        profili.aggiorna(d3, {'p': []}, {}, log=lambda *a: None, get=strano, adesso=1_800_000_000 + g * 900)
+    ok(d3['profili']['n:strano|inter'].get('t') and d3['profili']['n:rao|napoli'].get('wd') == 'Q1', 'dato strano blocca gli altri: %s' % d3['profili'])
+    # 7c) club di più parole e nomi stranieri
+    LAB['Q8'] = 'Real Madrid Club de Fútbol'
+    LAB['Q7'] = 'Futbol Club Barcelona'
+    E['Q5'] = {'id': 'Q5', 'labels': {'it': {'value': 'Mario Balde'}}, 'claims': {'P106': [cl('', q('Q937857'))], 'P54': [cl('', q('Q7')), cl('', q('Q8'))]}}
+    def get5(p):
+        if p['action'] == 'wbsearchentities':
+            return {'search': [{'id': 'Q5'}]}
+        return get(p)
+    ok((profili.cerca('Mario Balde', 'barcellona', None, get5)[0] or {}).get('id') == 'Q5', 'Barcellona/Barcelona')
+    ok((profili.cerca('Mario Balde', 'Real Madrid', None, get5)[0] or {}).get('id') == 'Q5', 'Real Madrid')
+    ok(profili.cerca('Mario Balde', 'madrid atletico', None, get5)[0] is None, 'parole fuori ordine')
     # 8) chi esce dal Radiomercato esce dai profili
     d['radiomercato'] = d['radiomercato'][2:3]  # solo Bianchi
     profili.aggiorna(d, Lst, S, log=lambda *a: None, get=get, adesso=1_800_000_000 + 9 * 86400)
