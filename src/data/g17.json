@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T15:45:32+01:00",
+ "aggiornato": "2026-12-28T15:59:24+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12404,31 +12404,31 @@
    "d": "2026-12-28T14:34+00:00",
    "f": [
     [
-     "Calciomercato.it",
-     "Tegola Dimarco per Chivu: salta il big match scudetto e Juve a rischio | CM"
+     "bet365 - Scommesse sportive online",
+     "Inter, infortunio Dimarco: l’esito degli esami e i tempi di recupero"
     ],
     [
-     "Isola online 24",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
-    ],
-    [
-     "vetrina tv",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
-    ],
-    [
-     "Lazionews.eu",
-     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
-    ],
-    [
-     "Virgilio",
-     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
+     "Notizie.it",
+     "Inter, Dimarco ha un risentimento: salta Sassuolo e Lazio"
     ],
     [
      "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
+     "Brutte notizie per l’Inter, risentimento all’adduttore per Dimarco: quante partite salta e chi può s"
+    ],
+    [
+     "InfoOggi",
+     "Dimarco, risentimento all'adduttore: l'Inter valuta le condizioni del difensore"
+    ],
+    [
+     "SetteCalcio",
+     "Inter, infortunio Dimarco: diagnosi e partite a rischio"
+    ],
+    [
+     "Tuttocampo",
+     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -12637,31 +12637,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 5,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12722,28 +12722,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
-    ],
-    [
      "Voce Giallorossa",
      "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 4,
@@ -12849,9 +12849,9 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Rabiot, unico infortunato del Milan con chance per il Monza",
-   "s": "Tu Futbolero",
-   "d": "2026-12-28T08:26+00:00",
+   "t": "Milan, differenziato per Rabiot: Estupinan ancora a parte",
+   "s": "Gianluca Di Marzio",
+   "d": "2026-12-28T14:41+00:00",
    "f": [
     [
      "Fantamagazine",
@@ -12864,9 +12864,13 @@
     [
      "Tu Futbolero",
      "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: Estupinan ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "raimondo|frosinone": {
@@ -12983,9 +12987,9 @@
   },
   "wesley|roma": {
    "k": "dub",
-   "t": "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (FOTO E VIDEO)",
-   "s": "LaRoma24",
-   "d": "2026-12-28T13:40+00:00",
+   "t": "Roma, Gasperini ritrova Pellegrini dopo oltre due mesi. Wesley torna a lavorare a parte, gestione per Hermoso",
+   "s": "Rivista LA ROMA",
+   "d": "2026-12-28T14:53+00:00",
    "f": [
     [
      "Espressione24",
@@ -13006,9 +13010,13 @@
     [
      "LaRoma24",
      "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (F"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, Gasperini ritrova Pellegrini dopo oltre due mesi. Wesley torna a lavorare a parte, gestione pe"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   }
  },
