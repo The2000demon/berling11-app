@@ -27,13 +27,22 @@ POS_IT = {'Goalkeeper': 'Portiere', 'Centre-Back': 'Difensore centrale', 'Left-B
           'Left Midfield': 'Esterno sinistro', 'Right Midfield': 'Esterno destro', 'Midfield': 'Centrocampista',
           'Left Winger': 'Ala sinistra', 'Right Winger': 'Ala destra', 'Centre-Forward': 'Centravanti',
           'Second Striker': 'Seconda punta', 'Offence': 'Attaccante'}
-PIEDE = {'Q3029952': 'sinistro', 'Q789447': 'sinistro', 'Q3039938': 'destro', 'Q14625297': 'destro',
-         'Q2352357': 'ambidestro', 'Q15620420': 'ambidestro'}
 
 
 def nrm(s):
-    s = unicodedata.normalize('NFKD', str(s or '')).encode('ascii', 'ignore').decode().lower()
-    return re.sub(r'[^a-z0-9 ]+', ' ', s).strip()
+    """Come nrmN della pagina: accenti via, il resto (ø, ł...) diventa spazio. Così le chiavi coincidono."""
+    s = ''.join(c for c in unicodedata.normalize('NFD', str(s or '')) if not unicodedata.combining(c)).lower()
+    return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+
+
+def cognome(nome):
+    """Ultima parola del cognome, senza l'iniziale finale ("Esposito Se." -> esposito, come surnameOf nella pagina)."""
+    w = nrm(re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', str(nome or '').strip())).split()
+    return w[-1] if w else ''
+
+
+# nome della squadra su Wikidata -> chiave club, a parole intere ("Internazionale Milano" non è il Milan)
+CLUB_WD = {'inter': 'internazionale', 'verona': 'verona', 'milan': 'milan'}
 
 
 def _get(params):
@@ -80,7 +89,7 @@ def cerca(nome, club, nasc, get):
     if not ids:
         return None, {}
     E = get({'action': 'wbgetentities', 'ids': '|'.join(ids), 'props': 'claims|labels', 'languages': 'it|en'}).get('entities') or {}
-    cog = nrm(nome).split()[-1] if nrm(nome) else ''
+    cog = cognome(nome)
 
     def nome_ok(e):  # il cognome deve stare nel nome dell'entità (la ricerca trova anche alias e descrizioni)
         return any(cog in nrm(v.get('value')).split() for v in (e.get('labels') or {}).values())
@@ -96,19 +105,19 @@ def cerca(nome, club, nasc, get):
     # il club deve comparire tra le squadre (P54), letto dai nomi delle squadre
     tid = sorted({_qid(c) for e in calc for c in _claims(e, 'P54') if _qid(c)})
     lab = etichette(tid, get) if tid else {}
-    ok = [e for e in calc if any(club in nrm(lab.get(_qid(c), '')).split() or nrm(club) in nrm(lab.get(_qid(c), ''))
-                                 for c in _claims(e, 'P54'))]
+    parola = CLUB_WD.get(club, nrm(club))
+    ok = [e for e in calc if any(parola in nrm(lab.get(_qid(c), '')).split() for c in _claims(e, 'P54'))]
     return (ok[0] if len(ok) == 1 else None), lab
 
 
-def etichette(ids, get):
+def etichette(ids, get, lingua='it'):
     out = {}
     ids = list(ids)
     for i in range(0, len(ids), 50):
         E = get({'action': 'wbgetentities', 'ids': '|'.join(ids[i:i + 50]), 'props': 'labels', 'languages': 'it|en'}).get('entities') or {}
         for k, e in E.items():
             L = e.get('labels') or {}
-            out[k] = ((L.get('it') or L.get('en') or {}).get('value')) or ''
+            out[k] = ((L.get(lingua) or L.get('en') or L.get('it') or {}).get('value')) or ''
     return out
 
 
@@ -128,14 +137,22 @@ def da_wikidata(e, get, lab=None):
         if cm and 140 <= cm <= 215:
             P['alt'] = int(round(cm))
             break
-    pie = next((PIEDE[_qid(c)] for c in _claims(e, 'P552') if _qid(c) in PIEDE), None)
-    if pie:
-        P['piede'] = pie
     pos = [_qid(c) for c in _claims(e, 'P413') if _qid(c)][:2]
     naz = [_qid(c) for c in (_claims(e, 'P1532') or _claims(e, 'P27')) if _qid(c)][:1]
     prem = [(_anno(c), _qid(c)) for c in _claims(e, 'P166') if _qid(c)]
+    # piede: P8006 (piede preferito) o, nei dati vecchi, P552; vale solo se il valore parla di piede (non della mano)
+    pv = [_qid(c) for p in ('P8006', 'P552') for c in _claims(e, p) if _qid(c)]
     serve = {q for q in pos + naz + [q for _, q in prem] if q not in (lab or {})}
     lab = dict(lab or {}, **(etichette(serve, get) if serve else {}))
+    if pv:
+        en = etichette(pv, get, 'en')
+        for q in pv:
+            t = nrm(en.get(q))
+            if 'foot' in t:
+                P['piede'] = 'sinistro' if 'left' in t else 'destro' if 'right' in t else 'ambidestro' if 'both' in t or 'ambi' in t else None
+                if P['piede']:
+                    break
+                P.pop('piede')
     if pos:
         P['ruoli'] = [lab[q] for q in pos if lab.get(q)]
     if naz and lab.get(naz[0]):
@@ -152,24 +169,46 @@ def da_wikidata(e, get, lab=None):
     return P
 
 
+def nome_intero(chi, testo):
+    """Nome e cognome dal titolo se la voce ha solo il cognome ("Rao" + "...Emanuele Rao torna..." -> Emanuele Rao)."""
+    cg = re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', str(chi or '').strip())
+    if ' ' in cg or not cg:
+        return cg
+    m = re.search(r'\b([A-ZÀ-Þ][a-zà-ÿ]{2,})\s+' + re.escape(cg) + r'\b', str(testo or ''))
+    if m and nrm(m.group(1)) not in NON_NOMI:
+        return m.group(1) + ' ' + cg
+    return cg
+
+
+NON_NOMI = {'calciomercato', 'mercato', 'napoli', 'inter', 'milan', 'juventus', 'juve', 'roma', 'lazio', 'atalanta',
+            'fiorentina', 'bologna', 'torino', 'genoa', 'cagliari', 'lecce', 'udinese', 'verona', 'parma', 'como',
+            'cremonese', 'sassuolo', 'pisa', 'monza', 'venezia', 'empoli', 'frosinone', 'colpo', 'ufficiale', 'idea',
+            'per', 'con', 'dal', 'del', 'della', 'anche', 'ecco', 'tutto', 'non', 'ora', 'il', 'la', 'lo', 'su'}
+
+
+def chiave(x):
+    """Chiave del profilo, uguale a profKey della pagina: id del listone se la voce ce l'ha, sennò cognome|club."""
+    return 'f%s' % x['fid'] if x.get('fid') is not None else 'n:%s|%s' % (cognome(x.get('chi')), x.get('club') or '')
+
+
 def obiettivi(d, Lst):
-    """Giocatori del Radiomercato: (chiave, nome completo, club in cui cercarlo, id del listone)."""
+    """Giocatori del Radiomercato: (chiave, nome da cercare, club in cui cercarlo, id del listone o None)."""
     righe = {r[0]: r for r in (Lst or {}).get('p') or []}
     out, visti = [], set()
     for x in d.get('radiomercato') or []:
-        fid = x.get('fid')
-        r = righe.get(fid)
-        nome = r[1] if r else str(x.get('chi') or '').strip()
-        club = x.get('club') or ''
-        if not nome or ',' in nome or ' e ' in nome:
+        chi = str(x.get('chi') or '').strip()
+        if not chi or ',' in chi or ' e ' in chi:
             continue
-        k = 'f%s' % fid if r else 'n:%s|%s' % (nrm(nome).split()[-1], club)
-        # per cercarlo su Wikidata: il club attuale o, per chi rientra dal prestito, quello che lo riprende
+        r = righe.get(x.get('fid'))
+        nome = r[1] if r else nome_intero(chi, x.get('testo'))
+        # club in cui cercarlo: il suo; chi rientra dal prestito, quello che lo riprende; uno straniero, quello da cui
+        # viene (mai la squadra interessata: un omonimo che ci ha giocato passerebbe per lui)
         verso = str(x.get('verso') or '')
-        cerca_in = club or (verso if re.fullmatch(r'[a-z]+', verso) and verso not in ('resta', 'rinnovo', 'estero') else '')
+        club = x.get('club') or (verso if x.get('stato') == 'rientro' else nrm(x.get('da')) if x.get('da') else '')
+        k = chiave(x)
         if k not in visti:
             visti.add(k)
-            out.append((k, nome, cerca_in, fid if r else None))
+            out.append((k, nome, club, r[0] if r else None))
     return out
 
 
@@ -186,6 +225,8 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
             P.update({kk: v for kk, v in zip(('nasc', 'pos', 'naz'), fd) if v})
             if P.get('pos') in POS_IT:
                 P['pos'] = POS_IT[P['pos']]
+        if fid is not None:
+            P['lf'] = fid  # riga del listone per le statistiche
         t = P.get('t', 0)
         if letti < MAXL and adesso - t > (RINNOVA if P.get('wd') else RIPROVA):
             letti += 1
@@ -198,7 +239,8 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
                     P.update(W)
                 P['t'] = int(adesso)
             except Exception as ex:
-                log('profilo %s non letto: %s' % (nome, str(ex)[:120]))
+                log('profilo %s non letto, Wikidata riprova al prossimo giro: %s' % (nome, str(ex)[:120]))
+                letti = MAXL  # rete o Wikidata giù: niente altri tentativi in questo giro
         nuovi[k] = P  # l'età la calcola la pagina dalla data di nascita, così resta giusta senza riscrivere i dati
     d['profili'] = nuovi
     if letti:

@@ -23,7 +23,7 @@ E = {
     # Emanuele Rao, Napoli: il giusto
     'Q1': {'id': 'Q1', 'labels': {'it': {'value': 'Emanuele Rao'}}, 'claims': {'P106': [cl('', q('Q937857'))], 'P569': [cl('', t('2006-02-01'))],
                                   'P2048': [cl('', {'amount': '+1.78', 'unit': 'http://www.wikidata.org/entity/Q11573'})],
-                                  'P552': [cl('', q('Q3039938'))], 'P413': [cl('', q('Q201330'))], 'P27': [cl('', q('Q38'))],
+                                  'P8006': [cl('', q('Q3039938'))], 'P413': [cl('', q('Q201330'))], 'P27': [cl('', q('Q38'))],
                                   'P54': [cl('', q('Q2641')), cl('', q('Q3456'))],
                                   'P166': [cl('', q('Q500'), qual={'P585': [{'datavalue': {'value': t('2024-01-01')}}]}),
                                            cl('', q('Q501'), qual={'P585': [{'datavalue': {'value': t('2025-01-01')}}]}),
@@ -33,6 +33,7 @@ E = {
     # omonimo non calciatore
     'Q3': {'id': 'Q3', 'labels': {'it': {'value': 'Emanuele Rao'}}, 'claims': {'P106': [cl('', q('Q36180'))]}},
 }
+EN = {'Q3039938': 'right-footedness', 'Q789447': 'left-handedness'}
 LAB = {'Q201330': 'ala', 'Q38': 'Italia', 'Q2641': 'Società Sportiva Calcio Napoli', 'Q3456': 'Pisa Sporting Club',
        'Q9': 'Cosenza Calcio', 'Q500': 'Premio giovani', 'Q501': 'Golden Boy', 'Q502': 'Premio tolto'}
 CHIAMATE = []
@@ -44,7 +45,8 @@ def get(p):
         return {'search': [{'id': i} for i in ('Q2', 'Q3', 'Q1')]}
     ids = p['ids'].split('|')
     if p['props'] == 'labels':
-        return {'entities': {i: {'labels': {'it': {'value': LAB[i]}}} for i in ids if i in LAB}}
+        return {'entities': {i: {'labels': dict({'it': {'value': LAB[i]}} if i in LAB else {}, **({'en': {'value': EN[i]}} if i in EN else {}))}
+                             for i in ids if i in LAB or i in EN}}
     return {'entities': {i: E[i] for i in ids if i in E}}
 
 
@@ -73,6 +75,28 @@ def main():
     P = profili.da_wikidata(E['Q1'], get)
     ok(P.get('alt') == 178 and P.get('piede') == 'destro' and P.get('ruoli') == ['ala'] and P.get('naz_wd') == 'Italia', 'campi: %s' % P)
     ok(P.get('premi') == [[2025, 'Golden Boy'], [2024, 'Premio giovani']], 'premi (recenti prima, niente deprecati): %s' % P.get('premi'))
+    # 5b) la mano (P552 mancino di mano) non è il piede
+    e2 = dict(E['Q1'], claims=dict(E['Q1']['claims']))
+    e2['claims'].pop('P8006')
+    e2['claims']['P552'] = [cl('', q('Q789447'))]
+    ok('piede' not in profili.da_wikidata(e2, get), 'mano scambiata per piede')
+    # 5c) parole intere: "Internazionale Milano" non è il Milan; l'Inter sì
+    E['Q4'] = {'id': 'Q4', 'labels': {'it': {'value': 'Marco Ghezzi'}}, 'claims': {'P106': [cl('', q('Q937857'))], 'P54': [cl('', q('Q631'))]}}
+    LAB['Q631'] = 'Football Club Internazionale Milano'
+    def get4(p):
+        if p['action'] == 'wbsearchentities':
+            return {'search': [{'id': 'Q4'}]}
+        return get(p)
+    ok(profili.cerca('Marco Ghezzi', 'milan', None, get4)[0] is None, 'Inter scambiata per Milan')
+    ok((profili.cerca('Marco Ghezzi', 'inter', None, get4)[0] or {}).get('id') == 'Q4', 'Inter non riconosciuta')
+    # 5d) chiavi e nomi come la pagina
+    ok(profili.chiave({'chi': 'Esposito Se.', 'club': 'sassuolo'}) == 'n:esposito|sassuolo', 'chiave con iniziale')
+    ok(profili.chiave({'chi': 'Rasmus Højlund', 'club': 'napoli'}) == 'n:jlund|napoli', 'chiave ø come la pagina: %s' % profili.chiave({'chi': 'Rasmus Højlund', 'club': 'napoli'}))
+    ok(profili.nome_intero('Rao', 'Calciomercato Napoli, Emanuele Rao torna dal prestito') == 'Emanuele Rao', 'nome intero dal titolo')
+    ok(profili.nome_intero('Rao', 'Calciomercato Napoli, Rao torna dal prestito') == 'Rao', 'niente nome inventato')
+    # 5e) straniero senza club: si cerca nel club da cui viene, non in quello interessato
+    ob = profili.obiettivi({'radiomercato': [{'chi': 'Balde', 'club': None, 'da': 'Barcellona', 'verso': 'roma', 'stato': 'voce'}]}, {'p': []})
+    ok(ob[0][2] == 'barcellona', 'straniero cercato in %s' % ob[0][2])
     # 6) aggiorna: listone + football-data, chiave per id; nuovo fuori listone con chiave per cognome; cache
     Lst = {'p': [[10000123, 'Emanuele Rao', 'A', 'NAP']]}
     d = {'radiomercato': [{'chi': 'Rao', 'club': 'napoli', 'fid': 10000123, 'stato': 'rientro'},
@@ -94,11 +118,14 @@ def main():
     n = profili.aggiorna(d, Lst, S, log=lambda *a: None, get=get, adesso=1_800_000_000 + 8 * 86400)
     ok(n == 1, 'dopo 7 giorni riprova solo chi non era stato trovato: %d' % n)
     # 7) errore di rete: nessun crash, profilo football-data resta
+    NR = []
     def rotto(p):
+        NR.append(1)
         raise OSError('rete')
-    d2 = {'radiomercato': d['radiomercato'][:1]}
+    d2 = {'radiomercato': d['radiomercato'][:1] + [{'chi': 'Altro Tizio', 'club': 'inter'}, {'chi': 'Terzo Caio', 'club': 'roma'}]}
     profili.aggiorna(d2, Lst, S, log=lambda *a: None, get=rotto, adesso=1_800_000_000)
     ok(d2['profili']['f10000123'].get('nasc') == '2006-02-01', 'rete rotta: tiene i dati di football-data')
+    ok(len(NR) == 1, 'rete rotta: si ferma al primo errore (%d tentativi)' % len(NR))
     # 8) chi esce dal Radiomercato esce dai profili
     d['radiomercato'] = d['radiomercato'][2:3]  # solo Bianchi
     profili.aggiorna(d, Lst, S, log=lambda *a: None, get=get, adesso=1_800_000_000 + 9 * 86400)

@@ -1099,6 +1099,14 @@ def mercato(d, L, items=None):
                 RM.remove(x)  # negazione con una fonte sola: non la mostro come voce (sarebbe il contrario)
             else:
                 x['stato'] = 'voce'
+    # id cambiati (listone nuovo, es. da Fantacalcio.it a football-data.org): la voce si riaggancia per cognome e club;
+    # se non si trova un giocatore solo, resta senza id (la pagina la mostra lo stesso, senza statistiche)
+    ids = {r[0] for r in rows}
+    for x in RM:
+        if x.get('fid') is not None and x['fid'] not in ids:
+            cg = nrm(surname(str(x.get('chi') or ''))).split(' ')[-1]
+            c = [r for r in rows if nrm(surname(r[1])).split(' ')[-1] == cg and inv.get(r[3]) == x.get('club')]
+            x['fid'] = c[0][0] if len(c) == 1 else None
     # rientri di chi non era nel listone: appena Fantacalcio.it lo aggiunge, la voce si ricollega al giocatore
     for x in RM:
         if x.get('nuovo') and x.get('fid') is None:

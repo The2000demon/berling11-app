@@ -791,7 +791,7 @@ function static_(){
      const spazio=esc0.length?`<p class="note">Spazio libero, in uscita: ${esc([...new Set(esc0)].join(', '))}</p>`:'';
      const src=/^https?:\/\//.test(x.fonte||'')?`<a href="${esc(x.fonte)}" target="_blank" rel="noopener">${esc(x.sito||(()=>{try{return new URL(x.fonte).hostname.replace(/^www\./,'')}catch(e){return 'fonte'}})())}</a> · `:'';
      const rx=x.fid!=null?(lstRows().find(o=>o.fid==x.fid)||null):null;
-     return `<div class="ni rm" role="button" tabindex="0" aria-expanded="false" data-rmf="${x.fid!=null?esc(String(x.fid)):''}" data-rmn="${esc(rx?rx.nome:x.chi)}" data-rmc="${esc(x.club||'')}" data-rmr="${esc(rx?rx.r:'')}">${pl?face(pl,''):'<span class="noimg rmi">'+SIL(x.club||'')+'</span>'}<div>${T.size?'':`<span class="rs ${x.stato}">${ST[x.stato]||esc(x.stato)}</span>`}${tg}${T.size&&!tg?'':'<br>'}<b>${esc(x.chi)}</b><span class="rmv" aria-hidden="true">▾</span> ${x.club?crest(x.club):'<small class="d">'+esc(x.da||'')+'</small>'}${x.nuovo?' <small class="d">non ancora nel listone</small>':''}${teams}${spazio}<p class="clamp">${esc(x.testo)}</p>${x.fanta&&(w.k==='mio'||w.k==='sv')?`<p class="note clamp">Per te: ${esc(String(x.fanta).replace(/^Tuo giocatore:\s*/i,'').replace(/^\d+° della tua top 10:\s*/i,''))}</p>`:''}<p class="note">${src}${ago(rmWhen(x))}${x.nf>1&&x.stato!=='voce'?' · '+x.nf+' fonti':''}</p><div class="rmx" hidden></div></div></div>`}).join('')}
+     return `<div class="ni rm" role="button" tabindex="0" aria-expanded="false" data-rmf="${x.fid!=null?esc(String(x.fid)):''}" data-rmn="${esc(x.chi||'')}" data-rmc="${esc(x.club||'')}" data-rmr="${esc(rx?rx.r:'')}">${pl?face(pl,''):'<span class="noimg rmi">'+SIL(x.club||'')+'</span>'}<div>${T.size?'':`<span class="rs ${x.stato}">${ST[x.stato]||esc(x.stato)}</span>`}${tg}${T.size&&!tg?'':'<br>'}<b>${esc(x.chi)}</b><span class="rmv" aria-hidden="true">▾</span> ${x.club?crest(x.club):'<small class="d">'+esc(x.da||'')+'</small>'}${x.nuovo?' <small class="d">non ancora nel listone</small>':''}${teams}${spazio}<p class="clamp">${esc(x.testo)}</p>${x.fanta&&(w.k==='mio'||w.k==='sv')?`<p class="note clamp">Per te: ${esc(String(x.fanta).replace(/^Tuo giocatore:\s*/i,'').replace(/^\d+° della tua top 10:\s*/i,''))}</p>`:''}<p class="note">${src}${ago(rmWhen(x))}${x.nf>1&&x.stato!=='voce'?' · '+x.nf+' fonti':''}</p><div class="rmx" hidden></div></div></div>`}).join('')}
    const RMp=id=>RM.filter(z=>z.w.k==='mio'&&z.w.p.id===id&&z.x.verso&&!['resta','rinnovo'].includes(z.x.verso)&&!['rinnovo','smentita','sfumata'].includes(z.x.stato)).map(z=>z.x);/* in I tuoi giocatori solo i trasferimenti */
    /* solo vere notizie, una riga: fuori, a rischio, ballottaggio, mercato (le % di titolarità sono già su figurine e Rosa) */
    const cut=s=>{s=String(s||'');return s.length>90?s.slice(0,88)+'…':s};
@@ -812,16 +812,17 @@ function static_(){
    statistiche della stagione. Dati: DATA.profili del robot (football-data + Wikidata) e il listone (DATA.seriea).
    Un'unica funzione per Radiomercato e scheda giocatore, così il giocatore si vede uguale ovunque. */
 const PROF=DATA.profili||{};
-const profKey=(fid,nome,club)=>fid!=null&&fid!==''&&PROF['f'+fid]?'f'+fid:'n:'+nrmN(String(nome||'')).split(' ').pop()+'|'+(club||'');
+/* chiave come chiave() in robot/profili.py: id del listone, sennò cognome|club */
+const profKey=(fid,nome,club)=>fid!=null&&fid!==''?'f'+fid:'n:'+nrmN(surnameOf(String(nome||''))).split(' ').pop()+'|'+(club||'');
 const etaDa=n=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(n||'');if(!m)return null;const o=new Date();return o.getFullYear()-m[1]-((o.getMonth()+1<+m[2]||o.getMonth()+1==m[2]&&o.getDate()<+m[3])?1:0)};
-function profilo(fid,nome,club,r,conStat){const P=PROF[profKey(fid,nome,club)];const o=fid!=null&&fid!==''?lstRows().find(x=>x.fid==fid):null;
-  if(!P&&!conStat)return '';const Q=P||{};
+function profilo(fid,nome,club,r,conStat){const P=PROF[profKey(fid,nome,club)];const Q=P||{},lf=fid!=null&&fid!==''?fid:Q.lf;const o=lf!=null?lstRows().find(x=>x.fid==lf):null;
+  if(!P&&!conStat)return '';
   const eta=etaDa(Q.nasc)??(o&&o.eta!=null?o.eta:null);
   const tipo=[Q.pos||(Q.ruoli||[]).join(' / ')||({P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'})[r||(o&&o.r)]||'',Q.piede==='sinistro'?'mancino':Q.piede?'piede '+Q.piede:'',Q.alt?(Q.alt/100).toFixed(2).replace('.',',')+' m':''].filter(Boolean).join(', ');
-  const sub=[eta!=null?eta+' anni':'',Q.naz_wd||Q.naz||''].filter(Boolean).join(' · ');
+  const sub=[eta!=null?eta+' anni':'',Q.naz_wd||''].filter(Boolean).join(' · ');
   let h=tipo||sub?`<p class="prt">${tipo?'<b>'+esc(tipo)+'</b>':''}${tipo&&sub?' · ':''}${esc(sub)}</p>`:'';
-  if(conStat&&o){const C=STBASE?[['gol','gol'],['ass','assist'],['rigt','rigori segnati']]:[['pv','presenze'],['mv','rating'],['gol',o.r==='P'?'gol subiti':'gol'],['ass','assist'],['min','minuti'],['amm','ammonizioni']];
-    h+=`<div class="stats">${C.map(([k,l])=>{const v=k==='gol'&&o.r==='P'&&!STBASE?o.gs:o[k];return `<div><b>${v==null||v===''?'—':k==='mv'?fmt(v):v}</b><span>${l}</span></div>`}).join('')}</div>`}
+  if(conStat&&o&&!(STBASE&&o.r==='P')){const C=STBASE?[['gol','gol'],['ass','assist'],['rigt','rigori segnati','rigore segnato']]:[['pv','presenze','presenza'],['mv','rating'],['gol',o.r==='P'?'gol subiti':'gol'],['ass','assist'],['min','minuti','minuto'],['amm','ammonizioni','ammonizione']];
+    h+=`<div class="stats">${C.map(([k,l,l1])=>{const v=k==='gol'&&o.r==='P'&&!STBASE?o.gs:o[k];return `<div><b>${v==null||v===''?'—':k==='mv'?fmt(v):v}</b><span>${v===1&&l1?l1:l}</span></div>`}).join('')}</div>`}
   if((Q.premi||[]).length)h+=`<p class="uu"><b>Premi:</b> ${Q.premi.map(([a,n])=>esc((a?a+' ':'')+n)).join(' · ')}</p>`;
   return h||'<p class="note">Profilo non ancora disponibile.</p>'}
 function rmToggle(c){const x=c.querySelector('.rmx'),on=!c.classList.contains('open');c.classList.toggle('open',on);c.setAttribute('aria-expanded',on);
