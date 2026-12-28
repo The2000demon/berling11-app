@@ -1897,6 +1897,13 @@ def main_stat():
                 d['radiomercato'] = mercato_scadute(list(d.get('radiomercato') or []))
     except Exception as e:
         log('mercato non letto:', e)
+    # profilo dei giocatori del Radiomercato (età, tipo di giocatore, premi): football-data + Wikidata (CC0)
+    try:
+        import profili
+        if not PROVA:
+            profili.aggiorna(d, Lst, S, log)
+    except Exception as e:
+        log('profili non letti:', e)
     lp = os.path.join(ROOT, 'live', 'g%d.json' % G)
     live = json.load(open(lp, encoding='utf-8')) if os.path.exists(lp) and not nuovo else {'giornata': G, 'risultati': {}}
     for k in ('fc', 'lega', 'salvata'):

@@ -281,12 +281,15 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
         if S.get('p_da') != 'API-Football' and (not S.get('p') or time.time() - S.get('t_gioc', 0) > 12 * 3600):
             try:
                 R = fonti.fd_rose(fd, stag)
-                rows = []
-                for pid, (i_, nome, r, c, eta) in R.items():
+                rows, prof = [], {}
+                for pid, (i_, nome, r, c, eta, *pr) in R.items():
+                    if any(pr):
+                        prof[str(pid)] = pr  # [nascita, posizione, nazionalità] per il profilo (profili.py)
                     mk = marc.get((c, fonti.cognome(nome))) or {}
                     rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
                 if rows:
                     S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(rows, key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'football-data.org'
+                    S['prof'] = prof
             except Exception as e:
                 log('football-data.org rose non lette:', e)
     if marc and S.get('p_da') == 'API-Football':

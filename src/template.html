@@ -282,6 +282,8 @@ button:active,.li:active,[role=button]:active,a.hlv:active,a.hl0:active,.wlimp:a
 body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--head);z-index:90;pointer-events:none}
 .rmt{margin:4px 0;display:flex;flex-wrap:wrap;gap:4px 10px}.rmc{white-space:nowrap;font-size:.85em}
+.ni.rm{cursor:pointer}.ni.rm>:first-child{width:44px;height:44px;flex:none;border-radius:50%;overflow:hidden;background:var(--line)}.ni.rm>div:last-child{flex:1;min-width:0}.rmv{display:inline-block;color:var(--mut);font-size:.8em;margin-left:4px;transition:transform .2s}.ni.rm.open .rmv{transform:rotate(180deg)}.ni.rm.open .clamp{display:block;-webkit-line-clamp:unset}
+.rmx{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}.rmx[hidden]{display:none}.rmx .stats{margin:8px 0 4px}.prt{margin:0 0 4px}
 
 .legd>summary{list-style:none;cursor:pointer}.legd>summary::-webkit-details-marker{display:none}.legd>summary h3{display:inline}.legd>summary::after{content:" ▾";color:var(--mut)}.legd[open]>summary::after{content:" ▴"}
 .rpname{display:flex;flex-direction:column;gap:4px;margin:0 0 18px}.rpname span{font-weight:700}.rpname input,.rpf input,.rpf select{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
@@ -788,7 +790,8 @@ function static_(){
      const esc0=x.stato==='rientro'&&CODE[x.verso]?RMOK.filter(y=>y.club===x.verso&&['ufficiale','trattativa'].includes(y.stato)&&y.verso&&!['resta','rinnovo',x.verso].includes(y.verso)).map(y=>y.chi):[];
      const spazio=esc0.length?`<p class="note">Spazio libero, in uscita: ${esc([...new Set(esc0)].join(', '))}</p>`:'';
      const src=/^https?:\/\//.test(x.fonte||'')?`<a href="${esc(x.fonte)}" target="_blank" rel="noopener">${esc(x.sito||(()=>{try{return new URL(x.fonte).hostname.replace(/^www\./,'')}catch(e){return 'fonte'}})())}</a> · `:'';
-     return `<div class="ni rm">${pl?face(pl,''):'<span class="noimg rmi">'+SIL(x.club||'')+'</span>'}<div>${T.size?'':`<span class="rs ${x.stato}">${ST[x.stato]||esc(x.stato)}</span>`}${tg}${T.size&&!tg?'':'<br>'}<b>${esc(x.chi)}</b> ${x.club?crest(x.club):'<small class="d">'+esc(x.da||'')+'</small>'}${x.nuovo?' <small class="d">non ancora nel listone</small>':''}${teams}${spazio}<p class="clamp">${esc(x.testo)}</p>${x.fanta&&(w.k==='mio'||w.k==='sv')?`<p class="note clamp">Per te: ${esc(String(x.fanta).replace(/^Tuo giocatore:\s*/i,'').replace(/^\d+° della tua top 10:\s*/i,''))}</p>`:''}<p class="note">${src}${ago(rmWhen(x))}${x.nf>1&&x.stato!=='voce'?' · '+x.nf+' fonti':''}</p></div></div>`}).join('')}
+     const rx=x.fid!=null?(lstRows().find(o=>o.fid==x.fid)||null):null;
+     return `<div class="ni rm" role="button" tabindex="0" aria-expanded="false" data-rmf="${x.fid!=null?esc(String(x.fid)):''}" data-rmn="${esc(rx?rx.nome:x.chi)}" data-rmc="${esc(x.club||'')}" data-rmr="${esc(rx?rx.r:'')}">${pl?face(pl,''):'<span class="noimg rmi">'+SIL(x.club||'')+'</span>'}<div>${T.size?'':`<span class="rs ${x.stato}">${ST[x.stato]||esc(x.stato)}</span>`}${tg}${T.size&&!tg?'':'<br>'}<b>${esc(x.chi)}</b><span class="rmv" aria-hidden="true">▾</span> ${x.club?crest(x.club):'<small class="d">'+esc(x.da||'')+'</small>'}${x.nuovo?' <small class="d">non ancora nel listone</small>':''}${teams}${spazio}<p class="clamp">${esc(x.testo)}</p>${x.fanta&&(w.k==='mio'||w.k==='sv')?`<p class="note clamp">Per te: ${esc(String(x.fanta).replace(/^Tuo giocatore:\s*/i,'').replace(/^\d+° della tua top 10:\s*/i,''))}</p>`:''}<p class="note">${src}${ago(rmWhen(x))}${x.nf>1&&x.stato!=='voce'?' · '+x.nf+' fonti':''}</p><div class="rmx" hidden></div></div></div>`}).join('')}
    const RMp=id=>RM.filter(z=>z.w.k==='mio'&&z.w.p.id===id&&z.x.verso&&!['resta','rinnovo'].includes(z.x.verso)&&!['rinnovo','smentita','sfumata'].includes(z.x.stato)).map(z=>z.x);/* in I tuoi giocatori solo i trasferimenti */
    /* solo vere notizie, una riga: fuori, a rischio, ballottaggio, mercato (le % di titolarità sono già su figurine e Rosa) */
    const cut=s=>{s=String(s||'');return s.length>90?s.slice(0,88)+'…':s};
@@ -803,15 +806,35 @@ function static_(){
   const d=new Date(DATA.aggiornato);
   /* dato vecchio: lo dico invece di mostrarlo come attuale */
   const stale=[];{const LT=DATA.letture||{};[['statistiche',2],['notizie',2],['mercato',2]].forEach(([k,g])=>{if(LT[k]&&Date.now()-Date.parse(LT[k])>(g+1)*864e5)stale.push(k)})}
-  document.getElementById('foot').innerHTML=(stale.length?`<p class="note foot">⚠ Non si aggiornano da più giorni: ${stale.join(', ')}.</p>`:'')+`<p class="note foot">Fonti: ${(()=>{const L={'API-Football':['https://www.api-football.com','statistiche API-Football'],'football-data.org':['https://www.football-data.org','Football data provided by the Football-Data.org API'],'openfootball':['https://github.com/openfootball','calendario openfootball']};const F=((DATA.seriea||{}).fonti||[]).filter(f=>L[f]);return (F.length?F:['API-Football']).map(f=>`<a href="${L[f][0]}" target="_blank" rel="noopener noreferrer">${esc(L[f][1])}</a>`).join(' · ')})()} · notizie Google News · video YouTube${DATA.aggiornato&&!isNaN(d)?' · aggiornato '+d.toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}</p>`;
+  document.getElementById('foot').innerHTML=(stale.length?`<p class="note foot">⚠ Non si aggiornano da più giorni: ${stale.join(', ')}.</p>`:'')+`<p class="note foot">Fonti: ${(()=>{const L={'API-Football':['https://www.api-football.com','statistiche API-Football'],'football-data.org':['https://www.football-data.org','Football data provided by the Football-Data.org API'],'openfootball':['https://github.com/openfootball','calendario openfootball']};const F=((DATA.seriea||{}).fonti||[]).filter(f=>L[f]);return (F.length?F:['API-Football']).map(f=>`<a href="${L[f][0]}" target="_blank" rel="noopener noreferrer">${esc(L[f][1])}</a>`).join(' · ')})()}${Object.values(DATA.profili||{}).some(x=>x.wd)?' · <a href="https://www.wikidata.org" target="_blank" rel="noopener noreferrer">profili Wikidata</a>':''} · notizie Google News · video YouTube${DATA.aggiornato&&!isNaN(d)?' · aggiornato '+d.toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}</p>`;
 }
+/* Profilo del giocatore (richiesta Jordi 28/12): tipo di giocatore, età, nazionalità, premi e, nel Radiomercato, le
+   statistiche della stagione. Dati: DATA.profili del robot (football-data + Wikidata) e il listone (DATA.seriea).
+   Un'unica funzione per Radiomercato e scheda giocatore, così il giocatore si vede uguale ovunque. */
+const PROF=DATA.profili||{};
+const profKey=(fid,nome,club)=>fid!=null&&fid!==''&&PROF['f'+fid]?'f'+fid:'n:'+nrmN(String(nome||'')).split(' ').pop()+'|'+(club||'');
+const etaDa=n=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(n||'');if(!m)return null;const o=new Date();return o.getFullYear()-m[1]-((o.getMonth()+1<+m[2]||o.getMonth()+1==m[2]&&o.getDate()<+m[3])?1:0)};
+function profilo(fid,nome,club,r,conStat){const P=PROF[profKey(fid,nome,club)];const o=fid!=null&&fid!==''?lstRows().find(x=>x.fid==fid):null;
+  if(!P&&!conStat)return '';const Q=P||{};
+  const eta=etaDa(Q.nasc)??(o&&o.eta!=null?o.eta:null);
+  const tipo=[Q.pos||(Q.ruoli||[]).join(' / ')||({P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'})[r||(o&&o.r)]||'',Q.piede==='sinistro'?'mancino':Q.piede?'piede '+Q.piede:'',Q.alt?(Q.alt/100).toFixed(2).replace('.',',')+' m':''].filter(Boolean).join(', ');
+  const sub=[eta!=null?eta+' anni':'',Q.naz_wd||Q.naz||''].filter(Boolean).join(' · ');
+  let h=tipo||sub?`<p class="prt">${tipo?'<b>'+esc(tipo)+'</b>':''}${tipo&&sub?' · ':''}${esc(sub)}</p>`:'';
+  if(conStat&&o){const C=STBASE?[['gol','gol'],['ass','assist'],['rigt','rigori segnati']]:[['pv','presenze'],['mv','rating'],['gol',o.r==='P'?'gol subiti':'gol'],['ass','assist'],['min','minuti'],['amm','ammonizioni']];
+    h+=`<div class="stats">${C.map(([k,l])=>{const v=k==='gol'&&o.r==='P'&&!STBASE?o.gs:o[k];return `<div><b>${v==null||v===''?'—':k==='mv'?fmt(v):v}</b><span>${l}</span></div>`}).join('')}</div>`}
+  if((Q.premi||[]).length)h+=`<p class="uu"><b>Premi:</b> ${Q.premi.map(([a,n])=>esc((a?a+' ':'')+n)).join(' · ')}</p>`;
+  return h||'<p class="note">Profilo non ancora disponibile.</p>'}
+function rmToggle(c){const x=c.querySelector('.rmx'),on=!c.classList.contains('open');c.classList.toggle('open',on);c.setAttribute('aria-expanded',on);
+  if(on&&!x.innerHTML)x.innerHTML=profilo(c.dataset.rmf,c.dataset.rmn,c.dataset.rmc,c.dataset.rmr,true);x.hidden=!on}
+document.addEventListener('click',e=>{const c=e.target.closest('#radio .ni.rm');if(c&&!e.target.closest('a,button,input,select,[data-id],[data-pid],[data-sv],[data-fx]'))rmToggle(c)});
+document.addEventListener('keydown',e=>{const t=e.target;if((e.key==='Enter'||e.key===' ')&&t.matches&&t.matches('#radio .ni.rm')){e.preventDefault();rmToggle(t)}});
 function sheetX(fid){const s=SV.find(x=>String(x.fid)===String(fid)||String(x.id)===String(fid));if(s)sheet(s.id,true)}
 function sheet(id,isSv){const p=isSv?SV.find(s=>s.id===id):byId[id];if(!p)return;const d=document.getElementById('dlg');const oi=isSv?null:rank(p.opp);
   const sub=isSv?`${esc(p.club[0].toUpperCase()+p.club.slice(1))} · prezzo stimato ${p.qa}`:`${p.home?'In casa contro':'In trasferta a'} ${esc(CODE[p.opp])} (${oi+1}ª in classifica) · ${esc(day(p.m.ko))}`;
   d.innerHTML=`<div class="dh">${face(p,'c')}<div style="padding-bottom:14px"><span class="rl r${p.r}">${p.r}</span> ${crest(p.club)}<h3>${esc(p.nome)}</h3><div>${sub}</div></div><button class="x" aria-label="Chiudi">×</button></div>
   <div class="db"><div class="stats"><div><b>${pp(p)}</b><span>prob.</span></div><div><b>${fmt(isSv?p.ev:myVal(p))}</b><span>punti a giornata</span></div><div><b>${fmt(p.v)}</b><span>punti attesi se gioca</span></div><div><b>${p.r==='P'?'—':pc(p.pg)}</b><span>segna</span></div><div><b>${pc(p.pb)}</b><span>${p.r==='P'?'porta imbattuta':'gol o assist'}</span></div><div><b>${p.g}</b><span>gol</span></div><div><b>${p.a}</b><span>assist</span></div><div><b>${STBASE?'—':fmt(p.fm)}</b><span>media punti</span></div></div>
   ${p.ult5?`<p class="uu"><b>Ultime 5 giornate:</b> ${ult(p)}${(F=>F?` <span class="note">rating ${fmt(F.mv)}, punti ${fmt(F.fv)}</span>`:'')(form(p))}</p>`:''}
-  <p class="uu"><b>Prossime partite:</b> ${oppChips(p.club)}</p><p>${esc(String(p.news||'').replace(/\s*\(\d+%\)/,''))}</p>${p.rig?'<p class="note">Tira i rigori. Prezzo stimato '+p.qa+'.</p>':`<p class="note">Prezzo stimato ${p.qa}.</p>`}
+  ${profilo(p.fid,p.nome,p.club,p.r,false)}<p class="uu"><b>Prossime partite:</b> ${oppChips(p.club)}</p><p>${esc(String(p.news||'').replace(/\s*\(\d+%\)/,''))}</p>${p.rig?'<p class="note">Tira i rigori. Prezzo stimato '+p.qa+'.</p>':`<p class="note">Prezzo stimato ${p.qa}.</p>`}
   ${isSv||fLocked()?'':`<button class="act" data-swap="${esc(p.id)}">Scambia</button>`}</div>`;
   d.showModal();d.querySelector('.x').onclick=()=>d.close()}
 document.addEventListener('click',e=>{const t=e.target;

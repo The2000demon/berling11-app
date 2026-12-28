@@ -102,8 +102,9 @@ def fd_partite(fd, stag):
 
 
 def fd_rose(fd, stag):
-    """Rose attuali dei club: {id: [id, nome, ruolo, club, età]}. Gli id sono spostati (+10.000.000) per non
-    confondersi con quelli di API-Football."""
+    """Rose attuali dei club: {id: [id, nome, ruolo, club, età, nascita, posizione, nazionalità]}. Gli id sono
+    spostati (+10.000.000) per non confondersi con quelli di API-Football. I primi 5 campi restano in quest'ordine
+    (statistiche.aggiorna li legge per posizione); gli ultimi 3 servono al profilo del giocatore (profili.py)."""
     out, oggi = {}, dt.date.today()
     for t in fd.get('/competitions/SA/teams?season=%d' % stag).get('teams') or []:
         c = club_key(t.get('name'))
@@ -113,7 +114,8 @@ def fd_rose(fd, stag):
                 b = dt.date.fromisoformat(p['dateOfBirth'][:10])
                 eta = oggi.year - b.year - ((oggi.month, oggi.day) < (b.month, b.day))
             pid = 10_000_000 + int(p['id'])
-            out[pid] = [pid, p.get('name') or '', fd_ruolo(p.get('position')), c, eta]
+            out[pid] = [pid, p.get('name') or '', fd_ruolo(p.get('position')), c, eta,
+                        (p.get('dateOfBirth') or '')[:10] or None, p.get('position') or None, p.get('nationality') or None]
     return out
 
 
