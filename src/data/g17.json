@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T02:21:23+01:00",
+ "aggiornato": "2026-12-28T02:35:08+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12257,30 +12257,22 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Dimarco infortunato: Chivu valuta le alternative per le fas…",
-   "s": "Passione Inter",
-   "d": "2026-12-27T21:31+00:00",
+   "k": "out",
+   "t": "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu",
+   "s": "La Gazzetta dello Sport",
+   "d": "2026-12-28T01:30+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "Ansia Dimarco, c'è una data da cerchiare sul calendario e rebus Carlos Augusto: il punto sull'inferm"
-    ],
-    [
-     "懂球帝",
-     "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
-    ],
-    [
-     "Sassuolo News",
-     "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio"
-    ],
-    [
      "Passione Inter",
-     "Dimarco infortunato: Chivu valuta le alternative per le fas…"
+     "Dimarco e Carlos Augusto ko: Marello come soluzione d’emergenza sulla fascia sinistra"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu"
     ]
    ],
-   "nf": 4,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -12310,6 +12302,20 @@
    ],
    "nf": 1,
    "k0": "dub"
+  },
+  "esposito|sassuolo": {
+   "k": "ok",
+   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
+   "s": "Telenord",
+   "d": "2026-12-26T11:31+00:00",
+   "f": [
+    [
+     "Telenord",
+     "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Vers"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
   },
   "ferguson|bologna": {
    "k": "dub",
@@ -12644,7 +12650,7 @@
    "k": "dub",
    "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
    "s": "Napoli Magazine",
-   "d": "2026-12-27T14:00+00:00",
+   "d": "2026-12-27T17:50+00:00",
    "f": [
     [
      "Napoli Magazine",
