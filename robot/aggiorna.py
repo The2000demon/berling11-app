@@ -571,8 +571,11 @@ def news_assegna(titolo, gioc, sa=None):
         chi.setdefault(cn, []).append(key)
     if not chi:
         return []
-    nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t} | set(chi)
-    nomi = {cn for cn in nomi if not any(c2 != cn and ' ' + cn + ' ' in ' ' + c2 + ' ' for c2 in nomi)}  # "Khephren Thuram" assorbe "Thuram"
+    nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc} | set(chi)  # "alla caviglia" non è Caviglia
+    # "Khephren Thuram" assorbe "Thuram"; ma un giocatore cercato solo per cognome non viene assorbito dal suo nome intero
+    dentro = lambda a, b: a != b and ' ' + a + ' ' in ' ' + b + ' '
+    nomi = {cn for cn in nomi if not any(dentro(cn, c2) and (c2 in chi or cn not in chi) for c2 in nomi)
+            and not (cn not in chi and any(dentro(c2, cn) and c2 in chi for c2 in nomi))}
     # le dichiarazioni tra virgolette contano solo se nominano un giocatore
     titolo = N_QUOTE.sub(lambda m: m.group(0) if any(' ' + cn + ' ' in ' ' + nrm(m.group(0)) + ' ' for cn in nomi) else ' ', titolo)
     if not news_match(' ' + nrm(titolo) + ' '):

@@ -176,8 +176,8 @@ def unisci_partite(fonti, log=print):
                     continue
                 u = U[k]
                 u['da'][nome] = m
-                if not u['m'][2] and m[2]:
-                    u['m'][2] = m[2]
+                if m[2] and (not u['m'][2] or (_provv(u['m'][2]) and not _provv(m[2]) and u['m'][2][:10] == m[2][:10])):
+                    u['m'][2] = m[2]  # orario vero al posto di quello provvisorio (stesso giorno)
                 if u['m'][5] is None and m[5] is not None:
                     u['m'][5] = m[5]
                 if not u['m'][4] and m[4] and m[3] == 'fin':
@@ -187,7 +187,7 @@ def unisci_partite(fonti, log=print):
         ris = {n: x[4] for n, x in V.items() if x[3] == 'fin' and x[4]}
         if len(set(ris.values())) > 1:
             dis.append({'g': k[0], 'partita': k[1] + '-' + k[2], 'cosa': 'risultato', 'valori': ris})
-        ko = {n: x[2] for n, x in V.items() if x[2]}
+        ko = {n: x[2] for n, x in V.items() if x[2] and not _provv(x[2])}  # mezzanotte UTC = giorno fissato, ora da definire
         orari = sorted(set(ko.values()))
         if len(orari) > 1 and _minuti(orari[0], orari[-1]) > 20:
             dis.append({'g': k[0], 'partita': k[1] + '-' + k[2], 'cosa': 'orario', 'valori': ko})
@@ -202,6 +202,11 @@ def unisci_partite(fonti, log=print):
     for d in dis:
         log('fonti in disaccordo:', d)
     return out, dis, [f[0] for f in fonti]
+
+
+def _provv(ko):
+    """football-data mette le partite senza orario a mezzanotte UTC (in Italia l'1 di notte, mai usato in Serie A)."""
+    return str(ko)[11:16] == '00:00'
 
 
 def _minuti(a, b):

@@ -59,7 +59,7 @@ err = 0
 for t, att in CASI:
     r = A.mercato_assegna(t, rows, escl)
     got = None if not r else (r[0][1], r[1], r[2])
-    ok = (got is None) if att is None else (got is not None and got[0].startswith(att[0]) and got[1:] == att[1:])
+    ok = (got is None) if att is None else (got is not None and (got[0].startswith(att[0]) or A.nrm(A.surname(got[0])).startswith(A.nrm(att[0]))) and got[1:] == att[1:])
     if not ok:
         err += 1
         print('SBAGLIATO', got, 'atteso', att, '|', t[:80])

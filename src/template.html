@@ -488,7 +488,7 @@ function newsAssegna(ti,gioc,sa){sa=sa||{};ti=String(ti||'').replace(/\([^)]*\)/
   const maiusc=new Set(ti.split(/[^\p{L}\p{N}_]+/u).filter(w=>w&&w[0]!==w[0].toLowerCase()).map(nrmN));const t=' '+nrmN(ti)+' ';const clubT=new Set([...t.matchAll(N_CLUB)].map(m=>N_ALIAS[m[1]]||m[1]));
   const chi=new Map();for(const g of gioc){if(!t.includes(' '+g.cn+' ')||!maiusc.has(g.cn.split(' ').pop()))continue;if(g.nome&&!nomeOk(ti,g.nome,g.cn))continue;if(g.cn.length<=5&&clubT.size&&!clubT.has(g.club)&&!t.startsWith(' '+g.cn+' '))continue;const doppio=(sa[g.cn]&&sa[g.cn].size>1)||gioc.filter(x=>x.cn===g.cn).length>1;if(doppio&&!clubT.has(g.club))continue;if(!chi.has(g.cn))chi.set(g.cn,[]);chi.get(g.cn).push(g.key)}
   if(!chi.size)return [];
-  let nomi=new Set(Object.keys(sa).filter(cn=>cn.length>=4&&t.includes(' '+cn+' ')));chi.forEach((v,cn)=>nomi.add(cn));{const a=[...nomi];nomi=new Set(a.filter(cn=>!a.some(c2=>c2!==cn&&(' '+c2+' ').includes(' '+cn+' '))))}/* "Khephren Thuram" assorbe "Thuram" */
+  let nomi=new Set(Object.keys(sa).filter(cn=>cn.length>=4&&t.includes(' '+cn+' ')&&maiusc.has(cn.split(' ').pop())));chi.forEach((v,cn)=>nomi.add(cn));{const a=[...nomi];const dn=(x,y)=>x!==y&&(' '+y+' ').includes(' '+x+' ');nomi=new Set(a.filter(cn=>!a.some(c2=>dn(cn,c2)&&(chi.has(c2)||!chi.has(cn)))&&!(!chi.has(cn)&&a.some(c2=>dn(c2,cn)&&chi.has(c2)))))}/* "Khephren Thuram" assorbe "Thuram" */
   /* le dichiarazioni tra virgolette contano solo se nominano un giocatore */
   ti=ti.replace(N_QUOTE,m=>{const q=' '+nrmN(m)+' ';return [...nomi].some(cn=>q.includes(' '+cn+' '))?m:' '});
   if(!newsMatch(' '+nrmN(ti)+' ').length)return [];

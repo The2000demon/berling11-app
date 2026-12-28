@@ -49,6 +49,10 @@ def main():
         assert R['classifica'][0] == 'inter'
         pg = S.per_pagina(R)
         assert pg['p'], pg
+    # orario provvisorio di football-data (mezzanotte UTC): vale l'orario vero dell'altra fonte, nessun disaccordo
+    P, dis, _ = fonti.unisci_partite([('football-data.org', {'30': [['inter', 'milan', '2027-04-11T00:00', 'pre', None, None]]}),
+                                  ('openfootball', {'30': [['inter', 'milan', '2027-04-11T18:45', 'pre', None, None]]})], log=lambda *a: None)
+    assert P['30'][0][2] == '2027-04-11T18:45' and not dis, (P, dis)
     print('test_fonti ok')
 
 
