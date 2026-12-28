@@ -708,5 +708,80 @@
   "giocatore": "yildiz|juventus",
   "titolo": "Yildiz-PSG, c'entra l'infortunio di Kvaratskhelia: il muro della Juve",
   "atteso": null
+ },
+ {
+  "giocatore": "mandas|lazio",
+  "titolo": "Supercoppa alla Lazio, due gol di Isaksen e un super Mandas spediscono ko l’Inter. Gattuso sta mettendo sottosopra il calcio italiano",
+  "atteso": null
+ },
+ {
+  "giocatore": "elphege|parma",
+  "titolo": "Va al Parma lo scontro diretto del Tardini, Elphege mette ko la Fiorentina",
+  "atteso": null
+ },
+ {
+  "giocatore": "amorim|genoa",
+  "titolo": "Seedorf rialza il Corinthians e mette in dubbio la difesa a tre del Milan di Amorim",
+  "atteso": null
+ },
+ {
+  "giocatore": "jones|inter",
+  "titolo": "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione sul centrocampista",
+  "atteso": null
+ },
+ {
+  "giocatore": "beto|fiorentina",
+  "titolo": "Beto verso il Cagliari: stop per motivi di regolamento",
+  "atteso": null
+ },
+ {
+  "giocatore": "varela|monza",
+  "titolo": "Inter, Lautaro no al Barcellona e stop a Varela: Chivu punta su Pio Esposito",
+  "atteso": null
+ },
+ {
+  "giocatore": "akanji|inter",
+  "titolo": "Dallo sfogo di Akanji al costo degli stop: un colpo d’infortunio",
+  "atteso": null
+ },
+ {
+  "giocatore": "fabbian|parma",
+  "titolo": "Gilardino ritrova anche Fabbian: squalifica scontata, il numero 80 porta alternative",
+  "atteso": "ok"
+ },
+ {
+  "giocatore": "comuzzo|torino",
+  "titolo": "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\"",
+  "atteso": "ok"
+ },
+ {
+  "giocatore": "galassi|lazio",
+  "titolo": "Fortitudo Bologna, Cavina fa il punto sull’infermeria: Galassi out, Fantinelli in dubbio per Sassari",
+  "atteso": null
+ },
+ {
+  "giocatore": "hermoso|roma",
+  "titolo": "Gasperini: “Hermoso prova oggi. Derby? Errori arbitrali anormali. Io squalificato, altri promossi”",
+  "atteso": null
+ },
+ {
+  "giocatore": "lukaku|napoli",
+  "titolo": "Napoli, Lukaku ko: lesione al flessore",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "lukaku|napoli",
+  "titolo": "Stop per Lukaku: salta il Milan",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "lukaku|napoli",
+  "titolo": "Napoli, stop a causa di un infortunio per Lukaku",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "dybala|roma",
+  "titolo": "Dybala in dubbio per la Lazio",
+  "atteso": "dub"
  }
 ]
