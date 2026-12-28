@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T21:27:11+01:00",
+ "aggiornato": "2026-12-28T21:41:10+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4911,20 +4911,6 @@
    "k0": "out",
    "dc": 1
   },
-  "britschgi|parma": {
-   "k": "dub",
-   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
-   "s": "Parma Live",
-   "d": "2026-12-28T18:12+00:00",
-   "f": [
-    [
-     "Parma Live",
-     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "cabal|juventus": {
    "k": "dub",
    "t": "Juventus, Aït-Nouri e Dorgu per la fascia sinistra: il nodo di gennaio dopo l’infortunio di Cabal",
@@ -4939,25 +4925,11 @@
    "nf": 1,
    "k0": "dub"
   },
-  "carlos|parma": {
-   "k": "dub",
-   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
-   "s": "Parma Live",
-   "d": "2026-12-28T18:12+00:00",
-   "f": [
-    [
-     "Parma Live",
-     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "carnesecchi|atalanta": {
    "k": "dub",
-   "t": "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime",
-   "s": "Pazzi di Fanta",
-   "d": "2026-12-28T19:00+00:00",
+   "t": "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out",
+   "s": "Bottadiculo",
+   "d": "2026-12-28T20:23+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -4978,9 +4950,13 @@
     [
      "Football Addict",
      "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all'asta di riparazione"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "chukwueze|milan": {
@@ -5109,14 +5085,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "Sassuolo News",
-     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
-    ],
-    [
-     "Pazzi di Fanta",
-     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
-    ],
-    [
      "Tu Futbolero",
      "Federico Dimarco, almeno due settimane di stop con l'Inter"
     ],
@@ -5131,6 +5099,14 @@
     [
      "Passione Inter",
      "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
+    ],
+    [
+     "GoldBetlive",
+     "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Dimarco salta Sassuolo e Lazio"
     ]
    ],
    "nf": 6,
@@ -5209,9 +5185,9 @@
   },
   "estupinan|milan": {
    "k": "dub",
-   "t": "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan",
-   "s": "Milan News 24",
-   "d": "2026-12-28T17:05+00:00",
+   "t": "Milan: Rabiot e Estupinan ancora a parte",
+   "s": "Fantapazz News",
+   "d": "2026-12-28T17:48+00:00",
    "f": [
     [
      "Gianluca Di Marzio",
@@ -5232,6 +5208,10 @@
     [
      "Milan News 24",
      "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
+    ],
+    [
+     "Fantapazz News",
+     "Milan: Rabiot e Estupinan ancora a parte"
     ]
    ],
    "nf": 3,
@@ -5373,9 +5353,9 @@
   },
   "hien|atalanta": {
    "k": "out",
-   "t": "Quando torna Hien? Condizioni e tempi di recupero",
-   "s": "DAZN",
-   "d": "2026-12-27T13:08+00:00",
+   "t": "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out",
+   "s": "Bottadiculo",
+   "d": "2026-12-28T20:23+00:00",
    "f": [
     [
      "Fantamagazine",
@@ -5388,9 +5368,13 @@
     [
      "DAZN",
      "Quando torna Hien? Condizioni e tempi di recupero"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "ismajli|torino": {
@@ -5498,28 +5482,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 5,
@@ -5597,14 +5581,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5617,8 +5593,16 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
    "nf": 5,
@@ -5778,18 +5762,6 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
-     "Milan News 24",
-     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
-    ],
-    [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
     ],
@@ -5800,24 +5772,40 @@
     [
      "Bottadiculo",
      "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: Estupinan ancora a parte"
+    ],
+    [
+     "Fantapazz News",
+     "Milan: Rabiot e Estupinan ancora a parte"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "raspadori|atalanta": {
-   "k": "dub",
-   "t": "Raspadori, svolta dopo l’infortunio: arriva la conferma ufficiale dell’Atalanta",
-   "s": "Calcio Napoli 1926",
-   "d": "2026-12-28T19:40+00:00",
+   "k": "ok",
+   "t": "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out",
+   "s": "Bottadiculo",
+   "d": "2026-12-28T20:23+00:00",
    "f": [
     [
-     "Calcio Napoli 1926",
-     "Raspadori, svolta dopo l’infortunio: arriva la conferma ufficiale dell’Atalanta"
+     "Tu Futbolero",
+     "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
     ]
    ],
-   "nf": 1,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "ok"
   },
   "rrahmani|napoli": {
    "k": "dub",
@@ -5939,10 +5927,6 @@
    "d": "2026-12-28T16:00+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (F"
-    ],
-    [
      "Rivista LA ROMA",
      "Roma, Gasperini ritrova Pellegrini dopo oltre due mesi. Wesley torna a lavorare a parte, gestione pe"
     ],
@@ -5961,6 +5945,10 @@
     [
      "TUTTOmercatoWEB",
      "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
+    ],
+    [
+     "Voce Giallorossa",
+     "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
     ]
    ],
    "nf": 5,
