@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T14:50:03+01:00",
+ "aggiornato": "2026-12-28T15:03:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12294,17 +12294,21 @@
   },
   "comuzzo|torino": {
    "k": "dub",
-   "t": "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse...",
+   "t": "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\"",
    "s": "Toro News",
-   "d": "2026-12-27T16:00+00:00",
+   "d": "2026-12-27T06:00+00:00",
    "f": [
     [
+     "gazzettaGranata",
+     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
+    ],
+    [
      "Toro News",
-     "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse..."
+     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
     ]
    ],
    "nf": 1,
-   "k0": "ok",
+   "k0": "out",
    "dc": 1
   },
   "davis|udinese": {
@@ -12395,51 +12399,55 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio",
-   "s": "Lazionews.eu",
-   "d": "2026-12-28T13:47+00:00",
+   "t": "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni",
+   "s": "Tuttocampo",
+   "d": "2026-12-28T13:49+00:00",
    "f": [
     [
-     "Tuttosport",
-     "Dimarco, l'esito dell'infortunio preoccupa l'Inter: la situazione verso Lazio e Juve"
-    ],
-    [
-     "Calciomercato.it",
-     "Tegola Dimarco per Chivu: salta il big match scudetto e Juve a rischio | CM"
-    ],
-    [
-     "Europacalcio",
-     "Infortunio Dimarco, è risentimento: la nota dell’Inter"
-    ],
-    [
-     "bet365 - Scommesse sportive online",
-     "Inter, infortunio Dimarco: l’esito degli esami e i tempi di recupero"
-    ],
-    [
-     "vetrina tv",
+     "Nonsolocalcio",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Lazionews.eu",
-     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
+     "La Gazzetta dello Sport",
+     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+    ],
+    [
+     "Notizie.it",
+     "Inter, Dimarco ha un risentimento: salta Sassuolo e Lazio"
+    ],
+    [
+     "Goal.com",
+     "Brutte notizie per l’Inter, risentimento all’adduttore per Dimarco: quante partite salta e chi può s"
+    ],
+    [
+     "InfoOggi",
+     "Dimarco, risentimento all'adduttore: l'Inter valuta le condizioni del difensore"
+    ],
+    [
+     "Tuttocampo",
+     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
     ]
    ],
    "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
-   "k": "dub",
-   "t": "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze",
-   "s": "LaViola.it",
-   "d": "2026-12-28T12:35+00:00",
+   "k": "out",
+   "t": "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo",
+   "s": "SOS Fanta",
+   "d": "2026-12-28T14:00+00:00",
    "f": [
     [
-     "LaViola.it",
-     "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
+     "Tu Futbolero",
+     "Lazio, Taylor c'è per la Fiorentina: Doekhi e Sutalo out"
+    ],
+    [
+     "SOS Fanta",
+     "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo"
     ]
    ],
-   "nf": 1,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -12625,31 +12633,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
