@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T10:14:07+01:00",
+ "aggiornato": "2026-12-28T10:27:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12505,28 +12505,28 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+    ],
+    [
      "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ]
    ],
    "nf": 4,
@@ -12783,9 +12783,9 @@
   },
   "vergara|napoli": {
    "k": "out",
-   "t": "Vergara, lesione al bicipite femorale: rientro a fine gennaio",
+   "t": "Antonio Vergara, rientro a febbraio: stop al bicipite femorale",
    "s": "Tu Futbolero",
-   "d": "2026-12-26T13:11+00:00",
+   "d": "2026-12-28T09:10+00:00",
    "f": [
     [
      "AreaNapoli",
@@ -12802,6 +12802,10 @@
     [
      "Tu Futbolero",
      "Vergara, lesione al bicipite femorale: rientro a fine gennaio"
+    ],
+    [
+     "Tu Futbolero",
+     "Antonio Vergara, rientro a febbraio: stop al bicipite femorale"
     ]
    ],
    "nf": 4,
