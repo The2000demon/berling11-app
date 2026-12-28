@@ -1129,12 +1129,12 @@ SITI_UFF = {'as roma', 'ac milan', 'inter', 'fc internazionale milano', 'juventu
 
 
 def mercato_stato_certo(F):
-    """Fonti [(sito, titolo, stato, iso)] della stessa voce (giocatore + squadra) -> (stato, n. fonti che lo confermano,
+    """Fonti [(sito, titolo, stato, iso[, link])] della stessa voce (giocatore + squadra) -> (stato, n. fonti che lo confermano,
     fonte da mostrare) oppure None. Uno stato è certo con almeno 2 fonti indipendenti o con il sito ufficiale di un club
     (sfumata e smentita si sommano). Se l'ultima notizia è una sfumata/smentita certa vince quella; una negazione non
     confermata non si mostra (sarebbe il contrario della notizia): vale ciò che dicono le altre fonti, o niente."""
     def nf(stati):
-        g = [(a, b, c) for a, b, c, _ in F if c in stati]
+        g = [(a, b, c) for a, b, c, *_ in F if c in stati]
         n = fonti_indipendenti(g)
         return n + 1 if n and any(nrm(a) in SITI_UFF for a, _, _ in g) else n
     def ultima(stati):
@@ -1150,7 +1150,7 @@ def mercato_stato_certo(F):
     pos = [f for f in F if f[2] not in M_NEG]
     if not pos:
         return None
-    return 'voce', len({nrm(a) for a, _, _, _ in pos}), pos[-1]
+    return 'voce', len({nrm(a) for a, *_ in pos}), pos[-1]
 
 
 def mercato(d, L, items=None):
@@ -1235,7 +1235,8 @@ def mercato(d, L, items=None):
         F = [tuple(f) for f in (old or {}).get('f', [])] if old else []
         if old and not old.get('f'):
             F = [(old.get('sito', ''), old.get('testo', ''), old.get('stato'), old.get('iso', ''))]
-        F += [(x[0][1][:40], x[0][0][:120], x[2], x[0][2].isoformat(timespec='minutes')) for x in L2]
+        # il link (5° campo) serve al tasto "Fonti" della pagina (richiesta Jordi 28/12)
+        F += [(x[0][1][:40], x[0][0][:120], x[2], x[0][2].isoformat(timespec='minutes'), x[0][3] or '') for x in L2]
         F = sorted({f[:2]: f for f in F if f[3] >= lim_f}.values(), key=lambda f: f[3])  # fonti degli ultimi 7 giorni
         # si tengono prima le fonti che confermano uno stato (non le voci): 8 al massimo
         tieni = {f[:2] for f in ([f for f in F if f[2] != 'voce'][-8:] + [f for f in F if f[2] == 'voce'])[:8]}
