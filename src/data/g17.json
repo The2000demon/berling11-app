@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T20:29:44+01:00",
+ "aggiornato": "2026-12-28T20:43:59+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5384,18 +5384,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "GoldBetlive",
-     "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
-    ],
-    [
-     "Sassuolo News",
-     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
-    ],
-    [
-     "Pazzi di Fanta",
-     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
-    ],
-    [
      "Tu Futbolero",
      "Federico Dimarco, almeno due settimane di stop con l'Inter"
     ],
@@ -5406,6 +5394,18 @@
     [
      "SOS Fanta",
      "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
+    ],
+    [
+     "Passione Inter",
+     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Dimarco salta Sassuolo e Lazio"
     ]
    ],
    "nf": 6,
@@ -5781,31 +5781,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 5,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5880,31 +5880,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
      "Siamo la Roma",
      "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ]
    ],
-   "nf": 5,
+   "nf": 2,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -6060,18 +6060,6 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: Estupinan ancora a parte"
-    ],
-    [
-     "FantaMaster",
-     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
      "eg news",
      "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
     ],
@@ -6082,9 +6070,21 @@
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "raimondo|frosinone": {
