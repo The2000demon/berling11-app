@@ -63,7 +63,8 @@ def get(url, timeout=25):
 
 
 def nrm(s):
-    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    s = re.sub(r'[\u2018\u2019\u02bc`´]', ' ', s or '')  # apostrofo tipografico: "l’infortunio" come la pagina, non "linfortunio"
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 
@@ -930,13 +931,16 @@ def nome_completo_coerente(titolo, nome, cn):
     for pz in re.split(r'[,:;|–—!?"«»()\-]', titolo):
         w = re.findall(r"[^\W\d_]+", pz)
         n = [nrm(x) for x in w]
-        lunghe = [x for x in w if len(x) > 3]
-        tutte_maiusc = len(lunghe) >= 3 and sum(x[:1].isupper() for x in lunghe) >= .7 * len(lunghe)  # "Il Mister Vuole Lucca"
-        # parola maiuscola che fa da nome proprio: un nome noto, oppure (se il titolo non è tutto maiuscole) non a inizio frase
-        nome_p = lambda i: (w[i][:1].isupper() and len(w[i]) > 2 and n[i] not in EX and (n[i] in NP or (i > 0 and not tutte_maiusc)))
         for i in range(len(n) - k + 1):
             if ' '.join(n[i:i + k]) != cn:
                 continue
+            # titolo Tutto Maiuscole ("Il Mister Vuole Lucca"): contano le altre parole lunghe, senza club, la forma e la parola dopo
+            alt = [w[x] for x in range(len(w)) if not (i <= x <= i + k) and len(w[x]) > 3 and n[x] not in EX]
+            cap = sum(x[:1].isupper() for x in alt)
+            tm = cap >= 2 and cap >= .7 * len(alt)
+            # parola maiuscola che fa da nome proprio: un nome noto; altrimenti, se il titolo non è tutto maiuscole, ogni parola
+            # maiuscola tranne le parole tipiche di inizio titolo ("Calciomercato", "Ufficiale"), che sono maiuscole comunque
+            nome_p = lambda x: (w[x][:1].isupper() and len(w[x]) > 2 and n[x] not in EX and (n[x] in NP or (not tm and (x > 0 or n[x] not in INIZIO))))
             if i > 0 and nome_p(i - 1) and n[i - 1] not in nn:
                 return False  # "Luiz Henrique" non è Luis Henrique, "Roberto Fernandez" non è Enzo Fernandez
             j = i + k
@@ -966,6 +970,12 @@ def nomi_propri():
 
 
 NC_ESCL = None
+INIZIO = set('''calciomercato mercato ufficiale ufficiali infortunio infortuni ecco clamoroso clamorosa esclusiva esclusivo retroscena
+fantacalcio intanto anche solo ora oggi domani ieri occhio attenzione tegola stop allarme ansia guai nuovo nuova colpo affare idea
+sorpresa doppio gol rigore premio pagelle voti probabili formazione formazioni news ultime ultimora breaking incredibile dalla dalle
+dagli dal per con senza tra fra niente nessun anche ancora sempre altro altra pista trattativa accordo offerta rinnovo addio
+ritorno rientro squalifica squalificato lesione problema problemi pronto pronta assalto sfida vertice summit spunta piace vuole
+scatto sprint dietrofront frenata stallo''' .split())
 
 
 def nc_escl():
@@ -1974,7 +1984,7 @@ def main_stat():
         lp_ = os.path.join(SRC, 'data', 'seriea_giocatori.json')
         vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
         nuovo_l = statistiche.per_pagina(S, form)
-        nuovo_l['nx'] = sorted(nc_escl())  # la pagina controlla i nomi propri come il robot
+        nuovo_l['nx'], nuovo_l['ni'] = sorted(nc_escl()), sorted(INIZIO)  # la pagina controlla i nomi propri come il robot
         listone_cambiato = {k: nuovo_l.get(k) for k in ('p', 'x')} != {k: vecchio.get(k) for k in ('p', 'x')}
         if listone_cambiato and not PROVA:
             json.dump(nuovo_l, open(lp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

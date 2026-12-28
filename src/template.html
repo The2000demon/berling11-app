@@ -470,13 +470,14 @@ function newsMatch(t){t=t.replace(N_SQ,(m,a,b)=>a+' '+'x'.repeat(b.length)).repl
 let SAC=null;function seriaCognomi(){if(SAC)return SAC;SAC={};for(const r of ((DATA.seriea||{}).p||[]))for(const f of formeOf(r[1])){const cn=nrmN(f);(SAC[cn]=SAC[cn]||new Set()).add(r[3])}return SAC}
 const N_CLUB=/\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)\b/g,N_ALIAS={juve:'juventus',hellas:'verona'};
 /* come nome_completo_coerente del robot: coi nomi completi del listone, "Luiz Henrique" non è Luis Henrique e "Gabriel Sara" non è Tiago Gabriel.
-   Nomi propri (np) e parole escluse (nx: club, squadre estere, giornalisti) arrivano dal robot nel listone. */
-let NCS=null;function nomeOk(ti,nome,cn){const S=DATA.seriea||{};NCS=NCS||{NP:new Set(S.np||[]),EX:new Set(S.nx||[])};const {NP,EX}=NCS;
+   Nomi propri (np), parole escluse (nx: club, squadre estere, giornalisti) e parole di inizio titolo (ni) arrivano dal robot nel listone. */
+let NCS=null;function nomeOk(ti,nome,cn){const S=DATA.seriea||{};NCS=NCS||{NP:new Set(S.np||[]),EX:new Set(S.nx||[]),IN:new Set(S.ni||[])};const {NP,EX,IN}=NCS;
   const nn=nrmN(nome).split(' '),k=cn.split(' ').length;let pos=-1;for(let i=0;i+k<=nn.length;i++)if(nn.slice(i,i+k).join(' ')===cn){pos=i;break}if(pos<=0)return true;
   const up=x=>x[0]!==x[0].toLowerCase();
-  for(const pz of String(ti).split(/[,:;|–—!?"«»()\-]/)){const w=pz.match(/\p{L}+/gu)||[],n=w.map(nrmN);const L=w.filter(x=>x.length>3);const tm=L.length>=3&&L.filter(up).length>=.7*L.length;
-    const np=i=>up(w[i])&&w[i].length>2&&!EX.has(n[i])&&(NP.has(n[i])||(i>0&&!tm));
-    for(let i=0;i+k<=n.length;i++){if(n.slice(i,i+k).join(' ')!==cn)continue;if(i>0&&np(i-1)&&!nn.includes(n[i-1]))return false;const j=i+k;
+  for(const pz of String(ti).split(/[,:;|–—!?"«»()\-]/)){const w=pz.match(/\p{L}+/gu)||[],n=w.map(nrmN);
+    for(let i=0;i+k<=n.length;i++){if(n.slice(i,i+k).join(' ')!==cn)continue;
+      const alt=w.filter((x,y)=>!(i<=y&&y<=i+k)&&x.length>3&&!EX.has(n[y])),cap=alt.filter(up).length,tm=cap>=2&&cap>=.7*alt.length;
+      const np=y=>up(w[y])&&w[y].length>2&&!EX.has(n[y])&&(NP.has(n[y])||(!tm&&(y>0||!IN.has(n[y]))));if(i>0&&np(i-1)&&!nn.includes(n[i-1]))return false;const j=i+k;
       if(j<n.length&&k===1&&NP.has(cn)&&pos+k===nn.length&&np(j)&&!nn.includes(n[j])&&!(n[j] in seriaCognomi()))return false}}
   return true}
 function newsAssegna(ti,gioc,sa){sa=sa||{};ti=String(ti||'').replace(/\([^)]*\)/g,' ');
