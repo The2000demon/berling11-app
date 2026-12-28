@@ -80,7 +80,7 @@ check('henrique|inter' not in NI, 'Luiz Henrique della Roma messo a Luis Henriqu
 check('thuram|inter' not in NI, 'Khephren messo a Marcus Thuram: %s' % NI.get('thuram|inter'))
 check('henrique|inter' not in NI, 'Bryan Henrique messo a Luis Henrique')
 check((NI.get('gabriel|lecce') or {}).get('nf') == 2, 'apostrofo tipografico: %s' % NI.get('gabriel|lecce'))
-check((NI.get('thuram ulien|juventus') or {}).get('k') == 'out', 'Khephren Thuram %s' % NI.get('thuram ulien|juventus'))
+check((NI.get('thuram|juventus') or {}).get('k') == 'out', 'Khephren Thuram %s' % NI.get('thuram|juventus'))
 
 # stesso esito nella pagina (newsAssegna) e nel robot (news_assegna), titolo per titolo
 import subprocess  # noqa: E402

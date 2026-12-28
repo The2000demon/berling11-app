@@ -361,6 +361,8 @@ def cognome_forme(nome, completo):
         if c[0].lower() not in PARTICELLE:
             out.append(c[0])  # prima parte del cognome: "Kalulu Kyatengwa" -> "Kalulu"
     out += trattini(out)  # "Thuram-Ulien" -> Thuram, Ulien
+    if '-' in out[0]:
+        out.insert(0, out[0].split('-')[0])  # principale (anche per mostrarlo nelle card): Thuram, non Thuram-Ulien
     out += [' '.join(w)] + [w[0] + ' ' + y for y in trattini([' '.join(c)])]  # nome intero: "Khéphren Thuram" distingue dall'altro Thuram
     return [x for i, x in enumerate(out) if x and x not in out[:i]]
 
