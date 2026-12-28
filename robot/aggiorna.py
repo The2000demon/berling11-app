@@ -482,7 +482,12 @@ N_CLUB = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|gen
 N_ALIAS = {'juve': 'juventus', 'hellas': 'verona'}
 _CL = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese'
 # frasi che contengono parole chiave ma non dicono che il giocatore nominato è fuori
-N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|fabrizio romano|non e in dubbio)\b')
+N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|fabrizio romano|non e in dubbio)\b')
+# notizie di mercato/prestito: "può tornare a gennaio: possibile stop anticipato al prestito" non è un infortunio
+N_LOAN = re.compile(r'\b(prestito|riscatt\w*|calciomercato|mercato|rientro alla base|ritorno alla base|ritorno anticipato)\b')
+N_LOAN_W = re.compile(r'\b(torn\w*|rientr\w*)\b', re.I)
+N_TORNA_MESE = re.compile(r'\b(torn|rientr)\w* a (fine |meta )?(gennaio|febbraio|marzo|aprile|maggio)\b')
+N_DOMANDA = re.compile(r'[^,:;!?|.]*\?')
 N_SQUAL = re.compile(r'\b(squalific\w*|espuls\w*|giudice sportivo|turno di stop)\b')
 N_SEP = re.compile(r'[,:;!?|]|\.\s|\s[-–]\s')
 N_QUOTE = re.compile(r'"[^"]*"|“[^”]*”|«[^»]*»')
@@ -579,6 +584,11 @@ def news_assegna(titolo, gioc, sa=None):
             and not (cn not in chi and any(dentro(c2, cn) and c2 in chi for c2 in nomi))}
     # le dichiarazioni tra virgolette contano solo se nominano un giocatore
     titolo = N_QUOTE.sub(lambda m: m.group(0) if any(' ' + cn + ' ' in ' ' + nrm(m.group(0)) + ' ' for cn in nomi) else ' ', titolo)
+    # una domanda in un titolo di mercato ("Baturina già out?") o sul mese del ritorno ("torna a gennaio?") non è una notizia
+    loan = N_LOAN.search(' ' + nrm(titolo) + ' ')
+    titolo = N_DOMANDA.sub(lambda m: ' ' if loan or N_TORNA_MESE.search(' ' + nrm(m.group(0)) + ' ') else m.group(0), titolo)
+    if loan:
+        titolo = N_LOAN_W.sub(' ', titolo)  # "stop al prestito", "torna alla base a gennaio": parlano del prestito
     if not news_match(' ' + nrm(titolo) + ' '):
         return []
     solo = len(nomi) == 1
@@ -594,6 +604,8 @@ def news_assegna(titolo, gioc, sa=None):
                 F.add(k)
                 continue
             dj = re.match(r'\S+( \S+)? di ', ps[i:])  # "l'infortunio di Gila": va a Gila
+            if dj and not any(p[0] <= i + dj.end() < p[1] or p[0] == i + dj.end() - 3 for p in pos) and ps[i + dj.end():].split(' ', 1)[0] in maiusc - N_CLUB_SET:
+                continue  # "dopo l'infortunio di Kvaratskhelia": è di un altro, anche se non è in Serie A
             dj = dj and [x for x in range(len(pos)) if pos[x][0] == i + dj.end()]
             j = dj[0] if dj else min(range(len(pos)), key=lambda j: min(abs(pos[j][0] - i), abs(pos[j][1] - i)))
             grp = {j}
@@ -709,6 +721,19 @@ def notizie(d, items=None, prima=None, tutti=None):
             time.sleep(1)
     lim = now() - dt.timedelta(hours=48)
     sa = seriea_cognomi()
+    # notizie già salvate rilette con le regole di oggi: le fonti che non danno più quel giocatore si tolgono,
+    # e se non ne resta nessuna la notizia sparisce subito (non aspetta 7 giorni)
+    if prima:
+        pulita, noti = {}, {g[0] for g in gioc}
+        for key, v in prima.items():
+            if key in noti and not N_UFF.search(nrm(v.get('t', ''))) and key not in dict(news_assegna(v.get('t', ''), gioc, sa)):
+                log('notizie: tolta %s (%s)' % (key, v.get('t', '')[:60]))
+                continue
+            v = dict(v)
+            if v.get('f') and key in noti:
+                v['f'] = [x for x in v['f'] if key in dict(news_assegna(x[1], gioc, sa))]
+            pulita[key] = v
+        prima = pulita
     ultimo, storia = {}, {}
     for it in sorted({(x['t'], x['s'], x['d']) for x in items}, key=lambda x: x[2]):
         if it[2] < lim:

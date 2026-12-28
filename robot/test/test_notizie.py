@@ -1,4 +1,4 @@
-"""Prova del classificatore notizie: 123 titoli veri (18-22/12/2026) con l'etichetta giusta scritta a mano.
+"""Prova del classificatore notizie: titoli veri (18-28/12/2026) con l'etichetta giusta scritta a mano.
 Controlla anche che robot (Python) e pagina (JS, src/template.html) diano lo stesso risultato.
 Uso: python robot/test/test_notizie.py   (esce con errore se gli sbagli superano MAX_ERR o se JS e Python differiscono)"""
 import json, os, subprocess, sys
