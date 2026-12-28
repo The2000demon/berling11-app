@@ -673,5 +673,35 @@
   "giocatore": "dybala|roma",
   "titolo": "Roma, Dybala rientra a febbraio: lesione al flessore",
   "atteso": "out"
+ },
+ {
+  "giocatore": "gila|milan",
+  "titolo": "Milan, l'infortunio di Mario Gila preoccupa",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "bremer|juventus",
+  "titolo": "Juventus, l'infortunio di Gleison Bremer: fuori un mese",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "gila|milan",
+  "titolo": "Milan, le mosse dopo l'infortunio di Mario Gila",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "gila|milan",
+  "titolo": "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "de bruyne|napoli",
+  "titolo": "Napoli, De Bruyne rientra in gruppo: è sul mercato",
+  "atteso": "ok"
+ },
+ {
+  "giocatore": "bremer|juventus",
+  "titolo": "Calciomercato Juventus: Bremer rientra dall'infortunio, si cerca un difensore",
+  "atteso": "ok"
  }
 ]

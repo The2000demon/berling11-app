@@ -485,7 +485,7 @@ _CL = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juve
 N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|fabrizio romano|non e in dubbio)\b')
 # notizie di mercato/prestito: "può tornare a gennaio: possibile stop anticipato al prestito" non è un infortunio
 N_LOAN = re.compile(r'\b(prestito|riscatt\w*|calciomercato|mercato|rientro alla base|ritorno alla base|ritorno anticipato)\b')
-N_LOAN_W = re.compile(r'\b(torn\w*|rientr\w*)\b', re.I)
+N_LOAN_W = re.compile(r'\b(torn\w*|rientr\w*)\b(?!\s+(in gruppo|in campo|dall\W?infortunio|a disposizione|ad allenarsi|tra i convocati|disponibile))', re.I)
 N_TORNA_MESE = re.compile(r'\b(torn|rientr)\w* a (fine |meta )?(gennaio|febbraio|marzo|aprile|maggio)\b')
 N_DOMANDA = re.compile(r'[^,:;!?|.]*\?')
 N_SQUAL = re.compile(r'\b(squalific\w*|espuls\w*|giudice sportivo|turno di stop)\b')
@@ -604,7 +604,8 @@ def news_assegna(titolo, gioc, sa=None):
                 F.add(k)
                 continue
             dj = re.match(r'\S+( \S+)? di ', ps[i:])  # "l'infortunio di Gila": va a Gila
-            if dj and not any(p[0] <= i + dj.end() < p[1] or p[0] == i + dj.end() - 3 for p in pos) and ps[i + dj.end():].split(' ', 1)[0] in maiusc - N_CLUB_SET:
+            w1 = ps[i + dj.end():].split(' ', 1)[0] if dj else ''
+            if dj and not any(p[0] <= i + dj.end() < p[1] or p[0] in (i + dj.end() - 3, i + dj.end() + len(w1) + 1) for p in pos) and w1 in maiusc - N_CLUB_SET:
                 continue  # "dopo l'infortunio di Kvaratskhelia": è di un altro, anche se non è in Serie A
             dj = dj and [x for x in range(len(pos)) if pos[x][0] == i + dj.end()]
             j = dj[0] if dj else min(range(len(pos)), key=lambda j: min(abs(pos[j][0] - i), abs(pos[j][1] - i)))
@@ -726,12 +727,24 @@ def notizie(d, items=None, prima=None, tutti=None):
     if prima:
         pulita, noti = {}, {g[0] for g in gioc}
         for key, v in prima.items():
-            if key in noti and not N_UFF.search(nrm(v.get('t', ''))) and key not in dict(news_assegna(v.get('t', ''), gioc, sa)):
+            v = dict(v)
+            if key not in noti or N_UFF.search(nrm(v.get('t', ''))):
+                pulita[key] = v
+                continue
+            ok_t = key in dict(news_assegna(v.get('t', ''), gioc, sa))
+            f0 = v.get('f') or []
+            f = [x for x in f0 if key in dict(news_assegna(x[1], gioc, sa))]
+            if not ok_t and not f:
                 log('notizie: tolta %s (%s)' % (key, v.get('t', '')[:60]))
                 continue
-            v = dict(v)
-            if v.get('f') and key in noti:
-                v['f'] = [x for x in v['f'] if key in dict(news_assegna(x[1], gioc, sa))]
+            if len(f) != len(f0) or not ok_t:  # fonti cambiate: si ricontano, e il titolo diventa una di quelle rimaste
+                k0 = v.get('k0', v.get('k'))
+                v['f'] = f
+                if not ok_t:
+                    v['t'], v['s'] = f[-1][1], f[-1][0]
+                v['nf'] = fonti_indipendenti([(a, b, k0) for a, b in f])
+                if k0 == 'out' and v['nf'] < 2 and not any(N_UFF.search(nrm(b)) for _, b in f):
+                    v['k'], v['dc'] = 'dub', 1
             pulita[key] = v
         prima = pulita
     ultimo, storia = {}, {}

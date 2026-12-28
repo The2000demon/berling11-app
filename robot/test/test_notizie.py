@@ -28,4 +28,13 @@ if js.returncode == 0:
     print('differenze JS/Python: %d' % diff)
 else:
     print('test JS non eseguito:', js.stderr[:200])
-sys.exit(1 if len(err) > MAX_ERR or diff else 0)
+# notizie salvate rilette: fonte falsa tolta, si ricontano le fonti e il titolo diventa quello buono
+A.log = lambda *a: None
+ora = A.now().isoformat(timespec='minutes')
+pr = {'raimondo|frosinone': {'k': 'out', 'k0': 'out', 'nf': 2, 's': 'a', 'd': ora,
+      't': 'Bologna, Raimondo può tornare a gennaio: possibile stop anticipato al prestito',
+      'f': [['a', 'Bologna, Raimondo può tornare a gennaio: possibile stop anticipato al prestito'], ['b', 'Frosinone, lesione per Raimondo: out un mese']]}}
+o = A.notizie({'giocatori': [{'nome': 'Raimondo', 'club': 'frosinone'}]}, items=[], prima=pr)[0].get('raimondo|frosinone') or {}
+rilettura = o.get('k') == 'dub' and o.get('nf') == 1 and o.get('s') == 'b'
+print('rilettura notizie salvate:', 'ok' if rilettura else 'SBAGLIATA %s' % o)
+sys.exit(1 if len(err) > MAX_ERR or diff or not rilettura else 0)
