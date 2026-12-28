@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T21:55:07+01:00",
+ "aggiornato": "2026-12-28T22:09:03+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5113,14 +5113,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
-    ],
-    [
-     "Passione Inter",
-     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
-    ],
-    [
      "GoldBetlive",
      "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
     ],
@@ -5135,6 +5127,14 @@
     [
      "Pazzi di Fanta",
      "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
+    ],
+    [
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
     ]
    ],
    "nf": 6,
@@ -5487,9 +5487,9 @@
   },
   "lucca|napoli": {
    "k": "dub",
-   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
-   "s": "Mundo Napoli Sport 24",
-   "d": "2026-12-28T08:45+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T15:00+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -5510,28 +5510,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 5,
@@ -5609,10 +5609,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5625,15 +5621,19 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5805,31 +5805,31 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: Estupinan ancora a parte"
-    ],
-    [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
-    ],
-    [
-     "FantaMaster",
-     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
      "Milan News 24",
      "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+    ],
+    [
+     "Sky Sport",
+     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
     ]
    ],
-   "nf": 3,
+   "nf": 6,
    "k0": "dub"
   },
   "raspadori|atalanta": {
@@ -5852,9 +5852,9 @@
   },
   "rrahmani|napoli": {
    "k": "dub",
-   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
-   "s": "Mundo Napoli Sport 24",
-   "d": "2026-12-28T08:45+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T15:00+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -5970,10 +5970,6 @@
    "d": "2026-12-28T16:00+00:00",
    "f": [
     [
-     "AllRoma",
-     "Allenamento Roma: Wesley lavora a parte, Pellegrini torna in gruppo"
-    ],
-    [
      "Pagine Romaniste",
      "Roma allenamento Trigoria: Pellegrini segna, Wesley a parte"
     ],
@@ -5992,6 +5988,10 @@
     [
      "LaRoma24",
      "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (F"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, Gasperini ritrova Pellegrini dopo oltre due mesi. Wesley torna a lavorare a parte, gestione pe"
     ]
    ],
    "nf": 5,
