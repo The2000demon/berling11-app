@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T08:37:34+01:00",
+ "aggiornato": "2026-12-28T08:51:22+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12279,22 +12279,34 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-28T01:31+00:00",
+   "k": "dub",
+   "t": "Inter, oggi la ripresa ad Appiano: Dimarco si sottopone alla risonanza. In dubbio per la Lazio",
+   "s": "FC Inter 1908",
+   "d": "2026-12-28T07:45+00:00",
    "f": [
     [
-     "Passione Inter",
-     "Dimarco e Carlos Augusto ko: Marello come soluzione d’emergenza sulla fascia sinistra"
+     "Tribuna.com",
+     "Ansia Dimarco, c'è una data da cerchiare sul calendario e rebus Carlos Augusto: il punto sull'inferm"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu"
+     "懂球帝",
+     "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio"
+    ],
+    [
+     "Passione Inter",
+     "Dimarco infortunato: Chivu valuta le alternative per le fas…"
+    ],
+    [
+     "FC Inter 1908",
+     "Inter, oggi la ripresa ad Appiano: Dimarco si sottopone alla risonanza. In dubbio per la Lazio"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 5,
+   "k0": "dub"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -12484,36 +12496,36 @@
   },
   "mancini|roma": {
    "k": "dub",
-   "t": "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia",
-   "s": "Voce Giallorossa",
-   "d": "2026-12-28T07:21+00:00",
+   "t": "Gasp ritrova Wesley e Pellegrini. A parte Mancini",
+   "s": "LaRoma24",
+   "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12742,6 +12754,20 @@
     ]
    ],
    "nf": 3,
+   "k0": "dub"
+  },
+  "thuram|juventus": {
+   "k": "dub",
+   "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
+   "s": "Calciomercato.it",
+   "d": "2026-12-26T16:26+00:00",
+   "f": [
+    [
+     "Calciomercato.it",
+     "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "vergara|napoli": {
