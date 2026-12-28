@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T00:56:59+01:00",
+ "aggiornato": "2026-12-28T01:39:40+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -10464,34 +10464,6 @@
    "auto": true
   },
   {
-   "chi": "Varela G.",
-   "club": "monza",
-   "verso": "napoli",
-   "stato": "voce",
-   "testo": "Napoli, idea Rao per arrivare a Varela: trattativa con il Monza",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWldPRnAxcnUwd2w3MkJmRVpZOFRVYmt1OV90SG1BbmpjdER6WDZqaFlfS2hwVGgzelc4ZTl6UU51MTBoRWJKVWx4ZXVySWUtRVpWQzFYRkJtekd4b0FqY2Rtb2pFRElheGtFSXQ2anoxQlRxaTVRY2FoWkttWTM5dTRfV19nVTRXemQtUXlwYlhNWG8?oc=5",
-   "sito": "Bottadiculo",
-   "data": "27/12",
-   "iso": "2026-12-27T11:38+00:00",
-   "fid": 7523,
-   "nf": 2,
-   "f": [
-    [
-     "Siamo il Napoli",
-     "Napoli, Varela nel mirino per gennaio: il possibile assist dal Monza",
-     "voce",
-     "2026-12-22T09:00+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "Napoli, idea Rao per arrivare a Varela: trattativa con il Monza",
-     "trattativa",
-     "2026-12-27T11:38+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Bakola",
    "club": "sassuolo",
    "verso": "inter",
@@ -10816,28 +10788,6 @@
    "auto": true
   },
   {
-   "chi": "Odgaard",
-   "club": "bologna",
-   "verso": "cagliari",
-   "stato": "voce",
-   "testo": "Calciomercato Bologna, il Cagliari pensa a Jens Odgaard: il danese nel mirino dei sardi",
-   "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeVM3SWNSclpZZVo0OTN2UEttb0RLbVhYTEoxRnBGZE4tUmdtRUd0aGVEZ2huTTZwc3RyYkplV2VvZ2xnQzNvZFFyeFh5WW14dEVmM3pMTE9wX1hUSURHek9VSU9iQVhSOERJNGxlN2R4SUNfaWktaFpVRzJodEVRd1E2YjlFRkFvOHFWQ0lFWTh1SUI4Xy14bms5aE9lU0dfQ1dFSUVVdkpQRGFDY2Y4UA?oc=5",
-   "sito": "1000 Cuori Rossoblu",
-   "data": "27/12",
-   "iso": "2026-12-27T13:26+00:00",
-   "fid": 2765,
-   "nf": 1,
-   "f": [
-    [
-     "1000 Cuori Rossoblu",
-     "Calciomercato Bologna, il Cagliari pensa a Jens Odgaard: il danese nel mirino dei sardi",
-     "voce",
-     "2026-12-27T13:26+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Thorstvedt",
    "club": "sassuolo",
    "verso": "fiorentina",
@@ -10975,116 +10925,6 @@
      "Tiago Gabriel-Milan, la pista si raffredda. Ancora troppa differenza tra richiesta e offerta",
      "sfumata",
      "2026-12-27T15:18+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "De Bruyne-PSV, Sky: il Napoli aspetta l'offerta giusta, non prevista chiusura immediata",
-   "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFNDUnVJY2pwYjBMZXVJbmUwWWhDWkxjUU1Ea0dYaDI4RG04WUhGRGtHUEFfYi1kYnRNT2dmUmZON01CTURkdUlSX2xvNWdhUHBNWnQ3WHNNWWJxNzVvR2lEOG9VSURrMUNSR3UtdXhTY1BKaHFZcUwzeUdlTENpN0tlVWp0dFV2N3N4OWVadXRxQXFmU1djcTh4bnhiamx5UkJDV09DSmRCOW90bEN4eTZrUEs0Ym8?oc=5",
-   "sito": "Tutto Napoli",
-   "data": "27/12",
-   "iso": "2026-12-27T15:00+00:00",
-   "fid": 2517,
-   "nf": 5,
-   "f": [
-    [
-     "Corriere dello Sport",
-     "De Bruyne al Psv, ci siamo: addio al Napoli a un passo, ore decisive",
-     "trattativa",
-     "2026-12-27T07:43+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "\"No, grazie\". il Napoli respinge l'offerta Psv per De Bruyne: atteso nuovo rilancio. Il belga attende solo la firma",
-     "sfumata",
-     "2026-12-27T09:15+00:00"
-    ],
-    [
-     "Bottadiculo",
-     "De Bruyne, il Napoli respinge la prima offerta del PSV: chiesti 7-8 milioni",
-     "sfumata",
-     "2026-12-27T09:48+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
-     "trattativa",
-     "2026-12-27T11:01+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Napoli | De Bruyne-PSV a un passo: le cifre dell’affare",
-     "trattativa",
-     "2026-12-27T11:21+00:00"
-    ],
-    [
-     "Calciomercato",
-     "Dal Belgio - Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
-     "trattativa",
-     "2026-12-27T11:51+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Sky - De Bruyne al PSV, ufficialità rimandata: il Napoli attende ancora l'offerta giusta",
-     "trattativa",
-     "2026-12-27T13:45+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne-PSV, Sky: il Napoli aspetta l'offerta giusta, non prevista chiusura immediata",
-     "trattativa",
-     "2026-12-27T15:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Zhegrova",
-   "club": "juventus",
-   "verso": "lazio",
-   "stato": "voce",
-   "testo": "Zhegrova, l’idea della Lazio e gli interessi della Juventus non collimano: la situazione",
-   "fonte": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zX2V1ME9ud3lMa0xKOUhTTGNYSktnT2FmYlprWmlqTFFxZ1JOTTZCRWc5NjNYT0JUMlhwd0M4SzRHSlRpdTNRWHYyMGxEZ2hycjFDdUxKTjg1QlRMZGpfa1NCZ3Y?oc=5",
-   "sito": "Lazionews.eu",
-   "data": "27/12",
-   "iso": "2026-12-27T15:14+00:00",
-   "fid": 5761,
-   "nf": 4,
-   "f": [
-    [
-     "Calciomercato.it",
-     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
-     "voce",
-     "2026-12-25T08:33+00:00"
-    ],
-    [
-     "Lazionews.eu",
-     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
-     "voce",
-     "2026-12-25T12:46+00:00"
-    ],
-    [
-     "Since1900",
-     "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
-     "voce",
-     "2026-12-26T10:42+00:00"
-    ],
-    [
-     "Fantapazz News",
-     "Lazio, piace Zhegrova ma non ci sono trattative",
-     "trattativa",
-     "2026-12-26T16:34+00:00"
-    ],
-    [
-     "Lazionews.eu",
-     "Zhegrova, l’idea della Lazio e gli interessi della Juventus non collimano: la situazione",
-     "voce",
-     "2026-12-27T15:14+00:00"
     ]
    ],
    "auto": true
@@ -11318,70 +11158,6 @@
    "auto": true
   },
   {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
-   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb085TERHRTM2TXJhSnJhOUpOT1Q5Vlg2NFEtQ1FLc0JRMXB6b0t2U1lUandwRllxWllGOVJDbVhpYXZaTWVuWlR2MGZQTjljSXU4dWo2SW5tU0RRdl9BRWZqckRLOUF3eVZuNC1nNjJmTS12ejV2N2VieldTcU5FZWkzSVdCa3ZIckNYcVI5Ym5jeDctVG5n?oc=5",
-   "sito": "MondoNapoli",
-   "data": "27/12",
-   "iso": "2026-12-27T14:37+00:00",
-   "fid": 536,
-   "nf": 4,
-   "f": [
-    [
-     "Napoli Network",
-     "Politano, sondaggio del Besiktas: contatto il 24 dicembre",
-     "trattativa",
-     "2026-12-26T18:48+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano-Besiktas, Romano: “Non c’è una trattativa”. Cerchione: offerta del 24 dicembre",
-     "trattativa",
-     "2026-12-26T21:35+00:00"
-    ],
-    [
-     "Napoli Network",
-     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
-     "trattativa",
-     "2026-12-27T00:27+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "Politano, il Besiktas offre ingaggio più alto: la posizione del giocatore e del Napoli",
-     "ufficiale",
-     "2026-12-27T08:40+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
-     "trattativa",
-     "2026-12-27T13:36+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
-     "trattativa",
-     "2026-12-27T14:22+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
-     "trattativa",
-     "2026-12-27T14:22+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
-     "trattativa",
-     "2026-12-27T14:37+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Ebosse",
    "club": "udinese",
    "verso": "torino",
@@ -11495,6 +11271,264 @@
      "McTominay, sondaggio del Trabzonspor: il Napoli chiede 30 milioni",
      "voce",
      "2026-12-27T20:34+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zhegrova",
+   "club": "juventus",
+   "verso": "lazio",
+   "stato": "voce",
+   "testo": "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
+   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVVFMNm43UVdWNHdYdmR3UjBQbTlpd2paMmxrV1l5X0dMU1ViREwyUFc3NS1yODJOdzVrdWZfc3F2clBseDhITkFaWnFKMVVWYnVta3c5WFRfT0QxMWNCZ3Z3R2hyMnBEUllWaVRxZ2ozQVpGTXdEbEMzZ2s1OHFvbmppRTd2TmlkZ09pYzFaQXBrbXYzeWNnWUhUS3VnWGhLUGlFbDZIWkFQS19yTG84dDVNY0wzZHJMd2dEOFdoX0ZCUmc?oc=5",
+   "sito": "Since1900",
+   "data": "27/12",
+   "iso": "2026-12-27T19:13+00:00",
+   "fid": 5761,
+   "nf": 4,
+   "f": [
+    [
+     "Calciomercato.it",
+     "Juventus, Zhegrova di nuovo nel mirino della Lazio: le ultimissime",
+     "voce",
+     "2026-12-25T08:33+00:00"
+    ],
+    [
+     "Lazionews.eu",
+     "Lazio, è calda la pista Zhegrova: può lasciare la Juventus già nel mercato di gennaio",
+     "voce",
+     "2026-12-25T12:46+00:00"
+    ],
+    [
+     "Fantapazz News",
+     "Lazio, piace Zhegrova ma non ci sono trattative",
+     "trattativa",
+     "2026-12-26T16:34+00:00"
+    ],
+    [
+     "Lazionews.eu",
+     "Zhegrova, l’idea della Lazio e gli interessi della Juventus non collimano: la situazione",
+     "voce",
+     "2026-12-27T15:14+00:00"
+    ],
+    [
+     "Since1900",
+     "Calciomercato Lazio, torna di moda Zhegrova: l’esterno della Juventus è il rinforzo giusto per Gattuso?",
+     "voce",
+     "2026-12-27T19:13+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Politano-Besiktas, Pedullà: offerta sotto gli 8 milioni, ma il Napoli non lo ha messo in vendita",
+   "fonte": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnpsaVdZS0ZUNWU2QW1mTHNPQU1naW9STzhkWmIyQWJOZkhIR0RmQ2VJLTl0cDl2akZUVGlXYnVNS3VlNFEzZGI0d2NWRndMZWJkZ3hVSW12UHE0RUNJTjlfcnFDYTg3RWxWTmlkeUUxN2ZyYmxyOVF4dTJWSmVxeHZxVWZsSGQycEFOLWJ4S3FubzZSWTI5LUo1MHJFN013M3lpNnlQcmg?oc=5",
+   "sito": "MondoNapoli",
+   "data": "27/12",
+   "iso": "2026-12-27T22:07+00:00",
+   "fid": 536,
+   "nf": 4,
+   "f": [
+    [
+     "Napoli Network",
+     "Napoli, il Besiktas punta Politano: sondaggio e offerta",
+     "trattativa",
+     "2026-12-27T00:27+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "Politano, il Besiktas offre ingaggio più alto: la posizione del giocatore e del Napoli",
+     "ufficiale",
+     "2026-12-27T08:40+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
+     "trattativa",
+     "2026-12-27T13:36+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
+     "trattativa",
+     "2026-12-27T14:37+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Politano-Besiktas, è arrivata l'offerta ufficiale al Napoli: perché non convince",
+     "trattativa",
+     "2026-12-27T21:52+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano-Besiktas, Pedullà: offerta sotto gli 8 milioni, ma il Napoli non lo ha messo in vendita",
+     "trattativa",
+     "2026-12-27T22:07+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne-PSV, offerta migliorata al Napoli: spunta già la data del possibile esordio",
+   "fonte": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUNTbU92LV81Y2w0bm1RclBWOHRWVTdjNllCNDBuR3lsenJGM29wSlI4dzZwTENEc2h0dzNfQWYwR3VCdlZnZzNBTlV2VTdXbFZCc0syU1R6bWNhaDg4a2pMSDJSbXRaWUdaSmFJSmZTNUpvaHZzNUZSQ0FDZlRCa0R0V0FTTkdUUkM5dGRaMzVOcXhaTjEyZXpHeEhPWkN5OXd0UDJtZFU1RGQyb2lvQnR1TmhSNmFQV3c?oc=5",
+   "sito": "Tutto Napoli",
+   "data": "27/12",
+   "iso": "2026-12-27T22:15+00:00",
+   "fid": 2517,
+   "nf": 4,
+   "f": [
+    [
+     "Bottadiculo",
+     "De Bruyne, il Napoli respinge la prima offerta del PSV: chiesti 7-8 milioni",
+     "sfumata",
+     "2026-12-27T09:48+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
+     "trattativa",
+     "2026-12-27T11:01+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Napoli | De Bruyne-PSV a un passo: le cifre dell’affare",
+     "trattativa",
+     "2026-12-27T11:21+00:00"
+    ],
+    [
+     "Calciomercato",
+     "Dal Belgio - Napoli, ora l'addio di De Bruyne è a un passo: nuova offerta del PSV Eindhoven, cifre e dettagli",
+     "trattativa",
+     "2026-12-27T11:51+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Sky - De Bruyne al PSV, ufficialità rimandata: il Napoli attende ancora l'offerta giusta",
+     "trattativa",
+     "2026-12-27T13:45+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, Sky: il Napoli aspetta l'offerta giusta, non prevista chiusura immediata",
+     "trattativa",
+     "2026-12-27T15:00+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne-PSV, il Napoli avrebbe respinto 3 milioni più 2 di bonus: olandesi attesi al rilancio",
+     "sfumata",
+     "2026-12-27T18:38+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, offerta migliorata al Napoli: spunta già la data del possibile esordio",
+     "trattativa",
+     "2026-12-27T22:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Varela G.",
+   "club": "monza",
+   "verso": "napoli",
+   "stato": "voce",
+   "testo": "Napoli, Varela è il primo obiettivo per gennaio: spunta l'idea Rao per convincere il Monza",
+   "fonte": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVF9KbG91d3BMZ0JscThuOV9IN0RFa3R0NGVITmpFRXpSaDZybDVtclFNMV94R2lyN3JjR1JGSC1Zd1kyV3JuTGVkU0x2dkEzY0dENEhLNUhQYjlNUFlqcHpTSExGSXFGVWZHS3JhZllXOUF6SEZfQmNfZW9zMjZUQmFrNF91N2UzVjY5VjEzSzdlQjQ0VlFkMVhDcWoxNTlFbHNVWHdEWl9TU0htQXFMYWxkaXfSAboBQVVfeXFMUFZILUFyMDh0UVV0SmRNVTdkX1d5T0dTMS1GVXU2bzlwOTEwR3NGTDJmTTVhSGxLaHBCWEVwRVNMWFJvTVVrWU1WXzhRSXhOYml0REp0MzB5aENWQzI1aG9pTVh0dEhTUnY5N0J4MWF6MV9FUU1rUW1CeDdQN1pWSHAtejdfelNlSDNLMFVmQkxyTHAtdG1uNVpQRWhoQTJUTmlHdUhkQkFhX1AweG9Rb2Z2YUlra0dQZC13?oc=5",
+   "sito": "FC Inter 1908",
+   "data": "27/12",
+   "iso": "2026-12-27T21:30+00:00",
+   "fid": 7523,
+   "nf": 3,
+   "f": [
+    [
+     "Siamo il Napoli",
+     "Napoli, Varela nel mirino per gennaio: il possibile assist dal Monza",
+     "voce",
+     "2026-12-22T09:00+00:00"
+    ],
+    [
+     "Bottadiculo",
+     "Napoli, idea Rao per arrivare a Varela: trattativa con il Monza",
+     "trattativa",
+     "2026-12-27T11:38+00:00"
+    ],
+    [
+     "FC Inter 1908",
+     "Napoli, Varela è il primo obiettivo per gennaio: spunta l'idea Rao per convincere il Monza",
+     "voce",
+     "2026-12-27T21:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Odgaard",
+   "club": "bologna",
+   "verso": "cagliari",
+   "stato": "voce",
+   "testo": "Calciomercato Bologna, Odgaard nel mirino del Cagliari: ma Palladino lo considera prezioso",
+   "fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkk4dk1PZzJwLTZYZmJvQldSXzBDZXE0NXZwNXlKX2w1VDRzTFNnTjIzZVhUSW1RTkZldzF4aHV0NU90WmFwemxsSl9LemxKVFkyX1d4dVpmemhuaGVzaXRIbHl5elc3aEg1aERmSXpBR1o5T3liUmFqUDR1MDN0VHc3T0JmZHltTWpvQnlpbWphMHViSVhnc1BOWQ?oc=5",
+   "sito": "Vu Nere Bologna",
+   "data": "27/12",
+   "iso": "2026-12-27T22:06+00:00",
+   "fid": 2765,
+   "nf": 2,
+   "f": [
+    [
+     "1000 Cuori Rossoblu",
+     "Calciomercato Bologna, il Cagliari pensa a Jens Odgaard: il danese nel mirino dei sardi",
+     "voce",
+     "2026-12-27T13:26+00:00"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, Odgaard nel mirino del Cagliari: ma Palladino lo considera prezioso",
+     "voce",
+     "2026-12-27T22:06+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Conceicao",
+   "club": "juventus",
+   "verso": "Newcastle",
+   "stato": "voce",
+   "testo": "Juventus, sirene inglesi per Conceição: Mendes lo propone al Newcastle, fissato il prezzo",
+   "fonte": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPazdpZ1kwMHlTVVBCcEZCV2YxY2g4NFZQSUxNb0EzbEdFendIeFlkS3VhZWVhczRab1BuSWRYcVhfbUN3UzJlTF9DS1BhejNLN01NRV82RmdoRm9IbWgwZjdxcS1VZUJBYVkySFFWTV90VTZHeHF5Q01UaWtTeS1vVm5kU094UDc1MHhBWjJMdzl6NlFLQXJ1WGZZTEFkRjdFV1B2dHJKU28zOW42ZUVwUWlHTXhuaGk5UG1Baw?oc=5",
+   "sito": "Tutto Juve",
+   "data": "27/12",
+   "iso": "2026-12-27T21:24+00:00",
+   "fid": 6884,
+   "nf": 1,
+   "f": [
+    [
+     "Tutto Juve",
+     "Juventus, sirene inglesi per Conceição: Mendes lo propone al Newcastle, fissato il prezzo",
+     "voce",
+     "2026-12-27T21:24+00:00"
     ]
    ],
    "auto": true
@@ -12767,7 +12801,7 @@
  "letture": {
   "probabili": "2026-12-23",
   "notizie": "2026-12-28",
-  "mercato": "2026-12-27",
+  "mercato": "2026-12-28",
   "listone": "2026-12-23"
  },
  "ind_prob": [
