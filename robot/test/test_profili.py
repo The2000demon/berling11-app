@@ -91,7 +91,7 @@ def main():
     ok((profili.cerca('Marco Ghezzi', 'inter', None, get4)[0] or {}).get('id') == 'Q4', 'Inter non riconosciuta')
     # 5d) chiavi e nomi come la pagina
     ok(profili.chiave({'chi': 'Esposito Se.', 'club': 'sassuolo'}) == 'n:esposito|sassuolo', 'chiave con iniziale')
-    ok(profili.chiave({'chi': 'Rasmus Højlund', 'club': 'napoli'}) == 'n:jlund|napoli', 'chiave ø come la pagina: %s' % profili.chiave({'chi': 'Rasmus Højlund', 'club': 'napoli'}))
+    ok(profili.chiave({'chi': 'Rasmus Højlund', 'club': 'napoli'}) == 'n:hojlund|napoli', 'chiave ø come la pagina: %s' % profili.chiave({'chi': 'Rasmus Højlund', 'club': 'napoli'}))
     ok(profili.nome_intero('Rao', 'Calciomercato Napoli, Emanuele Rao torna dal prestito') == 'Emanuele Rao', 'nome intero dal titolo')
     ok(profili.nome_intero('Rao', 'Calciomercato Napoli, Rao torna dal prestito') == 'Rao', 'niente nome inventato')
     # 5e) straniero senza club: si cerca nel club da cui viene, non in quello interessato

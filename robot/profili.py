@@ -16,6 +16,11 @@ import time
 import unicodedata
 import urllib.parse
 import urllib.request
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from statistiche import LETTERE  # noqa: E402  stesse lettere speciali del robot e della pagina
 
 API = 'https://www.wikidata.org/w/api.php'
 UA = 'FantaBussola-robot/1.0 (https://github.com/The2000demon/berling11-app)'
@@ -31,7 +36,7 @@ POS_IT = {'Goalkeeper': 'Portiere', 'Centre-Back': 'Difensore centrale', 'Left-B
 
 def nrm(s):
     """Come nrmN della pagina: accenti via, il resto (ø, ł...) diventa spazio. Così le chiavi coincidono."""
-    s = ''.join(c for c in unicodedata.normalize('NFD', str(s or '')) if not unicodedata.combining(c)).lower()
+    s = ''.join(c for c in unicodedata.normalize('NFD', str(s or '').translate(LETTERE)) if not unicodedata.combining(c)).lower()
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 

@@ -26,8 +26,13 @@ def chiave():
     return os.environ.get('APIFOOTBALL_KEY', '').strip() or None
 
 
+# lettere che la scomposizione Unicode non trasforma (Højlund, Yıldız, Łukasz): come LAT della pagina
+LETTERE = str.maketrans({'ø': 'o', 'Ø': 'O', 'ı': 'i', 'ł': 'l', 'Ł': 'L', 'đ': 'd', 'Đ': 'D', 'ð': 'd', 'Ð': 'D', 'æ': 'ae', 'Æ': 'Ae',
+                         'œ': 'oe', 'Œ': 'Oe', 'ß': 'ss', 'þ': 'th', 'Þ': 'Th'})
+
+
 def nrm(s):
-    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    s = unicodedata.normalize('NFKD', (s or '').translate(LETTERE)).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 
@@ -278,18 +283,22 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
         except Exception as e:
             log('football-data.org marcatori non letti:', e)
         # senza API-Football: rose da football-data.org, con gol/assist/rigori dei marcatori
-        if S.get('p_da') != 'API-Football' and (not S.get('p') or time.time() - S.get('t_gioc', 0) > 12 * 3600):
+        if S.get('p_da') != 'API-Football' and (not S.get('p') or 'marc_min' not in S or time.time() - S.get('t_gioc', 0) > 12 * 3600):
             try:
                 R = fonti.fd_rose(fd, stag)
                 rows, prof = [], {}
                 for pid, (i_, nome, r, c, eta, *pr) in R.items():
                     if any(pr):
                         prof[str(pid)] = pr  # [nascita, posizione, nazionalità] per il profilo (profili.py)
-                    mk = marc.get((c, fonti.cognome(nome))) or {}
-                    rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
+                    mk = marc.get('id:%d' % pid) or marc.get((c, fonti.cognome(nome)))
+                    if mk:
+                        rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
+                    else:  # non tra i marcatori: gol, assist, rigori e presenze sconosciuti (None), non zero
+                        rows.append([pid, nome, r, c, None, 0, 0, None, None, 0, 0, 0, None, 0, 0, None, 0, eta])
                 if rows:
                     S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(rows, key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'football-data.org'
                     S['prof'] = prof
+                    S['marc_min'] = marc.get('_min')
             except Exception as e:
                 log('football-data.org rose non lette:', e)
     if marc and S.get('p_da') == 'API-Football':
@@ -360,6 +369,7 @@ def cognome_forme(nome, completo):
         out += [' '.join(c[i:]) for i in range(1, len(c)) if c[i - 1].lower() not in PARTICELLE]  # "David Cabal" -> "Cabal", non "Di Lorenzo" -> "Lorenzo"
         if c[0].lower() not in PARTICELLE:
             out.append(c[0])  # prima parte del cognome: "Kalulu Kyatengwa" -> "Kalulu"
+    out += [x.replace("'", '').replace('\u2019', '') for x in out if "'" in x or '\u2019' in x]  # N'Dicka anche come NDicka
     out += trattini(out)  # "Thuram-Ulien" -> Thuram, Ulien
     if '-' in out[0]:
         out.insert(0, out[0].split('-')[0])  # principale (anche per mostrarlo nelle card): Thuram, non Thuram-Ulien
@@ -379,7 +389,7 @@ fernando ricardo eduardo leonardo gustavo henrique arthur kenan dusan nikola luk
 
 
 def _k(x):
-    return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', x or '').encode('ascii', 'ignore').decode().lower()).strip()
+    return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', (x or '').translate(LETTERE)).encode('ascii', 'ignore').decode().lower()).strip()
 
 
 def nomi_propri(nomi, completo=True):
@@ -391,12 +401,24 @@ def nomi_propri(nomi, completo=True):
 PARTICELLE = {'de', 'di', 'da', 'del', 'della', 'van', 'von', 'der', 'den', 'dos', 'das', 'do', 'du', 'le', 'la', 'el', 'al', 'ben', 'mac', 'mc', 'st', 'ter', 'ten'}
 
 
-def alias_cognomi(nomi, completo, club=None):
+# nomi di football-data diversi da come li scrivono i giornali (per id del listone): nome mostrato e forme in più
+NOMI_FIX = {
+    10215433: ('Pio Esposito', ['Francesco Esposito']),
+    10156819: ('Vitinha', ['Vitor Oliveira']),
+    10011224: ('Carlos Augusto', []),
+    10212456: ('Oliver Provstgaard', ['Nielsen']),
+    10175839: ('Romano Floriani Mussolini', ['Floriani']),
+    10144909: ('Ardon Jashari', ['Jasari']),
+    10001839: ('Enrico Delprato', ['Del Prato']),
+}
+
+
+def alias_cognomi(nomi, completo, club=None, extra=None):
     """{nome: 'principale|alias|...'}. Un alias resta se non è un nome proprio (niente "David" per Juan David Cabal) e se
     nel suo club nessun altro ha la stessa forma. Tra club diversi può ripetersi ("Thuram" di Marcus all'Inter e di
     Khéphren Thuram-Ulien alla Juventus): lì decide il club nominato nel titolo, oppure nessuno."""
     club = club or {}
-    F = {n: cognome_forme(n, completo) for n in nomi}
+    F = {n: cognome_forme(n, completo) + [x for x in (extra or {}).get(n, []) if x] for n in nomi}
     conta = {}
     for n, f in F.items():
         for x in set(_k(y) for y in f):
@@ -475,7 +497,7 @@ def per_pagina(S, formazioni=None):
                 bon += -gs + cs.get(k, 0) + 3 * rigP
             fm = round(mv + bon / pres, 2)
         rows.append([pid, nome, ru, SIGLE.get(club, club[:3].upper()), pres, mv, fm, gol, 1 if rig_club.get(club, (0, None))[1] == pid else 0,
-                     ass, amm, esp, gs if ru == 'P' else 0, rigP if ru == 'P' else 0, rigS + rigM, cs.get(k, 0) if ru == 'P' else 0,
+                     ass, amm, esp, gs if ru == 'P' else 0, rigP if ru == 'P' else 0, None if rigS is None else rigS + (rigM or 0), cs.get(k, 0) if ru == 'P' else 0,
                      round(100 * tit / club_n[club]) if club_n.get(club) else 0, mi, tiri, eta])
         u5 = (S.get('u5') or {}).get(k) or []
         fo = None
@@ -488,7 +510,13 @@ def per_pagina(S, formazioni=None):
         if k in inf_all:
             X[k]['inj'] = inf_all[k]
     completo = S.get('p_da') == 'football-data.org'
-    CG = alias_cognomi([r[1] for r in rows], completo, {r[1]: r[3] for r in rows})
+    extra = {}
+    for r in rows:
+        fx = NOMI_FIX.get(r[0])
+        if fx and completo:
+            extra[fx[0]] = list(fx[1]) + [r[1]]
+            r[1] = fx[0]
+    CG = alias_cognomi([r[1] for r in rows], completo, {r[1]: r[3] for r in rows}, extra)
     for r in rows:
         r.append(CG[r[1]])
-    return {'cols': PCOLS, 'p': rows, 'x': X, 'np': sorted(nomi_propri([r[1] for r in rows], completo)), 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'base': base, 'agg': (S.get('agg') or '')[:10]}
+    return {'cols': PCOLS, 'p': rows, 'x': X, 'mm': S.get('marc_min') if base else None, 'np': sorted(nomi_propri([r[1] for r in rows], completo)), 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'base': base, 'agg': (S.get('agg') or '')[:10]}

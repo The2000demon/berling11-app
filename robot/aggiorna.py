@@ -24,6 +24,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import leghe  # noqa: E402  formazioni della lega da Leghe (solo con i segreti LEGHE_USER/LEGHE_PASS)
+import statistiche  # noqa: E402  statistiche vere + LETTERE per nrm
 import riepilogo  # noqa: E402  consigliata prima del via e riepilogo di fine giornata (Playwright, solo in quei due momenti)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -64,7 +65,7 @@ def get(url, timeout=25):
 
 def nrm(s):
     s = re.sub(r'[\u2018\u2019\u02bc`´]', ' ', s or '')  # apostrofo tipografico: "l’infortunio" come la pagina, non "linfortunio"
-    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    s = unicodedata.normalize('NFKD', s.translate(statistiche.LETTERE)).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
 
 
@@ -884,7 +885,7 @@ def rientro_fuori(titolo, listone_cogn, escl=()):
     clubs &= set(CLUBS)  # chi lo riprende deve essere un club di questa Serie A
     if len(clubs) != 1:
         return None
-    pulito = unicodedata.normalize('NFKD', titolo).encode('ascii', 'ignore').decode()
+    pulito = unicodedata.normalize('NFKD', titolo.translate(statistiche.LETTERE)).encode('ascii', 'ignore').decode()
     nomi = set()
     for rx in M_RIENTRO_NOME:
         for m in rx.finditer(pulito):

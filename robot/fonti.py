@@ -145,13 +145,26 @@ def fd_rose(fd, stag):
 
 
 def fd_marcatori(fd, stag):
-    """{(club, cognome normalizzato): {gol, ass, rig, pres, nome}} dei primi 100 marcatori."""
-    out = {}
-    for s in fd.get('/competitions/SA/scorers?season=%d&limit=100' % stag).get('scorers') or []:
+    """{(club, cognome normalizzato) e 'id:<id listone>': {gol, ass, rig, pres, nome}} dei marcatori. football-data
+    dà la classifica marcatori, non tutti i giocatori: chi non c'è ha gol e assist sconosciuti (non zero).
+    In più '_min': gol dell'ultimo dell'elenco quando l'elenco è pieno (chi manca ne ha al massimo tanti)."""
+    out, L, lim = {}, None, 0
+    for lim in (500, 100):
+        try:
+            L = fd.get('/competitions/SA/scorers?season=%d&limit=%d' % (stag, lim)).get('scorers') or []
+            break
+        except Exception:
+            if lim == 100:
+                raise
+    for s in L:
         p = s.get('player') or {}
-        out[(club_key((s.get('team') or {}).get('name')), cognome(p.get('name')))] = {
-            'nome': p.get('name'), 'gol': s.get('goals') or 0, 'ass': s.get('assists') or 0, 'rig': s.get('penalties') or 0,
-            'pres': s.get('playedMatches') or 0}
+        v = {'nome': p.get('name'), 'gol': s.get('goals') or 0, 'ass': s.get('assists') or 0, 'rig': s.get('penalties') or 0,
+             'pres': s.get('playedMatches') or 0}
+        out[(club_key((s.get('team') or {}).get('name')), cognome(p.get('name')))] = v
+        if p.get('id'):
+            out['id:%d' % (10_000_000 + int(p['id']))] = v
+    if L and len(L) >= lim:
+        out['_min'] = min(x.get('goals') or 0 for x in L)
     return out
 
 

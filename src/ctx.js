@@ -2,7 +2,7 @@
    Resta solo sul dispositivo (localStorage b11rosa = {nome, ids:[id giocatore]}). Niente leghe, niente dati di Fantacalcio.it. */
 const CTX=(()=>{
 const LS=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
-const nrm=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const nrm=s=>LAT(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const IC={};for(const k in CODE)IC[CODE[k]]=k;
 const S=DATA.seriea||{},C={};(S.cols||[]).forEach((c,i)=>C[c]=i);
 const X=S.x||{};
@@ -10,13 +10,17 @@ const clubOf=sq=>IC[sq]||String(sq||'').toLowerCase();
 /* motivi degli indisponibili (API in inglese) in parole semplici */
 const INJ=[[/suspend|red card|yellow card/i,'squalificato'],[/knee/i,'infortunio al ginocchio'],[/ankle/i,'infortunio alla caviglia'],[/hamstring|thigh|muscle|calf|groin/i,'problema muscolare'],[/illness|virus|flu/i,'malato'],[/knock|bruise/i,'botta'],[/injur/i,'infortunato'],[/inactive|coach|lack of fitness/i,'non convocato']];
 const injIt=r=>{for(const [re,t] of INJ)if(re.test(r||''))return t;return r?'indisponibile':''};
+/* gol/assist sconosciuti (football-data dà solo la classifica marcatori): per i calcoli una stima prudente dal ruolo e dalle
+   giornate giocate, mai sopra i gol dell'ultimo dell'elenco (S.mm); a schermo "—" (p.gk/p.ak false) */
+const GM=Math.max(0,(DATA.giornata||1)-1),EG={P:0,D:.04,C:.08,A:.2},EA={P:0,D:.05,C:.07,A:.07};
+const stima=(x,r,mm)=>{let v=Math.round(x[r]*GM*.6);if(mm!=null)v=Math.min(v,Math.max(0,mm-1));return v};
 const row2p=r=>{const g=k=>C[k]!=null?r[C[k]]:null;const id='s'+r[0];const x=X[String(r[0])]||{};const inj=x.inj;const why=inj?injIt(inj[1]):'';
   const pres=g('pv')||0;const stato=x.st||(S.base?'bal':'pan');const p=x.p!=null?x.p:S.base?50:5;
   const news=inj?(inj[0]==='out'?(why==='squalificato'?'Squalificato':'Fuori: '+why)+' (indisponibili annunciati).':'In dubbio: '+why+'.'):
     S.base?'':stato==='tit'?`Titolare di recente (${p}%).`:stato==='bal'?`A volte titolare di recente (${p}%).`:`Gioca poco di recente (${p}%).`;
   return{id,fid:r[0],nome:r[1],r:r[2],club:clubOf(r[3]),p,stato:inj&&inj[0]==='out'?(why==='squalificato'?'squal':'out'):stato,
-    mv:g('mv')||6,fm:g('fm')||6,xfm:g('fm')||6,rig:g('rig')||0,g:g('gol')||0,a:g('ass')||0,amm:g('amm')||0,esp:g('esp')||0,gs:g('gs')||0,rp:g('rp')||0,cs:g('cs')||0,
-    pg:pres,pres,min:g('min')||0,xg:g('gol')||0,xa:g('ass')||0,tit:g('tit')||0,ult5:x.ult5||'',voti5:x.voti5||'',news}};
+    mv:g('mv')||6,fm:g('fm')||6,xfm:g('fm')||6,rig:g('rig')||0,gk:g('gol')!=null,ak:g('ass')!=null,g:g('gol')!=null?g('gol'):stima(EG,r[2],S.mm),a:g('ass')!=null?g('ass'):stima(EA,r[2],S.mm),amm:g('amm')||0,esp:g('esp')||0,gs:g('gs')||0,rp:g('rp')||0,cs:g('cs')||0,
+    pg:pres,pres,min:g('min')||0,xg:g('gol')!=null?g('gol'):stima(EG,r[2],S.mm),xa:g('ass')!=null?g('ass'):stima(EA,r[2],S.mm),tit:g('tit')||0,ult5:x.ult5||'',voti5:x.voti5||'',news,cerca:nrm(r[1]+' '+String(g('cg')||'').replace(/\|/g,' '))}};
 const ALL=(S.p||[]).map(row2p);const byFid={};ALL.forEach(p=>byFid[p.fid]=p);
 /* prezzo stimato (crediti, base 500 per rosa): nostro, dal rendimento in stagione. Percentile nel ruolo al cubo, così pochi big costano tanto e i più vanno a 1-5. */
 {const MAXQ={P:26,D:32,C:45,A:60};const sc=p=>p.g+.5*p.a+Math.max(0,p.fm-6)*2*Math.min(1,p.pres/8)+p.tit/25+(p.rig?1:0);
@@ -47,7 +51,7 @@ function rosaPicker(){
   const RN={P:'Portieri',D:'Difensori',C:'Centrocampisti',A:'Attaccanti'};const NEED={P:3,D:8,C:8,A:6};
   const cnt=r=>[...sel].filter(f=>CTX.byFid[f].r===r).length;
   const ok=()=>cnt('P')>=1&&sel.size>=11;
-  const list=()=>{const n=CTX.nrm(q);let L=CTX.all.filter(p=>(!ru||p.r===ru)&&(!club||p.club===club)&&(!n||CTX.nrm(p.nome).includes(n)));
+  const list=()=>{const n=CTX.nrm(q);let L=CTX.all.filter(p=>(!ru||p.r===ru)&&(!club||p.club===club)&&(!n||(p.cerca||CTX.nrm(p.nome)).includes(n)));
     L.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||(b.pres-a.pres)||a.nome.localeCompare(b.nome));const tot=L.length;L=L.slice(0,40);
     return (L.length?`<div class="rpl">${L.map(p=>`<button type="button" class="rpi" data-rp="${p.fid}" aria-pressed="${sel.has(p.fid)}"><span class="rl r${p.r}">${p.r}</span><span class="rpn">${esc(p.nome)}</span><span class="rpc">${crest(p.club)}</span></button>`).join('')}</div>`:'<p class="note">Nessun giocatore trovato.</p>')+(tot>L.length?`<p class="note">Altri ${tot-L.length}: scrivi il nome o scegli il club.</p>`:'')};
   const mineH=()=>sel.size?`<div class="rpm">${['P','D','C','A'].map(r=>[...sel].map(f=>CTX.byFid[f]).filter(p=>p.r===r).map(p=>`<button type="button" class="chip on" data-rp="${p.fid}" aria-label="Togli ${esc(p.nome)}"><span class="rl r${p.r}">${p.r}</span> ${esc(p.nome)} ✕</button>`).join('')).join('')}</div>`:'<p class="note">Tocca i giocatori qui sotto per aggiungerli.</p>';

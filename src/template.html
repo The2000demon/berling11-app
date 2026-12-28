@@ -398,13 +398,14 @@ function fcr(n,big){if(!n)return'';const S=((DATA.lega||{}).stemmi||{})[n];const
   const ini=(w.length>1?w[0][0]+w[1][0]:(w[0]||n).slice(0,2)).toUpperCase();let h=((DATA.lega||{}).squadre||[]).findIndex(s=>s.nome===n);if(h<0){h=0;for(const c of String(n))h=(h*31+c.charCodeAt(0))>>>0}
   const C=['#4f7fd9','#d9663f','#3a9c6e','#c89b2c','#8f5cc9','#c94b6d','#2f97a8','#6d7f3a','#b8642a','#5a6bbf'][h%10];
   return `<svg class="fcr" width="${z}" height="${z}" viewBox="0 0 20 22" aria-hidden="true"><path d="M10 1 L19 4 V11 C19 16.5 15 20 10 21 C5 20 1 16.5 1 11 V4 Z" fill="${C}"/><text x="10" y="14.2" text-anchor="middle" font-family="Barlow Condensed,Barlow,sans-serif" font-weight="800" font-size="${ini.length>1?9:10.5}" fill="#fff">${esc(ini)}</text></svg>`}
+const LAT=s=>String(s||'').replace(/[øØıłŁđĐðÐæÆœŒßþÞ]/g,c=>({ø:'o',Ø:'O',ı:'i',ł:'l',Ł:'L',đ:'d',Đ:'D',ð:'d',Ð:'D',æ:'ae',Æ:'Ae',œ:'oe',Œ:'Oe',ß:'ss',þ:'th',Þ:'Th'})[c]);/* lettere che NFD non scompone (Højlund, Yıldız): come LETTERE del robot */
 /*CTX*/
 const P=DATA.giocatori, byId=Object.fromEntries(P.map(p=>[p.id,p]));
 if(!P.length)break APP;
 const SV=DATA.svincolati||[];
 /* rigoristi dalle statistiche pubbliche: in ogni club è rigorista chi ha tirato più rigori in stagione (almeno 2, senza pari).
    Se la fonte non dà i rigori tirati, si usano quelli segnati. Si aggiorna da solo con le statistiche. */
-const rgN=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const rgN=s=>LAT(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const RIGK=(()=>{const S=DATA.seriea||{},C=S.cols||[],ix=k=>C.indexOf(k),IC={};for(const k in CODE)IC[CODE[k]]=k;
   const t=x=>{const a=ix('rigt')>=0?x[ix('rigt')]:null;return (a!=null?a:x[ix('rig')])||0};const club={};
   (S.p||[]).forEach(x=>{const c=IC[x[ix('sq')]]||'';(club[c]=club[c]||[]).push({nome:x[ix('nome')],t:t(x)})});const out=new Set();
@@ -420,7 +421,7 @@ const day=iso=>{const d=new Date(iso);return d.toLocaleDateString('it-IT',{weekd
 const PRIOR={P:[0,0],D:[.05,.06],C:[.12,.1],A:[.35,.1]};
 function rec(p){if(!p.ult5)return null;const w=p.ult5.split(' ').filter(x=>x[0]!=='S'||x==='S4');if(w.length<2)return null;let st=0,mn=0,pl=0;
   for(const x of w){if(x[0]==='T'){st++;mn+=+x.slice(1);pl++}else if(x[0]==='E'){mn+=+x.slice(1);pl++}}return{n:w.length,st,mn,pl,avg:pl?mn/pl:0,tit:st/w.length,share:mn/(90*w.length)}}
-const vv=p=>(p.voti5||'').split(' ').map(x=>x==='-'?null:x.split('/').map(y=>+y.replace(',','.')));
+const vv=p=>(p.voti5||'').split(' ').filter(Boolean).map(x=>x==='-'?null:x.split('/').map(y=>+y.replace(',','.')));
 const form=p=>{const v=vv(p).filter(Boolean);return v.length?{n:v.length,mv:v.reduce((s,x)=>s+x[0],0)/v.length,fv:v.reduce((s,x)=>s+x[1],0)/v.length}:null};
 const ult=p=>{const V=vv(p);return (p.ult5||'').split(' ').map((x,i)=>{const v=V[i];const mi=x[0]==='T'?x.slice(1)+"'":x[0]==='E'?'+'+x.slice(1)+"'":x==='S2'?'inf':'—';
   return `<i class="u u${x[0]}" title="${x[0]==='T'?'titolare':x[0]==='E'?'entrato':x==='S2'?'infortunato':'non entrato'}${v?' · rating '+fmt(v[0])+', punti '+fmt(v[1]):(x[0]==='T'||x[0]==='E')?' · senza rating':''}"><b>${v?fmt(v[0]):(x[0]==='T'||x[0]==='E')?'s.v.':'&nbsp;'}</b><small>${mi}</small></i>`}).join('')};
@@ -464,7 +465,7 @@ const N_CALM=/\b(non preoccup\w*|nulla di grave|niente di grave|ottimismo|vuole 
 const N_MASK=/\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|fabrizio romano|non e in dubbio)\b/g;/* frasi con parole chiave che non dicono che il giocatore è fuori ("ko col Torino") */
 const N_SEP=/[,:;!?|]|\.\s|\s[-–]\s/,N_QUOTE=/"[^"]*"|“[^”]*”|«[^»]*»/g;
 /* come nrm del robot: tiene anche le cifre ("rientra a 2 febbraio") */
-const nrmN=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const nrmN=s=>LAT(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const N_SQ=/\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese|italia) (ko|k o)\b/g;/* "Lazio ko" = sconfitta della squadra, non un infortunio */
 function newsMatch(t){t=t.replace(N_SQ,(m,a,b)=>a+' '+'x'.repeat(b.length)).replace(N_MASK,m=>'x'.repeat(m.length));const neg=[...t.matchAll(N_NEG)].map(m=>[m.index,m.index+m[0].length]);const M=neg.map(x=>[x[0],'neg']);
   for(const [rx,k] of [[N_OK,'ok'],[N_OUT,'out'],[N_DUB,'dub'],[N_CALM,'calm']])for(const m of t.matchAll(rx))if(!neg.some(([a,b])=>a<=m.index&&m.index<b))M.push([m.index,k]);return M}
@@ -750,7 +751,7 @@ function lstRows(){if(LSTR)return LSTR;const S=DATA.seriea||{};const C=S.cols||[
   /* colpi di mercato (robot: voci "auto" con fid; a mano: solo le ufficiali) */
   const MV={};for(const x of RMOK)if(['ufficiale','trattativa','rientro'].includes(x.stato)&&x.verso&&!['resta','rinnovo'].includes(x.verso)){const k=x.fid!=null?'f'+x.fid:nrm(surnameOf(String(x.chi||'')))+'|'+(x.club||'');MV[k]=x}
   return LSTR=(S.p||[]).map(x=>{const o={fid:x[0],nome:x[1],r:x[2],club:IC[x[3]]||''};C.forEach((k,i)=>{if(i>3)o[k]=x[i]});
-    o.rigt=o.rigt||0;o.rig=o.rig?'sì':'';const me=mk[o.fid],sv=!me&&svk[o.fid];o.own=me?'mine':'';o.sv=sv&&sv.id;o.pid=me&&me.id;o.qa=(me||sv||{}).qa||1;
+    if(o.rigt==null&&o.gol!=null)o.rigt=0;o.rig=o.rig?'sì':'';const me=mk[o.fid],sv=!me&&svk[o.fid];o.own=me?'mine':'';o.sv=sv&&sv.id;o.pid=me&&me.id;o.qa=(me||sv||{}).qa||1;
     o.ev=me?myVal(me):sv?sv.ev:fvD(o.r,o.club,o.fid,null,o.nome).g;
     o.nf=me?newsFlag(me):sv?newsFlag(sv):null;o.mv_=MV['f'+o.fid]||MV[nrm(surnameOf(o.nome))+'|'+o.club]||null;if(o.mv_&&o.mv_.verso===o.club)o.mv_=null;return o})}
 /* etichette accanto al nome: infortunio/squalifica dalle notizie, trasferimento */
@@ -760,11 +761,11 @@ function lstTags(o){let s=isRig(o.nome,o.club)?'<span class="tag rig">RIG</span>
 function lstCols(){return LSC.filter(([k])=>!(DATA.seriea&&DATA.seriea.base&&['fm','mv','tit','pv','gs','rp','amm','esp'].includes(k))).filter(([k])=>LST.r==='P'?!['gol','ass','rig'].includes(k):!['gs','rp'].includes(k))}
 function lstTable(){const q=nrm(LST.q);const G=Math.max(1,(DATA.giornata||15)-1),minPv=Math.max(3,Math.round(G/3));
   const worst={};P.forEach(p=>{const v=myVal(p);if(worst[p.r]==null||v<worst[p.r])worst[p.r]=v});const lib=LST.own==='liberi';
-  let L=lstRows().filter(o=>(!LST.r||o.r===LST.r)&&(!LST.sq||o.club===LST.sq)&&(!q||nrm(o.nome).includes(q))&&(!LST.own||(lib?!o.own:o.own==='mine')));
+  let L=lstRows().filter(o=>(!LST.r||o.r===LST.r)&&(!LST.sq||o.club===LST.sq)&&(!q||nrm(o.nome+' '+String(o.cg||'').replace(/\|/g,' ')).includes(q))&&(!LST.own||(lib?!o.own:o.own==='mine')));
   const k=LST.sort,d=LST.dir,few=o=>(k==='mv'||k==='fm')&&(o.pv||0)<minPv;
   L.sort((a,b)=>few(a)-few(b)||(k==='nome'?a.nome.localeCompare(b.nome):(a[k]||0)-(b[k]||0))*d||(b.qa||0)-(a.qa||0)||a.nome.localeCompare(b.nome));
   const cols=lstCols();const n=L.length,V=L.slice(0,LST.n);
-  const val=(o,k)=>k==='ev'?fmt(o.ev)+(lib&&worst[o.r]!=null?`<small class="${o.ev>=worst[o.r]?'up':'dn'}">${(o.ev>=worst[o.r]?'+':'')+fmt(o.ev-worst[o.r])}</small>`:''):k==='qa'?o.qa:k==='rig'?(o.rig?'RIG':''):k==='mv'||k==='fm'?(o.pv?`<span${o.pv<minPv?' class="note"':''}>${fmt(o[k])}</span>`:''):k==='gs'?(o.pv?o.gs:''):(o[k]||'');
+  const val=(o,k)=>k==='ev'?fmt(o.ev)+(lib&&worst[o.r]!=null?`<small class="${o.ev>=worst[o.r]?'up':'dn'}">${(o.ev>=worst[o.r]?'+':'')+fmt(o.ev-worst[o.r])}</small>`:''):k==='qa'?o.qa:k==='rig'?(o.rig?'RIG':''):k==='mv'||k==='fm'?(o.pv?`<span${o.pv<minPv?' class="note"':''}>${fmt(o[k])}</span>`:''):k==='gs'?(o.pv?o.gs:''):o[k]==null&&['gol','ass','pv'].includes(k)?'—':(o[k]||'');
   const arrow=kk=>LST.sort===kk?(LST.dir<0?' ▾':' ▴'):'';
   const th=([kk,l,t])=>`<th class="r"><button type="button" data-lsort="${kk}" title="${esc(t)}" aria-sort="${LST.sort===kk?(LST.dir<0?'descending':'ascending'):'none'}">${l}${arrow(kk)}</button></th>`;
   const tap=o=>o.pid?` data-pid="${esc(o.pid)}" role="button" tabindex="0"`:o.sv?` data-sv="${esc(o.sv)}" role="button" tabindex="0"`:'';
@@ -829,7 +830,7 @@ function static_(){
    const NO=[...P].map(p=>({p,rm:RMp(p.id),k:unav(p)?0:p.stato==='dub'||risk(p)?1:p.stato==='bal'?2:RMp(p.id).length?3:5})).filter(o=>o.k<5).sort((a,b)=>a.k-b.k||a.p.p-b.p.p);
    document.getElementById('news').innerHTML=NO.map(({p,rm})=>`<div class="ni">${face(p,'')}<div><b>${esc(p.nome)}</b> ${crest(p.club)}<p>${esc(nline(p,rm))}</p></div></div>`).join('')||'<p class="note">Nessuna novità sui tuoi giocatori.</p>'}
   document.getElementById('tab').innerHTML='<thead><tr><th>Ruolo</th><th>Giocatore</th><th>Prossime 5</th><th class="r">Prob.</th><th class="r">Gol</th><th class="r">Assist</th><th class="r">Segna</th><th class="r">Bonus</th><th>Ultime 5</th><th class="r">Forma</th><th class="r">MP</th><th class="r">Rig.</th><th class="r">Atteso</th></tr></thead><tbody>'+
-   [...P].sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||b.ev-a.ev).map(p=>`<tr data-id="${esc(p.id)}"><td><span class="rl r${p.r}">${p.r}</span></td><td>${esc(p.nome)}</td><td>${oppChips(p.club)}</td><td class="r">${unav(p)?statoTag(p):pp(p)+(risk(p)?' '+statoTag(p):'')}</td><td class="r">${p.g}</td><td class="r">${p.a}</td><td class="r">${p.r==='P'?'—':pc(p.pg)}</td><td class="r">${pc(p.pb)}</td><td class="uu">${ult(p)}</td><td class="r">${(F=>F?`<b style="color:${fcol(F.fv)}">${fmt(F.fv)}</b>`:'—')(form(p))}</td><td class="r">${STBASE?'—':fmt(p.fm)}</td><td class="r">${p.rig?'RIG':'—'}</td><td class="r"><b>${fmt(p.ev)}</b></td></tr>`).join('')+'</tbody>';
+   [...P].sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||b.ev-a.ev).map(p=>`<tr data-id="${esc(p.id)}"><td><span class="rl r${p.r}">${p.r}</span></td><td>${esc(p.nome)}</td><td>${oppChips(p.club)}</td><td class="r">${unav(p)?statoTag(p):pp(p)+(risk(p)?' '+statoTag(p):'')}</td><td class="r">${p.gk===false?'—':p.g}</td><td class="r">${p.ak===false?'—':p.a}</td><td class="r">${p.r==='P'?'—':pc(p.pg)}</td><td class="r">${pc(p.pb)}</td><td class="uu">${ult(p)}</td><td class="r">${(F=>F?`<b style="color:${fcol(F.fv)}">${fmt(F.fv)}</b>`:'—')(form(p))}</td><td class="r">${STBASE?'—':fmt(p.fm)}</td><td class="r">${p.rig?'RIG':'—'}</td><td class="r"><b>${fmt(p.ev)}</b></td></tr>`).join('')+'</tbody>';
   market();
   const d=new Date(DATA.aggiornato);
   /* dato vecchio: lo dico invece di mostrarlo come attuale */
@@ -863,7 +864,7 @@ function sheetX(fid){const s=SV.find(x=>String(x.fid)===String(fid)||String(x.id
 function sheet(id,isSv){const p=isSv?SV.find(s=>s.id===id):byId[id];if(!p)return;const d=document.getElementById('dlg');const oi=isSv?null:rank(p.opp);
   const sub=isSv?`${esc(p.club[0].toUpperCase()+p.club.slice(1))} · prezzo stimato ${p.qa}`:`${p.home?'In casa contro':'In trasferta a'} ${esc(CODE[p.opp])} (${oi+1}ª in classifica) · ${esc(day(p.m.ko))}`;
   d.innerHTML=`<div class="dh">${face(p,'c')}<div style="padding-bottom:14px"><span class="rl r${p.r}">${p.r}</span> ${crest(p.club)}<h3>${esc(p.nome)}</h3><div>${sub}</div></div><button class="x" aria-label="Chiudi">×</button></div>
-  <div class="db"><div class="stats"><div><b>${pp(p)}</b><span>prob.</span></div><div><b>${fmt(isSv?p.ev:myVal(p))}</b><span>punti a giornata</span></div><div><b>${fmt(p.v)}</b><span>punti attesi se gioca</span></div><div><b>${p.r==='P'?'—':pc(p.pg)}</b><span>segna</span></div><div><b>${pc(p.pb)}</b><span>${p.r==='P'?'porta imbattuta':'gol o assist'}</span></div><div><b>${p.g}</b><span>gol</span></div><div><b>${p.a}</b><span>assist</span></div><div><b>${STBASE?'—':fmt(p.fm)}</b><span>media punti</span></div></div>
+  <div class="db"><div class="stats"><div><b>${pp(p)}</b><span>prob.</span></div><div><b>${fmt(isSv?p.ev:myVal(p))}</b><span>punti a giornata</span></div><div><b>${fmt(p.v)}</b><span>punti attesi se gioca</span></div><div><b>${p.r==='P'?'—':pc(p.pg)}</b><span>segna</span></div><div><b>${pc(p.pb)}</b><span>${p.r==='P'?'porta imbattuta':'gol o assist'}</span></div><div><b>${p.gk===false?'—':p.g}</b><span>gol</span></div><div><b>${p.ak===false?'—':p.a}</b><span>assist</span></div><div><b>${STBASE?'—':fmt(p.fm)}</b><span>media punti</span></div></div>
   ${p.ult5?`<p class="uu"><b>Ultime 5 giornate:</b> ${ult(p)}${(F=>F?` <span class="note">rating ${fmt(F.mv)}, punti ${fmt(F.fv)}</span>`:'')(form(p))}</p>`:''}
   ${profilo(p.fid,p.nome,p.club,p.r,false)}<p class="uu"><b>Prossime partite:</b> ${oppChips(p.club)}</p><p>${esc(String(p.news||'').replace(/\s*\(\d+%\)/,''))}</p>${p.rig?'<p class="note">Tira i rigori. Prezzo stimato '+p.qa+'.</p>':`<p class="note">Prezzo stimato ${p.qa}.</p>`}
   ${isSv||fLocked()?'':`<button class="act" data-swap="${esc(p.id)}">Scambia</button>`}</div>`;
@@ -1055,7 +1056,7 @@ let CRSEL=null;document.addEventListener('click',e=>{const b=e.target.closest('[
     if(d.aggiornato)DATA.agg=d.aggiornato;if(d.feed&&!feedTimer&&typeof FEED!=='undefined'){const R=d.feed;for(const k in FEED)delete FEED[k];Object.assign(FEED,R.fp||{});FEEDEV=R.eventi||[];const rr=Object.assign({},R.risultati||{});Object.assign(rr,d.risultati||{});DATA.risultati=rr;}if(typeof applyFeed==='function')applyFeed();if(!sel)draw()},()=>{})}catch(e){}})();
 /* Live diretto: solo nell'app desktop installata, con accesso completo. Legge ESPN dal PC ogni minuto. */
 const FEED={};let FEEDEV=[];const FSEEN=new Set();const FLAST={};const FBIG=['golFatto','rigoreSegnato','rigoreSbagliato','rigoreAssegnato','autogol','espulso','infortunio'];const FDONE=new Set();let feedState='',feedDesk=null,feedTimer=null;
-function nrm(s){return(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim()}
+function nrm(s){return LAT(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim()}
 const surn=n=>{const m=n.match(/^(.*?)\s+([A-Z][a-z]{0,2})\.$/);return m?{s:nrm(m[1]),i:nrm(m[2])}:{s:nrm(n),i:''}};
 const FPOOL=(()=>{const o=[];P.forEach(p=>o.push({key:p.id,n:p.nome,club:p.club,r:p.r,mine:true}));return o})();
 function fMatch(disp,club){const d=' '+nrm(disp)+' ';const c=FPOOL.filter(x=>x.club===club);const h=c.filter(x=>{const s=surn(x.n);return s.s&&d.includes(' '+s.s+' ')&&(!s.i||d.trim().startsWith(s.i))});return h[0]||null}
