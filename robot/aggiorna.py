@@ -921,13 +921,22 @@ def nome_completo_coerente(titolo, nome, cn):
     È un altro giocatore se nel titolo il cognome è preceduto da un nome proprio diverso da quello del listone
     ("Luiz Henrique", "Roberto Fernandez") o se la forma è seguita da un'altra parola maiuscola che non è un club e
     nel listone non c'è ("Gabriel Sara": lì Gabriel è il nome proprio)."""
+    import statistiche
     nn = nrm(nome).split()
     cn = cn or nrm(surname(nome))
     k = len(cn.split())
+    NP, EX = nomi_propri(), nc_escl()
+    if cn.split()[0] in statistiche.PARTICELLE:  # "il rinnovo di Lorenzo Insigne" non parla di Di Lorenzo
+        for pz in re.split(r'[,:;|–—!?"«»()\-]', titolo):
+            w = re.findall(r"[^\W\d_]+", pz)
+            n = [nrm(x) for x in w]
+            for i in range(len(n) - k + 1):
+                if ' '.join(n[i:i + k]) == cn and w[i][:1].islower() and i + k < len(w) and w[i + k][:1].isupper() and len(w[i + k]) > 2 and n[i + k] not in EX:
+                    return False
     pos = next((i for i in range(len(nn) - k + 1) if ' '.join(nn[i:i + k]) == cn), None)
     if pos is None or pos == 0:
         return True  # forma senza nome proprio davanti nel listone (nome d'arte, una parola): niente da confrontare
-    NP, EX = nomi_propri(), nc_escl()
+    stesso = lambda a: a in nn or any(len(min(a, b, key=len)) >= 4 and (a.startswith(b) or b.startswith(a)) for b in nn[:pos])  # Rafa = Rafael
     for pz in re.split(r'[,:;|–—!?"«»()\-]', titolo):
         w = re.findall(r"[^\W\d_]+", pz)
         n = [nrm(x) for x in w]
@@ -941,7 +950,7 @@ def nome_completo_coerente(titolo, nome, cn):
             # parola maiuscola che fa da nome proprio: un nome noto; altrimenti, se il titolo non è tutto maiuscole, ogni parola
             # maiuscola tranne le parole tipiche di inizio titolo ("Calciomercato", "Ufficiale"), che sono maiuscole comunque
             nome_p = lambda x: (w[x][:1].isupper() and len(w[x]) > 2 and n[x] not in EX and (n[x] in NP or (not tm and (x > 0 or n[x] not in INIZIO))))
-            if i > 0 and nome_p(i - 1) and n[i - 1] not in nn:
+            if i > 0 and nome_p(i - 1) and not stesso(n[i - 1]):
                 return False  # "Luiz Henrique" non è Luis Henrique, "Roberto Fernandez" non è Enzo Fernandez
             j = i + k
             if j < len(n) and k == 1 and cn in NP and pos + k == len(nn) and nome_p(j) and n[j] not in nn and n[j] not in seriea_cognomi():
@@ -975,7 +984,7 @@ fantacalcio intanto anche solo ora oggi domani ieri occhio attenzione tegola sto
 sorpresa doppio gol rigore premio pagelle voti probabili formazione formazioni news ultime ultimora breaking incredibile dalla dalle
 dagli dal per con senza tra fra niente nessun anche ancora sempre altro altra pista trattativa accordo offerta rinnovo addio
 ritorno rientro squalifica squalificato lesione problema problemi pronto pronta assalto sfida vertice summit spunta piace vuole
-scatto sprint dietrofront frenata stallo''' .split())
+scatto sprint dietrofront frenata stallo riecco bomber mister talento gioiello''' .split())
 
 
 def nc_escl():
@@ -1052,9 +1061,11 @@ def mercato_assegna(titolo, rows, escl=()):
             if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc and cn not in GIORNALISTI and cn not in escl:
                 if r[0] not in per_r or len(cn) > len(per_r[r[0]][0]):
                     per_r[r[0]] = (cn, r)
+    trovate = {cn for cn, _ in per_r.values()}
     hit = {}
     for cn, r in per_r.values():
-        hit.setdefault(cn, []).append(r)
+        if not any(c2 != cn and ' ' + cn + ' ' in ' ' + c2 + ' ' for c2 in trovate):  # "Sebastiano Esposito" assorbe "Esposito" di Pio
+            hit.setdefault(cn, []).append(r)
     if len(hit) != 1:
         return None
     (cn, rs), = hit.items()
@@ -1984,7 +1995,7 @@ def main_stat():
         lp_ = os.path.join(SRC, 'data', 'seriea_giocatori.json')
         vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
         nuovo_l = statistiche.per_pagina(S, form)
-        nuovo_l['nx'], nuovo_l['ni'] = sorted(nc_escl()), sorted(INIZIO)  # la pagina controlla i nomi propri come il robot
+        nuovo_l['nx'], nuovo_l['ni'], nuovo_l['pa'] = sorted(nc_escl()), sorted(INIZIO), sorted(statistiche.PARTICELLE)  # la pagina controlla i nomi propri come il robot
         listone_cambiato = {k: nuovo_l.get(k) for k in ('p', 'x')} != {k: vecchio.get(k) for k in ('p', 'x')}
         if listone_cambiato and not PROVA:
             json.dump(nuovo_l, open(lp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
