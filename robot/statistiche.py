@@ -283,14 +283,16 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
         except Exception as e:
             log('football-data.org marcatori non letti:', e)
         # senza API-Football: rose da football-data.org, con gol/assist/rigori dei marcatori
-        if S.get('p_da') != 'API-Football' and (not S.get('p') or S.get('marc_v') != 2 or time.time() - S.get('t_gioc', 0) > 12 * 3600):
+        if S.get('p_da') != 'API-Football' and (not S.get('p') or S.get('marc_v') != 3 or time.time() - S.get('t_gioc', 0) > 12 * 3600):
             try:
                 R = fonti.fd_rose(fd, stag)
                 rows, prof = [], {}
                 for pid, (i_, nome, r, c, eta, *pr) in R.items():
                     if any(pr):
                         prof[str(pid)] = pr  # [nascita, posizione, nazionalità] per il profilo (profili.py)
-                    mk = marc.get('id:%d' % pid) or marc.get((c, fonti.cognome(nome)))
+                    per_id = any(isinstance(k, str) and k.startswith('id:') for k in marc)
+                    # per id; per cognome solo se la fonte non dà gli id (Josep Martinez non prende i gol di Lautaro Martínez)
+                    mk = marc.get('id:%d' % pid) if per_id else marc.get((c, fonti.cognome(nome)))
                     if mk:
                         rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
                     else:  # non tra i marcatori: se l'elenco è completo (non pieno) 0 gol; assist e presenze sconosciuti (None)
@@ -299,7 +301,7 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
                 if rows:
                     S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(rows, key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'football-data.org'
                     S['prof'] = prof
-                    S['marc_min'], S['marc_v'] = marc.get('_min'), 2  # marc_v: cambia quando cambia come si leggono i marcatori
+                    S['marc_min'], S['marc_v'] = marc.get('_min'), 3  # marc_v: cambia quando cambia come si leggono i marcatori
             except Exception as e:
                 log('football-data.org rose non lette:', e)
     if marc and S.get('p_da') == 'API-Football':
