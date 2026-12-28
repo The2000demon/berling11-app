@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T07:56:10+01:00",
+ "aggiornato": "2026-12-28T08:09:57+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12770,9 +12770,9 @@
   },
   "wesley|roma": {
    "k": "ok",
-   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
-   "s": "Il Messaggero",
-   "d": "2026-12-27T15:43+00:00",
+   "t": "AS ROMA NEWS h24: oggi inizia il calciomercato, fari puntati su Gittens e Garnacho. Wesley recupera per il Frosinone.",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-28T06:50+00:00",
    "f": [
     [
      "RomaToday",
@@ -12781,9 +12781,13 @@
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Roma Giallorossa",
+     "AS ROMA NEWS h24: oggi inizia il calciomercato, fari puntati su Gittens e Garnacho. Wesley recupera "
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "ok"
   }
  },
