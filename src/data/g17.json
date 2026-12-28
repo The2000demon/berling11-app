@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T08:09:57+01:00",
+ "aggiornato": "2026-12-28T08:23:45+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12389,9 +12389,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
-   "s": "LaViola.it",
-   "d": "2026-12-27T16:12+00:00",
+   "t": "Goncalves si ferma per infortunio: i tempi di recupero",
+   "s": "Fantamagazine",
+   "d": "2026-12-27T14:14+00:00",
    "f": [
     [
      "FantaMaster",
@@ -12769,26 +12769,26 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "ok",
-   "t": "AS ROMA NEWS h24: oggi inizia il calciomercato, fari puntati su Gittens e Garnacho. Wesley recupera per il Frosinone.",
-   "s": "Roma Giallorossa",
-   "d": "2026-12-28T06:50+00:00",
+   "k": "dub",
+   "t": "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio",
+   "s": "Voce Giallorossa",
+   "d": "2026-12-28T07:16+00:00",
    "f": [
     [
-     "RomaToday",
-     "As Roma, si svuota l'infermeria. Quando rientrano Wesley, Mancini, Pellegrini e Molina"
+     "Espressione24",
+     "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "TUTTOmercatoWEB",
+     "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
     ],
     [
-     "Roma Giallorossa",
-     "AS ROMA NEWS h24: oggi inizia il calciomercato, fari puntati su Gittens e Garnacho. Wesley recupera "
+     "Voce Giallorossa",
+     "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
     ]
    ],
    "nf": 3,
-   "k0": "ok"
+   "k0": "dub"
   }
  },
  "ko_prec": {
