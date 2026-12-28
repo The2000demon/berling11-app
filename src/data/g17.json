@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T15:03:55+01:00",
+ "aggiornato": "2026-12-28T15:17:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12399,36 +12399,36 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni",
-   "s": "Tuttocampo",
-   "d": "2026-12-28T13:49+00:00",
+   "t": "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di recupero",
+   "s": "Virgilio",
+   "d": "2026-12-28T14:09+00:00",
    "f": [
     [
-     "Nonsolocalcio",
+     "Isola online 24",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "vetrina tv",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Notizie.it",
-     "Inter, Dimarco ha un risentimento: salta Sassuolo e Lazio"
+     "SetteCalcio",
+     "Inter, infortunio Dimarco: diagnosi e partite a rischio"
     ],
     [
-     "Goal.com",
-     "Brutte notizie per l’Inter, risentimento all’adduttore per Dimarco: quante partite salta e chi può s"
+     "Dalla Platea",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "InfoOggi",
-     "Dimarco, risentimento all'adduttore: l'Inter valuta le condizioni del difensore"
+     "Lazionews.eu",
+     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
     ],
     [
-     "Tuttocampo",
-     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
+     "Virgilio",
+     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -12533,9 +12533,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
-   "s": "LaViola.it",
-   "d": "2026-12-27T16:12+00:00",
+   "t": "Dal Viola Park, Mastantuono ok. Per Gonçalves seduta a parte",
+   "s": "Firenze Viola",
+   "d": "2026-12-28T14:00+00:00",
    "f": [
     [
      "FantaMaster",
@@ -12548,9 +12548,13 @@
     [
      "LaViola.it",
      "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park"
+    ],
+    [
+     "Firenze Viola",
+     "Dal Viola Park, Mastantuono ok. Per Gonçalves seduta a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "hermoso|roma": {
@@ -12628,36 +12632,36 @@
   },
   "mancini|roma": {
    "k": "dub",
-   "t": "Gasp ritrova Wesley e Pellegrini. A parte Mancini",
-   "s": "LaRoma24",
-   "d": "2026-12-28T07:35+00:00",
+   "t": "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte",
+   "s": "Siamo la Roma",
+   "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 5,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12712,22 +12716,38 @@
    "k0": "out"
   },
   "molina|roma": {
-   "k": "out",
-   "t": "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina tra Venezia e Milan",
-   "s": "Roma Giallorossa",
-   "d": "2026-12-28T06:21+00:00",
+   "k": "dub",
+   "t": "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte",
+   "s": "Siamo la Roma",
+   "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
      "Roma Giallorossa",
-     "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina "
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 4,
+   "k0": "dub"
   },
   "moreira|milan": {
    "k": "dub",
