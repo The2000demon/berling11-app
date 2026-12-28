@@ -1021,7 +1021,7 @@ def nome_coerente(titolo, nome, serve_nome=False, cn=None):
     return not serve_nome
 
 
-def altro_nome_intero(titolo, nome):
+def altro_nome_intero(titolo, nome, escl=()):
     """Il titolo nomina per intero (nome proprio noto + cognome maiuscolo) un'altra persona oltre al giocatore?"""
     NP, EX, nn = nomi_propri(), nc_escl(), set(nrm(nome).split())
     for pz in re.split(r'[,:;|–—!?"«»()\-]', titolo):
@@ -1029,7 +1029,7 @@ def altro_nome_intero(titolo, nome):
         n = [nrm(x) for x in w]
         for i in range(len(w) - 1):
             if (n[i] in NP and n[i] not in nn and w[i][:1].isupper() and w[i + 1][:1].isupper() and len(w[i + 1]) > 2
-                    and n[i + 1] not in nn and n[i + 1] not in EX and n[i + 1] not in NP):
+                    and n[i + 1] not in nn and n[i + 1] not in EX and n[i + 1] not in NP and n[i + 1] not in escl):
                 return True
     return False
 
@@ -1096,7 +1096,7 @@ def mercato_assegna(titolo, rows, escl=(), fuori=()):
         return None
     if cn.split(' ')[-1] in fuori and mio not in club_t | da and not (len(nrm(r[1]).split()) > 1 and ' ' + nrm(r[1]).split()[0] + ' ' in t):
         return None  # nel Radiomercato c'è un omonimo fuori listone (Balde del Barcellona): serve il nome proprio o il club
-    if altro_nome_intero(titolo, r[1]):
+    if altro_nome_intero(titolo, r[1], {w for e in escl for w in nrm(e).split()}):
         return None  # "Luka Modrić tenta Mateo Kovačić": c'è un altro giocatore (fuori listone), la squadra potrebbe essere sua
     if re.search(r'\s[A-Z][a-z]?\.$', r[1].strip()) and mio not in club_t | da and not nome_coerente(titolo, r[1], serve_nome=True):
         return None  # cognome con omonimi (iniziale nel listone): serve il nome o il suo club nel titolo
