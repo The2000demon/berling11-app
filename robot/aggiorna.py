@@ -737,9 +737,10 @@ def notizie(d, items=None, prima=None, tutti=None):
             if key not in noti or N_UFF.search(nrm(v.get('t', ''))):
                 pulita[key] = v
                 continue
-            ok_t = key in dict(news_assegna(v.get('t', ''), gioc, sa))
+            vale = lambda ti: dict(news_assegna(ti, gioc, sa)).get(key) not in (None, 'ok') or v.get('k') == 'ok'  # "squalifica scontata" = rientro
+            ok_t = vale(v.get('t', ''))
             f0 = v.get('f') or []
-            f = [x for x in f0 if key in dict(news_assegna(x[1], gioc, sa))]
+            f = [x for x in f0 if vale(x[1])]
             if not ok_t and not f:
                 log('notizie: tolta %s (%s)' % (key, v.get('t', '')[:60]))
                 continue

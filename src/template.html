@@ -1177,7 +1177,7 @@ function fontiInd(f){const sc=[];for(const [sito,tit] of f){const w=new Set(nrmN
 /* Notizie appena lette dall'app: aggiornano NINJ e, se cambia qualcosa per i tuoi giocatori, rifanno il consiglio. */
 function newsInj(items){const gioc=[],seen=new Set();for(const p of P){const cn=nrmN(surnameOf(p.nome));if(cn.length>=4&&!seen.has(nkey(p))){seen.add(nkey(p));formeOf(p.nome).forEach(f=>{const c=nrmN(f);if(c.length>=4)gioc.push({key:nkey(p),cn:c,club:p.club,nome:p.nome})})}}
   const sig=()=>{NFV++;return P.map(p=>{const f=newsFlag(p);return f?f.k+f.d:''}).join()};const before=sig();const L=Date.now()-48*36e5;
-  {const gk=new Set(gioc.map(g=>g.key));for(const key in NINJ)if(gk.has(key)&&!newsAssegna(NINJ[key].t,gioc,seriaCognomi()).some(([k2])=>k2===key))delete NINJ[key]}/* notizie salvate rilette con le regole di oggi */
+  {const gk=new Set(gioc.map(g=>g.key));for(const key in NINJ)if(gk.has(key)&&!newsAssegna(NINJ[key].t,gioc,seriaCognomi()).some(([k2,kk])=>k2===key&&(kk!=='ok'||NINJ[key].k==='ok')))delete NINJ[key]}/* notizie salvate rilette con le regole di oggi */
   for(const it of items.slice().sort((x,y)=>x.t-y.t)){if(it.t<L)continue;for(const [key,k] of newsAssegna(it.ti,gioc,seriaCognomi())){const o=NINJ[key];if(!o||Date.parse(o.d)<=it.t){
     // regola delle fonti (come nel robot): certa solo con 2 fonti indipendenti, fonte ufficiale o probabili; altrimenti "a rischio"
     const r=(DATA.news_inf||{})[key];const k0p=o?(o.k0||o.k):r?(r.k0||r.k):'';
