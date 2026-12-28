@@ -54,6 +54,28 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
     ('Cacciamani-Napoli? Il Torino non lo cede a gennaio, salvo offerte fuori mercato', ('Cacciamani', 'napoli', 'voce')),
     ('CALCIOMERCATO | Luis Henrique torna di moda per la Roma: contatti mai interrotti', ('Luis Henrique', 'roma', 'trattativa')),
     ("André-Napoli, cosa manca. No a Thorstvedt: l'identikit del secondo obiettivo di Manna", ('Thorstvedt', 'napoli', 'voce')),  # ambiguo: al massimo voce, mai sfumata
+    # giocatore nominato solo come riferimento o squadra che non lo vuole (Jordi 28/12, Douvikas)
+    ('Calciomercato Como, caccia al vice-Douvikas: l\u2019idea è Zirkzee in prestito dallo United', None),
+    ('Calciomercato Bologna, spunta Shpendi del Cesena: 12 gol in Serie B per il dopo Dovbyk', None),
+    ('Calciomercato Roma, caccia al nuovo Malen in Premier League: Gittens in pole, intrecci con lo United', None),
+    ("Napoli, idea Yilmaz per gennaio: l'ala del Galatasaray sarebbe l'alternativa se parte Lang", None),
+    ('CALCIOMERCATO | Dorgu, è sfida tra Roma e Juventus. E nella corsa al danese spunta il fattore Dybala', None),
+    ("Calciomercato Torino: Aboukhlal verso l'addio, piace Barbieri della Cremonese", None),
+    ("Sondaggio per Ndour, la clausola del PSG complica l'affare", None),
+    ('Sassuolo, sirene arabe puntano Bakola: Pronta l\u2019offerta che potrebbe portare il francese alla corte dell\u2019ex Inter', None),
+    ('Fiorentina, Pongracic torna in gruppo: obiettivo Lazio', None),
+    ("VIDEO - Natale da stakanovista: Wesley non si ferma a Trigoria, nel mirino c'è il Frosinone", None),
+    ('Allenatore Lecce, Bonucci a un passo dalla panchina, ma serve il sì di Mancini', None),
+    ('Salernitana, Piccoli avvia l\u2019escrow: Wise senza offerta ufficiale', None),
+    ('Inter, spunta il retroscena sull\u2019addio di Lukaku: la cessione non era nei piani', None),
+    ('Tuttosport - Comuzzo, il Toro vuole il riscatto. Contatti con la Fiorentina', ('Comuzzo', 'resta', 'trattativa')),
+    ('Maldini e il riscatto del Cagliari: cifre e condizioni con l\u2019Atalanta', ('Maldini', 'resta', 'trattativa')),
+    # da non perdere: stesse parole, ma qui la squadra lo vuole davvero
+    ("Milan, Nkunku ti fa ricco! Al Lipsia è tornato bomber, i tedeschi pensano al riscatto", None),
+    ("Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli", ('Lucca', 'genoa', 'trattativa')),
+    ("Aurelio può già salutare il Cagliari! La Sampdoria del suo ex allenatore D'Angelo l'ha messo nel mirino", ('Aurelio', 'Sampdoria', 'voce')),
+    ('Napoli su Esposito per gennaio: Tuttosport vede il Sassuolo al riscatto da 11 milioni', ('Esposito', 'napoli', 'voce')),
+    ("CDS - Mercato, l'Al-Hilal prepara un'offerta per Bakola del Sassuolo", ('Bakola', 'Al Hilal', 'trattativa')),
 ]
 # omonimi fuori listone già nel Radiomercato salvato (come fa mercato())
 RM0 = json.load(open(os.path.join(ROOT, 'src', 'data', 'g17.json'), encoding='utf-8')).get('radiomercato') or []
@@ -271,5 +293,18 @@ if not r or r[0] != 'dubbio':
 r = A.mercato_stato_certo([('Juventus', 'Ufficiale: X alla Juventus', 'ufficiale', '2026-12-26T10:00'), ('s2', 'X, nessuna trattativa', 'smentita', '2026-12-28T10:00')])
 if not r or r[0] != 'ufficiale':
     err += 1; print('SBAGLIATO: l ufficiale non va in dubbio', r)
+# voci sbagliate già salvate: al giro dopo spariscono (non aspettano 3 settimane)
+iso = ora.isoformat(timespec='minutes')
+d = {'radiomercato': [
+    {'chi': 'Anastasios Douvikas', 'club': 'como', 'verso': 'Manchester United', 'stato': 'voce', 'auto': True, 'iso': iso,
+     'testo': 'Calciomercato Como, caccia al vice-Douvikas', 'f': [['s1', 'Calciomercato Como, caccia al vice-Douvikas: l\u2019idea è Zirkzee in prestito dallo United', 'voce', iso, '']]},
+    {'chi': 'Noa Lang', 'club': 'napoli', 'verso': 'Galatasaray', 'stato': 'voce', 'auto': True, 'iso': iso, 'testo': 'x',
+     'f': [['s1', "Napoli, idea Yilmaz per gennaio: l'ala del Galatasaray sarebbe l'alternativa se parte Lang", 'voce', iso, ''],
+           ['s2', "Napoli, Lang non è sul mercato: il Galatasaray ci pensa", 'voce', iso, '']]}]}
+A.mercato(d, L, items=[])
+vv = {x['chi']: x for x in d['radiomercato']}
+if 'Anastasios Douvikas' in vv or 'Noa Lang' not in vv or len(vv['Noa Lang']['f']) != 1:
+    err += 1; print('SBAGLIATO: ripasso delle voci salvate', [(x['chi'], len(x.get('f') or [])) for x in d['radiomercato']])
+n_extra += 1
 print('mercato: errori %d su %d' % (err, len(CASI) + 3 + n_extra))
 sys.exit(1 if err else 0)

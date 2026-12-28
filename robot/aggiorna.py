@@ -830,7 +830,7 @@ ESTERE = ['Real Madrid', 'Barcellona', 'Atletico Madrid', 'Siviglia', 'Valencia'
           'PSG', 'Paris Saint-Germain', 'Marsiglia', 'Monaco', 'Lione', 'Lille', 'Nizza', 'Benfica', 'Porto', 'Sporting', 'Ajax', 'PSV',
           'Feyenoord', 'Galatasaray', 'Fenerbahce', 'Besiktas', 'Trabzonspor', 'Al Nassr', 'Al Hilal', 'Al Ittihad', 'Al Ahli', 'Al Qadsiah',
           'Celtic', 'Rangers', 'Club Brugge', 'Salisburgo', 'Zenit', 'Flamengo', 'Palmeiras', 'Corinthians', 'Boca Juniors', 'River Plate',
-          'Inter Miami', 'Olympiacos', 'Stella Rossa', 'Dinamo Zagabria', 'Copenaghen', 'Bodo Glimt']
+          'Inter Miami', 'Espanyol', 'Girona', 'Celta Vigo', 'Olympiacos', 'Stella Rossa', 'Dinamo Zagabria', 'Copenaghen', 'Bodo Glimt']
 M_ESTERE = re.compile(r'\b(' + '|'.join(re.escape(nrm(c)) for c in sorted(ESTERE, key=len, reverse=True)) + r')\b')
 ESTERE_N = {nrm(c): c for c in ESTERE}
 
@@ -1034,6 +1034,48 @@ def altro_nome_intero(titolo, nome, escl=()):
     return False
 
 
+# La notizia parla di un altro giocatore o la squadra nominata non è quella che lo vuole (Jordi 28/12, Douvikas):
+# "caccia al vice-Douvikas: Zirkzee in prestito dallo United", "il dopo Dovbyk: Shpendi del Cesena",
+# "Aboukhlal verso l'addio, piace Barbieri della Cremonese", "Pongracic torna in gruppo: obiettivo Lazio".
+M_RIF = r'\b(vice|dopo|nuovo|nuova|erede( di)?|al posto( di)?|sostituto( di)?|alternativa a|se parte|se va via|se lascia|fattore|post) '
+M_FUORI_TEMA = re.compile(r'\b(trigoria|in gruppo|nuovo allenatore|nuovo tecnico|alla panchina|dalla panchina|escrow|retroscena sull?\w* addio)\b')
+M_RUOLO = set(('ala esterno centrale terzino difensore centrocampista attaccante portiere regista trequartista mediano punta bomber '
+               'talento gioiello capitano giocatore calciatore laterale fantasista croato francese brasiliano argentino spagnolo '
+               'olandese tedesco inglese belga danese turco portoghese clausola').split())
+
+
+def club_forme(dest):
+    """Come può comparire nel titolo (normalizzato) la squadra interessata."""
+    n = nrm(dest)
+    f = {n} | {k for k, v in N_ALIAS.items() if v == n} | ({'toro', 'granata'} if n == 'torino' else set())
+    if n == 'manchester united':
+        f.add('united')
+    return f
+
+
+def soggetto_sbagliato(titolo, cn, dest):
+    """Motivo per cui il titolo non dice che `dest` vuole il giocatore `cn` (cognome normalizzato), o None."""
+    t = ' ' + nrm(titolo) + ' '
+    cg = cn.split(' ')[-1]
+    if M_FUORI_TEMA.search(t):
+        return 'non è mercato del giocatore'
+    if re.search(M_RIF + re.escape(cg) + r'\b', t):
+        return 'nominato solo come riferimento'
+    if dest in ('estero', 'rinnovo', 'resta'):
+        return None
+    fm = '|'.join(re.escape(x) for x in sorted(club_forme(dest), key=len, reverse=True))
+    if re.search(r'(?<!passo )(?<!vicino )(?<!vicinissimo )\b(ex|dal|dalla|dall|dallo|dai|dagli) (' + fm + r')\b', t):
+        return 'squadra di provenienza'
+    maiusc = [w for w in re.findall(r"[^\W\d_]+", titolo)]
+    for m in re.finditer(r"([^\W\d_]+)\s+(?:del|della|dello|dell'|dell’)\s*(?:" + '|'.join(
+            re.escape(x) for x in club_forme(dest) | {dest}) + r')\b', titolo, flags=re.I):
+        w, a = m.group(1), m.start(1)
+        prima = titolo[:a].rstrip()
+        if nrm(w) in M_RUOLO or (w[:1].isupper() and nrm(w) != cg and prima and prima[-1] not in ':,|–—-!?.' and nrm(w) not in N_CLUB_SET):
+            return 'squadra di un altro giocatore'
+    return None
+
+
 def mercato_assegna(titolo, rows, escl=(), fuori=()):
     """Titolo di una notizia di mercato -> (riga listone, squadra interessata, stato) o None.
     stato: ufficiale, trattativa, voce, sfumata, smentita, rinnovo. Squadra: club italiano (chiave), squadra estera
@@ -1094,6 +1136,8 @@ def mercato_assegna(titolo, rows, escl=(), fuori=()):
     mio = inv.get(r[3])
     if not nome_coerente(titolo, r[1], cn=cn):
         return None
+    if soggetto_sbagliato(titolo, cn, 'estero'):
+        return None  # "caccia al vice-Douvikas", "Pongracic torna in gruppo"
     if cn.split(' ')[-1] in fuori and mio not in club_t | da and not (len(nrm(r[1]).split()) > 1 and ' ' + nrm(r[1]).split()[0] + ' ' in t):
         return None  # nel Radiomercato c'è un omonimo fuori listone (Balde del Barcellona): serve il nome proprio o il club
     if altro_nome_intero(titolo, r[1], {w for e in escl for w in nrm(e).split()}):
@@ -1110,11 +1154,18 @@ def mercato_assegna(titolo, rows, escl=(), fuori=()):
         via = {N_ALIAS.get(m.group(3), m.group(3)) for m in re.finditer(r'\b(prestito (al|alla|all|a)|dal|dalla|dall|addio al) (' + _CL + r')\b', t)} | {N_ALIAS.get(c, c) for c in M_NORISC.findall(t)}
         dest = club_t - {mio} - via  # "Musah rientra dal prestito all'Atalanta": torna al Milan, non all'Atalanta
         return (r, dest.pop(), st) if len(dest) == 1 else None
+    for m in re.finditer(r'\b(' + _CL + r'|toro|granata)( \w+){0,2} (il |al )?riscatt|\briscatto (anticipato )?(del|della|dell) (' + _CL + r')\b', t):
+        c = m.group(1) or m.group(6)
+        altra = (club_t - {mio}) | est
+        if {'toro': 'torino', 'granata': 'torino'}.get(c, N_ALIAS.get(c, c)) == mio and not any(
+                re.search(r'\b(' + '|'.join(club_forme(a)) + r') (\w+ )?su ' + re.escape(cn.split(' ')[-1]), t) for a in altra):
+            return r, 'resta', st  # "il Toro vuole il riscatto di Comuzzo": resta dov'è in prestito, la Fiorentina non lo vuole
     if mio in club_t and st == 'ufficiale' and len(club_t) == 1 and not est:
         return None  # già nel club nominato (il listone è già aggiornato)
     dest = (club_t - {mio}) | est
     if len(dest) == 1:
-        return r, dest.pop(), st
+        dest = dest.pop()
+        return None if soggetto_sbagliato(titolo, cn, dest) else (r, dest, st)
     if not dest and st == 'sfumata' and mio in club_t:
         return r, 'resta', st  # "resta al Napoli", "si raffredda la pista": niente partenza
     if not dest and M_VIA.search(t) and st in ('ufficiale', 'trattativa'):
@@ -1266,6 +1317,39 @@ def mercato(d, L, items=None):
                 u = buone[-1]
                 x.update(testo=u[1], sito=u[0], fonte=u[4] if len(u) > 4 else '', iso=u[3], data=dt.datetime.fromisoformat(u[3]).strftime('%d/%m'))
             x['f'] = buone
+    # fonti già salvate in cui il giocatore è solo un riferimento o la squadra non è quella che lo vuole (Jordi 28/12,
+    # "vice-Douvikas: Zirkzee in prestito dallo United"), o che oggi il robot assegnerebbe a un altro giocatore o a
+    # un'altra squadra: si tolgono, così le voci sbagliate già salvate spariscono senza aspettare che scadano
+    escl0 = {nrm(a) for a in (d.get('allenatori') or {}).values()}
+    ids0 = {r[0] for r in rows}
+    for x in list(RM):
+        if not (x.get('auto') and x.get('f') and x.get('chi')) or x.get('nuovo') or x.get('stato') == 'rientro':
+            continue
+        cg = nrm(surname(str(x['chi']))).split(' ')[-1]
+
+        def sbagliata(f):
+            if soggetto_sbagliato(f[1], cg, str(x.get('verso') or '')):
+                return True
+            if nrm(str(x.get('verso') or '')) not in N_CLUB_SET and altro_nome_intero(f[1], x['chi'], escl0) and not re.search(
+                    r'\b(lo |la )?(vorrebbe|vuole|porta|chiama)\b', nrm(f[1])):  # "Kovacic del Manchester City", non "Inzaghi lo vorrebbe all'Al-Hilal"
+                return True
+            a = mercato_assegna(f[1], rows, escl0)
+            if not a or a[2] in M_NEG:
+                return False
+            altro = a[0][0] != x.get('fid') if x.get('fid') in ids0 else nrm(surname(a[0][1])).split(' ')[-1] != cg  # id vecchi: per cognome
+            return altro or a[1] != x.get('verso')
+
+        buone = [f for f in x['f'] if not sbagliata(f)]
+        if len(buone) == len(x['f']):
+            continue
+        log('mercato: tolte %d fonti fuori tema da %s -> %s' % (len(x['f']) - len(buone), x['chi'], x.get('verso')))
+        if not buone:
+            RM.remove(x)
+            continue
+        if not any(f[1] == x.get('testo', '')[:120] for f in buone):
+            u = buone[-1]
+            x.update(testo=u[1], sito=u[0], fonte=u[4] if len(u) > 4 else '', iso=u[3], data=dt.datetime.fromisoformat(u[3]).strftime('%d/%m'))
+        x['f'] = buone
     # Regola delle fonti (vale per tutte le voci, anche quelle scritte a mano): uno stato certo (ufficiale, trattativa,
     # rinnovo, sfumata, smentita) serve che lo dicano almeno 2 fonti indipendenti, cioè siti diversi con titoli diversi,
     # oppure il sito ufficiale del club. Con una fonte sola resta SOLO VOCE.
