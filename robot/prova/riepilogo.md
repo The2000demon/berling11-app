@@ -7,7 +7,7 @@
 - classifica: ['lazio', 'inter', 'milan', 'roma', 'como']
 - listone: 572 giocatori, base=True, colonne=['fid', 'nome', 'r', 'sq', 'pv', 'mv', 'fm', 'gol', 'rig', 'ass', 'amm', 'esp', 'gs', 'rp', 'rigt', 'cs', 'tit', 'min', 'tiri', 'eta', 'cg']
 - giocatori per club: {'ATA': 25, 'BOL': 28, 'CAG': 29, 'COM': 27, 'FIO': 24, 'FRO': 29, 'GEN': 31, 'INT': 24, 'JUV': 29, 'LAZ': 33, 'LEC': 31, 'MIL': 28, 'MON': 31, 'NAP': 27, 'PAR': 27, 'ROM': 25, 'SAS': 32, 'TOR': 29, 'UDI': 28, 'VEN': 35}
-- con almeno 1 gol: 196 | con assist: 104
+- con almeno 1 gol: 194 | con assist: 103
 
 ## Nomi (nome -> cognome di confronto)
 - Marco Carnesecchi -> Carnesecchi|Marco Carnesecchi
@@ -634,4 +634,4 @@
 - n:aynaoui|roma {"t": 1798456218}
 
 ## Radiomercato: 121 voci automatiche, con id del listone: 113
-## Notizie infortuni: 53 giocatori
+## Notizie infortuni: 47 giocatori

@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T12:28:28+01:00",
+ "aggiornato": "2026-12-28T12:31:41+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4395,9 +4395,9 @@
   },
   "augusto|inter": {
    "k": "ok",
-   "t": "Carlos Augusto non si ferma nemmeno durante le vacanze: il brasiliano accelera per tornare a disposizione di Chivu! L'indizio social",
-   "s": "Inter News 24",
-   "d": "2026-12-27T17:12+00:00",
+   "t": "Carlos Augusto torna ad allenarsi, Romano: \"Attesa la convocazione già contro il Sassuolo\"",
+   "s": "L'Interista",
+   "d": "2026-12-27T16:00+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -4788,9 +4788,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
-   "s": "LaViola.it",
-   "d": "2026-12-27T16:12+00:00",
+   "t": "Goncalves si ferma per infortunio: i tempi di recupero",
+   "s": "Fantamagazine",
+   "d": "2026-12-27T14:14+00:00",
    "f": [
     [
      "FantaMaster",
@@ -4864,20 +4864,6 @@
    "k0": "out",
    "dc": 1
   },
-  "jones|inter": {
-   "k": "dub",
-   "t": "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione sul centrocampista",
-   "s": "Inter News 24",
-   "d": "2026-12-27T11:15+00:00",
-   "f": [
-    [
-     "Inter News 24",
-     "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione s"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "kean|como": {
    "k": "out",
    "t": "Como, quando torna Kean dall'infortunio: i nuovi tempi di recupero",
@@ -4944,20 +4930,6 @@
    "nf": 2,
    "k0": "dub"
   },
-  "lucca|napoli": {
-   "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
-   "f": [
-    [
-     "Napoli Magazine",
-     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "mancini|roma": {
    "k": "dub",
    "t": "Gasp ritrova Wesley e Pellegrini. A parte Mancini",
@@ -4965,31 +4937,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
-    ],
-    [
      "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5041,9 +5013,9 @@
   },
   "molina|roma": {
    "k": "out",
-   "t": "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina tra Venezia e Milan",
-   "s": "Roma Giallorossa",
-   "d": "2026-12-28T06:21+00:00",
+   "t": "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina",
+   "s": "Fantamagazine",
+   "d": "2026-12-27T17:36+00:00",
    "f": [
     [
      "Fantamagazine",
@@ -5206,20 +5178,6 @@
    "k0": "out",
    "dc": 1
   },
-  "rrahmani|napoli": {
-   "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
-   "f": [
-    [
-     "Napoli Magazine",
-     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "saelemaekers|milan": {
    "k": "out",
    "t": "VIDEO – Milan, Saelemaekers non si ferma: lavoro a Milanello per tornare a marzo",
@@ -5265,20 +5223,6 @@
     ]
    ],
    "nf": 2,
-   "k0": "dub"
-  },
-  "thuram|juventus": {
-   "k": "dub",
-   "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
-   "s": "Calciomercato.it",
-   "d": "2026-12-26T16:26+00:00",
-   "f": [
-    [
-     "Calciomercato.it",
-     "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve"
-    ]
-   ],
-   "nf": 1,
    "k0": "dub"
   },
   "varela|monza": {
@@ -5346,38 +5290,6 @@
     ]
    ],
    "nf": 3,
-   "k0": "dub"
-  },
-  "yildiz|juventus": {
-   "k": "dub",
-   "t": "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve",
-   "s": "Calcio Napoli 1926",
-   "d": "2026-12-27T21:54+00:00",
-   "f": [
-    [
-     "Calcio Napoli 1926",
-     "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
-  "zapata|torino": {
-   "k": "dub",
-   "t": "Torino, Mandragora e Ismajli saltano il Venezia: Zapata in dubbio",
-   "s": "Bottadiculo",
-   "d": "2026-12-28T10:23+00:00",
-   "f": [
-    [
-     "TUTTOmercatoWEB",
-     "Torino, Zapata punta il Venezia ma resta in dubbio. Out Mandragora e Ismajli"
-    ],
-    [
-     "Bottadiculo",
-     "Torino, Mandragora e Ismajli saltano il Venezia: Zapata in dubbio"
-    ]
-   ],
-   "nf": 1,
    "k0": "dub"
   }
  },
@@ -6236,151 +6148,300 @@
    "nasc": "2004-05-13",
    "pos": "Difensore",
    "naz": "Denmark",
-   "lf": 10188357
+   "lf": 10188357,
+   "alt": 198,
+   "ruoli": [
+    "difensore centrale"
+   ],
+   "naz_wd": "Danimarca",
+   "wd": "Q114390965",
+   "t": 1798457490
   },
   "f10008354": {
    "nasc": "1995-11-16",
    "pos": "Centrocampista",
    "naz": "Cameroon",
-   "lf": 10008354
+   "lf": 10008354,
+   "t": 1798457490
   },
   "f10002193": {
    "nasc": "1993-08-03",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10002193
+   "lf": 10002193,
+   "alt": 170,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q6789694",
+   "t": 1798457490
   },
   "f10007873": {
    "nasc": "2001-01-30",
    "pos": "Centrocampista",
    "naz": "England",
-   "lf": 10007873
+   "lf": 10007873,
+   "alt": 185,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Inghilterra",
+   "wd": "Q59913917",
+   "t": 1798457490
   },
   "f10250948": {
    "nasc": "2007-11-30",
    "pos": "Centrocampista",
    "naz": "France",
-   "lf": 10250948
+   "lf": 10250948,
+   "alt": 178,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Francia",
+   "wd": "Q131322446",
+   "t": 1798457490
   },
   "f10128007": {
    "nasc": "2001-04-19",
    "pos": "Attaccante",
    "naz": "Denmark",
-   "lf": 10128007
+   "lf": 10128007,
+   "alt": 181,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Danimarca",
+   "wd": "Q70007561",
+   "t": 1798457490
   },
   "f10003654": {
    "nasc": "1991-06-28",
    "pos": "Centrocampista",
    "naz": "Belgium",
-   "lf": 10003654
+   "lf": 10003654,
+   "alt": 181,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Belgio",
+   "premi": [
+    [
+     2014,
+     "calciatore tedesco dell'anno"
+    ]
+   ],
+   "wd": "Q357984",
+   "t": 1798457490
   },
   "f10003040": {
    "nasc": "1998-05-02",
    "pos": "Attaccante",
    "naz": "Portugal",
-   "lf": 10003040
+   "lf": 10003040,
+   "t": 1798457490
   },
   "f10000777": {
    "nasc": "1999-03-11",
    "pos": "Difensore",
    "naz": "Cameroon",
-   "lf": 10000777
+   "lf": 10000777,
+   "alt": 185,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Camerun",
+   "wd": "Q30103130",
+   "t": 1798457490
   },
   "f10246341": {
    "nasc": "2004-12-26",
    "pos": "Difensore",
    "naz": "Portugal",
-   "lf": 10246341
+   "lf": 10246341,
+   "alt": 196,
+   "naz_wd": "Portogallo",
+   "wd": "Q130453642",
+   "t": 1798457490
   },
   "f10180180": {
    "nasc": "2001-04-10",
    "pos": "Attaccante",
    "naz": "Spain",
-   "lf": 10180180
+   "lf": 10180180,
+   "alt": 180,
+   "naz_wd": "Spagna",
+   "wd": "Q110114075",
+   "t": 1798457490
   },
   "f10227048": {
    "nasc": "2005-05-08",
    "pos": "Difensore",
    "naz": "Spain",
-   "lf": 10227048
+   "lf": 10227048,
+   "alt": 171,
+   "naz_wd": "Spagna",
+   "wd": "Q115806025",
+   "t": 1798457490
   },
   "f10002046": {
    "nasc": "1993-11-15",
    "pos": "Attaccante",
    "naz": "Argentina",
-   "lf": 10002046
+   "lf": 10002046,
+   "alt": 177,
+   "ruoli": [
+    "attaccante",
+    "centrocampista"
+   ],
+   "naz_wd": "Argentina",
+   "wd": "Q166317",
+   "t": 1798457490
   },
   "f10192307": {
    "nasc": "2004-07-27",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10192307
+   "lf": 10192307,
+   "alt": 190,
+   "naz_wd": "Italia",
+   "wd": "Q106691309",
+   "t": 1798457490
   },
   "f10150669": {
    "nasc": "2002-11-29",
    "pos": "Centrocampista",
    "naz": "USA",
-   "lf": 10150669
+   "lf": 10150669,
+   "alt": 178,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Inghilterra",
+   "wd": "Q99304192",
+   "t": 1798457490
   },
   "f10002017": {
    "nasc": "1999-03-31",
    "pos": "Centrocampista",
    "naz": "Denmark",
-   "lf": 10002017
+   "lf": 10002017,
+   "alt": 188,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Danimarca",
+   "wd": "Q26251603",
+   "t": 1798457490
   },
   "f10008462": {
    "nasc": "2000-02-07",
    "pos": "Difensore",
    "naz": "France",
-   "lf": 10008462
+   "lf": 10008462,
+   "alt": 192,
+   "ruoli": [
+    "difensore centrale"
+   ],
+   "naz_wd": "Francia",
+   "wd": "Q42907495",
+   "t": 1798457490
   },
   "f10015110": {
    "nasc": "1997-09-11",
    "pos": "Difensore",
    "naz": "Croatia",
-   "lf": 10015110
+   "lf": 10015110,
+   "alt": 193,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Germania",
+   "wd": "Q29427316",
+   "t": 1798457490
   },
   "f10150791": {
    "nasc": "2002-12-14",
    "pos": "Attaccante",
    "naz": "Portugal",
-   "lf": 10150791
+   "lf": 10150791,
+   "alt": 166,
+   "ruoli": [
+    "ala"
+   ],
+   "naz_wd": "Portogallo",
+   "wd": "Q99617367",
+   "t": 1798457490
   },
   "f10188920": {
    "nasc": "2005-08-03",
    "pos": "Centrocampista",
    "naz": "Serbia",
-   "lf": 10188920
+   "lf": 10188920,
+   "alt": 185,
+   "naz_wd": "Serbia",
+   "wd": "Q115110251",
+   "t": 1798457490
   },
   "f10097879": {
    "nasc": "2001-02-12",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10097879
+   "lf": 10097879,
+   "alt": 178,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q56810114",
+   "t": 1798457490
   },
   "f10008768": {
    "nasc": "2001-03-17",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10008768
+   "lf": 10008768,
+   "alt": 188,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q28051511",
+   "t": 1798457490
   },
   "f10192142": {
    "nasc": "2006-10-22",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10192142
+   "lf": 10192142,
+   "t": 1798457490
   },
   "f10053281": {
    "nasc": "1998-11-17",
    "pos": "Difensore",
    "naz": "Netherlands",
-   "lf": 10053281
+   "lf": 10053281,
+   "alt": 188,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Paesi Bassi",
+   "wd": "Q40854589",
+   "t": 1798457490
   },
   "f10020842": {
    "nasc": "2000-11-09",
    "pos": "Difensore",
    "naz": "Bulgaria",
-   "lf": 10020842
+   "lf": 10020842,
+   "alt": 185,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Bulgaria",
+   "wd": "Q52088347",
+   "t": 1798457490
   },
   "f10272065": {
    "nasc": "2007-06-12",
