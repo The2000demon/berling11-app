@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T09:46:36+01:00",
+ "aggiornato": "2026-12-28T10:00:23+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12353,9 +12353,9 @@
   },
   "ferguson|bologna": {
    "k": "dub",
-   "t": "TMW - Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T15:00+00:00",
+   "t": "Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-27T14:53+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -12502,27 +12502,27 @@
    "f": [
     [
      "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "LaRoma24",
      "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
    "nf": 4,
@@ -12580,38 +12580,22 @@
    "k0": "out"
   },
   "molina|roma": {
-   "k": "dub",
-   "t": "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T18:00+00:00",
+   "k": "out",
+   "t": "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina tra Venezia e Milan",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-28T06:21+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Fantamagazine",
+     "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina"
     ],
     [
      "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
-    ],
-    [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina "
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "moreira|milan": {
    "k": "dub",
@@ -12728,20 +12712,6 @@
    ],
    "nf": 2,
    "k0": "out"
-  },
-  "rrahmani|napoli": {
-   "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
-   "f": [
-    [
-     "Napoli Magazine",
-     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "saelemaekers|milan": {
    "k": "out",
