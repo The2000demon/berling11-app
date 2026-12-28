@@ -333,7 +333,17 @@ SIGLE = {'atalanta': 'ATA', 'bologna': 'BOL', 'cagliari': 'CAG', 'como': 'COM', 
          'napoli': 'NAP', 'parma': 'PAR', 'roma': 'ROM', 'sassuolo': 'SAS', 'torino': 'TOR', 'udinese': 'UDI', 'venezia': 'VEN',
          'verona': 'VER', 'empoli': 'EMP', 'pisa': 'PIS', 'cremonese': 'CRE', 'salernitana': 'SAL', 'spezia': 'SPE',
          'sampdoria': 'SAM', 'palermo': 'PAL', 'bari': 'BAR', 'pescara': 'PES'}
-PCOLS = ['fid', 'nome', 'r', 'sq', 'pv', 'mv', 'fm', 'gol', 'rig', 'ass', 'amm', 'esp', 'gs', 'rp', 'rigt', 'cs', 'tit', 'min', 'tiri', 'eta']
+PCOLS = ['fid', 'nome', 'r', 'sq', 'pv', 'mv', 'fm', 'gol', 'rig', 'ass', 'amm', 'esp', 'gs', 'rp', 'rigt', 'cs', 'tit', 'min', 'tiri', 'eta', 'cg']
+
+
+def cognome_cmp(nome, completo):
+    """Cognome con cui notizie, mercato e pagina riconoscono il giocatore nei titoli, ricavato una volta sola qui.
+    Toglie le iniziali ("L. Martínez", "Martinez L."). Con i nomi completi (football-data: "Giovanni Di Lorenzo")
+    toglie il primo nome e tiene il resto, così i cognomi doppi restano interi ("Di Lorenzo", "De Bruyne")."""
+    n = re.sub(r'^(?:[A-Z]\.\s*)+', '', (nome or '').strip())
+    n = re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', n).strip()
+    w = n.split()
+    return ' '.join(w[1:]) if completo and len(w) > 1 else n
 PESI5 = [.35, .25, .18, .12, .10]
 
 
@@ -404,7 +414,8 @@ def per_pagina(S, formazioni=None):
             fm = round(mv + bon / pres, 2)
         rows.append([pid, nome, ru, SIGLE.get(club, club[:3].upper()), pres, mv, fm, gol, 1 if rig_club.get(club, (0, None))[1] == pid else 0,
                      ass, amm, esp, gs if ru == 'P' else 0, rigP if ru == 'P' else 0, rigS + rigM, cs.get(k, 0) if ru == 'P' else 0,
-                     round(100 * tit / club_n[club]) if club_n.get(club) else 0, mi, tiri, eta])
+                     round(100 * tit / club_n[club]) if club_n.get(club) else 0, mi, tiri, eta,
+                     cognome_cmp(nome, S.get('p_da') == 'football-data.org')])
         u5 = (S.get('u5') or {}).get(k) or []
         fo = None
         if formazioni is not None and club in formazioni:

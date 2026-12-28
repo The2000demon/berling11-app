@@ -500,8 +500,28 @@ def news_match(t):
     return M
 
 
+_CG = {'t': None, 'm': {}}
+
+
 def surname(nome):
-    return re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', nome or '').strip()
+    """Cognome per riconoscere il giocatore nei titoli: quello del listone (colonna cg, ricavata una volta in
+    statistiche.cognome_cmp, valida anche coi nomi completi di football-data); per nomi fuori listone, senza iniziale."""
+    p = os.path.join(SRC, 'data', 'seriea_giocatori.json')
+    try:
+        t = os.path.getmtime(p)
+    except OSError:
+        t = None
+    if t != _CG['t']:
+        _CG['t'], _CG['m'] = t, {}
+        try:
+            s = json.load(open(p, encoding='utf-8'))
+            c = s.get('cols') or []
+            if 'cg' in c:
+                i = c.index('cg')
+                _CG['m'] = {r[1]: r[i] for r in s.get('p', []) if len(r) > i and r[i]}
+        except (OSError, ValueError):
+            pass
+    return _CG['m'].get(nome) or re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', nome or '').strip()
 
 
 def seriea_cognomi():

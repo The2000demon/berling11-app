@@ -443,7 +443,9 @@ const sd={P:1.1,D:1,C:1.5,A:1.9};
 /* probabilità di giocare: nel modo base (senza statistiche partita per partita) non la sappiamo e non la inventiamo */
 const STBASE=!!(DATA.seriea&&DATA.seriea.base);const pp=p=>STBASE?'—':p.p+'%';
 const newsP=p=>String(p.news||'').replace(/\((\d+)%\)/,`(${p.p}%)`);
-const surnameOf=n=>n.replace(/\s+[A-Z][a-z]{0,2}\.$/,'').trim();
+/* cognome per riconoscere il giocatore in notizie e mercato: colonna cg del listone (ricavata dal robot, vale anche coi nomi completi), altrimenti senza iniziale */
+const CGM=(()=>{const S=DATA.seriea||{},i=(S.cols||[]).indexOf('cg'),m={};if(i>=0)(S.p||[]).forEach(r=>{if(r[i])m[r[1]]=r[i]});return m})();
+const surnameOf=n=>CGM[n]||String(n||'').replace(/\s+[A-Z][a-z]{0,2}\.$/,'').trim();
 const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<60?m+' min':m<1440?Math.round(m/60)+' h':Math.round(m/1440)+' g'};
 /* Notizie su infortuni e squalifiche (Google News). Le legge il robot ogni 30' (DATA.news_inf, vale anche per il sito)
    e l'app sul telefono/PC ogni 10' (NINJ, salvate sul dispositivo per 48 ore). Per ogni giocatore conta la notizia più recente:
