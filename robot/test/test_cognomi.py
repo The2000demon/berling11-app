@@ -9,7 +9,8 @@ import statistiche as S  # noqa: E402
 
 GIOC = [('Luis Henrique', 'C', 'inter'), ('Valentín Fernández', 'D', 'como'), ('Tiago Gabriel', 'D', 'lecce'),
         ('Juan David Cabal', 'D', 'juventus'), ('Pierre Kalulu Kyatengwa', 'D', 'juventus'), ('David Neres', 'A', 'napoli'),
-        ('Donyell Malen', 'A', 'roma'), ('Marcus Thuram', 'A', 'inter'), ('Khéphren Thuram-Ulien', 'C', 'juventus'), ('Lorenzo Lucca', 'A', 'napoli'), ('Giovanni Di Lorenzo', 'D', 'napoli')]
+        ('Donyell Malen', 'A', 'roma'), ('Marcus Thuram', 'A', 'inter'), ('Mateus Fernandes', 'C', 'lazio'), ('Sebastiano Esposito', 'A', 'cagliari'), ('Pio Esposito', 'A', 'inter'),
+        ('Rafael Marín', 'D', 'napoli'), ('Khéphren Thuram-Ulien', 'C', 'juventus'), ('Lorenzo Lucca', 'A', 'napoli'), ('Giovanni Di Lorenzo', 'D', 'napoli')]
 nomi = [g[0] for g in GIOC]
 CG = S.alias_cognomi(nomi, True, {g[0]: A.CODE[g[2]] for g in GIOC})
 rows = []
@@ -18,7 +19,7 @@ for i, (n, r, c) in enumerate(GIOC):
     rows.append(x)
 tmp = tempfile.mkdtemp()
 os.makedirs(os.path.join(tmp, 'data'))
-json.dump({'cols': S.PCOLS, 'p': rows, 'np': sorted(S.nomi_propri(nomi)), 'nx': sorted(A.nc_escl())}, open(os.path.join(tmp, 'data', 'seriea_giocatori.json'), 'w'))
+json.dump({'cols': S.PCOLS, 'p': rows, 'np': sorted(S.nomi_propri(nomi)), 'nx': sorted(A.nc_escl()), 'ni': sorted(A.INIZIO), 'pa': sorted(S.PARTICELLE)}, open(os.path.join(tmp, 'data', 'seriea_giocatori.json'), 'w'))
 A.SRC = tmp
 err = 0
 
@@ -42,6 +43,15 @@ CASI = [  # (titolo, atteso: None oppure (nome nel listone, squadra, stato))
     ('Luiz Henrique, trattativa con la Roma', None),
     ('Roberto Fernandez verso il Milan?', None),
     ('Gabriel Sara, trattativa con la Roma', None),
+    ('Gabriel Sara verso il Napoli: trattativa', None),  # titolo corto: non è "tutto maiuscole"
+    ('Bryan Fernandes verso il Napoli', None),
+    ('Napoli, Sebastiano Esposito sempre più vicino: trattativa', ('Sebastiano Esposito', 'napoli', 'trattativa')),
+    ('Pio Esposito verso la Roma?', ('Pio Esposito', 'roma', 'voce')),
+    ('Khephren Thuram a un passo dal Napoli', ('Khéphren Thuram-Ulien', 'napoli', 'trattativa')),
+    ('Marcus Thuram a un passo dal Napoli', ('Marcus Thuram', 'napoli', 'trattativa')),
+    ('Sampdoria, ufficiale il rinnovo di Lorenzo Insigne fino al 2028', None),
+    ('Rafa Marín verso il Milan?', ('Rafael Marín', 'milan', 'voce')),
+    ('Riecco Thuram: il Napoli ci prova, trattativa', None),
     ('Tiago Gabriel piace al Milan', ('Tiago Gabriel', 'milan', 'voce')),
     ('Luis Henrique verso il Milan?', ('Luis Henrique', 'milan', 'voce')),
     ('Cabal verso il Milan?', ('Juan David Cabal', 'milan', 'voce')),
@@ -58,7 +68,9 @@ d = {'giocatori': [], 'lega': {}}
 ora = A.now()
 TIT = [('Juventus, Cabal infortunato: lesione muscolare', 'x'), ('Juventus, stop per Kalulu: lesione al flessore', 'y'),
        ('Roma, Luiz Henrique out: lesione', 'x'), ('Luiz Henrique, lesione: Roma in ansia', 'y'),
-       ('Juventus, Thuram out', 'x'), ('Khephren Thuram, lesione', 'y')]
+       ('Juventus, Thuram out', 'x'), ('Khephren Thuram, lesione', 'y'),
+       ('Inter, Bryan Henrique out', 'x'), ('Bryan Henrique, lesione', 'y'),
+       ('Lecce, l\u2019infortunio di Tiago Gabriel', 'x'), ('Lecce, si ferma Tiago Gabriel: lesione', 'y')]
 it = [{'t': t, 's': f, 'd': ora - dt.timedelta(hours=6 - i), 'l': ''} for i, (t, f) in enumerate(TIT)]
 NI = A.notizie(d, items=it, tutti={'p': rows})
 NI = NI[0] if isinstance(NI, tuple) else NI
@@ -66,16 +78,24 @@ check((NI.get('david cabal|juventus') or {}).get('k0') in ('out', 'dub'), 'Cabal
 check((NI.get('kalulu kyatengwa|juventus') or {}).get('k0') == 'out', 'Kalulu %s' % NI.keys())
 check('henrique|inter' not in NI, 'Luiz Henrique della Roma messo a Luis Henrique: %s' % NI.get('henrique|inter'))
 check('thuram|inter' not in NI, 'Khephren messo a Marcus Thuram: %s' % NI.get('thuram|inter'))
+check('henrique|inter' not in NI, 'Bryan Henrique messo a Luis Henrique')
+check((NI.get('gabriel|lecce') or {}).get('nf') == 2, 'apostrofo tipografico: %s' % NI.get('gabriel|lecce'))
 check((NI.get('thuram ulien|juventus') or {}).get('k') == 'out', 'Khephren Thuram %s' % NI.get('thuram ulien|juventus'))
 
 # stesso esito nella pagina (newsAssegna) e nel robot (news_assegna), titolo per titolo
 import subprocess  # noqa: E402
 gioc = [(A.nrm(A.surname(g[0])) + '|' + g[2], A.nrm(f), g[2], g[0]) for g in GIOC for f in A.forme(g[0]) if len(A.nrm(f)) >= 4]
-TT = [t for t, _ in TIT] + ['Il Mister Vuole Lucca, lesione', 'Gabriel Sara infortunato', 'Tiago Gabriel infortunato']
+TT = [t for t, _ in TIT] + ['Il Mister Vuole Lucca, lesione', 'Gabriel Sara infortunato', 'Tiago Gabriel infortunato', 'Bomber Lucca, lesione',
+      'Sampdoria, lesione per Lorenzo Insigne', 'Napoli, lesione per Di Lorenzo', 'Rafa Marín infortunato', 'Pio Esposito infortunato, Inter in ansia']
 py = [sorted(A.news_assegna(t, gioc, A.seriea_cognomi())) for t in TT]
 js = json.loads(subprocess.run(['node', os.path.join(QUI, 'test_cognomi.js'), tmp, json.dumps(gioc), json.dumps(TT)],
                                capture_output=True, text=True, check=True).stdout)
 check(any(k == 'lucca|napoli' for k, _ in py[TT.index('Il Mister Vuole Lucca, lesione')]), 'titolo tutto maiuscole: %s' % py[TT.index('Il Mister Vuole Lucca, lesione')])
+ri = lambda t: [x[0] for x in py[TT.index(t)]]
+check(ri('Bomber Lucca, lesione') == ['lucca|napoli'], 'Bomber Lucca %s' % ri('Bomber Lucca, lesione'))
+check(ri('Sampdoria, lesione per Lorenzo Insigne') == [], 'Lorenzo Insigne preso per Di Lorenzo')
+check(ri('Napoli, lesione per Di Lorenzo') == ['di lorenzo|napoli'], 'Di Lorenzo %s' % ri('Napoli, lesione per Di Lorenzo'))
+check(ri('Rafa Marín infortunato') == ['marin|napoli'], 'Rafa Marin %s' % ri('Rafa Marín infortunato'))
 for t, a, b in zip(TT, py, js):
     check([list(x) for x in a] == sorted(b), 'JS/Python diversi: %s | py %s js %s' % (t, a, b))
 print('test_cognomi: %d errori' % err)
