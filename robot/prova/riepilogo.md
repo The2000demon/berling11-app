@@ -240,7 +240,7 @@
 - Lorenzo Venturino -> Venturino|Lorenzo Venturino
 - Milutin Osmajić -> Osmajić|Milutin Osmajić
 - Stephan El Shaarawy -> El Shaarawy|Stephan El Shaarawy
-- Vitinha -> Vitinha|Vitor Oliveira|Vitor Oliveira
+- Vitinha -> Vitinha|Vitor Oliveira
 - Ivan Provedel -> Provedel|Ivan Provedel
 - Josep Martinez -> Martinez|Josep Martinez
 - Raffaele Di Gennaro -> Di Gennaro|Raffaele Di Gennaro
@@ -262,7 +262,7 @@
 - Petar Sucic -> Sucic|Petar Sucic
 - Piotr Zieliński -> Zieliński|Piotr Zieliński
 - Ange-Yoan Bonny -> Bonny|Ange-Yoan Bonny
-- Pio Esposito -> Esposito|Pio Esposito|Francesco Esposito|Francesco Esposito
+- Pio Esposito -> Esposito|Pio Esposito|Francesco Esposito
 - Lautaro Martínez -> Martínez|Lautaro Martínez
 - Marcus Thuram-Ulien -> Thuram|Thuram-Ulien|Ulien|Marcus Thuram-Ulien|Marcus Thuram|Marcus Ulien
 - Carlo Pinsoglio -> Pinsoglio|Carlo Pinsoglio
@@ -307,7 +307,7 @@
 - Nuno Tavares -> Tavares|Nuno Tavares
 - Oliver Provstgaard -> Provstgaard|Oliver Provstgaard|Nielsen|Oliver Nielsen
 - Ricardo Bordon -> Bordon|Ricardo Bordon
-- Romano Floriani Mussolini -> Floriani Mussolini|Mussolini|Floriani|Romano Floriani Mussolini|Floriani|Romano Floriani
+- Romano Floriani Mussolini -> Floriani Mussolini|Mussolini|Floriani|Romano Floriani Mussolini|Romano Floriani
 - Adrian Przyborek -> Przyborek|Adrian Przyborek
 - Bruno Galassi -> Galassi|Bruno Galassi
 - Danilo Cataldi -> Cataldi|Danilo Cataldi
@@ -634,4 +634,4 @@
 - n:aynaoui|roma {"t": 1798456218}
 
 ## Radiomercato: 121 voci automatiche, con id del listone: 113
-## Notizie infortuni: 52 giocatori
+## Notizie infortuni: 53 giocatori

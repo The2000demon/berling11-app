@@ -81,11 +81,7 @@ fonti in disaccordo: {'g': '21', 'partita': 'frosinone-milan', 'cosa': 'orario',
 fonti in disaccordo: {'g': '21', 'partita': 'juventus-cagliari', 'cosa': 'orario', 'valori': {'football-data.org': '2027-01-24T19:45', 'openfootball': '2027-01-24T14:00'}}
 fonti in disaccordo: {'g': '21', 'partita': 'monza-lazio', 'cosa': 'orario', 'valori': {'football-data.org': '2027-01-25T19:45', 'openfootball': '2027-01-24T14:00'}}
 statistiche: fonti football-data.org + openfootball, 572 giocatori, 0 partite nuove, 82 disaccordi, richieste API-Football 0
-notizie atalanta non lette: HTTP Error 429: Too Many Requests
-notizie lazio non lette: HTTP Error 429: Too Many Requests
-notizie: 1019 titoli letti, 48 giocatori segnalati
+notizie: 1151 titoli letti, 49 giocatori segnalati
 profili letti da Wikidata: 25
-dati cambiati: True | live cambiato: True | ricostruisco pagina: True
-/home/runner/work/berling11-app/berling11-app/src/dist/formazione-g17.html 751435 byte
-app.json 0 giocatori 10 partite, opp 
+dati cambiati: True | live cambiato: True | ricostruisco pagina: False
 manifest firmato, 23 file

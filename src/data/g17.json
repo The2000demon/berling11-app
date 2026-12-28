@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T12:26:36+01:00",
+ "aggiornato": "2026-12-28T12:28:28+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4504,6 +4504,20 @@
    "nf": 1,
    "k0": "out"
   },
+  "carnesecchi|atalanta": {
+   "k": "dub",
+   "t": "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione",
+   "s": "FantaMaster",
+   "d": "2026-12-28T09:41+00:00",
+   "f": [
+    [
+     "FantaMaster",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "chukwueze|milan": {
    "k": "out",
    "t": "Chukwueze operato all'anca: rientro a febbraio con il Milan",
@@ -4951,31 +4965,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+    ],
+    [
      "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5908,146 +5922,315 @@
    "nasc": "1999-01-01",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10002681
+   "lf": 10002681,
+   "alt": 195,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q22237703",
+   "t": 1798457288
   },
   "f10001837": {
    "nasc": "1996-04-17",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10001837
+   "lf": 10001837,
+   "alt": 190,
+   "ruoli": [
+    "difensore centrale"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q28973528",
+   "t": 1798457288
   },
   "f10246518": {
    "nasc": "2006-04-11",
    "pos": "Difensore",
    "naz": "Serbia",
-   "lf": 10246518
+   "lf": 10246518,
+   "naz_wd": "Slovenia",
+   "wd": "Q136318830",
+   "t": 1798457288
   },
   "f10081085": {
    "nasc": "2000-02-18",
    "pos": "Attaccante",
    "naz": "Morocco",
-   "lf": 10081085
+   "lf": 10081085,
+   "alt": 179,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Marocco",
+   "premi": [
+    [
+     2022,
+     "Officer of the Order of the Throne"
+    ]
+   ],
+   "wd": "Q56257819",
+   "t": 1798457288
   },
   "f10007905": {
    "nasc": "1996-12-08",
    "pos": "Centrocampista",
    "naz": "Scotland",
-   "lf": 10007905
+   "lf": 10007905,
+   "alt": 190,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Scozia",
+   "wd": "Q29624459",
+   "t": 1798457288
   },
   "f10182192": {
    "nasc": "2004-08-06",
    "pos": "Centrocampista",
    "naz": "Belgium",
-   "lf": 10182192
+   "lf": 10182192,
+   "alt": 179,
+   "ruoli": [
+    "ala"
+   ],
+   "naz_wd": "Portogallo",
+   "wd": "Q110616805",
+   "t": 1798457288
   },
   "f10001852": {
    "nasc": "1999-05-11",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10001852
+   "lf": 10001852,
+   "alt": 184,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q64031831",
+   "t": 1798457288
   },
   "f10250304": {
    "nasc": "2007-08-14",
    "pos": "Attaccante",
    "naz": "Argentina",
-   "lf": 10250304
+   "lf": 10250304,
+   "alt": 177,
+   "ruoli": [
+    "centrocampista",
+    "attaccante"
+   ],
+   "naz_wd": "Argentina",
+   "wd": "Q123289726",
+   "t": 1798457288
   },
   "f10102395": {
    "nasc": "2001-05-17",
    "pos": "Centrocampista",
    "naz": "France",
-   "lf": 10102395
+   "lf": 10102395,
+   "alt": 185,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Francia",
+   "premi": [
+    [
+     2024,
+     "Cavaliere dell'Ordine nazionale al merito francese"
+    ]
+   ],
+   "wd": "Q64029237",
+   "t": 1798457288
   },
   "f10263662": {
    "nasc": "2006-11-11",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10263662
+   "lf": 10263662,
+   "alt": 188,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q128895710",
+   "t": 1798457288
   },
-  "n:yildiz|juventus": {},
+  "n:yildiz|juventus": {
+   "t": 1798457288
+  },
   "f10001106": {
    "nasc": "1997-03-18",
    "pos": "Difensore",
    "naz": "Brazil",
-   "lf": 10001106
+   "lf": 10001106,
+   "alt": 188,
+   "ruoli": [
+    "difensore centrale"
+   ],
+   "naz_wd": "Brasile",
+   "wd": "Q38693097",
+   "t": 1798457288
   },
   "f10001776": {
    "nasc": "1992-09-01",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10001776
+   "lf": 10001776,
+   "alt": 184,
+   "ruoli": [
+    "terzino"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q824938",
+   "t": 1798457288
   },
   "f10136113": {
    "nasc": "2001-10-11",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10136113
+   "lf": 10136113,
+   "alt": 181,
+   "ruoli": [
+    "regista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q84247209",
+   "t": 1798457288
   },
   "f10016474": {
    "nasc": "1998-11-17",
    "pos": "Difensore",
    "naz": "Brazil",
-   "lf": 10016474
+   "lf": 10016474,
+   "t": 1798457288
   },
   "f10001757": {
    "nasc": "1998-01-03",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10001757
+   "lf": 10001757,
+   "alt": 183,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q28377792",
+   "t": 1798457288
   },
   "f10001754": {
    "nasc": "1994-02-08",
    "pos": "Centrocampista",
    "naz": "Turkey",
-   "lf": 10001754
+   "lf": 10001754,
+   "alt": 176,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Turchia",
+   "wd": "Q763465",
+   "t": 1798457288
   },
   "f10153130": {
    "nasc": "1998-06-24",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10153130
+   "lf": 10153130,
+   "alt": 190,
+   "piede": "destro",
+   "ruoli": [
+    "difensore",
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q108491198",
+   "t": 1798457288
   },
   "f10117606": {
    "nasc": "2000-12-28",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10117606
+   "lf": 10117606,
+   "alt": 177,
+   "ruoli": [
+    "mezzala"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q99836889",
+   "t": 1798457288
   },
   "f10252872": {
    "nasc": "2008-03-13",
    "pos": "Difensore",
    "naz": "Germany",
-   "lf": 10252872
+   "lf": 10252872,
+   "alt": 194,
+   "naz_wd": "Germania",
+   "wd": "Q130385243",
+   "t": 1798457288
   },
   "f10124865": {
    "nasc": "2000-02-20",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10124865
+   "lf": 10124865,
+   "alt": 183,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q69656941",
+   "t": 1798457288
   },
   "f10145893": {
    "nasc": "2000-05-25",
    "pos": "Difensore",
    "naz": "Belgium",
-   "lf": 10145893
+   "lf": 10145893,
+   "alt": 186,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Belgio",
+   "wd": "Q97724521",
+   "t": 1798457288
   },
   "f10044033": {
    "nasc": "1999-03-13",
    "pos": "Centrocampista",
    "naz": "Norway",
-   "lf": 10044033
+   "lf": 10044033,
+   "alt": 190,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Norvegia",
+   "wd": "Q61721648",
+   "t": 1798457288
   },
   "f10145309": {
    "nasc": "2000-03-22",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10145309
+   "lf": 10145309,
+   "alt": 186,
+   "ruoli": [
+    "terzino"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q110832821",
+   "t": 1798457288
   },
   "f10151933": {
    "nasc": "2003-11-16",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10151933
+   "lf": 10151933,
+   "alt": 190,
+   "naz_wd": "Italia",
+   "wd": "Q130545519",
+   "t": 1798457288
   },
   "f10188357": {
    "nasc": "2004-05-13",
