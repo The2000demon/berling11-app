@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T14:34:55+01:00",
+ "aggiornato": "2026-12-28T14:50:03+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -7496,18 +7496,6 @@
  "mercato_date": "Mercato: 2 gen – 1 feb",
  "radiomercato": [
   {
-   "chi": "Varela",
-   "club": "monza",
-   "verso": "Inter, Napoli, Juventus",
-   "stato": "voce",
-   "testo": "L'Inter prepara un'offerta da circa 25 milioni più bonus, il Monza parte da 35. L'idea dell'Inter è lasciarlo in prestito al Monza fino a giugno.",
-   "fanta": "Se resta in prestito al Monza non cambia nulla, anzi è il miglior attaccante libero. Se va subito in una big rischia di partire dalla panchina.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12",
-   "sv": "varela",
-   "fid": 7523
-  },
-  {
    "chi": "Endrick",
    "club": null,
    "da": "Real Madrid",
@@ -7530,51 +7518,6 @@
    "data": "10/12"
   },
   {
-   "chi": "Kostov",
-   "club": null,
-   "da": "Stella Rossa",
-   "verso": "Inter e Milan",
-   "stato": "voce",
-   "testo": "Derby di mercato: lo seguono entrambe (8 gol in 24 partite).",
-   "fanta": "Solo un nome per ora.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12"
-  },
-  {
-   "chi": "Raum",
-   "club": null,
-   "da": "RB Lipsia",
-   "verso": "Milan e Juventus",
-   "stato": "voce",
-   "testo": "Contratto in scadenza nel 2027. Il Milan vuole cedere Estupiñan.",
-   "fanta": "Terzino che fa assist: se arriva, Estupiñan perde il posto.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12"
-  },
-  {
-   "chi": "Balde",
-   "club": null,
-   "da": "Barcellona",
-   "verso": "Roma",
-   "stato": "voce",
-   "testo": "La Roma cerca un terzino sinistro in prestito con riscatto dopo l'infortunio di Wesley (3-6 settimane). Il Barcellona lo valuta 25 milioni.",
-   "fanta": "Wesley è fuori per settimane: occhio alla fascia sinistra della Roma.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12"
-  },
-  {
-   "chi": "Robinson J.",
-   "club": "monza",
-   "verso": "Como",
-   "stato": "voce",
-   "testo": "Il Como pensa al classe 2007 del Monza come alternativa per l'attacco.",
-   "fanta": "È nella tua top 10: al Como avrebbe meno spazio, al Monza è titolare.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12",
-   "sv": "robinson",
-   "fid": 7546
-  },
-  {
    "chi": "Castellanos, Dia, Pedro",
    "club": "lazio",
    "verso": "in uscita",
@@ -7594,41 +7537,6 @@
    "fonte": "https://www.stadiosport.it/calciomercato-gennaio-2027-le-trattative-calde-andre-al-napoli-varela-allinter-yildiz-e-il-milan-a-caccia-di-un-bomber-371106/",
    "data": "10/12",
    "fid": 6831
-  },
-  {
-   "chi": "Aït-Nouri",
-   "club": null,
-   "da": "Manchester City",
-   "verso": "Juventus",
-   "stato": "voce",
-   "testo": "La Juve lo seguiva già in estate.",
-   "fanta": "Terzino offensivo, da bonus.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12"
-  },
-  {
-   "chi": "Hermoso",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "voce",
-   "testo": "La Roma gli ha proposto il rinnovo fino al 2029, si aspetta la risposta.",
-   "fanta": "Tuo giocatore: resta titolare alla Roma.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12",
-   "mio": "hermoso",
-   "fid": 4807
-  },
-  {
-   "chi": "Malen",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "voce",
-   "testo": "La Roma lavora per blindarlo insieme a Soulé e N'Dicka.",
-   "fanta": "Tuo giocatore: nessun rischio di cessione a gennaio.",
-   "fonte": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-7-dicembre-2301529",
-   "data": "07/12",
-   "mio": "malen",
-   "fid": 5585
   },
   {
    "chi": "Thuram",
@@ -7771,28 +7679,6 @@
    "auto": true
   },
   {
-   "chi": "Marin R.",
-   "club": "napoli",
-   "verso": "atalanta",
-   "stato": "voce",
-   "testo": "Calciomercato Atalanta: idea Rafa Marin in uscita dal Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVmFONGloOHNHMXNHRDd6b2dYanZVcEhNcllFZzVOS2ZMdktJSTVjclVJOERZdjlPMFVOcHJza3JBcXJhWUprSnpjVmY5VHN3aF94dXNES3NDVXZDOGo3RTJVT282LTJ6REhEcDA2QzlyX19helpxUVBNaW9YSlBIUFB5cFFBWno5V0JDTDNvNmp1c3FIOHg2dFo3TDI1bGd6Y29JSURRQi1iYl9YNzN5OUdsWGZ4TnVlYURveElwSmFYV3FULUtQOdIBzgFBVV95cUxOVkFnMl9mRFg3MXpSbmRfLXZLeXgtdEIwcEg3OVBXVVFKemlxQ1E2aFVBOG5WTnNtOHNONGxZbFhTRm14bVJrNHQzRE13cFRoaGdvNDZwTUVzYWU4VS1FRUEzVXowOThPRHJoVGYwend2UmdMRjlmd1JsaHlXWlFtQ1lVV3Q2UHZaVHBINlJYenRXWF9fTzdWaEt4QUNvdkhmRjlTWHZYRGtxdXdGaklySFlBTEFkcU8zdXg5a0VSSU96Mk1jZmQ1ZHhueXpodw?oc=5",
-   "sito": "Atalanta Oggi",
-   "data": "21/12",
-   "iso": "2026-12-21T10:44+00:00",
-   "fid": 6638,
-   "nf": 1,
-   "f": [
-    [
-     "Atalanta Oggi",
-     "Calciomercato Atalanta: idea Rafa Marin in uscita dal Napoli",
-     "voce",
-     "2026-12-21T10:44+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Vlasic",
    "club": "torino",
    "verso": "estero",
@@ -7866,28 +7752,6 @@
      "Luis Henrique Roma: trattativa e aggiornamenti di mercato",
      "trattativa",
      "2026-12-22T08:21+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Marcandalli",
-   "club": "genoa",
-   "verso": "milan",
-   "stato": "voce",
-   "testo": "Marcandalli, il Milan pensa al difensore del Genoa per gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNak5WNi1ZZV9pV1QxR0FiYUZBMmlOUUh6VHlSYVZLYmYxVnpfRWlobENkZDNoMTRCQjBST2pzaHVaSGpxUDhFOGN6S0hQTkNrOXp4NlFUbGlxOGxFR1dZUkhwSnZQUUxzdGpWU0s3NU84U09UU0dTYWhfdWdYWEl5dEFwOW1hU05CdU9mTHprempfcl9wMlpqeS11dHZmbmlGT0ZXMHdLNNIBrAFBVV95cUxPcXJic2xsS24zRWhoZE9ZOWxqdmVsbVJQNzdWZmhtV08wSDUzQTA2MGhaT1hMcGFEYjRBa1ZVQmZyLUdXbWVub2k5UUJUMVkzeEJTSWhhVFdYZDNjRHFPUzUyWS0yalpVN2huNGluajVDd1pOTE9kS3h1NFZzOFNjMzQ1RjlTTnlVcmhQTlB0Q1BDTTJRMUh5WWgxd3JIeG5pWUY3MW9pTm9oTGJJ?oc=5",
-   "sito": "Il Milanista",
-   "data": "21/12",
-   "iso": "2026-12-21T15:26+00:00",
-   "fid": 6660,
-   "nf": 1,
-   "f": [
-    [
-     "Il Milanista",
-     "Marcandalli, il Milan pensa al difensore del Genoa per gennaio",
-     "voce",
-     "2026-12-21T15:26+00:00"
     ]
    ],
    "auto": true
@@ -10204,34 +10068,6 @@
    "auto": true
   },
   {
-   "chi": "Bakola",
-   "club": "sassuolo",
-   "verso": "Al Hilal",
-   "stato": "voce",
-   "testo": "Inzaghi vuole Bakola: l'Al Hilal offrirebbe 25 milioni al Sassuolo",
-   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRG1BRVJSR3Y0R29hV1FmRFBPN3ZrUFdtQjl4VHJrdzZkVWxDWjBxU2xlS0xyZjVFTTRwUm5QNlVSYjVnWHV0bTlINjgtM00ySTFhd0NoZDN0c1NwaWxzaXJBT21XY2dDS2FESHBpV215Z1h0bl9hV3BIQnlWdGpjQW9jTWJ6MFFVckFscGpXRVl0UVY0R01wWjN5X0RMY3J0TkZvaw?oc=5",
-   "sito": "Tu Futbolero",
-   "data": "27/12",
-   "iso": "2026-12-27T10:43+00:00",
-   "fid": 7036,
-   "nf": 2,
-   "f": [
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, sirene arabe per Bakola: Simone Inzaghi lo vorrebbe all'Al-Hilal",
-     "voce",
-     "2026-12-26T14:02+00:00"
-    ],
-    [
-     "Tu Futbolero",
-     "Inzaghi vuole Bakola: l'Al Hilal offrirebbe 25 milioni al Sassuolo",
-     "voce",
-     "2026-12-27T10:43+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Dybala",
    "club": "roma",
    "verso": "juventus",
@@ -10465,28 +10301,6 @@
      "Sondaggio per Ndour, la clausola del PSG complica l'affare",
      "voce",
      "2026-12-27T12:45+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Musah",
-   "club": "milan",
-   "verso": "rinnovo",
-   "stato": "voce",
-   "testo": "Calciomercato Milan, svolta per Musah: da esubero a insostituibile di Amorim, pronto il rinnovo",
-   "fonte": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDV2aEpxMlZPWTI0TnpKRDhnLTE0dzVLNkNZMkJLMWg1VDJMeEZZTEFuZ0gySkZwbWt6ek42Wnd3dnJNMlZfbWdUTTViN1M2ZXNfZHlBakRGRGxLaDBPa2ZHZXBqdzR1T2x2VDc3Ni1CZ2s0YXlob3kwblNhMFZlZy1NSTdTR0V4WkFSYllpcmNWWGFLUnlEdW9pVnZuRDBqUlpPbkNMRE0zbTZmY1VvWHo3Rk05MHBBVzRjTTdJd2dsbXhMU2FOUzloUmNubWdfR3U0YXVvV1JFUQ?oc=5",
-   "sito": "Pianeta Milan",
-   "data": "27/12",
-   "iso": "2026-12-27T13:00+00:00",
-   "fid": 5295,
-   "nf": 1,
-   "f": [
-    [
-     "Pianeta Milan",
-     "Calciomercato Milan, svolta per Musah: da esubero a insostituibile di Amorim, pronto il rinnovo",
-     "rinnovo",
-     "2026-12-27T13:00+00:00"
     ]
    ],
    "auto": true
@@ -11138,40 +10952,6 @@
    "auto": true
   },
   {
-   "chi": "Scamacca",
-   "club": "atalanta",
-   "verso": "milan",
-   "stato": "voce",
-   "testo": "Calciomercato Milan, accelerata per Scamacca: contatto con l’agente, possibile addio all’Atalanta già a gennaio",
-   "fonte": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTFURjlZNU1sN3F4WENUdmV3SXJsX29tZVNOVkNvVTh3QjFMajdxZW5PX25yUXRjZ09rWmhFYVgyeTJ3b1FIMGdwZTNUZkdiNU5MZkVsSjl5MzEyejN0RkNJVnF0Z1phcDljbktsM1k4VG10UXliaTd6bXdYMExpd1lqV3NTb3BoSGZ2SGFxUXh5cUNRb3g0?oc=5",
-   "sito": "Milan News 24",
-   "data": "26/12",
-   "iso": "2026-12-26T10:15+00:00",
-   "fid": 2137,
-   "nf": 1,
-   "f": [
-    [
-     "Milan News 24",
-     "Milan, spunta Scamacca per l'attacco! L'Atalanta apre alle offerte già a gennaio: l'indiscrezione",
-     "trattativa",
-     "2026-12-23T21:24+00:00"
-    ],
-    [
-     "Milan News 24",
-     "L'Atalanta apre alla cessione di Scamacca e il Milan ci pensa: costi, tempistiche e la concorrenza in Serie A",
-     "voce",
-     "2026-12-24T07:25+00:00"
-    ],
-    [
-     "Milan News 24",
-     "Calciomercato Milan, accelerata per Scamacca: contatto con l’agente, possibile addio all’Atalanta già a gennaio",
-     "trattativa",
-     "2026-12-26T10:15+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Cutrone",
    "club": "monza",
    "verso": "Sampdoria",
@@ -11201,192 +10981,6 @@
      "Cutrone-Sampdoria più lontani: D’Angelo chiude la trattativa?",
      "voce",
      "2026-12-28T10:12+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Accordo totale Rrahmani-Besiktas, Tuttosport: i turchi giocano al ribasso col Napoli, le cifre",
-   "fonte": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZFpmMmxwRU9nNGlqXzU2WmhzTDFiSXBqOVEzOFBHallXdkVFek5zWmpKX3RTNTdnOXlEbGZTdVdGWklCdTBpUWhwRng5MkVEQlNjeUxNTjdiTktmTXFpRHlzRU9KbHFfVGlUTmt4bTdmT0t6SW5DaWxHcGVaRUtmQkZwcl9lcXNVMUo2T1pYSUVWcW5qeGdhV3IzLTdQdXZyRDl0TWRLYXplbm96ei1jV3Jfc3I5ZjlqcXpxRGNGV0ZHbGpwT0k4LTNPblZxM0w3RmloOVRpN0tqTlE?oc=5",
-   "sito": "CalcioNapoli24",
-   "data": "28/12",
-   "iso": "2026-12-28T08:00+00:00",
-   "fid": 4409,
-   "nf": 3,
-   "f": [
-    [
-     "Calcio Napoli 1926",
-     "Rrahmani verso l'addio: il Napoli aspetta la prima offerta ufficiale del Besiktas",
-     "trattativa",
-     "2026-12-21T12:46+00:00"
-    ],
-    [
-     "Gonfia la Rete",
-     "Rrahmani-Besiktas, trattativa in stand-by: i turchi spariscono dai radar del Napoli",
-     "trattativa",
-     "2026-12-23T13:40+00:00"
-    ],
-    [
-     "Napoli ZON",
-     "Calciomercato Napoli: Rrahmani resta? Nessuna offerta del Besiktas",
-     "smentita",
-     "2026-12-23T22:07+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Besiktas-Rrahmani, brusca frenata? Manca accordo col Napoli. Cinque club di Serie A alla finestra",
-     "sfumata",
-     "2026-12-25T08:44+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
-     "trattativa",
-     "2026-12-26T09:40+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
-     "smentita",
-     "2026-12-27T01:41+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Rrahmani, la pista Besiktas sarebbe in raffreddamento: nessuna offerta concreta al Napoli",
-     "smentita",
-     "2026-12-27T09:08+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Accordo totale Rrahmani-Besiktas, Tuttosport: i turchi giocano al ribasso col Napoli, le cifre",
-     "trattativa",
-     "2026-12-28T08:00+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Bernasconi",
-   "club": "atalanta",
-   "verso": "juventus",
-   "stato": "trattativa",
-   "testo": "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
-   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm5YaXlMa1BZVDdmOUNiemdRZmpQeWd2RzJiXzdMdmZFc054RENUc1VwV1laRXJzZ216U3FuOFNTaU13VjBoWDNMTkpHTW5MdS11NjZZY2xXWnU0ODZXU0VuelZ5NER2OW5sR1BWdlZxQlJ3bXhVbVEyaktweWZLaVZvLVVuWDhxS291OHNQQ1NCNFYxNzRucWhfTDlETnR6blVJQWdTdmtWc1ZfRTctYVRyMzkyUjFkSmVz?oc=5",
-   "sito": "Tifo Juventus",
-   "data": "23/12",
-   "iso": "2026-12-23T21:00+00:00",
-   "fid": 7219,
-   "nf": 4,
-   "f": [
-    [
-     "Calciomercato",
-     "Juventus a caccia di un terzino sinistro sul mercato invernale, incontro con l'agente di Bernasconi dell'Atalanta",
-     "trattativa",
-     "2026-12-21T11:02+00:00"
-    ],
-    [
-     "SetteCalcio",
-     "Calciomercato Juventus, incontro con l'agente di Bernasconi",
-     "trattativa",
-     "2026-12-21T11:25+00:00"
-    ],
-    [
-     "Juventus News 24",
-     "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
-     "trattativa",
-     "2026-12-22T15:24+00:00"
-    ],
-    [
-     "Tutto Atalanta",
-     "Bernasconi-Juventus, il nodo stranieri può riaprire la pista di gennaio",
-     "voce",
-     "2026-12-23T13:15+00:00"
-    ],
-    [
-     "Tifo Juventus",
-     "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
-     "trattativa",
-     "2026-12-23T21:00+00:00"
-    ],
-    [
-     "Tutto Atalanta",
-     "Juventus, la fascia sinistra è una priorità: Bernasconi resta un obiettivo complicato",
-     "voce",
-     "2026-12-24T12:30+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Juventus, Bernasconi spinge per il trasferimento: ma la richiesta dell'Atalanta…",
-     "voce",
-     "2026-12-26T10:51+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Politano-Besiktas, Tuttosport: il Napoli chiede 5mln per cederlo, attesa in settimana la prima offerta ufficiale",
-   "fonte": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2YyR2IzVjJhX3RGM3o0b21CdjdqRTY0UTJ0enhuWXVwMExaN1hGVG92WlRHa25YQ0w0cmhXRjRIMmNBQXFTN3l6R1NCNW4xSmxZcExfZkNHR0tTVkRvN2l3aXc1VFNiY0VWNUpMdEJGeDVIbjQxampydVZ2VkpBLTZXdmkzcjR6Vm5hQjAxMkluRHNsUEFaYi1ReFJYdXNhQUFoM0QzM1hGa2wzQnlQbW1uVDNtZDZXOVN3eWZIQngyYlRhZktfclJxcHRoWnZjdFZjRTJ3UWhaLWM?oc=5",
-   "sito": "CalcioNapoli24",
-   "data": "28/12",
-   "iso": "2026-12-28T10:15+00:00",
-   "fid": 536,
-   "nf": 4,
-   "f": [
-    [
-     "Tutto Napoli",
-     "Politano, il Besiktas offre ingaggio più alto: la posizione del giocatore e del Napoli",
-     "ufficiale",
-     "2026-12-27T08:40+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
-     "trattativa",
-     "2026-12-27T13:36+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
-     "trattativa",
-     "2026-12-27T14:22+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
-     "trattativa",
-     "2026-12-27T14:22+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
-     "trattativa",
-     "2026-12-27T14:37+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Politano-Besiktas, è arrivata l'offerta ufficiale al Napoli: perché non convince",
-     "trattativa",
-     "2026-12-27T21:52+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Politano-Besiktas, Pedullà: offerta sotto gli 8 milioni, ma il Napoli non lo ha messo in vendita",
-     "trattativa",
-     "2026-12-27T22:07+00:00"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, Tuttosport: il Napoli chiede 5mln per cederlo, attesa in settimana la prima offerta ufficiale",
-     "trattativa",
-     "2026-12-28T10:15+00:00"
     ]
    ],
    "auto": true
@@ -11513,28 +11107,6 @@
      "Kevin Carlos non ha convinto: l'attaccante verso l'addio! C'è l'interesse del Torino: la situazione",
      "voce",
      "2026-12-28T09:01+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Dovbyk",
-   "club": "bologna",
-   "verso": "Valencia",
-   "stato": "voce",
-   "testo": "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTM4WEJObnJHUE5nUWtKVDRQZ3RXNm90NDQ4eG1fa1hLT1o5dTQyb3RBSkhTQlVvcHpZdFBuUWdXNUxRUE0wZml0bTNaTVo3MXZxdTNkSGFKVkdXNDlZaTN1bnJPakh0Z043RDc3QnZnSTVBX0ZqdC1ITVV4LWxsNDdpcnN3Y09ianRlNTVhRWhua0ZQNGtZSVUwQ2ZCSG52cmJPWg?oc=5",
-   "sito": "Vu Nere Bologna",
-   "data": "27/12",
-   "iso": "2026-12-27T20:07+00:00",
-   "fid": 6675,
-   "nf": 1,
-   "f": [
-    [
-     "Vu Nere Bologna",
-     "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
-     "trattativa",
-     "2026-12-27T20:07+00:00"
     ]
    ],
    "auto": true
@@ -11679,6 +11251,420 @@
      "Calciomercato Cremonese, Antov vuole tornare: trattative con Anderlecht e Cremonese",
      "trattativa",
      "2026-12-28T09:40+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Calciomercato Napoli, prima offerta per Rrahmani: c’è distanza con il Besiktas",
+   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSjlvclBBSllCRjlPbW5WaUpELVd1SGdOTHdkRGhnZEtZLU1qM2JWeVBuaEJrR1RqeTZRTGlXU1ZDbzdjaGk0MHM5WVc5cmxwcDVQMER6UTAwRXN6a1FVbVd6VGd2M1BQd3RON2NkVGxJdm9LYlh5WF93cjZKXzFfcUxGVmVtb2kzRGpETTVpWTFLUEpFQ09fdmpNQVZRZnVWTEpzOWQ4QWNBdw?oc=5",
+   "sito": "Videoinformazioni",
+   "data": "28/12",
+   "iso": "2026-12-28T12:27+00:00",
+   "fid": 4409,
+   "nf": 4,
+   "f": [
+    [
+     "CalcioNapoli24",
+     "Dalla Turchia - Il Besiktas ha raggiunto l'accordo sia con Rrahmani che con il Napoli: le cifre",
+     "trattativa",
+     "2026-12-26T09:40+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Rrahmani, il Besiktas non si fa avanti: nessuna offerta al Napoli",
+     "smentita",
+     "2026-12-27T01:41+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Rrahmani, la pista Besiktas sarebbe in raffreddamento: nessuna offerta concreta al Napoli",
+     "smentita",
+     "2026-12-27T09:08+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Accordo totale Rrahmani-Besiktas, Tuttosport: i turchi giocano al ribasso col Napoli, le cifre",
+     "trattativa",
+     "2026-12-28T08:00+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Ultim'ora Rrahmani-Besiktas: prima offerta ufficiale al Napoli, le cifre e la risposta di ADL",
+     "trattativa",
+     "2026-12-28T11:30+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Besiktas, offerta low cost per Rrahmani: appena 3 milioni, la risposta del Napoli",
+     "trattativa",
+     "2026-12-28T11:46+00:00"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Rrahmani-Besiktas, è pronta la prima offerta ufficiale: la posizione del Napoli",
+     "trattativa",
+     "2026-12-28T11:58+00:00"
+    ],
+    [
+     "Videoinformazioni",
+     "Calciomercato Napoli, prima offerta per Rrahmani: c’è distanza con il Besiktas",
+     "trattativa",
+     "2026-12-28T12:27+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Scamacca",
+   "club": "atalanta",
+   "verso": "milan",
+   "stato": "trattativa",
+   "testo": "Calciomercato Milan, idea Scamacca: contatti con gli agenti, la volontà del giocatore",
+   "fonte": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVA3MDJPenVrcFBGWE1qUnFQU2V4N21SM0xVWmJ1dHNIczRXaHo1XzNQM3hwUEU5emYtTkdWUkc2NTVhTGJpcEFLUDhqbjBkYjZ4cmlGU0tCMGtPdy1GMUQ1al9VTlpIclZKS2VJcXdTV2ZESFAzODRNVFFfbURIT2pfdndEamFFbUVYRDNQVnd4N0RPQmpUUUUzWS1TM2FUZy1WZGZ1M2ZXVWRQbFVRYy1iUlhRcVNuVUdreEtmbm04Nzg?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "28/12",
+   "iso": "2026-12-28T12:30+00:00",
+   "fid": 2137,
+   "nf": 2,
+   "f": [
+    [
+     "Milan News 24",
+     "Milan, spunta Scamacca per l'attacco! L'Atalanta apre alle offerte già a gennaio: l'indiscrezione",
+     "trattativa",
+     "2026-12-23T21:24+00:00"
+    ],
+    [
+     "Milan News 24",
+     "L'Atalanta apre alla cessione di Scamacca e il Milan ci pensa: costi, tempistiche e la concorrenza in Serie A",
+     "voce",
+     "2026-12-24T07:25+00:00"
+    ],
+    [
+     "Milan News 24",
+     "Calciomercato Milan, accelerata per Scamacca: contatto con l’agente, possibile addio all’Atalanta già a gennaio",
+     "trattativa",
+     "2026-12-26T10:15+00:00"
+    ],
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, idea Scamacca: contatti con gli agenti, la volontà del giocatore",
+     "trattativa",
+     "2026-12-28T12:30+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Bernasconi",
+   "club": "atalanta",
+   "verso": "juventus",
+   "stato": "trattativa",
+   "testo": "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
+   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm5YaXlMa1BZVDdmOUNiemdRZmpQeWd2RzJiXzdMdmZFc054RENUc1VwV1laRXJzZ216U3FuOFNTaU13VjBoWDNMTkpHTW5MdS11NjZZY2xXWnU0ODZXU0VuelZ5NER2OW5sR1BWdlZxQlJ3bXhVbVEyaktweWZLaVZvLVVuWDhxS291OHNQQ1NCNFYxNzRucWhfTDlETnR6blVJQWdTdmtWc1ZfRTctYVRyMzkyUjFkSmVz?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "23/12",
+   "iso": "2026-12-23T21:00+00:00",
+   "fid": 7219,
+   "nf": 2,
+   "f": [
+    [
+     "Juventus News 24",
+     "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
+     "trattativa",
+     "2026-12-22T15:24+00:00"
+    ],
+    [
+     "Tutto Atalanta",
+     "Bernasconi-Juventus, il nodo stranieri può riaprire la pista di gennaio",
+     "voce",
+     "2026-12-23T13:15+00:00"
+    ],
+    [
+     "Tifo Juventus",
+     "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
+     "trattativa",
+     "2026-12-23T21:00+00:00"
+    ],
+    [
+     "Tutto Atalanta",
+     "Juventus, la fascia sinistra è una priorità: Bernasconi resta un obiettivo complicato",
+     "voce",
+     "2026-12-24T12:30+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Juventus, Bernasconi spinge per il trasferimento: ma la richiesta dell'Atalanta…",
+     "voce",
+     "2026-12-26T10:51+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Politano-Besiktas, Tuttosport: il Napoli chiede 5mln per cederlo, attesa in settimana la prima offerta ufficiale",
+   "fonte": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2YyR2IzVjJhX3RGM3o0b21CdjdqRTY0UTJ0enhuWXVwMExaN1hGVG92WlRHa25YQ0w0cmhXRjRIMmNBQXFTN3l6R1NCNW4xSmxZcExfZkNHR0tTVkRvN2l3aXc1VFNiY0VWNUpMdEJGeDVIbjQxampydVZ2VkpBLTZXdmkzcjR6Vm5hQjAxMkluRHNsUEFaYi1ReFJYdXNhQUFoM0QzM1hGa2wzQnlQbW1uVDNtZDZXOVN3eWZIQngyYlRhZktfclJxcHRoWnZjdFZjRTJ3UWhaLWM?oc=5",
+   "sito": "CalcioNapoli24",
+   "data": "28/12",
+   "iso": "2026-12-28T10:15+00:00",
+   "fid": 536,
+   "nf": 3,
+   "f": [
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui vorrebbe il 2029",
+     "trattativa",
+     "2026-12-27T13:36+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Besiktas pronto a fare un'offerta ufficiale per Politano nelle prossime ore",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
+     "trattativa",
+     "2026-12-27T14:22+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
+     "trattativa",
+     "2026-12-27T14:37+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Politano-Besiktas, è arrivata l'offerta ufficiale al Napoli: perché non convince",
+     "trattativa",
+     "2026-12-27T21:52+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Politano-Besiktas, Pedullà: offerta sotto gli 8 milioni, ma il Napoli non lo ha messo in vendita",
+     "trattativa",
+     "2026-12-27T22:07+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Pedullà: il Besiktas avrebbe offerto meno di 8 milioni per Politano, il Napoli non vende",
+     "trattativa",
+     "2026-12-27T22:07+00:00"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, Tuttosport: il Napoli chiede 5mln per cederlo, attesa in settimana la prima offerta ufficiale",
+     "trattativa",
+     "2026-12-28T10:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Bakola",
+   "club": "sassuolo",
+   "verso": "Al Hilal",
+   "stato": "voce",
+   "testo": "CDS - Mercato, l'Al-Hilal prepara un'offerta per Bakola del Sassuolo",
+   "fonte": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHlDOHlBaERFMGxkd2k3em9UOXRZOUx5cklYXzZrU3BYX0c2aVVxRU42TS1rNHhEeTZFaXV0ZDI5RW93bUNFYUFVNnd0NlJYOGx5UG0zUU91Qzlpd1ozd1ZsWnlkeHpJbm5NR1BOa1VxbkNDLU1fS1VQenRfRnhCUWZMUmhXSTQ5Uy14R05HRzFsU1NRZUNScmRWMnNkV1YtS2toQlZvdmJvT0hhaXpjX25HT29lb1Nta3JfMzh1Zm4?oc=5",
+   "sito": "Napoli Magazine",
+   "data": "28/12",
+   "iso": "2026-12-28T04:00+00:00",
+   "fid": 7036,
+   "nf": 3,
+   "f": [
+    [
+     "Sassuolo News",
+     "Calciomercato Sassuolo, sirene arabe per Bakola: Simone Inzaghi lo vorrebbe all'Al-Hilal",
+     "voce",
+     "2026-12-26T14:02+00:00"
+    ],
+    [
+     "Tu Futbolero",
+     "Inzaghi vuole Bakola: l'Al Hilal offrirebbe 25 milioni al Sassuolo",
+     "voce",
+     "2026-12-27T10:43+00:00"
+    ],
+    [
+     "Napoli Magazine",
+     "CDS - Mercato, l'Al-Hilal prepara un'offerta per Bakola del Sassuolo",
+     "trattativa",
+     "2026-12-28T04:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Musah",
+   "club": "milan",
+   "verso": "rinnovo",
+   "stato": "voce",
+   "testo": "Calciomercato Milan, svolta per Musah: da esubero a insostituibile di Amorim, pronto il rinnovo",
+   "fonte": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWDV2aEpxMlZPWTI0TnpKRDhnLTE0dzVLNkNZMkJLMWg1VDJMeEZZTEFuZ0gySkZwbWt6ek42Wnd3dnJNMlZfbWdUTTViN1M2ZXNfZHlBakRGRGxLaDBPa2ZHZXBqdzR1T2x2VDc3Ni1CZ2s0YXlob3kwblNhMFZlZy1NSTdTR0V4WkFSYllpcmNWWGFLUnlEdW9pVnZuRDBqUlpPbkNMRE0zbTZmY1VvWHo3Rk05MHBBVzRjTTdJd2dsbXhMU2FOUzloUmNubWdfR3U0YXVvV1JFUdIB3wFBVV95cUxNMDhockdPUi1QYl9IUFg4OUFiMmhTbERBZHpESko0ZEJWdGVJOEVqZmhIZUFWZ1YyUi1wZnRzYU0xZ3FJUVNlZ29QOEtpcVFRVmx5XzVkMEhTX2RtSmtOUjM1V3UybWtmZ2J2aXI3RU5PSENYY1JQcE9IYnRYUHpfTjRsNWJkX0ZwNXZRdjliSmNTTV95bU9wZ0h0WHZVMU1LZU42V1BKNU5IRjZvZThIZkktaTRITXN5SHZ6M1ZqekM5TnU4eDBaUHZWZ2xCUENvdHFyUTR4bVloLTZmNG84?oc=5",
+   "sito": "Pianeta Milan",
+   "data": "27/12",
+   "iso": "2026-12-27T13:00+00:00",
+   "fid": 5295,
+   "nf": 1,
+   "f": [
+    [
+     "Pianeta Milan",
+     "Calciomercato Milan, svolta per Musah: da esubero a insostituibile di Amorim, pronto il rinnovo",
+     "rinnovo",
+     "2026-12-27T13:00+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Marin R.",
+   "club": "napoli",
+   "verso": "atalanta",
+   "stato": "voce",
+   "testo": "Rafa Marin finisce nel mirino dell'Atalanta per la difesa",
+   "fonte": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzJoR2FKN1QzSkJtXzlPTzBwTmNpT2lMZS1tOUNzVUp3LU1iZF9MUmdtVXdHTUZSMm5MX2k5aktkYXRqNnBjZG5PTWRIbGE4Y0ZQRG55MlVvSi1ROWFmRy1pdlJ2bHhVSUQ3TmROU0p2eHVxWkl0ZFdKNDluLUZaZzgycVljQ3RwbVZYa0xXUlBkZmItbjZmbG42bDliMGJkcDJLczd2UFN6U0lWWUl3dnhPbWl6N1nSAbwBQVVfeXFMT1ZzMnFIdjlRZS1FWU1zeDlQQlQ2ek91Mnl6RGZJRHBoV1lKTi1lZzBvR1B2MzFqaUxkQV8wTkl5dGR5czl2ZTZjRUpfQy1sRVVORjVXTlBfaTJQQkdpdXEzX0hFWF8zVG5uYjVBdEZaLVItWnFXOE56ZHR4YU9KZ2IwTkpOdkRQMlgwWWdfRlRqWjFSakdscUd2ZFZvZ29KY25aZ2RaUFFOWmdzSWxaVERETjEtSW1pTDVhd0I?oc=5",
+   "sito": "Atalanta Oggi",
+   "data": "27/12",
+   "iso": "2026-12-27T19:02+00:00",
+   "fid": 6638,
+   "nf": 1,
+   "f": [
+    [
+     "Atalanta Oggi",
+     "Rafa Marin finisce nel mirino dell'Atalanta per la difesa",
+     "voce",
+     "2026-12-27T19:02+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Dovbyk",
+   "club": "bologna",
+   "verso": "Valencia",
+   "stato": "trattativa",
+   "testo": "Dovbyk in uscita, arriva la prima offerta del Valencia: affare in prestito con diritto",
+   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEZmSzFLTThvMGttVHJnczY5MFBEZlpUc1N5cFFBTU0xVTNPcHJrdVo2YUhMQXc2U0pyeVpUbkNQTVp3dWVTdm1oazdka0dhNGNxSk9MdXo1Y3NZakhkNDhvZl9IcjVlZWtNM0tOQlJiR3pMY2ZqWmxzU3FBLVBSWUNlS0FLbUdWY001OTVwRnpWeld4X3Uta0NlNk83OWFNdmtWdUFwbV9GMnlRdmZSMm56M0t0SWRIQzluNFNBSEZxaUxza1NpMDN0ZzJ3YjDSAdQBQVVfeXFMTVByNklQVU5kQU40cm9BRW16VkxOWlo3bUZqWDZsWHNnYXAzb0xvX3Z1Rk5IbmFWcWN6dlR4dWJvOUdqM2pGVjBtbklwN3JSXy1KYTUwZ3NjLURQUjU0MUpLdnpweDd2ejVpbnE3bVhrWlVXQUtlRXIyeGlldmpYdnR1UnJsUWFXQlV3a0dWa2lrV21zTkZoaFhvZ00xZDdzamFRUXdfM3hFakdEQ3dFbVZ5bFlOVzhVcDZxcTVjTHJ4ekd0WXF4NlBJZndEc2wxeURqb1A?oc=5",
+   "sito": "Forzaroma.info",
+   "data": "28/12",
+   "iso": "2026-12-28T12:31+00:00",
+   "fid": 6675,
+   "nf": 2,
+   "f": [
+    [
+     "Vu Nere Bologna",
+     "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
+     "trattativa",
+     "2026-12-27T20:07+00:00"
+    ],
+    [
+     "Forzaroma.info",
+     "Dovbyk in uscita, arriva la prima offerta del Valencia: affare in prestito con diritto",
+     "trattativa",
+     "2026-12-28T12:31+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Rrahmani",
+   "club": "napoli",
+   "verso": "estero",
+   "stato": "voce",
+   "testo": "FLASH - Napoli, trattativa in corso per la cessione di Rrahmani e nuovi contatti in queste ore: le ultimissime",
+   "fonte": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHAtQTc4TnpCWFhRUHpqZWQ3Umt3M1d6emZQNlVtUkpsV3lvdGxobU54R1ZIRHY5MWp1dUpiN3BiUHVTZlhNN2R4Ny11NE1zemhPN2pZWndMdnRxMXQ1dG5SZFJ6SkdoU2FiYjZLWUYtRVJWa3pHV3RPX1lUc3ZPSUFtSkRyY25q0gGOAUFVX3lxTFBOdVJIRzc2NHJHcHdueXlZY3pJbjd0dm9zUjhSUmxxOUQ4Rmo1V1Z5dVROdGNrSlRpc1R0aEdWelRTVUxIWGZiMVFiYWNkVUdYbU9jYlJ4MnFiLUd6VnFkeE51SlBYTURRWExCZHBfUUx1UUs1WV91VUNDUkNLbXhtRUJVSXBxcFBTZUFEOEE?oc=5",
+   "sito": "SOS Fanta",
+   "data": "28/12",
+   "iso": "2026-12-28T07:15+00:00",
+   "fid": 4409,
+   "nf": 1,
+   "f": [
+    [
+     "SOS Fanta",
+     "FLASH - Napoli, trattativa in corso per la cessione di Rrahmani e nuovi contatti in queste ore: le ultimissime",
+     "trattativa",
+     "2026-12-28T07:15+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lobotka",
+   "club": "napoli",
+   "verso": "estero",
+   "stato": "voce",
+   "testo": "Lobotka verso l'addio al Napoli, ma un passo indietro dipende dalle offerte",
+   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY2R1MlJfc3N5TlBkWmkwMzh5V0lhcVB2MVdnYUlvbmVhX19tRlhWcUNRUXRobm56TUdrR1J4QkVKM29teEloS3VyVWpiRWhLUnhyLVJGdjR2OG9ybkhDamZJWEJJakRkU0hYOTZLd21CZjA1NVNjRzd6TzltT0NBVzlrS1BDQQ?oc=5",
+   "sito": "MondoNapoli",
+   "data": "28/12",
+   "iso": "2026-12-28T11:14+00:00",
+   "fid": 4287,
+   "nf": 1,
+   "f": [
+    [
+     "MondoNapoli",
+     "Lobotka verso l'addio al Napoli, ma un passo indietro dipende dalle offerte",
+     "trattativa",
+     "2026-12-28T11:14+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Douvikas",
+   "club": "como",
+   "verso": "Manchester United",
+   "stato": "voce",
+   "testo": "Calciomercato Como, caccia al vice-Douvikas: l’idea è Zirkzee in prestito dallo United",
+   "fonte": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUw0X2NwQV9kaVFLSWs0dFhBdVlWXzVaQ21LMVQ1Q0E0Qmg5U0oxNFN1UjdpeGV1RUZMeHRla3dBUFZfbzRkekZEZVNVd0l3bFk0UWRfSHVOc0R0YW9nOXJRbENVdmEyUGE4MGpOQjl5NGpqZ0lES0lLV21XbXlOZ2dtN0JfLV9XaFNWRm1henhfUHppWHBVQUdMNWVXdF9LcFhham9hN0UxamhnYXM4dGVjYkZRc01HTlUxN0YwQngxTXZCb1U4NVc2UEo4N0ZKR0ZDUTNPMA?oc=5",
+   "sito": "Lottomatica.Sport",
+   "data": "28/12",
+   "iso": "2026-12-28T12:07+00:00",
+   "fid": 7017,
+   "nf": 1,
+   "f": [
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Como, caccia al vice-Douvikas: l’idea è Zirkzee in prestito dallo United",
+     "voce",
+     "2026-12-28T12:07+00:00"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Marcandalli",
+   "club": "genoa",
+   "verso": "milan",
+   "stato": "voce",
+   "testo": "Marcandalli nel mirino del Milan per gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVBwMEUyQjFFVGpocTBFRFR5YkhwUVRkdmlzY09ncHdjemFlX0czeWVEZEZOTWl3SGlzeWpiUTJKc2ZfWVVHVUNMZlR6akdsdFNXNHAxREZFZjFsQ3ZWWkIzWnlSM2hUOXZfRlMxYUVFeGRpMnh1NDNaWldQanZMTVNNeTFnZ2NmajRySjVuMTVZRVZzWGUxenFITEx2ZE1QZEE?oc=5",
+   "sito": "Genoa Oggi",
+   "data": "28/12",
+   "iso": "2026-12-28T12:16+00:00",
+   "fid": 6660,
+   "nf": 2,
+   "f": [
+    [
+     "Il Milanista",
+     "Marcandalli, il Milan pensa al difensore del Genoa per gennaio",
+     "voce",
+     "2026-12-21T15:26+00:00"
+    ],
+    [
+     "Genoa Oggi",
+     "Marcandalli nel mirino del Milan per gennaio",
+     "voce",
+     "2026-12-28T12:16+00:00"
     ]
    ],
    "auto": true
@@ -12308,21 +12294,17 @@
   },
   "comuzzo|torino": {
    "k": "dub",
-   "t": "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\"",
+   "t": "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse...",
    "s": "Toro News",
-   "d": "2026-12-27T06:00+00:00",
+   "d": "2026-12-27T16:00+00:00",
    "f": [
     [
-     "gazzettaGranata",
-     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
-    ],
-    [
      "Toro News",
-     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
+     "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse..."
     ]
    ],
    "nf": 1,
-   "k0": "out",
+   "k0": "ok",
    "dc": 1
   },
   "davis|udinese": {
@@ -12413,36 +12395,36 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna",
-   "s": "vetrina tv",
-   "d": "2026-12-28T13:06+00:00",
+   "t": "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio",
+   "s": "Lazionews.eu",
+   "d": "2026-12-28T13:47+00:00",
    "f": [
     [
-     "Vivicentro",
+     "Tuttosport",
+     "Dimarco, l'esito dell'infortunio preoccupa l'Inter: la situazione verso Lazio e Juve"
+    ],
+    [
+     "Calciomercato.it",
+     "Tegola Dimarco per Chivu: salta il big match scudetto e Juve a rischio | CM"
+    ],
+    [
+     "Europacalcio",
+     "Infortunio Dimarco, è risentimento: la nota dell’Inter"
+    ],
+    [
+     "bet365 - Scommesse sportive online",
+     "Inter, infortunio Dimarco: l’esito degli esami e i tempi di recupero"
+    ],
+    [
+     "vetrina tv",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Nonsolocalcio",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
-    ],
-    [
-     "Notizie.it",
-     "Inter, Dimarco ha un risentimento: salta Sassuolo e Lazio"
-    ],
-    [
-     "Goal.com",
-     "Brutte notizie per l’Inter, risentimento all’adduttore per Dimarco: quante partite salta e chi può s"
-    ],
-    [
-     "InfoOggi",
-     "Dimarco, risentimento all'adduttore: l'Inter valuta le condizioni del difensore"
+     "Lazionews.eu",
+     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -12476,21 +12458,21 @@
     [
      "Calcio Bologna",
      "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "ferguson|bologna": {
    "k": "dub",
-   "t": "Bologna, ripresa degli allenamenti verso la Juventus. Quattro giocatori lavorano a parte, terapie per Ferguson",
-   "s": "Alfredo Pedullà",
-   "d": "2026-12-28T11:54+00:00",
+   "t": "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte",
+   "s": "Bottadiculo",
+   "d": "2026-12-28T13:23+00:00",
    "f": [
-    [
-     "SOS Fanta",
-     "Bologna, le ultime sull'infortunio di Ferguson: quando torna e cosa fare al fantacalcio: la situazio"
-    ],
     [
      "Tu Futbolero",
      "Lewis Ferguson, infortunio dopo Como: quando torna il Bologna"
@@ -12510,6 +12492,10 @@
     [
      "Alfredo Pedullà",
      "Bologna, ripresa degli allenamenti verso la Juventus. Quattro giocatori lavorano a parte, terapie pe"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ]
    ],
    "nf": 5,
@@ -12639,31 +12625,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12782,9 +12768,13 @@
     [
      "Calcio Bologna",
      "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   },
   "ostigard|genoa": {
@@ -12965,9 +12955,9 @@
   },
   "wesley|roma": {
    "k": "dub",
-   "t": "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio",
-   "s": "Voce Giallorossa",
-   "d": "2026-12-28T07:16+00:00",
+   "t": "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso",
+   "s": "LaRoma24",
+   "d": "2026-12-28T13:40+00:00",
    "f": [
     [
      "Espressione24",
@@ -12980,9 +12970,13 @@
     [
      "Voce Giallorossa",
      "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   }
  },
