@@ -43,7 +43,7 @@ return{rosa:R,all:ALL,byFid,persi,nrm,injIt,clubOf};
 /* Per le notifiche: all'APK/exe con B11Native.setCtx, alla web app in window.__b11ctx (stesso formato di prima: p = [nome, club, 'mine']). */
 try{const cx=CTX.rosa?JSON.stringify({team:DATA.lega.mia,opp:'',p:DATA.giocatori.map(p=>[p.nome,p.club,'mine'])}):'';
   window.__b11ctx=cx;if(window.B11Native&&B11Native.setCtx)B11Native.setCtx(cx)}catch(e){}
-/* Scelta della rosa: schermata d'ingresso la prima volta, poi da Impostazioni > La mia rosa. */
+/* Scelta della rosa: schermata d'ingresso la prima volta, poi dalla scheda Rosa (Modifica la rosa). */
 function rosaPicker(){
   const crest=t=>`<span class="crest t" style="background:${COL[t]||'#666'}">${esc(CODE[t]||String(t).slice(0,3).toUpperCase())}</span>`;
   const R0=CTX.rosa||{nome:'',ids:[]};const sel=new Set(R0.ids.filter(f=>CTX.byFid[f]));let nome=R0.nome||'',q='',ru='',club='';
@@ -64,7 +64,7 @@ function rosaPicker(){
     <div class="chips" role="group" aria-label="Ruolo">${[['','Tutti'],['P','P'],['D','D'],['C','C'],['A','A']].map(([v,l])=>`<button type="button" data-rr="${v}" aria-pressed="${ru===v}"${v?` aria-label="${RN[v]}"`:''}>${l}</button>`).join('')}</div>
     <div id="rplist">${list()}</div>
     <button type="button" class="wlgo" data-rgo ${ok()?'':'disabled'}>${ok()?'Fatto':cnt('P')<1?'Aggiungi almeno un portiere':'Aggiungi almeno 11 giocatori'}</button>
-    ${CTX.rosa?'<button type="button" class="btn" data-rno>Annulla</button>':''}<p class="note">La rosa resta solo su questo dispositivo. Si cambia da Impostazioni.</p></div>`};
+    ${CTX.rosa?'<button type="button" class="btn" data-rno>Annulla</button>':''}<p class="note">La rosa resta solo su questo dispositivo. Si cambia dalla scheda Rosa.</p></div>`};
   const part=()=>{w.querySelector('#rplist').innerHTML=list();w.querySelector('#rpmine').innerHTML=mineH();const h=w.querySelector('h2');h.innerHTML=`<span>${sel.size}</span> I tuoi giocatori <small class="note">${['P','D','C','A'].map(r=>r+' '+cnt(r)+'/'+NEED[r]).join(' · ')}</small>`;
     const g=w.querySelector('[data-rgo]');g.disabled=!ok();g.textContent=ok()?'Fatto':cnt('P')<1?'Aggiungi almeno un portiere':'Aggiungi almeno 11 giocatori'};
   w.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){const f=+b.dataset.rp;if(sel.has(f))sel.delete(f);else{const r=CTX.byFid[f].r;if(cnt(r)>=NEED[r]){b.classList.add('rpfull');setTimeout(()=>b.classList.remove('rpfull'),900);return}sel.add(f)}part();return}

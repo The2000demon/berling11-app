@@ -197,7 +197,7 @@ svg.hm{width:1em;height:1em;vertical-align:-.12em}
 .blogo{width:24px;height:24px;border-radius:6px;vertical-align:-7px;margin-right:6px}
 .brand{font-weight:800;letter-spacing:.04em;font-size:.85rem;opacity:.75;margin:0 0 2px}
 .segoff{display:none!important}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chip,.btn{font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.chip.on{background:var(--acc);color:#13261c;border-color:var(--acc)}.btn{line-height:36px}#ctxb{margin-left:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:inherit;border-radius:14px;padding:2px 10px;font:700 14px "Barlow Condensed",sans-serif;cursor:pointer;vertical-align:middle}#dlg form{display:grid;gap:10px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip,.btn{font:700 15px "Barlow Condensed",sans-serif;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.chip.on{background:var(--acc);color:#13261c;border-color:var(--acc)}.btn{line-height:36px}#dlg form{display:grid;gap:10px;max-width:560px}
 .segbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:4px 0 14px;padding:2px 0;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);}
 .segbar::-webkit-scrollbar{display:none}
 @media(max-width:420px){.clt th:nth-child(4),.clt td:nth-child(4){display:none}}
@@ -295,6 +295,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .rpi[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}.rpi[aria-pressed=true] .rpn::after{content:" ✓";color:var(--acc);font-weight:800}
 .rpn{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rpc{flex:none}
 .noimg{display:inline-flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.rosabar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin:0 0 .6rem}.rosabar .btn{border-color:var(--acc);color:var(--acc);min-height:44px}
 </style>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
@@ -316,7 +317,7 @@ async function chk(){try{var r=await fetch('app.json?t='+Date.now(),{cache:'no-s
 chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk);
 /* Web app installabile (iPhone "Aggiungi a Home", Chrome, Edge): sw.js per l'avvio senza rete e per le notifiche.
    Le notifiche arrivano dal mittente su Cloudflare (cartella push/ della repo), con gli stessi testi dell'APK e dell'app PC.
-   Gli manda la squadra scelta con lo stesso formato di B11Native.setCtx (window.__b11ctx, da ctx.js).
+   Gli manda la rosa scelta con lo stesso formato di B11Native.setCtx (window.__b11ctx, da ctx.js).
    Futura app iOS nativa: deve iniettare window.B11Native prima della pagina (WKUserScript .atDocumentStart), così questo script non parte. */
 var PUSH='';
 function lg(k){try{return localStorage.getItem(k)}catch(e){return null}}function ls(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
@@ -378,7 +379,7 @@ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updat
 <section class="band" data-pane="mercato"><div class="wrap"><div id="market"></div><div id="rmbox"><p class="note" id="mdate"></p><div class="news" id="radio"></div></div></div></section>
 <section class="band" data-pane="live"><div class="wrap"><div id="feedbox"></div><div class="box" id="mylive"></div><div id="live"></div><div class="box" id="cronaca" hidden></div><div class="box" id="hlbox" hidden></div><p class="note" id="livenote" hidden></p></div></section>
 <section class="band" data-pane="notizie"><div class="wrap"><div id="nmine"><div id="newslive"></div><div class="news" id="news"></div></div><div id="nmerc"><div id="newsmk"></div></div></div></section>
-<section class="band" data-pane="rosa"><div class="wrap"><div class="scroll"><table id="tab"></table></div><p class="note"><svg class="hm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 1 7.4l1 1.2 1.2-1V14.4h3.6v-4h2.4v4h3.6V7.6l1.2 1 1-1.2z" fill="currentColor"/></svg> casa · ✈ trasferta · rosso = top 6 · verde = ultime 6</p></div></section>
+<section class="band" data-pane="rosa"><div class="wrap"><div class="rosabar"><b id="rosanome"></b><button type="button" class="btn" data-set="ctx">Modifica la rosa</button></div><div class="scroll"><table id="tab"></table></div><p class="note"><svg class="hm" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 1 7.4l1 1.2 1.2-1V14.4h3.6v-4h2.4v4h3.6V7.6l1.2 1 1-1.2z" fill="currentColor"/></svg> casa · ✈ trasferta · rosso = top 6 · verde = ultime 6</p></div></section>
 <section class="band sec" data-pane="impostazioni" id="legenda"><div class="wrap"><details class="legd"><summary><h3>Legenda delle sigle</h3></summary><dl class="leg"><div><dt>Prob.</dt><dd>Probabilità che giochi la prossima partita: la stimiamo noi dai minuti e dalle partite da titolare nelle ultime 5 del suo club, più un po' di stagione. Con la formazione ufficiale diventa 100% (titolare) o 20% (panchina).</dd></div><div><dt>Punti</dt><dd>I punti FantaBussola di una partita: rating della partita (6 se manca) più bonus e malus dai fatti veri: gol +3, assist +1, ammonizione −0,5, espulsione −1, rigore sbagliato −3; per i portieri −1 a gol subito, +1 porta inviolata, +3 rigore parato.</dd></div><div><dt>Media punti / Rating</dt><dd>Media punti e rating medio della stagione. Il rating è il voto della partita calcolato dal fornitore delle statistiche, non una pagella di giornale.</dd></div><div><dt>Gol / Assist</dt><dd>Quelli veri fatti in Serie A in questa stagione.</dd></div><div><dt>Segna</dt><dd>Probabilità che segni almeno un gol in questa giornata, se gioca.</dd></div><div><dt>Bonus</dt><dd>Probabilità di fare gol o assist se gioca (per i portieri: di non subire gol). Tiene conto di avversario, campo e forza della sua squadra.</dd></div><div><dt>Ultime 5</dt><dd>Le ultime 5 partite del suo club: sopra i punti, sotto i minuti. Verde = titolare, giallo = entrato (+minuti), vuoto = non entrato.</dd></div><div><dt>Rig.</dt><dd>1 = il rigorista della sua squadra (chi ne ha calciati di più in stagione).</dd></div><div><dt>Atteso</dt><dd>Punti attesi in questa giornata contro questo avversario, moltiplicati per la probabilità che giochi: è il numero usato per la formazione.</dd></div><div><dt>Punti a giornata</dt><dd>Valore su tutta la stagione: media punti, presenze e calendario delle prossime 5. È il numero usato in Mercato, Listone e Scambi.</dd></div><div><dt>Punti attesi</dt><dd>Somma che la formazione dovrebbe fare in media, contando i cambi dalla panchina (4.000 giornate simulate).</dd></div><div><dt>Rischio di giocare in meno di 11</dt><dd>In quante simulazioni resti con meno di 11 giocatori anche dopo i cambi.</dd></div><div><dt>Etichette</dt><dd>RIG = rigorista. GOL x% = chance di segnare. BONUS x% = chance di gol o assist. IMBATT. x% = porta inviolata. DUBBIO = in dubbio negli indisponibili annunciati. A RISCHIO = acciacco nelle notizie. INFORT./SQUALIF. = fuori. BALLOTT. = a volte titolare. PANCH. = gioca poco. → MIL = trasferimento (? se non ufficiale).</dd></div><div><dt>Radiomercato</dt><dd>Un giocatore per riga. UFFICIALE, TRATTATIVA, RINNOVO, RIENTRO, SFUMATA e SMENTITA solo se lo confermano almeno 2 fonti diverse (o il club); con una fonte sola è SOLO VOCE.</dd></div><div><dt>Prezzo stimato</dt><dd>Quanto potrebbe costare all'asta, stimato da noi dal suo valore rispetto agli altri del ruolo. Non è una quotazione ufficiale.</dd></div><div><dt>Coerenza (⚠ Contro)</dt><dd>Non metto il portiere contro un mio attaccante o centrocampista: se uno fa gol l'altro prende il malus.</dd></div><div><dt>Fonti</dt><dd>Statistiche, calendario, risultati e indisponibili: API-Football. Notizie: Google News. Video: YouTube.</dd></div></dl></details></div></section>
 <section class="band" data-pane="impostazioni"><div class="wrap"><div id="setbox"></div></div></section>
 <footer class="band sec"><div class="wrap"><p class="note foot" id="livesync"></p><div id="foot"></div><p class="note foot"><a href="#impostazioni" class="lk" data-go="impostazioni">Legenda delle sigle</a></p></div></footer>
@@ -672,7 +673,7 @@ function drawHL(){const el=document.getElementById('hlbox');if(!el)return;const 
     return `<div class="hlc">${head}<p class="note"><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">Cerca su YouTube</a></p></div>`}).join('')}</div>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-yt]');if(!b||!ytOk(b.dataset.yt))return;const f=document.createElement('iframe');
   f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&playsinline=1&rel=0';f.className='hlp';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title='Highlights';b.replaceWith(f)});
-/* ===== Mercato e asta: tutto calcolato sulla squadra scelta ===== */
+/* ===== Mercato e asta: tutto calcolato sulla rosa scelta ===== */
 const RN={P:'portiere',D:'difensore',C:'centrocampista',A:'attaccante'},RNP={P:'portieri',D:'difensori',C:'centrocampisti',A:'attaccanti'};
 /* niente prezzi pagati: senza lega non sappiamo quanto è costato un giocatore */
 const costOf=()=>null,refundOf=()=>0;
@@ -1229,7 +1230,6 @@ function drawSettings(){const el=document.getElementById('setbox');if(!el)return
    <div class="box"><h3>Colori</h3>${ch('pal',[['ardesia','Ardesia',,],['nord','Notte blu'],['grafite','Grafite'],['verde','Verde']].map((x,i)=>[x[0],x[1],['#22272e','#2e3440','#201f1d','#0e2219'][i]]),pal)}</div>
    <div class="box"><h3>Animazioni</h3>${ch('anim',[['on','Sì'],['off','No']],an)}</div>
    <div class="box"><h3>Pagina all'apertura</h3><select data-set="start" aria-label="Pagina all'apertura">${SET_TABS.map(([v,l])=>`<option value="${v}"${v===st?' selected':''}>${l}</option>`).join('')}</select></div>
-   <div class="box"><h3>La mia rosa</h3><p><b>${esc(DATA.lega.mia)}</b> · ${P.length} giocatori.</p><div class="chips"><button type="button" data-set="ctx" data-v="1">Modifica la rosa</button></div></div>
    ${window.B11Push?B11Push.box():''}
    <div class="box"><h3>Dati e privacy</h3><p>Tutto resta su questo dispositivo: niente cookie né statistiche${window.B11Push&&B11Push.on()?". Per le notifiche il servizio su Cloudflare riceve solo un codice anonimo e la squadra che segui":""}.</p><div class="chips"><button type="button" data-set="reset" data-v="1">Cancella le mie impostazioni</button></div></div>
   </div>`}
@@ -1240,8 +1240,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-set]');if(
   else if(k==='anim'){lsS('b11anim',v==='off'?'off':null);if(v==='off')H.dataset.anim='off';else delete H.dataset.anim}
   else if(k==='ctx'){rosaPicker();return}
   else if(k==='push'){B11Push.act(v);return}
-  else if(k==='reset'){if(!confirm('Cancello tema, colori, zoom, pagina iniziale, squadra scelta'+(window.B11Push&&B11Push.on()?' e notifiche':'')+' su questo dispositivo?'))return;const clr=()=>{try{Object.keys(localStorage).filter(x=>x.startsWith('b11')).forEach(x=>localStorage.removeItem(x))}catch(x){}location.reload()};if(window.B11Push&&B11Push.on())B11Push.act('off').finally(clr);else clr();return}
+  else if(k==='reset'){if(!confirm('Cancello tema, colori, zoom, pagina iniziale, rosa scelta'+(window.B11Push&&B11Push.on()?' e notifiche':'')+' su questo dispositivo?'))return;const clr=()=>{try{Object.keys(localStorage).filter(x=>x.startsWith('b11')).forEach(x=>localStorage.removeItem(x))}catch(x){}location.reload()};if(window.B11Push&&B11Push.on())B11Push.act('off').finally(clr);else clr();return}
   drawSettings()});
+{const rn=document.getElementById('rosanome');if(rn)rn.textContent=DATA.lega.mia+' · '+DATA.giocatori.length+' giocatori'}
 document.addEventListener('click',e=>{const d=e.target.closest('dl.leg>div');if(d)d.classList.toggle('open')});
 document.addEventListener('change',e=>{const s=e.target.closest('select[data-set=start]');if(s)lsS('b11start',s.value||null)});
 
