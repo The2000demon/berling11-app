@@ -50,7 +50,10 @@ def _get(params):
     q = urllib.parse.urlencode(dict(params, format='json', formatversion=2))
     r = urllib.request.Request(API + '?' + q, headers={'User-Agent': UA})
     with urllib.request.urlopen(r, timeout=20) as f:
-        return json.load(f)
+        try:
+            return json.load(f)
+        except ValueError as e:  # risposta non JSON = Wikidata in difficoltà: conta come errore di rete
+            raise OSError('risposta non valida da Wikidata: %s' % e)
 
 
 def _val(c):
@@ -243,7 +246,7 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
                         W.pop('nasc', None)
                     P.update(W)
                 P['t'] = int(adesso)
-            except (OSError, ValueError) as ex:  # rete, Wikidata giù o risposta non JSON: riprova al prossimo giro
+            except OSError as ex:  # rete o Wikidata giù (anche risposta non JSON, vedi _get): riprova al prossimo giro
                 log('profilo %s non letto, Wikidata riprova al prossimo giro: %s' % (nome, str(ex)[:120]))
                 letti = MAXL  # niente altri tentativi in questo giro
             except Exception as ex:  # dato strano di questo giocatore: lo segno e passo al successivo
