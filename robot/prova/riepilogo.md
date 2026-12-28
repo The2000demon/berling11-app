@@ -2,12 +2,12 @@
 
 - chiave football-data presente: sì
 - giocatori da: football-data.org | fonti: ['football-data.org', 'openfootball'] | fonte calendario: football-data.org + openfootball
-- disaccordi tra fonti: 50 [{'g': '34', 'partita': 'atalanta-juventus', 'cosa': 'orario', 'valori': {'football-data.org': '2027-05-02T00:00', 'openfootball': '2027-05-02T13:00'}}, {'g': '34', 'partita': 'torino-parma', 'cosa': 'orario', 'valori': {'football-data.org': '2027-05-02T00:00', 'openfootball': '2027-05-02T13:00'}}, {'g': '34', 'partita': 'milan-lazio', 'cosa': 'orario', 'valori': {'football-data.org': '2027-05-02T00:00', 'openfootball': '2027-05-02T13:00'}}, {'g': '34', 'partita': 'udinese-genoa', 'cosa': 'orario', 'valori': {'football-data.org': '2027-05-02T00:00', 'openfootball': '2027-05-02T13:00'}}, {'g': '34', 'partita': 'sassuolo-frosinone', 'cosa': 'orario', 'valori': {'football-data.org': '2027-05-02T00:00', 'openfootball': '2027-05-02T13:00'}}]
+- disaccordi tra fonti: 50 [{'g': '16', 'partita': 'frosinone-lazio', 'cosa': 'orario', 'valori': {'football-data.org': '2026-12-18T17:30', 'openfootball': '2026-12-20T14:00'}}, {'g': '16', 'partita': 'lecce-inter', 'cosa': 'orario', 'valori': {'football-data.org': '2026-12-18T19:45', 'openfootball': '2026-12-20T14:00'}}, {'g': '16', 'partita': 'sassuolo-parma', 'cosa': 'orario', 'valori': {'football-data.org': '2026-12-19T14:00', 'openfootball': '2026-12-20T14:00'}}, {'g': '16', 'partita': 'milan-como', 'cosa': 'orario', 'valori': {'football-data.org': '2026-12-19T17:00', 'openfootball': '2026-12-20T14:00'}}, {'g': '16', 'partita': 'roma-juventus', 'cosa': 'orario', 'valori': {'football-data.org': '2026-12-19T19:45', 'openfootball': '2026-12-20T14:00'}}]
 - giornate: 38 | partite finite con risultato: 160
 - classifica: ['lazio', 'inter', 'milan', 'roma', 'como']
 - listone: 572 giocatori, base=True, colonne=['fid', 'nome', 'r', 'sq', 'pv', 'mv', 'fm', 'gol', 'rig', 'ass', 'amm', 'esp', 'gs', 'rp', 'rigt', 'cs', 'tit', 'min', 'tiri', 'eta', 'cg']
 - giocatori per club: {'ATA': 25, 'BOL': 28, 'CAG': 29, 'COM': 27, 'FIO': 24, 'FRO': 29, 'GEN': 31, 'INT': 24, 'JUV': 29, 'LAZ': 33, 'LEC': 31, 'MIL': 28, 'MON': 31, 'NAP': 27, 'PAR': 27, 'ROM': 25, 'SAS': 32, 'TOR': 29, 'UDI': 28, 'VEN': 35}
-- con almeno 1 gol: 99 | con assist: 67
+- con almeno 1 gol: 196 | con assist: 104
 
 ## Nomi (nome -> cognome di confronto)
 - Marco Carnesecchi -> Carnesecchi|Marco Carnesecchi
@@ -130,7 +130,7 @@
 - Alieu Fadera -> Fadera|Alieu Fadera
 - Kevin Carlos -> Carlos|Kevin Carlos
 - Mattia Felici -> Felici|Mattia Felici
-- Mbala N'Zola -> N'Zola|Mbala N'Zola
+- Mbala N'Zola -> N'Zola|NZola|Mbala N'Zola
 - Paul Mendy -> Mendy|Paul Mendy
 - Riccardo Ciervo -> Ciervo|Riccardo Ciervo
 - Yael Trepy -> Trepy|Yael Trepy
@@ -240,12 +240,13 @@
 - Lorenzo Venturino -> Venturino|Lorenzo Venturino
 - Milutin Osmajić -> Osmajić|Milutin Osmajić
 - Stephan El Shaarawy -> El Shaarawy|Stephan El Shaarawy
-- Vitor Oliveira -> Oliveira|Vitor Oliveira
+- Vitinha -> Vitinha|Vitor Oliveira|Vitor Oliveira
 - Ivan Provedel -> Provedel|Ivan Provedel
 - Josep Martinez -> Martinez|Josep Martinez
 - Raffaele Di Gennaro -> Di Gennaro|Raffaele Di Gennaro
 - Alessandro Bastoni -> Bastoni|Alessandro Bastoni
 - Benjamin Pavard -> Pavard|Benjamin Pavard
+- Carlos Augusto -> Augusto|Carlos Augusto
 - Djed Spence -> Spence|Djed Spence
 - Federico Dimarco -> Dimarco|Federico Dimarco
 - John Stones -> Stones|John Stones
@@ -261,9 +262,9 @@
 - Petar Sucic -> Sucic|Petar Sucic
 - Piotr Zieliński -> Zieliński|Piotr Zieliński
 - Ange-Yoan Bonny -> Bonny|Ange-Yoan Bonny
-- Francesco Esposito -> Esposito|Francesco Esposito
+- Pio Esposito -> Esposito|Pio Esposito|Francesco Esposito|Francesco Esposito
 - Lautaro Martínez -> Martínez|Lautaro Martínez
-- Marcus Thuram-Ulien -> Thuram-Ulien|Thuram|Ulien|Marcus Thuram-Ulien|Marcus Thuram|Marcus Ulien
+- Marcus Thuram-Ulien -> Thuram|Thuram-Ulien|Ulien|Marcus Thuram-Ulien|Marcus Thuram|Marcus Ulien
 - Carlo Pinsoglio -> Pinsoglio|Carlo Pinsoglio
 - Guglielmo Vicario -> Vicario|Guglielmo Vicario
 - Kamil Grabara -> Grabara|Kamil Grabara
@@ -276,7 +277,7 @@
 - Pierre Kalulu -> Kalulu|Pierre Kalulu
 - Zeki Çelik -> Çelik|Zeki Çelik
 - Douglas Luiz -> Luiz|Douglas Luiz
-- Khéphren Thuram-Ulie -> Thuram-Ulie|Thuram|Ulie|Khéphren Thuram-Ulie|Khéphren Thuram|Khéphren Ulie
+- Khéphren Thuram-Ulie -> Thuram|Thuram-Ulie|Ulie|Khéphren Thuram-Ulie|Khéphren Thuram|Khéphren Ulie
 - Manuel Locatelli -> Locatelli|Manuel Locatelli
 - Pape Sarr -> Sarr|Pape Sarr
 - Teun Koopmeiners -> Koopmeiners|Teun Koopmeiners
@@ -304,14 +305,14 @@
 - Manuel Lazzari -> Lazzari|Manuel Lazzari
 - Mohamed Salim Fares -> Salim Fares|Salim|Mohamed Salim Fares
 - Nuno Tavares -> Tavares|Nuno Tavares
-- Oliver Nielsen -> Nielsen|Oliver Nielsen
+- Oliver Provstgaard -> Provstgaard|Oliver Provstgaard|Nielsen|Oliver Nielsen
 - Ricardo Bordon -> Bordon|Ricardo Bordon
-- Romano Floriani -> Floriani|Romano Floriani
+- Romano Floriani Mussolini -> Floriani Mussolini|Mussolini|Floriani|Romano Floriani Mussolini|Floriani|Romano Floriani
 - Adrian Przyborek -> Przyborek|Adrian Przyborek
 - Bruno Galassi -> Galassi|Bruno Galassi
 - Danilo Cataldi -> Cataldi|Danilo Cataldi
 - Davide Frattesi -> Frattesi|Davide Frattesi
-- Fisayo Dele-Bashiru -> Dele-Bashiru|Dele|Bashiru|Fisayo Dele-Bashiru|Fisayo Dele|Fisayo Bashiru
+- Fisayo Dele-Bashiru -> Dele|Dele-Bashiru|Bashiru|Fisayo Dele-Bashiru|Fisayo Dele|Fisayo Bashiru
 - Kenneth Taylor -> Taylor|Kenneth Taylor
 - Nicolò Rovella -> Rovella|Nicolò Rovella
 - Reda Belahyane -> Belahyane|Reda Belahyane
@@ -349,7 +350,7 @@
 - Sadik Fofana -> Fofana|Sadik Fofana
 - Youssef Maleh -> Maleh|Youssef Maleh
 - Joel Monteiro -> Monteiro|Joel Monteiro
-- Konan N'Dri -> N'Dri|Konan N'Dri
+- Konan N'Dri -> N'Dri|NDri|Konan N'Dri
 - Nikola Štulić -> Štulić|Nikola Štulić
 - Paco Esteban -> Esteban|Paco Esteban
 - Santiago Pierotti -> Pierotti|Santiago Pierotti
@@ -369,11 +370,11 @@
 - Adrien Rabiot -> Rabiot|Adrien Rabiot
 - Alexis Saelemaekers -> Saelemaekers|Alexis Saelemaekers
 - Alphadjo Cisse -> Cisse|Alphadjo Cisse
-- Ardon Jasari -> Jasari|Ardon Jasari
+- Ardon Jashari -> Jashari|Ardon Jashari|Jasari|Ardon Jasari
 - Christian Comotto -> Comotto|Christian Comotto
 - Diego Moreira -> Moreira|Diego Moreira
 - Luka Modrić -> Modrić|Luka Modrić
-- Ruben Loftus-Cheek -> Loftus-Cheek|Loftus|Cheek|Ruben Loftus-Cheek|Ruben Loftus|Ruben Cheek
+- Ruben Loftus-Cheek -> Loftus|Loftus-Cheek|Cheek|Ruben Loftus-Cheek|Ruben Loftus|Ruben Cheek
 - Warren Bondo -> Bondo|Warren Bondo
 - Yunus Musah -> Musah|Yunus Musah
 - Christian Pulisic -> Pulisic|Christian Pulisic
@@ -415,7 +416,7 @@
 - Alex Meret -> Meret|Alex Meret
 - Claudio Pugliese -> Pugliese|Claudio Pugliese
 - Nikita Contini Baranovsky -> Contini Baranovsky|Baranovsky|Contini|Nikita Contini Baranovsky
-- Vanja Milinković-Savić -> Milinković-Savić|Milinković|Savić|Vanja Milinković-Savić|Vanja Milinković|Vanja Savić
+- Vanja Milinković-Savić -> Milinković|Milinković-Savić|Savić|Vanja Milinković-Savić|Vanja Milinković|Vanja Savić
 - Alessandro Buongiorno -> Buongiorno|Alessandro Buongiorno
 - Amir Rrahmani -> Rrahmani|Amir Rrahmani
 - Benoît Badiashile -> Badiashile|Benoît Badiashile
@@ -442,11 +443,11 @@
 - Edoardo Corvi -> Corvi|Edoardo Corvi
 - Giovanni Daffara -> Daffara|Giovanni Daffara
 - Simone Ghidotti -> Ghidotti|Simone Ghidotti
-- Abdoulaye N'Diaye -> N'Diaye|Abdoulaye N'Diaye
+- Abdoulaye N'Diaye -> N'Diaye|NDiaye|Abdoulaye N'Diaye
 - Diego Carlos -> Carlos|Diego Carlos
 - Dominik Drobnič -> Drobnič|Dominik Drobnič
 - Emanuele Valeri -> Valeri|Emanuele Valeri
-- Enrico Del Prato -> Del Prato|Enrico Del Prato
+- Enrico Delprato -> Delprato|Enrico Delprato|Del Prato|Enrico Del Prato
 - Franco Carboni -> Carboni|Franco Carboni
 - Lautaro Valenti -> Valenti|Lautaro Valenti
 - Mariano Troilo -> Troilo|Mariano Troilo
@@ -473,7 +474,7 @@
 - Daniele Ghilardi -> Ghilardi|Daniele Ghilardi
 - Devyne Rensch -> Rensch|Devyne Rensch
 - Emanuele Lulli -> Lulli|Emanuele Lulli
-- Evan N'Dicka -> N'Dicka|Evan N'Dicka
+- Evan N'Dicka -> N'Dicka|NDicka|Evan N'Dicka
 - Gianluca Mancini -> Mancini|Gianluca Mancini
 - Konstantinos Koulierakis -> Koulierakis|Konstantinos Koulierakis
 - Leonardo Balerdi -> Balerdi|Leonardo Balerdi
@@ -494,7 +495,7 @@
 - Giacomo Satalino -> Satalino|Giacomo Satalino
 - Stefano Turati -> Turati|Stefano Turati
 - Cas Odenthal -> Odenthal|Cas Odenthal
-- Duje Ćaleta-Car -> Ćaleta-Car|Ćaleta|Duje Ćaleta-Car|Duje Ćaleta
+- Duje Ćaleta-Car -> Ćaleta|Ćaleta-Car|Duje Ćaleta-Car|Duje Ćaleta
 - Edoardo Pieragnolo -> Pieragnolo|Edoardo Pieragnolo
 - Fali Candé -> Candé|Fali Candé
 - Fedde Leysen -> Leysen|Fedde Leysen
@@ -542,7 +543,7 @@
 - Emirhan Ilkhan -> Ilkhan|Emirhan Ilkhan
 - Gaetano Oristanio -> Oristanio|Gaetano Oristanio
 - Gvidas Gineitis -> Gineitis|Gvidas Gineitis
-- Kian Fitz-Jim -> Fitz-Jim|Fitz|Kian Fitz-Jim|Kian Fitz
+- Kian Fitz-Jim -> Fitz|Fitz-Jim|Kian Fitz-Jim|Kian Fitz
 - Nikola Vlašić -> Vlašić|Nikola Vlašić
 - Rolando Mandragora -> Mandragora|Rolando Mandragora
 - Che Adams -> Adams|Che Adams

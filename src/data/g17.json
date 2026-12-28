@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T12:10:35+01:00",
+ "aggiornato": "2026-12-28T12:26:36+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4393,6 +4393,36 @@
    "nf": 1,
    "k0": "dub"
   },
+  "augusto|inter": {
+   "k": "ok",
+   "t": "Carlos Augusto non si ferma nemmeno durante le vacanze: il brasiliano accelera per tornare a disposizione di Chivu! L'indizio social",
+   "s": "Inter News 24",
+   "d": "2026-12-27T17:12+00:00",
+   "f": [
+    [
+     "SOS Fanta",
+     "Inter, Carlos Augusto è ormai recuperato: va verso la convocazione col Sassuolo, come sarà gestito"
+    ],
+    [
+     "Tu Futbolero",
+     "Carlos Augusto recuperato: verso la convocazione con il Sassuolo"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro"
+    ],
+    [
+     "L'Interista",
+     "Carlos Augusto torna ad allenarsi, Romano: \"Attesa la convocazione già contro il Sassuolo\""
+    ],
+    [
+     "Inter News 24",
+     "Carlos Augusto non si ferma nemmeno durante le vacanze: il brasiliano accelera per tornare a disposi"
+    ]
+   ],
+   "nf": 5,
+   "k0": "ok"
+  },
   "berardi|sassuolo": {
    "k": "out",
    "t": "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter",
@@ -4473,38 +4503,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "carlos|inter": {
-   "k": "ok",
-   "t": "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro",
-   "s": "Sassuolo News",
-   "d": "2026-12-27T11:28+00:00",
-   "f": [
-    [
-     "SOS Fanta",
-     "Inter, Carlos Augusto è ormai recuperato: va verso la convocazione col Sassuolo, come sarà gestito"
-    ],
-    [
-     "Sassuolo News",
-     "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro"
-    ]
-   ],
-   "nf": 2,
-   "k0": "ok"
-  },
-  "carnesecchi|atalanta": {
-   "k": "dub",
-   "t": "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione",
-   "s": "FantaMaster",
-   "d": "2026-12-28T09:41+00:00",
-   "f": [
-    [
-     "FantaMaster",
-     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "chukwueze|milan": {
    "k": "out",
@@ -4615,14 +4613,10 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Inter, Dimarco in dubbio per Sassuolo e Lazio: attesa per la risonanza",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T10:45+00:00",
+   "t": "Inter, apprensione per Dimarco: condizioni da valutare in vista di Sassuolo e Lazio",
+   "s": "DirettaFanta",
+   "d": "2026-12-28T11:10+00:00",
    "f": [
-    [
-     "FC Inter 1908",
-     "Inter, allarme Dimarco: esami alla ripresa. Carlos Augusto vede il rientro, Chivu gestisce i big"
-    ],
     [
      "懂球帝",
      "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
@@ -4642,9 +4636,13 @@
     [
      "TUTTOmercatoWEB",
      "Inter, Dimarco in dubbio per Sassuolo e Lazio: attesa per la risonanza"
+    ],
+    [
+     "DirettaFanta",
+     "Inter, apprensione per Dimarco: condizioni da valutare in vista di Sassuolo e Lazio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -4953,31 +4951,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
-    ],
-    [
      "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5255,7 +5253,7 @@
    "nf": 2,
    "k0": "dub"
   },
-  "thuram ulie|juventus": {
+  "thuram|juventus": {
    "k": "dub",
    "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
    "s": "Calciomercato.it",
@@ -5327,9 +5325,27 @@
     [
      "Voce Giallorossa",
      "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
+    ],
+    [
+     "Espressione24",
+     "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
+   "k0": "dub"
+  },
+  "yildiz|juventus": {
+   "k": "dub",
+   "t": "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-27T21:54+00:00",
+   "f": [
+    [
+     "Calcio Napoli 1926",
+     "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "zapata|torino": {
@@ -5622,122 +5638,272 @@
    "nasc": "1999-03-31",
    "pos": "Attaccante",
    "naz": "Kosovo",
-   "lf": 10008990
+   "lf": 10008990,
+   "alt": 174,
+   "ruoli": [
+    "ala"
+   ],
+   "naz_wd": "Kosovo",
+   "wd": "Q42303600",
+   "t": 1798457185
   },
   "f10041384": {
    "nasc": "2001-09-05",
    "pos": "Portiere",
    "naz": "Italy",
-   "lf": 10041384
+   "lf": 10041384,
+   "alt": 188,
+   "ruoli": [
+    "portiere"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q59914648",
+   "t": 1798457185
   },
   "f10191705": {
    "nasc": "2003-01-06",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10191705
+   "lf": 10191705,
+   "alt": 189,
+   "naz_wd": "Italia",
+   "wd": "Q119292800",
+   "t": 1798457185
   },
-  "n:provstgaard|lazio": {},
-  "n:nkunku|milan": {},
+  "n:provstgaard|lazio": {
+   "t": 1798457185
+  },
+  "n:nkunku|milan": {
+   "t": 1798457185
+  },
   "f10002013": {
    "nasc": "1999-07-02",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10002013
+   "lf": 10002013,
+   "alt": 190,
+   "ruoli": [
+    "centrocampista",
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q28974273",
+   "t": 1798457185
   },
-  "n:rao|": {},
+  "n:rao|": {
+   "t": 1798457185
+  },
   "f10043190": {
    "nasc": "2001-09-17",
    "pos": "Portiere",
    "naz": "Greece",
-   "lf": 10043190
+   "lf": 10043190,
+   "alt": 189,
+   "ruoli": [
+    "portiere"
+   ],
+   "naz_wd": "Grecia",
+   "wd": "Q47088449",
+   "t": 1798457185
   },
   "f10000043": {
    "nasc": "1985-09-09",
    "pos": "Centrocampista",
    "naz": "Croatia",
-   "lf": 10000043
+   "lf": 10000043,
+   "alt": 174,
+   "ruoli": [
+    "centrocampista centrale",
+    "trequartista"
+   ],
+   "naz_wd": "Croazia",
+   "premi": [
+    [
+     2018,
+     "Pallone d'oro"
+    ],
+    [
+     2018,
+     "Giocatore dell'anno FIFA"
+    ],
+    [
+     2018,
+     "UEFA Best Player in Europe Award"
+    ],
+    [
+     2018,
+     "World Cup Golden Ball"
+    ]
+   ],
+   "wd": "Q483837",
+   "t": 1798457185
   },
   "f10275197": {
    "nasc": "2008-04-25",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10275197
+   "lf": 10275197,
+   "naz_wd": "Italia",
+   "wd": "Q135528882",
+   "t": 1798457185
   },
   "f10007565": {
    "nasc": "1999-06-17",
    "pos": "Attaccante",
    "naz": "Netherlands",
-   "lf": 10007565
+   "lf": 10007565,
+   "alt": 176,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Paesi Bassi",
+   "wd": "Q29441778",
+   "t": 1798457185
   },
   "f10002006": {
    "nasc": "1994-04-07",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10002006
+   "lf": 10002006,
+   "alt": 188,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q15964494",
+   "t": 1798457185
   },
   "f10185011": {
    "nasc": "2002-09-20",
    "pos": "Centrocampista",
    "naz": "France",
-   "lf": 10185011
+   "lf": 10185011,
+   "alt": 197,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Francia",
+   "wd": "Q114840161",
+   "t": 1798457185
   },
   "f10102591": {
    "nasc": "2001-01-27",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10102591
+   "lf": 10102591,
+   "alt": 187,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q63244084",
+   "t": 1798457185
   },
   "f10179164": {
    "nasc": "2003-09-06",
    "pos": "Difensore",
    "naz": "Brazil",
-   "lf": 10179164
+   "lf": 10179164,
+   "t": 1798457185
   },
-  "n:athekame|milan": {},
+  "n:athekame|milan": {
+   "t": 1798457185
+  },
   "f10024119": {
    "nasc": "2001-04-07",
    "pos": "Centrocampista",
    "naz": "Denmark",
-   "lf": 10024119
+   "lf": 10024119,
+   "alt": 175,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Danimarca",
+   "wd": "Q52158000",
+   "t": 1798457185
   },
   "f10024217": {
    "nasc": "1997-06-21",
    "pos": "Attaccante",
    "naz": "Ukraine",
-   "lf": 10024217
+   "lf": 10024217,
+   "alt": 189,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Ucraina",
+   "wd": "Q20066885",
+   "t": 1798457185
   },
   "f10114054": {
    "nasc": "2002-07-02",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10114054
+   "lf": 10114054,
+   "alt": 186,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q62076054",
+   "t": 1798457185
   },
   "f10179558": {
    "nasc": "2003-01-10",
    "pos": "Centrocampista",
    "naz": "Italy",
-   "lf": 10179558
+   "lf": 10179558,
+   "alt": 185,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q112081015",
+   "t": 1798457185
   },
   "f10172293": {
    "nasc": "2004-01-01",
    "pos": "Portiere",
    "naz": "Italy",
-   "lf": 10172293
+   "lf": 10172293,
+   "t": 1798457185
   },
-  "n:vitinha|genoa": {},
+  "n:vitinha|genoa": {
+   "t": 1798457185
+  },
   "f10169216": {
    "nasc": "2004-03-18",
    "pos": "Attaccante",
    "naz": "Italy",
-   "lf": 10169216
+   "lf": 10169216,
+   "alt": 185,
+   "naz_wd": "Italia",
+   "wd": "Q107999124",
+   "t": 1798457185
   },
   "f10189227": {
    "nasc": "2004-01-12",
    "pos": "Difensore",
    "naz": "Italy",
-   "lf": 10189227
+   "lf": 10189227,
+   "alt": 190,
+   "ruoli": [
+    "difensore centrale"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q137598926",
+   "t": 1798457185
   },
-  "n:mota|monza": {},
+  "n:mota|monza": {
+   "nasc": "1998-05-02",
+   "alt": 180,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Portogallo",
+   "wd": "Q24451806",
+   "t": 1798457185
+  },
   "f10002681": {
    "nasc": "1999-01-01",
    "pos": "Attaccante",
