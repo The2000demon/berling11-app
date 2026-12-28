@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T18:21:19+01:00",
+ "aggiornato": "2026-12-28T21:11:49+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5151,16 +5151,20 @@
   },
   "berisha|lecce": {
    "k": "dub",
-   "t": "LECCE AL LAVORO CON CALABRO: BERISHA prosegue con un programma personalizzato",
-   "s": "SoloLecce",
-   "d": "2026-12-28T15:24+00:00",
+   "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-28T17:30+00:00",
    "f": [
     [
      "SoloLecce",
      "LECCE AL LAVORO CON CALABRO: BERISHA prosegue con un programma personalizzato"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "beto|fiorentina": {
@@ -5182,6 +5186,20 @@
    "k0": "out",
    "dc": 1
   },
+  "britschgi|parma": {
+   "k": "dub",
+   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
+   "s": "Parma Live",
+   "d": "2026-12-28T18:12+00:00",
+   "f": [
+    [
+     "Parma Live",
+     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "cabal|juventus": {
    "k": "dub",
    "t": "Juventus, Aït-Nouri e Dorgu per la fascia sinistra: il nodo di gennaio dopo l’infortunio di Cabal",
@@ -5196,20 +5214,49 @@
    "nf": 1,
    "k0": "dub"
   },
-  "carnesecchi|atalanta": {
+  "carlos|parma": {
    "k": "dub",
-   "t": "Marco Carnesecchi vicino al rientro dopo le feste",
-   "s": "Tu Futbolero",
-   "d": "2026-12-27T08:44+00:00",
+   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
+   "s": "Parma Live",
+   "d": "2026-12-28T18:12+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Marco Carnesecchi vicino al rientro dopo le feste"
+     "Parma Live",
+     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
     ]
    ],
    "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "k0": "dub"
+  },
+  "carnesecchi|atalanta": {
+   "k": "dub",
+   "t": "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-28T19:00+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Atalanta, Carnesecchi ancora a parte: resta in dubbio per Udine. Raspadori è recuperato"
+    ],
+    [
+     "Tu Futbolero",
+     "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
+    ],
+    [
+     "FantaMaster",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
+    ],
+    [
+     "Football Addict",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all'asta di riparazione"
+    ]
+   ],
+   "nf": 4,
+   "k0": "dub"
   },
   "chukwueze|milan": {
    "k": "out",
@@ -5331,44 +5378,44 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio Dimarco: risentimento all'adduttore destro",
-   "s": "Il Sole 24 ORE",
-   "d": "2026-12-28T17:16+00:00",
+   "k": "out",
+   "t": "Inter, Dimarco salta Sassuolo e Lazio",
+   "s": "StadioSport.it",
+   "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "StadioSport.it",
+     "Inter, Dimarco salta Sassuolo e Lazio"
     ],
     [
-     "S&H Magazine",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
+     "GoldBetlive",
+     "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
     ],
     [
-     "notizie-inter.it",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Sassuolo News",
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Pazzi di Fanta",
+     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
     ],
     [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
     ],
     [
-     "Il Sole 24 ORE",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
+     "SOS Fanta",
+     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 6,
+   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "out",
-   "t": "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo",
-   "s": "SOS Fanta",
-   "d": "2026-12-28T14:00+00:00",
+   "t": "Doekhi, allarme al Lazio: possibile stop lungo per il difensore",
+   "s": "Tu Futbolero",
+   "d": "2026-12-28T17:44+00:00",
    "f": [
     [
      "Tu Futbolero",
@@ -5377,6 +5424,10 @@
     [
      "SOS Fanta",
      "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo"
+    ],
+    [
+     "Tu Futbolero",
+     "Doekhi, allarme al Lazio: possibile stop lungo per il difensore"
     ]
    ],
    "nf": 2,
@@ -5407,6 +5458,10 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
    "nf": 5,
@@ -5521,39 +5576,34 @@
    "k0": "out",
    "dc": 1
   },
-  "gila|milan": {
+  "gandelman|lecce": {
    "k": "dub",
-   "t": "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»",
-   "s": "懂球帝",
-   "d": "2026-12-27T14:59+00:00",
+   "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-28T17:30+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
-    [
-     "WebMagazine24",
-     "Milan, sondaggio per Matteo Palma: la difesa dopo l’infortunio di Gila -"
-    ],
-    [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
-     "Tribuna.com",
-     "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
-    ],
-    [
-     "懂球帝",
-     "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»"
+     "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
     ]
    ],
-   "nf": 6,
+   "nf": 1,
    "k0": "dub"
+  },
+  "gila|milan": {
+   "k": "dub",
+   "t": "Con Gila out, Tomori il sostituto. Rabiot migliora",
+   "s": "Sky Sport",
+   "d": "2026-12-28T19:12+00:00",
+   "f": [
+    [
+     "Sky Sport",
+     "Con Gila out, Tomori il sostituto. Rabiot migliora"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -5627,19 +5677,22 @@
    "k0": "out"
   },
   "ismajli|torino": {
-   "k": "dub",
-   "t": "Torino, Zapata punta il Venezia ma resta in dubbio. Out Mandragora e Ismajli",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T08:45+00:00",
+   "k": "out",
+   "t": "Ardian Ismajli salta il Venezia per un'elongazione",
+   "s": "Tu Futbolero",
+   "d": "2026-12-28T18:11+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
      "Torino, Zapata punta il Venezia ma resta in dubbio. Out Mandragora e Ismajli"
+    ],
+    [
+     "Tu Futbolero",
+     "Ardian Ismajli salta il Venezia per un'elongazione"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 2,
+   "k0": "out"
   },
   "jones|inter": {
    "k": "dub",
@@ -5703,29 +5756,11 @@
    "k0": "out",
    "dc": 1
   },
-  "liteta|cagliari": {
-   "k": "dub",
-   "t": "Liteta, infortunio al ginocchio: le mosse del Cagliari",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-26T18:12+00:00",
-   "f": [
-    [
-     "Cagliari News 24",
-     "Cagliari, Liteta è un enigma: infortunio al ginocchio e rischio operazione, tempi ancora incerti"
-    ],
-    [
-     "https://www.cagliaricalcio-news.it/",
-     "Liteta, infortunio al ginocchio: le mosse del Cagliari"
-    ]
-   ],
-   "nf": 2,
-   "k0": "dub"
-  },
   "lucca|napoli": {
    "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
+   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
+   "s": "Mundo Napoli Sport 24",
+   "d": "2026-12-28T08:45+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -5746,31 +5781,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
      "Roma Giallorossa",
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5791,7 +5826,7 @@
   "mandragora|torino": {
    "k": "dub",
    "t": "Torino, Fitz-Jim ora può rilanciarsi: l’infortunio di Mandragora apre la sfida con Casadei",
-   "s": "gazzettaGranata",
+   "s": "Torino Granata",
    "d": "2026-12-28T13:30+00:00",
    "f": [
     [
@@ -5845,31 +5880,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
      "LaRoma24",
      "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5931,6 +5966,10 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
    "nf": 5,
@@ -5949,6 +5988,21 @@
    ],
    "nf": 1,
    "k0": "out"
+  },
+  "parisi|fiorentina": {
+   "k": "dub",
+   "t": "Fabiano Parisi lancia un messaggio sui social dopo il lungo stop",
+   "s": "Viola News",
+   "d": "2026-12-28T19:42+00:00",
+   "f": [
+    [
+     "Viola News",
+     "Fabiano Parisi lancia un messaggio sui social dopo il lungo stop"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "pellegrini|roma": {
    "k": "ok",
@@ -5982,6 +6036,20 @@
    "nf": 1,
    "k0": "ok"
   },
+  "pierotti|lecce": {
+   "k": "dub",
+   "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-28T17:30+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "pongracic|fiorentina": {
    "k": "ok",
    "t": "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi",
@@ -6002,18 +6070,37 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Milan, brutte notizie per Amorim: Rabiot ancora ai box, ecco quando torna",
-   "s": "Tutto Napoli",
-   "d": "2026-12-28T17:10+00:00",
+   "t": "Milan, differenziato per Rabiot: le ultime in vista di Monza",
+   "s": "Sky Sport",
+   "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Tutto Napoli",
-     "Milan, brutte notizie per Amorim: Rabiot ancora ai box, ecco quando torna"
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: Estupinan ancora a parte"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
+    ],
+    [
+     "Milan News 24",
+     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
+    ],
+    [
+     "Sky Sport",
+     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 5,
+   "k0": "dub"
   },
   "raimondo|frosinone": {
    "k": "out",
@@ -6048,11 +6135,25 @@
    "k0": "out",
    "dc": 1
   },
+  "raspadori|atalanta": {
+   "k": "dub",
+   "t": "Raspadori, svolta dopo l’infortunio: arriva la conferma ufficiale dell’Atalanta",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-28T19:40+00:00",
+   "f": [
+    [
+     "Calcio Napoli 1926",
+     "Raspadori, svolta dopo l’infortunio: arriva la conferma ufficiale dell’Atalanta"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "rrahmani|napoli": {
    "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
+   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
+   "s": "Mundo Napoli Sport 24",
+   "d": "2026-12-28T08:45+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -6082,23 +6183,27 @@
   },
   "sutalo|lazio": {
    "k": "dub",
-   "t": "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze",
-   "s": "LaViola.it",
-   "d": "2026-12-28T12:35+00:00",
+   "t": "Ancora differenziato per Sutalo, programmati gli esami strumentali",
+   "s": "Lazionews.eu",
+   "d": "2026-12-28T16:58+00:00",
    "f": [
     [
      "LaViola.it",
      "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
+    ],
+    [
+     "Lazionews.eu",
+     "Ancora differenziato per Sutalo, programmati gli esami strumentali"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "taylor|lazio": {
    "k": "dub",
-   "t": "Infortunio Taylor: c’è già il verdetto per Fiorentina-Lazio, aggiornamenti Sutalo e Doekhi",
-   "s": "FantaMaster",
-   "d": "2026-12-27T21:49+00:00",
+   "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
+   "s": "Lazionews.eu",
+   "d": "2026-12-28T19:03+00:00",
    "f": [
     [
      "Lazionews.eu",
@@ -6159,18 +6264,10 @@
   },
   "wesley|roma": {
    "k": "dub",
-   "t": "Roma allenamento Trigoria: Pellegrini segna, Wesley a parte",
+   "t": "Roma, buone notizie da Trigoria: Pellegrini ritrova il gol in partitella, Wesley lavora a parte",
    "s": "Pagine Romaniste",
    "d": "2026-12-28T16:00+00:00",
    "f": [
-    [
-     "Espressione24",
-     "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
-    ],
     [
      "Voce Giallorossa",
      "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
@@ -6186,34 +6283,38 @@
     [
      "AllRoma",
      "Allenamento Roma: Wesley lavora a parte, Pellegrini torna in gruppo"
+    ],
+    [
+     "Pagine Romaniste",
+     "Roma allenamento Trigoria: Pellegrini segna, Wesley a parte"
+    ],
+    [
+     "Pagine Romaniste",
+     "Roma, buone notizie da Trigoria: Pellegrini ritrova il gol in partitella, Wesley lavora a parte"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "yildiz|juventus": {
-   "k": "dub",
-   "t": "Calciomercato Juventus, il Psg punta Yildiz dopo l’infortunio di Kvaratskhelia: la situazione",
-   "s": "Lottomatica.Sport",
-   "d": "2026-12-28T12:07+00:00",
+   "k": "ok",
+   "t": "Juventus alla Continassa, Yildiz recuperato e in gruppo verso Bologna",
+   "s": "Blasting News",
+   "d": "2026-12-28T19:08+00:00",
    "f": [
     [
-     "Calcio Napoli 1926",
-     "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Juventus, il Psg punta Yildiz dopo l’infortunio di Kvaratskhelia: la situazione"
+     "Blasting News",
+     "Juventus alla Continassa, Yildiz recuperato e in gruppo verso Bologna"
     ]
    ],
-   "nf": 2,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "ok"
   },
   "zapata|torino": {
    "k": "dub",
-   "t": "Fantacalcio Torino, Zapata ancora a parte: le scelte di Abate in vista del Venezia",
-   "s": "Lottomatica.Sport",
-   "d": "2026-12-28T11:46+00:00",
+   "t": "Torino, Zapata ancora a parte e in dubbio per il Venezia: le alternative offensive di Abate",
+   "s": "Torino Top News",
+   "d": "2026-12-28T20:00+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -6226,9 +6327,13 @@
     [
      "Lottomatica.Sport",
      "Fantacalcio Torino, Zapata ancora a parte: le scelte di Abate in vista del Venezia"
+    ],
+    [
+     "Torino Top News",
+     "Torino, Zapata ancora a parte e in dubbio per il Venezia: le alternative offensive di Abate"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   }
  },
@@ -7539,8 +7644,9 @@
    ],
    "naz_wd": "Bulgaria",
    "wd": "Q52088347",
-   "t": 1798457490,
-   "naz_it": "Bulgaria"
+   "t": 1798479317,
+   "naz_it": "Bulgaria",
+   "v": 2
   },
   "f10001757": {
    "nasc": "1998-01-03",
@@ -7553,29 +7659,50 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28377792",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798479317,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10272065": {
    "nasc": "2007-06-12",
    "pos": "Attaccante",
    "naz": "Spain",
    "lf": 10272065,
-   "naz_it": "Spagna"
+   "naz_it": "Spagna",
+   "naz_wd": "Spagna",
+   "wd": "Q130260178",
+   "t": 1798479317,
+   "v": 2
   },
   "f10144950": {
    "nasc": "2003-02-08",
    "pos": "Difensore",
    "naz": "Italy",
    "naz_it": "Italia",
-   "lf": 10144950
+   "lf": 10144950,
+   "alt": 186,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q110137666",
+   "t": 1798479317,
+   "v": 2
   },
   "f10043285": {
    "nasc": "1999-08-02",
    "pos": "Attaccante",
    "naz": "Greece",
    "naz_it": "Grecia",
-   "lf": 10043285
+   "lf": 10043285,
+   "alt": 186,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Grecia",
+   "wd": "Q55357101",
+   "t": 1798479317,
+   "v": 2
   },
   "f10188644": {
    "nasc": "2002-10-25",
@@ -7597,14 +7724,26 @@
    "pos": "Centrocampista",
    "naz": "Albania",
    "naz_it": "Albania",
-   "lf": 10217676
+   "lf": 10217676,
+   "naz_wd": "Albania",
+   "wd": "Q120491938",
+   "t": 1798479317,
+   "v": 2
   },
   "f10004119": {
    "nasc": "1996-07-13",
    "pos": "Attaccante",
    "naz": "Scotland",
    "naz_it": "Scozia",
-   "lf": 10004119
+   "lf": 10004119,
+   "alt": 175,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Scozia",
+   "wd": "Q18683792",
+   "t": 1798479317,
+   "v": 2
   },
   "f10145309": {
    "nasc": "2000-03-22",
@@ -7617,16 +7756,18 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q110832821",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798479317,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10008354": {
    "nasc": "1995-11-16",
    "pos": "Centrocampista",
    "naz": "Cameroon",
    "lf": 10008354,
-   "t": 1798457490,
-   "naz_it": "Camerun"
+   "t": 1798479317,
+   "naz_it": "Camerun",
+   "v": 2
   },
   "f10128007": {
    "nasc": "2001-04-19",
@@ -7639,15 +7780,18 @@
    ],
    "naz_wd": "Danimarca",
    "wd": "Q70007561",
-   "t": 1798457490,
-   "naz_it": "Danimarca"
+   "t": 1798479317,
+   "naz_it": "Danimarca",
+   "v": 2
   },
   "f10156819": {
    "nasc": "2000-03-15",
    "pos": "Attaccante",
    "naz": "Portugal",
    "naz_it": "Portogallo",
-   "lf": 10156819
+   "lf": 10156819,
+   "t": 1798479317,
+   "v": 2
   },
   "f10188920": {
    "nasc": "2005-08-03",
@@ -7657,15 +7801,20 @@
    "alt": 185,
    "naz_wd": "Serbia",
    "wd": "Q115110251",
-   "t": 1798457490,
-   "naz_it": "Serbia"
+   "t": 1798479317,
+   "naz_it": "Serbia",
+   "v": 2
   },
   "f10192114": {
    "nasc": "2006-06-02",
    "pos": "Attaccante",
    "naz": "Italy",
    "naz_it": "Italia",
-   "lf": 10192114
+   "lf": 10192114,
+   "naz_wd": "Italia",
+   "wd": "Q123176679",
+   "t": 1798479317,
+   "v": 2
   }
  }
 }
