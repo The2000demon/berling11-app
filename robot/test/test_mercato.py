@@ -58,6 +58,7 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
 # omonimi fuori listone già nel Radiomercato salvato (come fa mercato())
 RM0 = json.load(open(os.path.join(ROOT, 'src', 'data', 'g17.json'), encoding='utf-8')).get('radiomercato') or []
 fuori = {A.nrm(str(x.get('chi') or '')).split(' ')[-1] for x in RM0 if x.get('fid') is None and x.get('chi') and ',' not in x['chi']} - {''}
+fuori |= {'balde'}  # i titoli salvati sono del 22/12, quando la voce di Balde del Barcellona era nel Radiomercato (poi scaduta)
 err = 0
 for t, att in CASI:
     r = A.mercato_assegna(t, rows, escl, fuori)
