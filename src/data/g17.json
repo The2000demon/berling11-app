@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T00:30:45+01:00",
+ "aggiornato": "2026-12-29T00:44:52+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4966,8 +4966,8 @@
   "berisha|lecce": {
    "k": "dub",
    "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T17:30+00:00",
+   "s": "Eventi e News",
+   "d": "2026-12-28T18:10+00:00",
    "f": [
     [
      "SoloLecce",
@@ -4975,6 +4975,10 @@
     ],
     [
      "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ],
+    [
+     "Eventi e News",
      "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
     ]
    ],
@@ -5202,14 +5206,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Federico Dimarco, almeno due settimane di stop con l'Inter"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
-    ],
-    [
      "La Gazzetta dello Sport",
      "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
     ],
@@ -5224,6 +5220,14 @@
     [
      "StadioSport.it",
      "Inter, Dimarco salta Sassuolo e Lazio"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
     ]
    ],
    "nf": 6,
@@ -5401,11 +5405,15 @@
   "gandelman|lecce": {
    "k": "dub",
    "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T17:30+00:00",
+   "s": "Eventi e News",
+   "d": "2026-12-28T18:10+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ],
+    [
+     "Eventi e News",
      "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
     ]
    ],
@@ -5429,9 +5437,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Goncalves si ferma per infortunio: i tempi di recupero",
-   "s": "Fantamagazine",
-   "d": "2026-12-27T14:14+00:00",
+   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
+   "s": "LaViola.it",
+   "d": "2026-12-27T16:12+00:00",
    "f": [
     [
      "FantaMaster",
@@ -5599,28 +5607,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
    "nf": 5,
@@ -5713,6 +5721,10 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5725,19 +5737,15 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5858,11 +5866,15 @@
   "pierotti|lecce": {
    "k": "dub",
    "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T17:30+00:00",
+   "s": "Eventi e News",
+   "d": "2026-12-28T18:10+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ],
+    [
+     "Eventi e News",
      "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
     ]
    ],
@@ -5909,28 +5921,28 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Milan News 24",
-     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
-    ],
-    [
-     "Sky Sport",
-     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot, unico infortunato del Milan con chance per il Monza"
-    ],
-    [
      "eg news",
      "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
     ],
     [
      "FantaMaster",
      "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
+    ],
+    [
+     "Fantapazz News",
+     "Milan: Rabiot e Estupinan ancora a parte"
     ]
    ],
    "nf": 6,
@@ -5990,6 +6002,20 @@
    "nf": 1,
    "k0": "out"
   },
+  "sagrado|venezia": {
+   "k": "dub",
+   "t": "Venezia e Avellino discutono il rientro dell'infortunato Fila ma non solo: sondaggio degli irpini per Sagrado",
+   "s": "Tutto Venezia Sport",
+   "d": "2026-12-28T23:24+00:00",
+   "f": [
+    [
+     "Tutto Venezia Sport",
+     "Venezia e Avellino discutono il rientro dell'infortunato Fila ma non solo: sondaggio degli irpini pe"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "sutalo|lazio": {
    "k": "dub",
    "t": "Ancora differenziato per Sutalo, programmati gli esami strumentali",
@@ -6012,7 +6038,7 @@
    "k": "dub",
    "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
    "s": "Lazionews.eu",
-   "d": "2026-12-28T19:00+00:00",
+   "d": "2026-12-28T19:03+00:00",
    "f": [
     [
      "Lazionews.eu",
