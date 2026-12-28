@@ -469,11 +469,21 @@ function newsMatch(t){t=t.replace(N_SQ,(m,a,b)=>a+' '+'x'.repeat(b.length)).repl
   for(const [rx,k] of [[N_OK,'ok'],[N_OUT,'out'],[N_DUB,'dub'],[N_CALM,'calm']])for(const m of t.matchAll(rx))if(!neg.some(([a,b])=>a<=m.index&&m.index<b))M.push([m.index,k]);return M}
 let SAC=null;function seriaCognomi(){if(SAC)return SAC;SAC={};for(const r of ((DATA.seriea||{}).p||[]))for(const f of formeOf(r[1])){const cn=nrmN(f);(SAC[cn]=SAC[cn]||new Set()).add(r[3])}return SAC}
 const N_CLUB=/\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)\b/g,N_ALIAS={juve:'juventus',hellas:'verona'};
+/* come nome_completo_coerente del robot: coi nomi completi del listone, "Luiz Henrique" non è Luis Henrique e "Gabriel Sara" non è Tiago Gabriel.
+   Nomi propri (np) e parole escluse (nx: club, squadre estere, giornalisti) arrivano dal robot nel listone. */
+let NCS=null;function nomeOk(ti,nome,cn){const S=DATA.seriea||{};NCS=NCS||{NP:new Set(S.np||[]),EX:new Set(S.nx||[])};const {NP,EX}=NCS;
+  const nn=nrmN(nome).split(' '),k=cn.split(' ').length;let pos=-1;for(let i=0;i+k<=nn.length;i++)if(nn.slice(i,i+k).join(' ')===cn){pos=i;break}if(pos<=0)return true;
+  const up=x=>x[0]!==x[0].toLowerCase();
+  for(const pz of String(ti).split(/[,:;|–—!?"«»()\-]/)){const w=pz.match(/\p{L}+/gu)||[],n=w.map(nrmN);const L=w.filter(x=>x.length>3);const tm=L.length>=3&&L.filter(up).length>=.7*L.length;
+    const np=i=>up(w[i])&&w[i].length>2&&!EX.has(n[i])&&(NP.has(n[i])||(i>0&&!tm));
+    for(let i=0;i+k<=n.length;i++){if(n.slice(i,i+k).join(' ')!==cn)continue;if(i>0&&np(i-1)&&!nn.includes(n[i-1]))return false;const j=i+k;
+      if(j<n.length&&k===1&&NP.has(cn)&&pos+k===nn.length&&np(j)&&!nn.includes(n[j])&&!(n[j] in seriaCognomi()))return false}}
+  return true}
 function newsAssegna(ti,gioc,sa){sa=sa||{};ti=String(ti||'').replace(/\([^)]*\)/g,' ');
   const maiusc=new Set(ti.split(/[^\p{L}\p{N}_]+/u).filter(w=>w&&w[0]!==w[0].toLowerCase()).map(nrmN));const t=' '+nrmN(ti)+' ';const clubT=new Set([...t.matchAll(N_CLUB)].map(m=>N_ALIAS[m[1]]||m[1]));
-  const chi=new Map();for(const g of gioc){if(!t.includes(' '+g.cn+' ')||!maiusc.has(g.cn.split(' ').pop()))continue;if(g.cn.length<=5&&clubT.size&&!clubT.has(g.club)&&!t.startsWith(' '+g.cn+' '))continue;const doppio=(sa[g.cn]&&sa[g.cn].size>1)||gioc.filter(x=>x.cn===g.cn).length>1;if(doppio&&!clubT.has(g.club))continue;if(!chi.has(g.cn))chi.set(g.cn,[]);chi.get(g.cn).push(g.key)}
+  const chi=new Map();for(const g of gioc){if(!t.includes(' '+g.cn+' ')||!maiusc.has(g.cn.split(' ').pop()))continue;if(g.nome&&!nomeOk(ti,g.nome,g.cn))continue;if(g.cn.length<=5&&clubT.size&&!clubT.has(g.club)&&!t.startsWith(' '+g.cn+' '))continue;const doppio=(sa[g.cn]&&sa[g.cn].size>1)||gioc.filter(x=>x.cn===g.cn).length>1;if(doppio&&!clubT.has(g.club))continue;if(!chi.has(g.cn))chi.set(g.cn,[]);chi.get(g.cn).push(g.key)}
   if(!chi.size)return [];
-  const nomi=new Set(Object.keys(sa).filter(cn=>cn.length>=4&&t.includes(' '+cn+' ')));chi.forEach((v,cn)=>nomi.add(cn));
+  let nomi=new Set(Object.keys(sa).filter(cn=>cn.length>=4&&t.includes(' '+cn+' ')));chi.forEach((v,cn)=>nomi.add(cn));{const a=[...nomi];nomi=new Set(a.filter(cn=>!a.some(c2=>c2!==cn&&(' '+c2+' ').includes(' '+cn+' '))))}/* "Khephren Thuram" assorbe "Thuram" */
   /* le dichiarazioni tra virgolette contano solo se nominano un giocatore */
   ti=ti.replace(N_QUOTE,m=>{const q=' '+nrmN(m)+' ';return [...nomi].some(cn=>q.includes(' '+cn+' '))?m:' '});
   if(!newsMatch(' '+nrmN(ti)+' ').length)return [];
@@ -1123,7 +1133,7 @@ const N_UFF=/\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|b
 /* Fonti indipendenti: siti diversi con titoli diversi (lo stesso articolo ripreso da due siti conta una volta). Uguale a fonti_indipendenti del robot. */
 function fontiInd(f){const sc=[];for(const [sito,tit] of f){const w=new Set(nrmN(tit).split(' ').filter(Boolean)),s0=nrmN(sito||'');if(sc.some(([a,b])=>{if(a===s0)return true;let i=0;for(const x of w)if(b.has(x))i++;return i/Math.max(1,new Set([...w,...b]).size)>.6}))continue;sc.push([s0,w])}return sc.length}
 /* Notizie appena lette dall'app: aggiornano NINJ e, se cambia qualcosa per i tuoi giocatori, rifanno il consiglio. */
-function newsInj(items){const gioc=[],seen=new Set();for(const p of P){const cn=nrmN(surnameOf(p.nome));if(cn.length>=4&&!seen.has(nkey(p))){seen.add(nkey(p));formeOf(p.nome).forEach(f=>{const c=nrmN(f);if(c.length>=4)gioc.push({key:nkey(p),cn:c,club:p.club})})}}
+function newsInj(items){const gioc=[],seen=new Set();for(const p of P){const cn=nrmN(surnameOf(p.nome));if(cn.length>=4&&!seen.has(nkey(p))){seen.add(nkey(p));formeOf(p.nome).forEach(f=>{const c=nrmN(f);if(c.length>=4)gioc.push({key:nkey(p),cn:c,club:p.club,nome:p.nome})})}}
   const sig=()=>{NFV++;return P.map(p=>{const f=newsFlag(p);return f?f.k+f.d:''}).join()};const before=sig();const L=Date.now()-48*36e5;
   for(const it of items.slice().sort((x,y)=>x.t-y.t)){if(it.t<L)continue;for(const [key,k] of newsAssegna(it.ti,gioc,seriaCognomi())){const o=NINJ[key];if(!o||Date.parse(o.d)<=it.t){
     // regola delle fonti (come nel robot): certa solo con 2 fonti indipendenti, fonte ufficiale o probabili; altrimenti "a rischio"

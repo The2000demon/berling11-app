@@ -353,32 +353,55 @@ def cognome_forme(nome, completo):
     n = re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', n).strip()
     w = n.split()
     if not (completo and len(w) > 1):
-        return [n]
+        return [n] + trattini([n])
     c = w[1:]
     out = [' '.join(c)]
     if len(c) > 1:
         out += [' '.join(c[i:]) for i in range(1, len(c)) if c[i - 1].lower() not in PARTICELLE]  # "David Cabal" -> "Cabal", non "Di Lorenzo" -> "Lorenzo"
         if c[0].lower() not in PARTICELLE:
             out.append(c[0])  # prima parte del cognome: "Kalulu Kyatengwa" -> "Kalulu"
+    out += trattini(out)  # "Thuram-Ulien" -> Thuram, Ulien
+    out += [' '.join(w)] + [w[0] + ' ' + y for y in trattini([' '.join(c)])]  # nome intero: "Khéphren Thuram" distingue dall'altro Thuram
     return [x for i, x in enumerate(out) if x and x not in out[:i]]
+
+
+def trattini(forme):
+    return [y for x in forme if '-' in x for y in x.split('-') if len(y) >= 4]
+
+
+NOMI_BASE = set('''luiz luis roberto gabriel juan david pierre jose carlos marco marcos luca andrea matteo alessandro francesco lorenzo
+giovanni antonio mario paulo paolo pedro joao diego nicolas lucas mateo matias tiago thiago rafael bruno felipe enzo kevin christian
+federico simone stefano daniele davide riccardo tommaso nicolo emanuele gianluca fabio samuel alexis ivan victor vitor santiago
+sebastian martin joaquin angel ruben sergio mohamed ahmed ibrahim moussa youssef jonathan alex alejandro manuel miguel rodrigo
+fernando ricardo eduardo leonardo gustavo henrique arthur kenan dusan nikola luka filip mattia giorgio pietro michele khephren marcus'''.split())
+
+
+def _k(x):
+    return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', x or '').encode('ascii', 'ignore').decode().lower()).strip()
+
+
+def nomi_propri(nomi, completo=True):
+    """Nomi propri: quelli comuni più i primi nomi dei giocatori coi nomi completi (senza iniziale). Servono a non
+    prendere un nome per un cognome (alias "David", "Roberto Fernandez")."""
+    return NOMI_BASE | {_k(n).split()[0] for n in nomi if completo and n and len(n.split()) > 1 and not re.search(r'(^|\s)[A-Z][a-z]?\.', n)}
 
 
 PARTICELLE = {'de', 'di', 'da', 'del', 'della', 'van', 'von', 'der', 'den', 'dos', 'das', 'do', 'du', 'le', 'la', 'el', 'al', 'ben', 'mac', 'mc', 'st', 'ter', 'ten'}
 
 
-def alias_cognomi(nomi, completo):
-    """{nome: 'principale|alias|...'}: un alias resta solo se nel listone indica un giocatore solo e non è il nome
-    proprio di nessuno (niente "David" che è anche David Neres)."""
-    k = lambda x: unicodedata.normalize('NFD', x).encode('ascii', 'ignore').decode().lower()
+def alias_cognomi(nomi, completo, club=None):
+    """{nome: 'principale|alias|...'}. Un alias resta se non è un nome proprio (niente "David" per Juan David Cabal) e se
+    nel suo club nessun altro ha la stessa forma. Tra club diversi può ripetersi ("Thuram" di Marcus all'Inter e di
+    Khéphren Thuram-Ulien alla Juventus): lì decide il club nominato nel titolo, oppure nessuno."""
+    club = club or {}
     F = {n: cognome_forme(n, completo) for n in nomi}
-    conta, propri = {}, set()
+    conta = {}
     for n, f in F.items():
-        for x in set(k(y) for y in f):
-            conta[x] = conta.get(x, 0) + 1
-        w = (n or '').split()
-        if completo and len(w) > 1:
-            propri.add(k(w[0]))
-    return {n: '|'.join([f[0]] + [x for x in f[1:] if conta.get(k(x)) == 1 and k(x) not in propri and len(x) >= 4]) for n, f in F.items()}
+        for x in set(_k(y) for y in f):
+            conta[(x, club.get(n))] = conta.get((x, club.get(n)), 0) + 1
+    NP = nomi_propri(nomi) if completo else set()
+    return {n: '|'.join([f[0]] + [x for x in f[1:] if conta.get((_k(x), club.get(n))) == 1 and _k(x) not in NP and len(x) >= 4])
+            for n, f in F.items()}
 
 
 PESI5 = [.35, .25, .18, .12, .10]
@@ -462,7 +485,8 @@ def per_pagina(S, formazioni=None):
         X[k] = {'p': None, 'st': None, 'ult5': '', 'voti5': ''} if base else {'p': p, 'st': st, 'ult5': ult5, 'voti5': voti5}
         if k in inf_all:
             X[k]['inj'] = inf_all[k]
-    CG = alias_cognomi([r[1] for r in rows], S.get('p_da') == 'football-data.org')
+    completo = S.get('p_da') == 'football-data.org'
+    CG = alias_cognomi([r[1] for r in rows], completo, {r[1]: r[3] for r in rows})
     for r in rows:
         r.append(CG[r[1]])
-    return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'base': base, 'agg': (S.get('agg') or '')[:10]}
+    return {'cols': PCOLS, 'p': rows, 'x': X, 'np': sorted(nomi_propri([r[1] for r in rows], completo)), 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'base': base, 'agg': (S.get('agg') or '')[:10]}

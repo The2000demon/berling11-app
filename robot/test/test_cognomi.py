@@ -9,16 +9,16 @@ import statistiche as S  # noqa: E402
 
 GIOC = [('Luis Henrique', 'C', 'inter'), ('Valentín Fernández', 'D', 'como'), ('Tiago Gabriel', 'D', 'lecce'),
         ('Juan David Cabal', 'D', 'juventus'), ('Pierre Kalulu Kyatengwa', 'D', 'juventus'), ('David Neres', 'A', 'napoli'),
-        ('Donyell Malen', 'A', 'roma'), ('Lorenzo Lucca', 'A', 'napoli'), ('Giovanni Di Lorenzo', 'D', 'napoli')]
+        ('Donyell Malen', 'A', 'roma'), ('Marcus Thuram', 'A', 'inter'), ('Khéphren Thuram-Ulien', 'C', 'juventus'), ('Lorenzo Lucca', 'A', 'napoli'), ('Giovanni Di Lorenzo', 'D', 'napoli')]
 nomi = [g[0] for g in GIOC]
-CG = S.alias_cognomi(nomi, True)
+CG = S.alias_cognomi(nomi, True, {g[0]: A.CODE[g[2]] for g in GIOC})
 rows = []
 for i, (n, r, c) in enumerate(GIOC):
     x = [10000000 + i, n, r, A.CODE[c]] + [0] * (len(S.PCOLS) - 5) + [CG[n]]
     rows.append(x)
 tmp = tempfile.mkdtemp()
 os.makedirs(os.path.join(tmp, 'data'))
-json.dump({'cols': S.PCOLS, 'p': rows}, open(os.path.join(tmp, 'data', 'seriea_giocatori.json'), 'w'))
+json.dump({'cols': S.PCOLS, 'p': rows, 'np': sorted(S.nomi_propri(nomi)), 'nx': sorted(A.nc_escl())}, open(os.path.join(tmp, 'data', 'seriea_giocatori.json'), 'w'))
 A.SRC = tmp
 err = 0
 
@@ -31,10 +31,12 @@ def check(cond, msg):
 
 
 # forme: alias solo se indicano un giocatore solo e non sono il nome proprio di nessuno
-check(CG['Juan David Cabal'].split('|') == ['David Cabal', 'Cabal'], CG['Juan David Cabal'])
+check(CG['Juan David Cabal'].split('|')[:2] == ['David Cabal', 'Cabal'], CG['Juan David Cabal'])
 check('Kalulu' in CG['Pierre Kalulu Kyatengwa'].split('|'), CG['Pierre Kalulu Kyatengwa'])
-check(CG['Giovanni Di Lorenzo'] == 'Di Lorenzo', CG['Giovanni Di Lorenzo'])
-check(A.surname('Donyell Malen') == 'Malen' and A.forme('Juan David Cabal') == ['David Cabal', 'Cabal'], 'surname/forme')
+check(CG['Giovanni Di Lorenzo'].split('|')[0] == 'Di Lorenzo' and 'Lorenzo' not in CG['Giovanni Di Lorenzo'].split('|'), CG['Giovanni Di Lorenzo'])
+check('Thuram' in CG['Khéphren Thuram-Ulien'].split('|') and CG['Marcus Thuram'].split('|')[0] == 'Thuram', CG['Khéphren Thuram-Ulien'])
+check('David' not in S.alias_cognomi(['Juan David Cabal'], True)['Juan David Cabal'].split('|'), 'alias David senza un David nel listone')
+check(A.surname('Donyell Malen') == 'Malen' and A.forme('Juan David Cabal')[:2] == ['David Cabal', 'Cabal'], 'surname/forme %s' % A.forme('Juan David Cabal'))
 
 CASI = [  # (titolo, atteso: None oppure (nome nel listone, squadra, stato))
     ('Luiz Henrique, trattativa con la Roma', None),
@@ -51,14 +53,30 @@ for t, att in CASI:
     got = None if not r else (r[0][1], r[1], r[2])
     check(got == att, '%s atteso %s | %s' % (got, att, t))
 
-# infortuni: gli alias portano alla stessa chiave del giocatore (con una fonte sola resta "a rischio": regola delle 2 fonti)
+# infortuni: gli alias portano alla stessa chiave del giocatore; omonimi e cognomi col trattino decisi da nome e club
 d = {'giocatori': [], 'lega': {}}
 ora = A.now()
-it = [{'t': 'Juventus, Cabal infortunato: lesione muscolare', 's': 'x', 'd': ora - dt.timedelta(hours=3), 'l': ''},
-      {'t': 'Juventus, stop per Kalulu: lesione al flessore', 's': 'y', 'd': ora - dt.timedelta(hours=2), 'l': ''}]
+TIT = [('Juventus, Cabal infortunato: lesione muscolare', 'x'), ('Juventus, stop per Kalulu: lesione al flessore', 'y'),
+       ('Roma, Luiz Henrique out: lesione', 'x'), ('Luiz Henrique, lesione: Roma in ansia', 'y'),
+       ('Juventus, Thuram out', 'x'), ('Khephren Thuram, lesione', 'y')]
+it = [{'t': t, 's': f, 'd': ora - dt.timedelta(hours=6 - i), 'l': ''} for i, (t, f) in enumerate(TIT)]
 NI = A.notizie(d, items=it, tutti={'p': rows})
 NI = NI[0] if isinstance(NI, tuple) else NI
-check((NI.get('david cabal|juventus') or {}).get('k0') in ('out', 'dub'), 'Cabal %s' % NI)
-check((NI.get('kalulu kyatengwa|juventus') or {}).get('k0') == 'out', 'Kalulu %s' % NI)
+check((NI.get('david cabal|juventus') or {}).get('k0') in ('out', 'dub'), 'Cabal %s' % NI.keys())
+check((NI.get('kalulu kyatengwa|juventus') or {}).get('k0') == 'out', 'Kalulu %s' % NI.keys())
+check('henrique|inter' not in NI, 'Luiz Henrique della Roma messo a Luis Henrique: %s' % NI.get('henrique|inter'))
+check('thuram|inter' not in NI, 'Khephren messo a Marcus Thuram: %s' % NI.get('thuram|inter'))
+check((NI.get('thuram ulien|juventus') or {}).get('k') == 'out', 'Khephren Thuram %s' % NI.get('thuram ulien|juventus'))
+
+# stesso esito nella pagina (newsAssegna) e nel robot (news_assegna), titolo per titolo
+import subprocess  # noqa: E402
+gioc = [(A.nrm(A.surname(g[0])) + '|' + g[2], A.nrm(f), g[2], g[0]) for g in GIOC for f in A.forme(g[0]) if len(A.nrm(f)) >= 4]
+TT = [t for t, _ in TIT] + ['Il Mister Vuole Lucca, lesione', 'Gabriel Sara infortunato', 'Tiago Gabriel infortunato']
+py = [sorted(A.news_assegna(t, gioc, A.seriea_cognomi())) for t in TT]
+js = json.loads(subprocess.run(['node', os.path.join(QUI, 'test_cognomi.js'), tmp, json.dumps(gioc), json.dumps(TT)],
+                               capture_output=True, text=True, check=True).stdout)
+check(any(k == 'lucca|napoli' for k, _ in py[TT.index('Il Mister Vuole Lucca, lesione')]), 'titolo tutto maiuscole: %s' % py[TT.index('Il Mister Vuole Lucca, lesione')])
+for t, a, b in zip(TT, py, js):
+    check([list(x) for x in a] == sorted(b), 'JS/Python diversi: %s | py %s js %s' % (t, a, b))
 print('test_cognomi: %d errori' % err)
 sys.exit(1 if err else 0)

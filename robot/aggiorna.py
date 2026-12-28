@@ -556,18 +556,22 @@ def news_assegna(titolo, gioc, sa=None):
     t = ' ' + nrm(titolo) + ' '
     club_t = {N_ALIAS.get(c, c) for c in N_CLUB.findall(t)}
     chi = {}
-    for key, cn, club in gioc:
+    for g in gioc:
+        key, cn, club = g[:3]
         if ' ' + cn + ' ' not in t or cn.split(' ')[-1] not in maiusc:  # "i piccoli pazienti", "calo delle commesse"
             continue
+        if len(g) > 3 and g[3] and not nome_completo_coerente(titolo, g[3], cn):
+            continue  # "Luiz Henrique out" non è Luis Henrique dell'Inter
         if len(cn) <= 5 and club_t and club not in club_t and not t.startswith(' ' + cn + ' '):  # cognome corto (Mora, Calo) e parla di un'altra squadra
             continue
-        doppio = len(sa.get(cn, ())) > 1 or sum(1 for _, c2, _ in gioc if c2 == cn) > 1
+        doppio = len(sa.get(cn, ())) > 1 or sum(1 for g2 in gioc if g2[1] == cn) > 1
         if doppio and club not in club_t:
             continue
         chi.setdefault(cn, []).append(key)
     if not chi:
         return []
     nomi = {cn for cn in sa if len(cn) >= 4 and ' ' + cn + ' ' in t} | set(chi)
+    nomi = {cn for cn in nomi if not any(c2 != cn and ' ' + cn + ' ' in ' ' + c2 + ' ' for c2 in nomi)}  # "Khephren Thuram" assorbe "Thuram"
     # le dichiarazioni tra virgolette contano solo se nominano un giocatore
     titolo = N_QUOTE.sub(lambda m: m.group(0) if any(' ' + cn + ' ' in ' ' + nrm(m.group(0)) + ' ' for cn in nomi) else ' ', titolo)
     if not news_match(' ' + nrm(titolo) + ' '):
@@ -687,7 +691,7 @@ def notizie(d, items=None, prima=None, tutti=None):
         key = cn + '|' + p['club']
         if len(cn) >= 4 and key not in seen:
             seen.add(key)
-            gioc += [(key, nrm(f), p['club']) for f in forme(p['nome']) if len(nrm(f)) >= 4]  # anche gli alias (Cabal, Kalulu), stessa chiave
+            gioc += [(key, nrm(f), p['club'], p['nome']) for f in forme(p['nome']) if len(nrm(f)) >= 4]  # anche gli alias (Cabal, Kalulu), stessa chiave
     if items is None:
         items = []
         parole = '(infortunio OR infortunato OR lesione OR ko OR stop OR squalificato OR squalifica OR "in dubbio" OR recuperato OR affaticamento OR "a parte")'
@@ -922,14 +926,14 @@ def nome_completo_coerente(titolo, nome, cn):
     pos = next((i for i in range(len(nn) - k + 1) if ' '.join(nn[i:i + k]) == cn), None)
     if pos is None or pos == 0:
         return True  # forma senza nome proprio davanti nel listone (nome d'arte, una parola): niente da confrontare
-    NP = nomi_propri()
-    pezzi = [p for p in re.split(r'[,:;|–—!?"«»()\-]', titolo)]
-    for pz in pezzi:
+    NP, EX = nomi_propri(), nc_escl()
+    for pz in re.split(r'[,:;|–—!?"«»()\-]', titolo):
         w = re.findall(r"[^\W\d_]+", pz)
         n = [nrm(x) for x in w]
-        # parola maiuscola che fa da nome proprio: nota come nome, oppure non a inizio frase (lì è maiuscola comunque)
-        nome_p = lambda i: (w[i][:1].isupper() and len(w[i]) > 2 and n[i] not in N_CLUB_SET and n[i] not in ESTERE_N_LOW and n[i] not in N_ALIAS
-                            and n[i] not in GIORNALISTI and (n[i] in NP or i > 0))
+        lunghe = [x for x in w if len(x) > 3]
+        tutte_maiusc = len(lunghe) >= 3 and sum(x[:1].isupper() for x in lunghe) >= .7 * len(lunghe)  # "Il Mister Vuole Lucca"
+        # parola maiuscola che fa da nome proprio: un nome noto, oppure (se il titolo non è tutto maiuscole) non a inizio frase
+        nome_p = lambda i: (w[i][:1].isupper() and len(w[i]) > 2 and n[i] not in EX and (n[i] in NP or (i > 0 and not tutte_maiusc)))
         for i in range(len(n) - k + 1):
             if ' '.join(n[i:i + k]) != cn:
                 continue
@@ -941,21 +945,35 @@ def nome_completo_coerente(titolo, nome, cn):
     return True
 
 
-NOMI_BASE = set('''luiz luis roberto gabriel juan david pierre jose carlos marco marcos luca andrea matteo alessandro francesco lorenzo
-giovanni antonio mario paulo paolo pedro joao diego nicolas lucas mateo matias tiago thiago rafael bruno felipe enzo kevin christian
-federico simone stefano daniele davide riccardo tommaso nicolo emanuele gianluca fabio samuel alexis ivan victor vitor santiago
-sebastian martin joaquin angel ruben sergio mohamed ahmed ibrahim moussa youssef jonathan alex alejandro manuel miguel rodrigo
-fernando ricardo eduardo leonardo gustavo henrique arthur kenan dusan nikola luka filip mattia giorgio pietro michele'''.split())
 _NP = {'t': None, 'v': set()}
 
 
 def nomi_propri():
-    """Nomi propri: quelli comuni più i primi nomi del listone coi nomi completi (dove il cognome di confronto non è il nome)."""
-    surname('')
-    if _NP['t'] != _CG['t']:
-        _NP['t'] = _CG['t']
-        _NP['v'] = NOMI_BASE | {nrm(n).split()[0] for n, f in _CG['m'].items() if n and nrm(n) != nrm(f[0]) and not re.search(r'[A-Z][a-z]?\.', n)}
+    """Nomi propri (colonna np del listone, fatta da statistiche.nomi_propri; la pagina usa la stessa)."""
+    import statistiche
+    p = os.path.join(SRC, 'data', 'seriea_giocatori.json')
+    try:
+        t = os.path.getmtime(p)
+    except OSError:
+        t = None
+    if _NP['t'] != t:
+        _NP['t'], _NP['v'] = t, set(statistiche.NOMI_BASE)
+        try:
+            _NP['v'] |= set(json.load(open(p, encoding='utf-8')).get('np') or [])
+        except (OSError, ValueError):
+            pass
     return _NP['v']
+
+
+NC_ESCL = None
+
+
+def nc_escl():
+    """Parole maiuscole che non sono nomi propri: club, squadre estere, giornalisti (anche la pagina le riceve, in nx)."""
+    global NC_ESCL
+    if NC_ESCL is None:
+        NC_ESCL = N_CLUB_SET | ESTERE_N_LOW | set(N_ALIAS) | {w for g in GIORNALISTI for w in g.split() if len(w) > 2}
+    return NC_ESCL
 
 
 def nome_coerente(titolo, nome, serve_nome=False, cn=None):
@@ -1956,6 +1974,7 @@ def main_stat():
         lp_ = os.path.join(SRC, 'data', 'seriea_giocatori.json')
         vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
         nuovo_l = statistiche.per_pagina(S, form)
+        nuovo_l['nx'] = sorted(nc_escl())  # la pagina controlla i nomi propri come il robot
         listone_cambiato = {k: nuovo_l.get(k) for k in ('p', 'x')} != {k: vecchio.get(k) for k in ('p', 'x')}
         if listone_cambiato and not PROVA:
             json.dump(nuovo_l, open(lp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
