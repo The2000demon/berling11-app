@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T23:32:27+01:00",
+ "aggiornato": "2026-12-28T23:46:19+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4800,6 +4800,20 @@
    "k0": "out",
    "dc": 1
   },
+  "amorim|genoa": {
+   "k": "dub",
+   "t": "Seedorf rialza il Corinthians e mette in dubbio la difesa a tre del Milan di Amorim",
+   "s": "Spazio Milan",
+   "d": "2026-12-28T12:00+00:00",
+   "f": [
+    [
+     "Spazio Milan",
+     "Seedorf rialza il Corinthians e mette in dubbio la difesa a tre del Milan di Amorim"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "augusto|inter": {
    "k": "ok",
    "t": "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro",
@@ -5099,14 +5113,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Federico Dimarco, almeno due settimane di stop con l'Inter"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
-    ],
-    [
      "La Gazzetta dello Sport",
      "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
     ],
@@ -5121,6 +5127,14 @@
     [
      "StadioSport.it",
      "Inter, Dimarco salta Sassuolo e Lazio"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
     ]
    ],
    "nf": 6,
@@ -5199,9 +5213,9 @@
   },
   "estupinan|milan": {
    "k": "dub",
-   "t": "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan",
-   "s": "Milan News 24",
-   "d": "2026-12-28T17:05+00:00",
+   "t": "Milan: Rabiot e Estupinan ancora a parte",
+   "s": "Fantapazz News",
+   "d": "2026-12-28T17:48+00:00",
    "f": [
     [
      "Gianluca Di Marzio",
@@ -5496,28 +5510,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
    "nf": 5,
@@ -5537,6 +5551,24 @@
    "nf": 1,
    "k0": "out",
    "dc": 1
+  },
+  "mandragora|torino": {
+   "k": "dub",
+   "t": "Torino, Fitz-Jim ora può rilanciarsi: l’infortunio di Mandragora apre la sfida con Casadei",
+   "s": "Torino Granata",
+   "d": "2026-12-28T13:30+00:00",
+   "f": [
+    [
+     "gazzettaGranata",
+     "Torino, Fitz-Jim ora può rilanciarsi: l’infortunio di Mandragora apre la sfida con Casadei"
+    ],
+    [
+     "Torino Granata",
+     "Torino, Fitz-Jim ora può rilanciarsi: l’infortunio di Mandragora apre la sfida con Casadei"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "mastantuono|fiorentina": {
    "k": "dub",
@@ -5592,6 +5624,10 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5604,19 +5640,15 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5720,6 +5752,20 @@
    "nf": 2,
    "k0": "ok"
   },
+  "pessina|monza": {
+   "k": "ok",
+   "t": "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa",
+   "s": "Monza-News",
+   "d": "2026-12-27T12:57+00:00",
+   "f": [
+    [
+     "Monza-News",
+     "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
+  },
   "pierotti|lecce": {
    "k": "dub",
    "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
@@ -5774,28 +5820,28 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot, unico infortunato del Milan con chance per il Monza"
-    ],
-    [
      "Milan News 24",
      "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
     ],
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
+    ],
+    [
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ]
    ],
    "nf": 6,
@@ -5803,9 +5849,9 @@
   },
   "raspadori|atalanta": {
    "k": "ok",
-   "t": "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out",
-   "s": "Bottadiculo",
-   "d": "2026-12-28T20:23+00:00",
+   "t": "Raspadori torna in gruppo: l'Atalanta riparte verso Udine",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-28T21:40+00:00",
    "f": [
     [
      "Tu Futbolero",
