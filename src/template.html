@@ -803,7 +803,7 @@ function static_(){
     GV.sort((a,b)=>(a.w.k==='mio'?0:1)-(b.w.k==='mio'?0:1)||(RK[a.v[0].stato]||3)-(RK[b.v[0].stato]||3)||rmWhen(b.v[0])-rmWhen(a.v[0]));
     /* filtri per ruolo e squadra (richiesta Jordi 28/12): squadra = club del giocatore o squadra interessata */
     const rmBar=GR.size?`<div class="lstf" id="rmf"><select data-rmsq aria-label="Squadra"><option value="">Tutte le squadre</option>${Object.keys(CODE).sort().map(c=>`<option value="${c}"${RMF.sq===c?' selected':''}>${esc(c[0].toUpperCase()+c.slice(1))}</option>`).join('')}</select>
-      <div class="chips lstr" role="group" aria-label="Ruolo">${[['','Tutti'],['P','P'],['D','D'],['C','C'],['A','A']].map(([k,l])=>`<button type="button" data-rmr="${k}" aria-pressed="${RMF.r===k}"${k?` aria-label="${{P:'Portieri',D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[k]}"`:''}>${l}</button>`).join('')}</div></div><p class="note" id="rmnone" hidden>Nessuna voce per questo filtro.</p>`:'';
+      <div class="chips lstr" role="group" aria-label="Ruolo">${[['','Tutti'],['P','P'],['D','D'],['C','C'],['A','A']].map(([k,l])=>`<button type="button" data-rmfr="${k}" aria-pressed="${RMF.r===k}"${k?` aria-label="${{P:'Portieri',D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[k]}"`:''}>${l}</button>`).join('')}</div></div><p class="note" id="rmnone" hidden>Nessuna voce per questo filtro.</p>`:'';
     document.getElementById('radio').innerHTML=(GR.size?rmBar:'<p class="note">Nessuna voce di mercato nelle ultime 3 settimane.</p>')+GV.map(({w,v})=>{const x=v[0],pl=w.p||null;
      const tg=w.k==='mio'?'<span class="rs mio">TUO</span>':w.k==='alt'?`<span class="rs">${esc(w.team)}</span>`:'';
      const T=new Map(),CK={};Object.entries(CODE).forEach(([k,c])=>{CK[nrm(c)]=k;CK[k]=k});CK.juve='juventus';
@@ -864,7 +864,7 @@ const RMF={r:'',sq:''};
 function rmFilt(){const L=[...document.querySelectorAll('#radio .ni.rm')];let n=0;for(const c of L){const ok=(!RMF.r||c.dataset.rr===RMF.r)&&(!RMF.sq||c.dataset.rsq.split(' ').includes(RMF.sq));c.hidden=!ok;if(ok)n++}
   const z=document.getElementById('rmnone');if(z)z.hidden=n>0||!L.length}
 document.addEventListener('change',e=>{if(e.target.matches('#radio [data-rmsq]')){RMF.sq=e.target.value;rmFilt()}});
-document.addEventListener('click',e=>{const b=e.target.closest('#radio [data-rmr]');if(!b)return;RMF.r=b.dataset.rmr;document.querySelectorAll('#radio [data-rmr]').forEach(x=>x.setAttribute('aria-pressed',x===b));rmFilt()});
+document.addEventListener('click',e=>{const b=e.target.closest('#rmf [data-rmfr]');if(!b)return;RMF.r=b.dataset.rmfr;document.querySelectorAll('#rmf [data-rmfr]').forEach(x=>x.setAttribute('aria-pressed',x===b));rmFilt()});
 function rmToggle(c){const x=c.querySelector('.rmx'),on=!c.classList.contains('open');c.classList.toggle('open',on);c.setAttribute('aria-expanded',on);
   if(on&&!x.innerHTML)x.innerHTML=profilo(c.dataset.rmf,c.dataset.rmn,c.dataset.rmc,c.dataset.rmr,true);x.hidden=!on}
 document.addEventListener('click',e=>{const b=e.target.closest('#radio [data-fmore]');if(!b)return;b.closest('ul').querySelectorAll('.fx').forEach(x=>x.hidden=false);b.parentNode.remove()});

@@ -244,10 +244,18 @@ for t, att in [('Provstgaard-Inter, Romano: nessuna trattativa in corso', 'sment
                ('Stankovic piace a Palladino ma l’Inter non apre', 'sfumata'),
                ('Napoli, Cerchione rivela: "Esposito è il primo obiettivo, la pista non è sfumata"', 'voce'),
                ('Juventus, Bernasconi resta un obiettivo complicato', 'voce'),
-               ('Lang era stato proposto ai giallorossi ma non è un obiettivo', 'smentita')]:
+               ('Lang era stato proposto ai giallorossi ma non è un obiettivo', 'smentita'),
+               ('Calciomercato Roma, il punto prima del via: il Chelsea frena su Koné', 'sfumata'),
+               ('La Roma si allontana, Dovbyk al Valencia', None),
+               ('Il Milan frena la concorrenza e chiude per Scamacca', None),
+               ('Juve, pista calda dopo il muro del Napoli', 'voce'),
+               ("Non c'è niente di più vicino: Lucca al Genoa", None)]:
     got = A.mercato_stato(A.nrm(t))
     if got != att:
         err += 1; print('SBAGLIATO stato', got, 'atteso', att, '|', t)
+rr = A.riclassifica([('s1', 'Rao torna al Napoli: interrotto il prestito al Pisa', 'rientro', '2026-12-24T10:00')])
+if rr[0][2] != 'rientro':
+    err += 1; print('SBAGLIATO: riclassifica ha cambiato un rientro', rr)
 F = [('s1', 'Napoli, trattativa per Thorstvedt', 'trattativa', '2026-12-24T10:00'),
      ('s2', 'Thorstvedt, il Napoli accelera: trattativa avviata', 'trattativa', '2026-12-26T10:00'),
      ('s3', 'Frenata per Thorstvedt', 'sfumata', '2026-12-27T10:00')]

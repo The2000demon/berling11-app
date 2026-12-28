@@ -811,9 +811,9 @@ def sync_listone(d, L):
 
 # Radiomercato: stato della voce, dal più forte al più debole (vince il primo che compare nel titolo)
 M_STATI = [
-    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero|non c e (assolutamente |alcuna |nessuna |nessun |stata )?(trattativa|offerta|contatto|nulla|niente)|non (e|e mai stato) (un |mai un )?obiettivo|nessuna pista|nessun interesse)\b')),
+    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero|non c e (assolutamente |alcuna |nessuna |nessun |stata )?(trattativa|offerta|contatto)|non (e|e mai stato) (un |mai un )?obiettivo|nessuna pista|nessun interesse)\b')),
     ('rinnovo', re.compile(r'\b(rinnov\w*|prolung\w*)\b')),
-    ('sfumata', re.compile(r'\b(?<!non e )(?<!non )(saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frena\w*|si raffredda\w*|raffredd\w*|si complica\w*|in salita|piu lontan\w*|si allontana\w*|non apre|porta chiusa|chiude (la porta|le porte)|muro|pista fredda|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
+    ('sfumata', re.compile(r'\b(?<!non e )(?<!non )(saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frenata|frena (la |il |l )?(trattativa|pista|affare|operazione|corsa)|frena (su|per) |frenano (su|per) |si raffredda\w*|raffredd\w*|si complica\w*|in salita|piu lontan\w*|non apre|porta chiusa|chiude (la porta|le porte)|pista fredda|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
     ('ufficiale', re.compile(r'(?<!offerta )(?<!proposta )(?<!comunicazione )\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto|e (del|della|dell) (' + _CL + r'))\b')),
     ('trattativa', re.compile(r'\b(visite mediche|accordo (raggiunto|totale|trovato|vicino)|affare fatto|fatta per|e fatta|a un passo|ad un passo|chiusura vicina|si chiude|stretta finale|ai dettagli|ultimi dettagli|c e l accordo|verso (il|la|l|lo) (' + _CL + r')|(?<!possibile )(?<!super )offert\w*|propost\w*|trattativ\w*|contatt\w*|incontro|in pole|si avvicina|accelera|rilancia|bozza|cifre)\b')),
     ('voce', re.compile(r'\b((possibile|super) offert\w*|interess\w*|obiettiv\w*|piace|pista|sondaggi\w*|nel mirino|mirino|pensa (a|al|alla)|ci pensa|sirene|tentazione|idea|occhi su|valuta|osserva|in lista|vuole|cerca|caccia|su di lui|torna di moda|nome nuovo|spunta|ipotesi|chiede|richiest\w*)\b')),
@@ -1177,7 +1177,9 @@ def riclassifica(F):
     for f in F:
         f = list(f)
         ns = mercato_stato(' ' + nrm(f[1]) + ' ')
-        if ns in M_NEG and f[2] not in M_NEG:
+        if f[2] in ('rientro', 'ufficiale', 'rinnovo'):  # stati con regole proprie: restano come li ha decisi mercato_assegna
+            pass
+        elif ns in M_NEG and f[2] not in M_NEG:
             f[2] = ns
         elif f[2] in M_NEG and ns not in M_NEG:
             f[2] = ns if ns in ('trattativa', 'voce') else 'voce'
