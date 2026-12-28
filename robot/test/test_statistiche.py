@@ -72,6 +72,11 @@ def main():
         assert P['x']['11']['voti5'] == '6,8/5,8', P['x']['11']
         assert S.club_key('Hellas Verona') == 'verona' and S.club_key('AC Milan') == 'milan' and S.club_key('Como 1907') == 'como'
         assert S.prob_gioca([], 0, None, 'tit') == (100, 'tit')
+    # cognome per notizie e mercato: coi nomi completi di football-data si toglie il primo nome, i doppi restano interi
+    assert S.cognome_cmp('Donyell Malen', True) == 'Malen'
+    assert S.cognome_cmp('Giovanni Di Lorenzo', True) == 'Di Lorenzo'
+    assert S.cognome_cmp('L. Martínez', False) == 'Martínez' and S.cognome_cmp('Martinez L.', False) == 'Martinez'
+    assert S.PCOLS[-1] == 'cg'
     print('test_statistiche ok')
 
 
