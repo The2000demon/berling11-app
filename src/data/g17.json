@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T17:51:26+01:00",
+ "aggiornato": "2026-12-28T18:05:37+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5336,38 +5336,38 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "Inter, Dimarco si ferma: a rischio la sfida con la Lazio",
-   "s": "RadioRoma.it",
-   "d": "2026-12-28T15:42+00:00",
+   "k": "out",
+   "t": "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS",
+   "s": "Passione Inter",
+   "d": "2026-12-28T16:46+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Inter, infortunio Dimarco: diagnosi e partite a rischio"
+     "Sassuolo News",
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
     ],
     [
-     "Tuttocampo",
-     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
     ],
     [
-     "Lazionews.eu",
-     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
+     "Lazio News 24",
+     "L’Inter perde Dimarco: risentimento all’adduttore della coscia destra, salterà la Lazio"
     ],
     [
-     "Virgilio",
-     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
+     "SOS Fanta",
+     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
     ],
     [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
+     "La Gazzetta dello Sport",
+     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
     ],
     [
-     "notizie-inter.it",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Passione Inter",
+     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
     ]
    ],
    "nf": 6,
-   "k0": "dub"
+   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "out",
@@ -5434,9 +5434,9 @@
   },
   "estupinan|milan": {
    "k": "dub",
-   "t": "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte",
-   "s": "Napoli Magazine",
-   "d": "2026-12-28T15:43+00:00",
+   "t": "Estupinan lavora a parte, Pandolfi e Borsani con la prima squadra",
+   "s": "Tu Futbolero",
+   "d": "2026-12-28T16:58+00:00",
    "f": [
     [
      "Gianluca Di Marzio",
@@ -5445,9 +5445,17 @@
     [
      "Napoli Magazine",
      "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
+    ],
+    [
+     "Milan News",
+     "Milanello, anche Estupinan lavora a parte. Pandolfi e Borsani si allenano con la prima squadra"
+    ],
+    [
+     "Tu Futbolero",
+     "Estupinan lavora a parte, Pandolfi e Borsani con la prima squadra"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "fabbian|parma": {
@@ -5716,9 +5724,9 @@
   },
   "lucca|napoli": {
    "k": "dub",
-   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
-   "s": "Mundo Napoli Sport 24",
-   "d": "2026-12-28T08:45+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T20:00+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -5739,31 +5747,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 5,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5838,28 +5846,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
-    ],
-    [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
      "Voce Giallorossa",
      "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 4,
@@ -6062,9 +6070,9 @@
   },
   "rrahmani|napoli": {
    "k": "dub",
-   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
-   "s": "Mundo Napoli Sport 24",
-   "d": "2026-12-28T08:45+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T20:00+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -6176,10 +6184,6 @@
    "d": "2026-12-28T16:00+00:00",
    "f": [
     [
-     "AllRoma",
-     "Allenamento Roma: Wesley lavora a parte, Pellegrini torna in gruppo"
-    ],
-    [
      "Pagine Romaniste",
      "Roma allenamento Trigoria: Pellegrini segna, Wesley a parte"
     ],
@@ -6198,6 +6202,10 @@
     [
      "LaRoma24",
      "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (F"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, Gasperini ritrova Pellegrini dopo oltre due mesi. Wesley torna a lavorare a parte, gestione pe"
     ]
    ],
    "nf": 6,
@@ -6205,9 +6213,9 @@
   },
   "yildiz|juventus": {
    "k": "dub",
-   "t": "Calciomercato Juventus, il Psg punta Yildiz dopo l’infortunio di Kvaratskhelia: la situazione",
-   "s": "Lottomatica.Sport",
-   "d": "2026-12-28T12:07+00:00",
+   "t": "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-27T21:54+00:00",
    "f": [
     [
      "Calcio Napoli 1926",
@@ -6793,8 +6801,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q22237703",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798477518,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10001837": {
    "nasc": "1996-04-17",
@@ -6807,8 +6816,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28973528",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798477518,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10246518": {
    "nasc": "2006-04-11",
@@ -6817,8 +6827,9 @@
    "lf": 10246518,
    "naz_wd": "Slovenia",
    "wd": "Q136318830",
-   "t": 1798457288,
-   "naz_it": "Serbia"
+   "t": 1798477518,
+   "naz_it": "Serbia",
+   "v": 2
   },
   "f10003368": {
    "nasc": "1995-04-03",
@@ -6846,8 +6857,9 @@
    ],
    "naz_wd": "Scozia",
    "wd": "Q29624459",
-   "t": 1798457288,
-   "naz_it": "Scozia"
+   "t": 1798477518,
+   "naz_it": "Scozia",
+   "v": 2
   },
   "f10182192": {
    "nasc": "2004-08-06",
@@ -6860,8 +6872,9 @@
    ],
    "naz_wd": "Portogallo",
    "wd": "Q110616805",
-   "t": 1798457288,
-   "naz_it": "Belgio"
+   "t": 1798477518,
+   "naz_it": "Belgio",
+   "v": 2
   },
   "f10250304": {
    "nasc": "2007-08-14",
@@ -6875,8 +6888,9 @@
    ],
    "naz_wd": "Argentina",
    "wd": "Q123289726",
-   "t": 1798457288,
-   "naz_it": "Argentina"
+   "t": 1798477518,
+   "naz_it": "Argentina",
+   "v": 2
   },
   "f10102395": {
    "nasc": "2001-05-17",
@@ -6895,8 +6909,9 @@
     ]
    ],
    "wd": "Q64029237",
-   "t": 1798457288,
-   "naz_it": "Francia"
+   "t": 1798477518,
+   "naz_it": "Francia",
+   "v": 2
   },
   "f10263662": {
    "nasc": "2006-11-11",
@@ -6909,8 +6924,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q128895710",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798477518,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10001106": {
    "nasc": "1997-03-18",
@@ -6923,8 +6939,9 @@
    ],
    "naz_wd": "Brasile",
    "wd": "Q38693097",
-   "t": 1798457288,
-   "naz_it": "Brasile"
+   "t": 1798477518,
+   "naz_it": "Brasile",
+   "v": 2
   },
   "f10001776": {
    "nasc": "1992-09-01",
@@ -6937,8 +6954,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q824938",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798477518,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10032703": {
    "nasc": "1995-06-18",
@@ -6956,9 +6974,13 @@
    "v": 2
   },
   "n:nkunku|milan": {
-   "t": 1798457185
+   "t": 1798477518,
+   "v": 2
   },
-  "n:romagnoli|lazio": {},
+  "n:romagnoli|lazio": {
+   "t": 1798477518,
+   "v": 2
+  },
   "f10145893": {
    "nasc": "2000-05-25",
    "pos": "Difensore",
@@ -6970,8 +6992,9 @@
    ],
    "naz_wd": "Belgio",
    "wd": "Q97724521",
-   "t": 1798457288,
-   "naz_it": "Belgio"
+   "t": 1798477518,
+   "naz_it": "Belgio",
+   "v": 2
   },
   "f10007873": {
    "nasc": "2001-01-30",
@@ -6984,15 +7007,21 @@
    ],
    "naz_wd": "Inghilterra",
    "wd": "Q59913917",
-   "t": 1798457490,
-   "naz_it": "Inghilterra"
+   "t": 1798477518,
+   "naz_it": "Inghilterra",
+   "v": 2
   },
   "f10211564": {
    "nasc": "2003-02-07",
    "pos": "Attaccante",
    "naz": "Georgia",
    "naz_it": "Georgia",
-   "lf": 10211564
+   "lf": 10211564,
+   "alt": 183,
+   "naz_wd": "Georgia",
+   "wd": "Q121778208",
+   "t": 1798477518,
+   "v": 2
   },
   "f10081085": {
    "nasc": "2000-02-18",
@@ -7011,8 +7040,9 @@
     ]
    ],
    "wd": "Q56257819",
-   "t": 1798457288,
-   "naz_it": "Marocco"
+   "t": 1798477518,
+   "naz_it": "Marocco",
+   "v": 2
   },
   "n:mota|monza": {
    "nasc": "1998-05-02",
@@ -7022,14 +7052,20 @@
    ],
    "naz_wd": "Portogallo",
    "wd": "Q24451806",
-   "t": 1798457185
+   "t": 1798477518,
+   "v": 2
   },
   "f10220574": {
    "nasc": "2004-07-20",
    "pos": "Attaccante",
    "naz": "England",
    "naz_it": "Inghilterra",
-   "lf": 10220574
+   "lf": 10220574,
+   "alt": 179,
+   "naz_wd": "Inghilterra",
+   "wd": "Q121032001",
+   "t": 1798477518,
+   "v": 2
   },
   "f10001852": {
    "nasc": "1999-05-11",
@@ -7042,16 +7078,32 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q64031831",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798477518,
+   "naz_it": "Italia",
+   "v": 2
   },
-  "n:lukaku|napoli": {},
+  "n:lukaku|napoli": {
+   "nasc": "1993-05-13",
+   "alt": 191,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Belgio",
+   "wd": "Q313316",
+   "t": 1798477518,
+   "v": 2
+  },
   "f10217391": {
    "nasc": "2005-02-20",
    "pos": "Difensore",
    "naz": "Italy",
    "naz_it": "Italia",
-   "lf": 10217391
+   "lf": 10217391,
+   "alt": 185,
+   "naz_wd": "Italia",
+   "wd": "Q122979479",
+   "t": 1798477518,
+   "v": 2
   },
   "f10250948": {
    "nasc": "2007-11-30",
@@ -7064,8 +7116,9 @@
    ],
    "naz_wd": "Francia",
    "wd": "Q131322446",
-   "t": 1798457490,
-   "naz_it": "Francia"
+   "t": 1798477518,
+   "naz_it": "Francia",
+   "v": 2
   },
   "f10003313": {
    "nasc": "1994-05-28",
@@ -7094,8 +7147,9 @@
    ],
    "naz_wd": "Portogallo",
    "wd": "Q99617367",
-   "t": 1798457490,
-   "naz_it": "Portogallo"
+   "t": 1798477518,
+   "naz_it": "Portogallo",
+   "v": 2
   },
   "f10008768": {
    "nasc": "2001-03-17",
@@ -7108,15 +7162,24 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28051511",
-   "t": 1798457490,
-   "naz_it": "Italia"
+   "t": 1798477518,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10033628": {
    "nasc": "1994-11-25",
    "pos": "Centrocampista",
    "naz": "Slovakia",
    "naz_it": "Slovacchia",
-   "lf": 10033628
+   "lf": 10033628,
+   "alt": 170,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Slovacchia",
+   "wd": "Q7599020",
+   "t": 1798477518,
+   "v": 2
   },
   "f10153130": {
    "nasc": "1998-06-24",
