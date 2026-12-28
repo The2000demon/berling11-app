@@ -503,9 +503,10 @@ function newsAssegna(ti,gioc,sa){sa=sa||{};ti=String(ti||'').replace(/\([^)]*\)/
   for(const pz of (' '+ti+' ').split(N_SEP)){const ps=' '+nrmN(pz)+' ';const km=newsMatch(ps);if(!km.length)continue;
     const pos=[];for(const cn of nomi)for(const m of ps.matchAll(new RegExp('(?<= )'+esc2(cn)+'(?= )','g')))pos.push([m.index,m.index+cn.length,cn]);
     pos.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||(a[2]<b[2]?-1:a[2]>b[2]?1:0));
-    for(const [i,k] of km){if(!pos.length){F.add(k);continue}
+    for(const [i,k] of km){const dm=ps.slice(i).match(/^\S+( \S+)? di /);if(dm&&!pos.some(p=>(p[0]<=i+dm[0].length&&i+dm[0].length<p[1])||p[0]===i+dm[0].length-3||p[0]===i+dm[0].length+ps.slice(i+dm[0].length).split(' ')[0].length+1)){const w=ps.slice(i+dm[0].length).split(' ')[0];if(maiusc.has(w)&&!N_CLUBS.has(w))continue}/* "l'infortunio di Kvaratskhelia": è di un altro */
+      if(!pos.length){F.add(k);continue}
       let j=0,bd=1e9;pos.forEach((p,x)=>{const d=Math.min(Math.abs(p[0]-i),Math.abs(p[1]-i));if(d<bd){bd=d;j=x}});
-      {const dm=ps.slice(i).match(/^\S+( \S+)? di /);if(dm&&!pos.some(p=>(p[0]<=i+dm[0].length&&i+dm[0].length<p[1])||p[0]===i+dm[0].length-3||p[0]===i+dm[0].length+ps.slice(i+dm[0].length).split(' ')[0].length+1)){const w=ps.slice(i+dm[0].length).split(' ')[0];if(maiusc.has(w)&&!N_CLUBS.has(w))continue}/* "l'infortunio di Kvaratskhelia": è di un altro *//* "l'infortunio di Gila": va a Gila */const dx=dm?pos.findIndex(p=>p[0]===i+dm[0].length):-1;if(dx>=0)j=dx}
+      {/* "l'infortunio di Gila": va a Gila */const dx=dm?pos.findIndex(p=>p[0]===i+dm[0].length):-1;if(dx>=0)j=dx}
       const grp=new Set([j]);for(const d of [-1,1]){let x=j;while(x+d>=0&&x+d<pos.length){const [a,b]=d>0?[pos[x],pos[x+d]]:[pos[x+d],pos[x]];const g=ps.slice(a[1],b[0]).trim();if(g!=='e'&&g!=='')break;x+=d;grp.add(x)}}
       for(const x of grp)add(pos[x][2],k)}}
   if(solo&&F.size&&!K.size)K.set([...nomi][0],F);

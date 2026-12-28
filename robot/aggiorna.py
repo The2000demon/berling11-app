@@ -600,13 +600,13 @@ def news_assegna(titolo, gioc, sa=None):
             continue
         pos = sorted((m.start(), m.end(), cn) for cn in nomi for m in re.finditer(r'(?<= )' + re.escape(cn) + r'(?= )', ps))
         for i, k in km:
-            if not pos:
-                F.add(k)
-                continue
             dj = re.match(r'\S+( \S+)? di ', ps[i:])  # "l'infortunio di Gila": va a Gila
             w1 = ps[i + dj.end():].split(' ', 1)[0] if dj else ''
             if dj and not any(p[0] <= i + dj.end() < p[1] or p[0] in (i + dj.end() - 3, i + dj.end() + len(w1) + 1) for p in pos) and w1 in maiusc - N_CLUB_SET:
                 continue  # "dopo l'infortunio di Kvaratskhelia": è di un altro, anche se non è in Serie A
+            if not pos:
+                F.add(k)
+                continue
             dj = dj and [x for x in range(len(pos)) if pos[x][0] == i + dj.end()]
             j = dj[0] if dj else min(range(len(pos)), key=lambda j: min(abs(pos[j][0] - i), abs(pos[j][1] - i)))
             grp = {j}
