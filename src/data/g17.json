@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T11:49:23+01:00",
+ "aggiornato": "2026-12-28T12:03:14+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12408,14 +12408,10 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Inter, oggi la ripresa ad Appiano: Dimarco si sottopone alla risonanza. In dubbio per la Lazio",
-   "s": "FC Inter 1908",
-   "d": "2026-12-28T07:45+00:00",
+   "t": "Inter, Dimarco in dubbio per Sassuolo e Lazio: attesa per la risonanza",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-28T10:45+00:00",
    "f": [
-    [
-     "Tribuna.com",
-     "Ansia Dimarco, c'è una data da cerchiare sul calendario e rebus Carlos Augusto: il punto sull'inferm"
-    ],
     [
      "懂球帝",
      "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
@@ -12435,6 +12431,10 @@
     [
      "FC Inter 1908",
      "Inter, allarme Dimarco: esami alla ripresa. Carlos Augusto vede il rientro, Chivu gestisce i big"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Inter, Dimarco in dubbio per Sassuolo e Lazio: attesa per la risonanza"
     ]
    ],
    "nf": 5,
@@ -12633,28 +12633,28 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
-    ],
-    [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
-    ],
-    [
      "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
    "nf": 4,
