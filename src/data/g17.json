@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T19:03:20+01:00",
+ "aggiornato": "2026-12-28T19:33:42+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5186,6 +5186,20 @@
    "k0": "out",
    "dc": 1
   },
+  "britschgi|parma": {
+   "k": "dub",
+   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
+   "s": "Parma Live",
+   "d": "2026-12-28T18:12+00:00",
+   "f": [
+    [
+     "Parma Live",
+     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "cabal|juventus": {
    "k": "dub",
    "t": "Juventus, Aït-Nouri e Dorgu per la fascia sinistra: il nodo di gennaio dopo l’infortunio di Cabal",
@@ -5195,6 +5209,20 @@
     [
      "Torino Top News",
      "Juventus, Aït-Nouri e Dorgu per la fascia sinistra: il nodo di gennaio dopo l’infortunio di Cabal"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
+  "carlos|parma": {
+   "k": "dub",
+   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
+   "s": "Parma Live",
+   "d": "2026-12-28T18:12+00:00",
+   "f": [
+    [
+     "Parma Live",
+     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
     ]
    ],
    "nf": 1,
@@ -5341,31 +5369,31 @@
    "d": "2026-12-28T17:16+00:00",
    "f": [
     [
-     "vetrina tv",
+     "La Gazzetta dello Sport",
+     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+    ],
+    [
+     "S&H Magazine",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "SetteCalcio",
-     "Inter, infortunio Dimarco: diagnosi e partite a rischio"
+     "notizie-inter.it",
+     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
     ],
     [
-     "Tuttocampo",
-     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
+     "RadioRoma.it",
+     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
     ],
     [
-     "Lazionews.eu",
-     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
     ],
     [
-     "Virgilio",
-     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
-    ],
-    [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5653,19 +5681,22 @@
    "k0": "out"
   },
   "ismajli|torino": {
-   "k": "dub",
-   "t": "Torino, Zapata punta il Venezia ma resta in dubbio. Out Mandragora e Ismajli",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T08:45+00:00",
+   "k": "out",
+   "t": "Ardian Ismajli salta il Venezia per un'elongazione",
+   "s": "Tu Futbolero",
+   "d": "2026-12-28T18:11+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
      "Torino, Zapata punta il Venezia ma resta in dubbio. Out Mandragora e Ismajli"
+    ],
+    [
+     "Tu Futbolero",
+     "Ardian Ismajli salta il Venezia per un'elongazione"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 2,
+   "k0": "out"
   },
   "jones|inter": {
    "k": "dub",
@@ -5729,29 +5760,11 @@
    "k0": "out",
    "dc": 1
   },
-  "liteta|cagliari": {
-   "k": "dub",
-   "t": "Liteta, infortunio al ginocchio: le mosse del Cagliari",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-26T18:12+00:00",
-   "f": [
-    [
-     "Cagliari News 24",
-     "Cagliari, Liteta è un enigma: infortunio al ginocchio e rischio operazione, tempi ancora incerti"
-    ],
-    [
-     "https://www.cagliaricalcio-news.it/",
-     "Liteta, infortunio al ginocchio: le mosse del Cagliari"
-    ]
-   ],
-   "nf": 2,
-   "k0": "dub"
-  },
   "lucca|napoli": {
    "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
+   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
+   "s": "Mundo Napoli Sport 24",
+   "d": "2026-12-28T08:45+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -5772,31 +5785,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 5,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5871,31 +5884,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
      "Roma Giallorossa",
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -6046,18 +6059,37 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Milan, brutte notizie per Amorim: Rabiot ancora ai box, ecco quando torna",
-   "s": "Tutto Napoli",
-   "d": "2026-12-28T17:10+00:00",
+   "t": "Milan, differenziato per Rabiot: le ultime in vista di Monza",
+   "s": "Sky Sport",
+   "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Tutto Napoli",
-     "Milan, brutte notizie per Amorim: Rabiot ancora ai box, ecco quando torna"
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: Estupinan ancora a parte"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
+    ],
+    [
+     "Milan News 24",
+     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
+    ],
+    [
+     "Sky Sport",
+     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 5,
+   "k0": "dub"
   },
   "raimondo|frosinone": {
    "k": "out",
@@ -6094,9 +6126,9 @@
   },
   "rrahmani|napoli": {
    "k": "dub",
-   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
-   "s": "Napoli Magazine",
-   "d": "2026-12-27T20:00+00:00",
+   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
+   "s": "Mundo Napoli Sport 24",
+   "d": "2026-12-28T08:45+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -6126,16 +6158,20 @@
   },
   "sutalo|lazio": {
    "k": "dub",
-   "t": "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze",
-   "s": "LaViola.it",
-   "d": "2026-12-28T12:35+00:00",
+   "t": "Ancora differenziato per Sutalo, programmati gli esami strumentali",
+   "s": "Lazionews.eu",
+   "d": "2026-12-28T16:58+00:00",
    "f": [
     [
      "LaViola.it",
      "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
+    ],
+    [
+     "Lazionews.eu",
+     "Ancora differenziato per Sutalo, programmati gli esami strumentali"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "taylor|lazio": {
