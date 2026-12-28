@@ -283,7 +283,7 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
         except Exception as e:
             log('football-data.org marcatori non letti:', e)
         # senza API-Football: rose da football-data.org, con gol/assist/rigori dei marcatori
-        if S.get('p_da') != 'API-Football' and (not S.get('p') or 'marc_min' not in S or time.time() - S.get('t_gioc', 0) > 12 * 3600):
+        if S.get('p_da') != 'API-Football' and (not S.get('p') or S.get('marc_v') != 2 or time.time() - S.get('t_gioc', 0) > 12 * 3600):
             try:
                 R = fonti.fd_rose(fd, stag)
                 rows, prof = [], {}
@@ -293,12 +293,13 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
                     mk = marc.get('id:%d' % pid) or marc.get((c, fonti.cognome(nome)))
                     if mk:
                         rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
-                    else:  # non tra i marcatori: gol, assist, rigori e presenze sconosciuti (None), non zero
-                        rows.append([pid, nome, r, c, None, 0, 0, None, None, 0, 0, 0, None, 0, 0, None, 0, eta])
+                    else:  # non tra i marcatori: se l'elenco è completo (non pieno) 0 gol; assist e presenze sconosciuti (None)
+                        z = None if '_min' in marc or not marc else 0
+                        rows.append([pid, nome, r, c, None, 0, 0, z, None, 0, 0, 0, z, 0, 0, None, 0, eta])
                 if rows:
                     S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(rows, key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'football-data.org'
                     S['prof'] = prof
-                    S['marc_min'] = marc.get('_min')
+                    S['marc_min'], S['marc_v'] = marc.get('_min'), 2  # marc_v: cambia quando cambia come si leggono i marcatori
             except Exception as e:
                 log('football-data.org rose non lette:', e)
     if marc and S.get('p_da') == 'API-Football':
@@ -418,7 +419,7 @@ def alias_cognomi(nomi, completo, club=None, extra=None):
     nel suo club nessun altro ha la stessa forma. Tra club diversi può ripetersi ("Thuram" di Marcus all'Inter e di
     Khéphren Thuram-Ulien alla Juventus): lì decide il club nominato nel titolo, oppure nessuno."""
     club = club or {}
-    F = {n: cognome_forme(n, completo) + [x for x in (extra or {}).get(n, []) if x] for n in nomi}
+    F = {n: list(dict.fromkeys(cognome_forme(n, completo) + [x for x in (extra or {}).get(n, []) if x])) for n in nomi}
     conta = {}
     for n, f in F.items():
         for x in set(_k(y) for y in f):
@@ -514,7 +515,7 @@ def per_pagina(S, formazioni=None):
     for r in rows:
         fx = NOMI_FIX.get(r[0])
         if fx and completo:
-            extra[fx[0]] = list(fx[1]) + [r[1]]
+            extra[fx[0]] = list(dict.fromkeys(list(fx[1]) + [r[1]]))
             r[1] = fx[0]
     CG = alias_cognomi([r[1] for r in rows], completo, {r[1]: r[3] for r in rows}, extra)
     for r in rows:
