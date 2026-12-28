@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T20:01:30+01:00",
+ "aggiornato": "2026-12-28T20:15:42+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5186,6 +5186,20 @@
    "k0": "out",
    "dc": 1
   },
+  "britschgi|parma": {
+   "k": "dub",
+   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
+   "s": "Parma Live",
+   "d": "2026-12-28T18:12+00:00",
+   "f": [
+    [
+     "Parma Live",
+     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "cabal|juventus": {
    "k": "dub",
    "t": "Juventus, Aït-Nouri e Dorgu per la fascia sinistra: il nodo di gennaio dopo l’infortunio di Cabal",
@@ -5200,11 +5214,25 @@
    "nf": 1,
    "k0": "dub"
   },
+  "carlos|parma": {
+   "k": "dub",
+   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
+   "s": "Parma Live",
+   "d": "2026-12-28T18:12+00:00",
+   "f": [
+    [
+     "Parma Live",
+     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "carnesecchi|atalanta": {
    "k": "dub",
-   "t": "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio",
-   "s": "Tu Futbolero",
-   "d": "2026-12-28T18:56+00:00",
+   "t": "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime",
+   "s": "Pazzi di Fanta",
+   "d": "2026-12-28T19:00+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -5213,9 +5241,17 @@
     [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
+    ],
+    [
+     "FantaMaster",
+     "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
     ]
    ],
-   "nf": 2,
+   "nf": 4,
    "k0": "dub"
   },
   "chukwueze|milan": {
@@ -5344,18 +5380,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Federico Dimarco, almeno due settimane di stop con l'Inter"
-    ],
-    [
-     "Lazio News 24",
-     "L’Inter perde Dimarco: risentimento all’adduttore della coscia destra, salterà la Lazio"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
-    ],
-    [
      "La Gazzetta dello Sport",
      "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
     ],
@@ -5366,6 +5390,18 @@
     [
      "StadioSport.it",
      "Inter, Dimarco salta Sassuolo e Lazio"
+    ],
+    [
+     "GoldBetlive",
+     "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
     ]
    ],
    "nf": 6,
@@ -5552,37 +5588,18 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»",
-   "s": "懂球帝",
-   "d": "2026-12-27T14:59+00:00",
+   "t": "Con Gila out, Tomori il sostituto. Rabiot migliora",
+   "s": "Sky Sport",
+   "d": "2026-12-28T19:12+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Mario Gila, infortunio grave: per Adani «ci tocca personalmente»"
-    ],
-    [
-     "Milan News 24",
-     "Ecco perché l'infortunio di Mario Gila è una voragine per il Milan: i numeri e il peso tattico del d"
-    ],
-    [
-     "WebMagazine24",
-     "Milan, sondaggio per Matteo Palma: la difesa dopo l’infortunio di Gila -"
-    ],
-    [
-     "Milan News",
-     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
-    ],
-    [
-     "Tribuna.com",
-     "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
-    ],
-    [
-     "懂球帝",
-     "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»"
+     "Sky Sport",
+     "Con Gila out, Tomori il sostituto. Rabiot migliora"
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -5760,31 +5777,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5820,6 +5837,20 @@
    "nf": 1,
    "k0": "dub"
   },
+  "mastantuono|fiorentina": {
+   "k": "dub",
+   "t": "Fiorentina, Mastantuono torna al Viola Park ma lavora a parte: futuro ancora in bilico",
+   "s": "Firenze e dintorni",
+   "d": "2026-12-28T06:37+00:00",
+   "f": [
+    [
+     "Firenze e dintorni",
+     "Fiorentina, Mastantuono torna al Viola Park ma lavora a parte: futuro ancora in bilico"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "mina|cagliari": {
    "k": "out",
    "t": "Mina e Kofler out: emergenza difesa nel Cagliari",
@@ -5845,28 +5876,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
      "Roma Giallorossa",
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
    "nf": 3,
@@ -5972,6 +6003,20 @@
    "nf": 2,
    "k0": "ok"
   },
+  "pessina|monza": {
+   "k": "ok",
+   "t": "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa",
+   "s": "Monza-News",
+   "d": "2026-12-27T12:57+00:00",
+   "f": [
+    [
+     "Monza-News",
+     "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
+  },
   "pierotti|lecce": {
    "k": "dub",
    "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
@@ -5986,20 +6031,30 @@
    "nf": 1,
    "k0": "dub"
   },
+  "pongracic|fiorentina": {
+   "k": "ok",
+   "t": "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-27T16:53+00:00",
+   "f": [
+    [
+     "Tu Futbolero",
+     "Marin Pongracic torna in gruppo alla Fiorentina dopo quasi due mesi"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi"
+    ]
+   ],
+   "nf": 2,
+   "k0": "ok"
+  },
   "rabiot|milan": {
    "k": "dub",
    "t": "Milan, differenziato per Rabiot: le ultime in vista di Monza",
    "s": "Sky Sport",
    "d": "2026-12-28T18:05+00:00",
    "f": [
-    [
-     "Milan News 24",
-     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
-    ],
-    [
-     "Sky Sport",
-     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
-    ],
     [
      "Fantamagazine",
      "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
@@ -6015,9 +6070,17 @@
     [
      "Gianluca Di Marzio",
      "Milan, differenziato per Rabiot: Estupinan ancora a parte"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "raimondo|frosinone": {
@@ -6121,7 +6184,7 @@
    "k": "dub",
    "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
    "s": "Lazionews.eu",
-   "d": "2026-12-28T19:00+00:00",
+   "d": "2026-12-28T19:03+00:00",
    "f": [
     [
      "Lazionews.eu",
@@ -6215,22 +6278,18 @@
    "k0": "dub"
   },
   "yildiz|juventus": {
-   "k": "dub",
-   "t": "Calciomercato Juventus, il Psg punta Yildiz dopo l’infortunio di Kvaratskhelia: la situazione",
-   "s": "Lottomatica.Sport",
-   "d": "2026-12-28T12:07+00:00",
+   "k": "ok",
+   "t": "Juventus alla Continassa, Yildiz recuperato e in gruppo verso Bologna",
+   "s": "Blasting News",
+   "d": "2026-12-28T19:08+00:00",
    "f": [
     [
-     "Calcio Napoli 1926",
-     "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Juventus, il Psg punta Yildiz dopo l’infortunio di Kvaratskhelia: la situazione"
+     "Blasting News",
+     "Juventus alla Continassa, Yildiz recuperato e in gruppo verso Bologna"
     ]
    ],
-   "nf": 2,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "ok"
   },
   "zapata|torino": {
    "k": "dub",
