@@ -235,5 +235,33 @@ n_extra += 1
 r = caso('rao1', [("Napoli, pronto il rientro di Rao: torna dal prestito, la situazione", 'Fantacalcio', 5)])
 if r and r[0]['stato'] != 'voce':
     err += 1; print('SBAGLIATO: rientro con una fonte sola', r)
+# notizie in contrasto (richiesta Jordi 28/12): classificazione delle frenate/smentite e stato "dubbio"
+for t, att in [('Provstgaard-Inter, Romano: nessuna trattativa in corso', 'smentita'),
+               ("Romano fa chiarezza su Provstgaard: «Non c'è assolutamente trattativa»", 'smentita'),
+               ('Vlasic piace allo Zenit, ma Petrachi frena la trattativa', 'sfumata'),
+               ('Raimondo Bologna ritorno gennaio: Moretto raffredda la pista', 'sfumata'),
+               ('Cutrone-Sampdoria più lontani: D’Angelo chiude la trattativa?', 'sfumata'),
+               ('Stankovic piace a Palladino ma l’Inter non apre', 'sfumata'),
+               ('Napoli, Cerchione rivela: "Esposito è il primo obiettivo, la pista non è sfumata"', 'voce'),
+               ('Juventus, Bernasconi resta un obiettivo complicato', 'voce'),
+               ('Lang era stato proposto ai giallorossi ma non è un obiettivo', 'smentita')]:
+    got = A.mercato_stato(A.nrm(t))
+    if got != att:
+        err += 1; print('SBAGLIATO stato', got, 'atteso', att, '|', t)
+F = [('s1', 'Napoli, trattativa per Thorstvedt', 'trattativa', '2026-12-24T10:00'),
+     ('s2', 'Thorstvedt, il Napoli accelera: trattativa avviata', 'trattativa', '2026-12-26T10:00'),
+     ('s3', 'Frenata per Thorstvedt', 'sfumata', '2026-12-27T10:00')]
+r = A.mercato_stato_certo(F)
+if not r or r[0] != 'dubbio' or r[2][0] != 's3':
+    err += 1; print('SBAGLIATO: trattativa smentita dopo deve essere in dubbio', r)
+r = A.mercato_stato_certo([F[2]] + [(a, b, c, '2026-12-28T10:00') for a, b, c, _ in F[:2]])
+if not r or r[0] != 'trattativa':
+    err += 1; print('SBAGLIATO: frenata superata da 2 conferme dopo', r)
+r = A.mercato_stato_certo([('s1', 'Inter, idea Anguissa', 'voce', '2026-12-26T10:00'), ('s2', 'Anguissa: nessuna trattativa', 'smentita', '2026-12-28T10:00')])
+if not r or r[0] != 'dubbio':
+    err += 1; print('SBAGLIATO: voce smentita dopo deve essere in dubbio', r)
+r = A.mercato_stato_certo([('Juventus', 'Ufficiale: X alla Juventus', 'ufficiale', '2026-12-26T10:00'), ('s2', 'X, nessuna trattativa', 'smentita', '2026-12-28T10:00')])
+if not r or r[0] != 'ufficiale':
+    err += 1; print('SBAGLIATO: l ufficiale non va in dubbio', r)
 print('mercato: errori %d su %d' % (err, len(CASI) + 3 + n_extra))
 sys.exit(1 if err else 0)

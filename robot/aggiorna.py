@@ -811,9 +811,9 @@ def sync_listone(d, L):
 
 # Radiomercato: stato della voce, dal più forte al più debole (vince il primo che compare nel titolo)
 M_STATI = [
-    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero)\b')),
+    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero|non c e (assolutamente |alcuna |nessuna |nessun |stata )?(trattativa|offerta|contatto|nulla|niente)|non (e|e mai stato) (un |mai un )?obiettivo|nessuna pista|nessun interesse)\b')),
     ('rinnovo', re.compile(r'\b(rinnov\w*|prolung\w*)\b')),
-    ('sfumata', re.compile(r'\b(saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frenata|si raffredda\w*|raffreddat\w*|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
+    ('sfumata', re.compile(r'\b(?<!non e )(?<!non )(saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frena\w*|si raffredda\w*|raffredd\w*|si complica\w*|in salita|piu lontan\w*|si allontana\w*|non apre|porta chiusa|chiude (la porta|le porte)|muro|pista fredda|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
     ('ufficiale', re.compile(r'(?<!offerta )(?<!proposta )(?<!comunicazione )\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto|e (del|della|dell) (' + _CL + r'))\b')),
     ('trattativa', re.compile(r'\b(visite mediche|accordo (raggiunto|totale|trovato|vicino)|affare fatto|fatta per|e fatta|a un passo|ad un passo|chiusura vicina|si chiude|stretta finale|ai dettagli|ultimi dettagli|c e l accordo|verso (il|la|l|lo) (' + _CL + r')|(?<!possibile )(?<!super )offert\w*|propost\w*|trattativ\w*|contatt\w*|incontro|in pole|si avvicina|accelera|rilancia|bozza|cifre)\b')),
     ('voce', re.compile(r'\b((possibile|super) offert\w*|interess\w*|obiettiv\w*|piace|pista|sondaggi\w*|nel mirino|mirino|pensa (a|al|alla)|ci pensa|sirene|tentazione|idea|occhi su|valuta|osserva|in lista|vuole|cerca|caccia|su di lui|torna di moda|nome nuovo|spunta|ipotesi|chiede|richiest\w*)\b')),
@@ -1170,11 +1170,29 @@ SITI_UFF = {'as roma', 'ac milan', 'inter', 'fc internazionale milano', 'juventu
             'venezia fc', 'frosinone calcio', 'ac monza', 'monza', 'lega serie a'}
 
 
+def riclassifica(F):
+    """Fonti già salvate: se le regole delle smentite/frenate sono cambiate, il titolo si rilegge (solo per passare a
+    o da una negazione; il resto dello stato lo decide mercato_assegna quando il titolo arriva)."""
+    out = []
+    for f in F:
+        f = list(f)
+        ns = mercato_stato(' ' + nrm(f[1]) + ' ')
+        if ns in M_NEG and f[2] not in M_NEG:
+            f[2] = ns
+        elif f[2] in M_NEG and ns not in M_NEG:
+            f[2] = ns if ns in ('trattativa', 'voce') else 'voce'
+        out.append(tuple(f))
+    return sorted(out, key=lambda f: f[3])
+
+
 def mercato_stato_certo(F):
     """Fonti [(sito, titolo, stato, iso[, link])] della stessa voce (giocatore + squadra) -> (stato, n. fonti che lo confermano,
     fonte da mostrare) oppure None. Uno stato è certo con almeno 2 fonti indipendenti o con il sito ufficiale di un club
     (sfumata e smentita si sommano). Se l'ultima notizia è una sfumata/smentita certa vince quella; una negazione non
-    confermata non si mostra (sarebbe il contrario della notizia): vale ciò che dicono le altre fonti, o niente."""
+    confermata non si mostra (sarebbe il contrario della notizia): vale ciò che dicono le altre fonti, o niente.
+    Notizie in contrasto (richiesta Jordi 28/12): se dopo l'ultima conferma esce una smentita o una frenata, anche da una
+    fonte sola, la voce non è più certa: stato "dubbio" (IN DUBBIO), mostrando la notizia che la contraddice. Resta
+    certo solo l'ufficiale."""
     def nf(stati):
         g = [(a, b, c) for a, b, c, *_ in F if c in stati]
         n = fonti_indipendenti(g)
@@ -1188,10 +1206,17 @@ def mercato_stato_certo(F):
             continue
         n = nf(M_CONF[st])
         if n >= 2:
-            return st, n, ultima(M_CONF[st])
+            u = ultima(M_CONF[st])
+            contro = [f for f in F if f[2] in M_NEG and f[3] > u[3]]
+            if contro and st != 'ufficiale':
+                return 'dubbio', n, contro[-1]
+            return st, n, u
     pos = [f for f in F if f[2] not in M_NEG]
     if not pos:
         return None
+    contro = [f for f in F if f[2] in M_NEG and f[3] > pos[-1][3]]
+    if contro:
+        return 'dubbio', len({nrm(a) for a, *_ in pos}), contro[-1]
     return 'voce', len({nrm(a) for a, *_ in pos}), pos[-1]
 
 
@@ -1244,11 +1269,15 @@ def mercato(d, L, items=None):
     # oppure il sito ufficiale del club. Con una fonte sola resta SOLO VOCE.
     for x in list(RM):
         if x.get('auto') and x.get('f'):
+            x['f'] = [list(f) for f in riclassifica(x['f'])]
             res = mercato_stato_certo([tuple(f) for f in x['f']])
             if not res:
                 RM.remove(x)
             elif res[0] != x['stato']:
                 x['stato'], x['nf'] = res[0], res[1]
+                u = res[2]  # la notizia che decide lo stato (per "dubbio" quella che contraddice)
+                x.update(testo=u[1], sito=u[0], iso=u[3], data=dt.datetime.fromisoformat(u[3]).strftime('%d/%m'),
+                         **({'fonte': u[4]} if len(u) > 4 and u[4] else {}))
         elif x.get('stato') != 'voce' and (x.get('nf') or 0) < 2:
             if x.get('stato') in M_NEG:
                 RM.remove(x)  # negazione con una fonte sola: non la mostro come voce (sarebbe il contrario)
@@ -1310,7 +1339,7 @@ def mercato(d, L, items=None):
         it, r, _ = L2[-1]  # il titolo più recente
         chiave = lambda x: x.get('fid') if x.get('fid') is not None else 'n:' + nrm(str(x.get('chi') or '').split(' ')[-1])
         old = next((x for x in RM if chiave(x) == fid and x.get('auto') and x.get('verso') == dest), None)  # una voce per squadra interessata
-        F = [tuple(f) for f in (old or {}).get('f', [])] if old else []
+        F = riclassifica((old or {}).get('f', [])) if old else []
         if old and not old.get('f'):
             F = [(old.get('sito', ''), old.get('testo', ''), old.get('stato'), old.get('iso', ''))]
         # il link (5° campo) serve al tasto "Fonti" della pagina (richiesta Jordi 28/12)
