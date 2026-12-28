@@ -783,5 +783,30 @@
   "giocatore": "dybala|roma",
   "titolo": "Dybala in dubbio per la Lazio",
   "atteso": "dub"
+ },
+ {
+  "giocatore": "bremer|juventus",
+  "titolo": "Juventus, infortunio Gleison Bremer: i tempi",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "dybala|roma",
+  "titolo": "Dybala, dopo la squalifica arriva l'infortunio: fuori un mese",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "dybala|roma",
+  "titolo": "Il problema al ginocchio mette ko Dybala",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "dybala|roma",
+  "titolo": "Lo stop a Dybala preoccupa la Roma",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "berardi|sassuolo",
+  "titolo": "Sassuolo, contusione per Berardi alla Virtus Arena",
+  "atteso": "dub"
  }
 ]

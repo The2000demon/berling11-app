@@ -458,19 +458,19 @@ const ago=t=>{const m=Math.round((Date.now()-t)/6e4);return m<60?m+' min':m<1440
    e l'app sul telefono/PC ogni 10' (NINJ, salvate sul dispositivo per 48 ore). Per ogni giocatore conta la notizia più recente:
    out = mai consigliato, dub = a rischio (in panchina se c'è un'alternativa), ok = recuperato (annulla le precedenti).
    Stesse regole del robot (robot/aggiorna.py, news_match/news_assegna): se cambiate qui, cambiate anche lì. */
-const N_OK=/\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo|squalifica scontata|dopo la squalifica)\b/g;
+const N_OK=/\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b/g;
 const N_NEG=/\b(non (e|sara) (disponibile|convocato|recuperato|al meglio|in grado|a disposizione|tra i convocati|in campo)|non (ce la fa|recupera|convocat\w*|disponibil\w*|a disposizione|ci sara|gioca|giochera)|(rientr|torn)\w* (tra|a (fine |meta )?(\d+ )?(gennaio|febbraio|marzo|aprile|maggio)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))/g;
 const N_OUT=/\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|salta (il |l |la )?(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese)|saltera|fuori (per (infortunio|squalifica|un mese|qualche|alcune|diverse|\d+)|fino|almeno)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b/g;
 const N_DUB=/\b(infortunio|infortunat[oaie]|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b/g;
 const N_CALM=/\b(non preoccup\w*|nulla di grave|niente di grave|ottimismo|vuole esserci|stringe i denti)\b/g;/* notizia rassicurante: non conta */
-const N_MASK=/\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|(mett|mand|sped)\w* (ko|k o|in dubbio)|futuro (in dubbio|a rischio)|stop per motivi (di )?regolament\w*|stop a (?!causa|lungo|tempo)|degli stop|colpo d infortunio|(io|sono) (squalificat\w*|infortunat\w*)|fabrizio romano|non e in dubbio)\b/g;/* frasi con parole chiave che non dicono che il giocatore è fuori ("ko col Torino") */
+const N_MASK=/\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese)|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|(mett|mand|sped)\w* (ko|k o) (l|la|il|lo|i|gli|le|un|una)\b|(mett|mand|sped)\w* in dubbio|futuro (in dubbio|a rischio)|stop per motivi (di )?regolament\w*|e stop a|degli stop|colpo d infortunio|(io|sono) (squalificat\w*|infortunat\w*)|fabrizio romano|non e in dubbio)\b/g;/* frasi con parole chiave che non dicono che il giocatore è fuori ("ko col Torino") */
 /* notizie di mercato/prestito ("può tornare a gennaio: possibile stop anticipato al prestito") e domande non sono infortuni */
-const N_LOAN=/\b(prestito|riscatt\w*|calciomercato|mercato|rientro alla base|ritorno alla base|ritorno anticipato)\b/,N_LOAN_W=/\b(torn\w*|rientr\w*)\b(?!\s+(in gruppo|in campo|dall\W?infortunio|a disposizione|ad allenarsi|tra i convocati|disponibile))/gi,N_TORNA_MESE=/\b(torn|rientr)\w* a (fine |meta )?(gennaio|febbraio|marzo|aprile|maggio)\b/,N_DOMANDA=/[^,:;!?|.]*\?/g;
+const N_LOAN=/\b(prestito|riscatt\w*|calciomercato|mercato|rientro alla base|ritorno alla base|ritorno anticipato)\b/,N_LOAN_W=/\b(torn\w*|rientr\w*)\b(?!\s+(in gruppo|in campo|dall\W?infortunio|a disposizione|ad allenarsi|tra i convocati|disponibile))/gi,N_TORNA_MESE=/\b(torn|rientr)\w* a (fine |meta )?(gennaio|febbraio|marzo|aprile|maggio)\b/,N_DOMANDA=/[^,:;!?|.]*\?/g,N_FINE=/\b(squalifica scontata|dopo la squalifica)\b/g;
 const N_SEP=/[,:;!?|]|\.\s|\s[-–]\s/,N_QUOTE=/"[^"]*"|“[^”]*”|«[^»]*»/g;
 /* come nrm del robot: tiene anche le cifre ("rientra a 2 febbraio") */
 const nrmN=s=>LAT(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const N_SQ=/\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese|italia) (ko|k o)\b/g;/* "Lazio ko" = sconfitta della squadra, non un infortunio */
-function newsMatch(t){t=t.replace(N_SQ,(m,a,b)=>a+' '+'x'.repeat(b.length)).replace(N_MASK,m=>'x'.repeat(m.length));const neg=[...t.matchAll(N_NEG)].map(m=>[m.index,m.index+m[0].length]);const M=neg.map(x=>[x[0],'neg']);
+function newsMatch(t){t=t.replace(N_SQ,(m,a,b)=>a+' '+'x'.repeat(b.length)).replace(N_MASK,m=>'x'.repeat(m.length));let fine=[...t.matchAll(N_FINE)].map(m=>m.index);{const t2=t.replace(N_FINE,m=>'x'.repeat(m.length));const hit=rx=>{rx.lastIndex=0;const r=rx.test(t2);rx.lastIndex=0;return r};if(fine.length&&(hit(N_OUT)||hit(N_DUB)||hit(N_NEG)))fine=[];else t=t2}const neg=[...t.matchAll(N_NEG)].map(m=>[m.index,m.index+m[0].length]);const M=neg.map(x=>[x[0],'neg']).concat(fine.map(a=>[a,'fine']));
   for(const [rx,k] of [[N_OK,'ok'],[N_OUT,'out'],[N_DUB,'dub'],[N_CALM,'calm']])for(const m of t.matchAll(rx))if(!neg.some(([a,b])=>a<=m.index&&m.index<b))M.push([m.index,k]);return M}
 let SAC=null;function seriaCognomi(){if(SAC)return SAC;SAC={};for(const r of ((DATA.seriea||{}).p||[]))for(const f of formeOf(r[1])){const cn=nrmN(f);(SAC[cn]=SAC[cn]||new Set()).add(r[3])}return SAC}
 const N_CLUBS=new Set('atalanta bologna cagliari como fiorentina frosinone genoa inter juve juventus lazio lecce milan monza napoli parma roma sassuolo torino udinese venezia verona hellas empoli pisa cremonese'.split(' '));
@@ -489,7 +489,7 @@ let NCS=null;function nomeOk(ti,nome,cn){const S=DATA.seriea||{};NCS=NCS||{NP:ne
       const np=y=>up(w[y])&&w[y].length>2&&!EX.has(n[y])&&(NP.has(n[y])||(!tm&&(y>0||!IN.has(n[y]))));if(i>0&&np(i-1)&&!stesso(n[i-1]))return false;const j=i+k;
       if(j<n.length&&k===1&&NP.has(cn)&&pos+k===nn.length&&np(j)&&!nn.includes(n[j])&&!(n[j] in seriaCognomi()))return false}}
   return true}
-const N_SPORT=/\b(fortitudo|virtus|basket|pallavolo|volley|eurolega|olimpia milano|serie a2|pallacanestro|rugby|hockey)\b/;/* altri sport */
+const N_SPORT=/\b(fortitudo|virtus bologna|virtus segafredo|segafredo|basket|pallavolo|volley|eurolega|olimpia milano|serie a2|pallacanestro|rugby|hockey)\b/;/* altri sport */
 function newsAssegna(ti,gioc,sa){sa=sa||{};if(N_SPORT.test(' '+nrmN(String(ti||''))+' '))return [];ti=String(ti||'').replace(/\([^)]*\)/g,' ');
   const maiusc=new Set(ti.split(/[^\p{L}\p{N}_]+/u).filter(w=>w&&w[0]!==w[0].toLowerCase()).map(nrmN));const t=' '+nrmN(ti)+' ';const clubT=new Set([...t.matchAll(N_CLUB)].map(m=>N_ALIAS[m[1]]||m[1]));
   const chi=new Map();for(const g of gioc){if(!t.includes(' '+g.cn+' ')||!maiusc.has(g.cn.split(' ').pop()))continue;if(g.nome&&!nomeOk(ti,g.nome,g.cn))continue;if(g.cn.length<=5&&clubT.size&&!clubT.has(g.club)&&!t.startsWith(' '+g.cn+' '))continue;const doppio=(sa[g.cn]&&sa[g.cn].size>1)||gioc.filter(x=>x.cn===g.cn).length>1;if(doppio&&!clubT.has(g.club))continue;if(!chi.has(g.cn))chi.set(g.cn,[]);chi.get(g.cn).push(g.key)}
@@ -505,7 +505,7 @@ function newsAssegna(ti,gioc,sa){sa=sa||{};if(N_SPORT.test(' '+nrmN(String(ti||'
     const pos=[];for(const cn of nomi)for(const m of ps.matchAll(new RegExp('(?<= )'+esc2(cn)+'(?= )','g')))pos.push([m.index,m.index+cn.length,cn]);
     pos.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||(a[2]<b[2]?-1:a[2]>b[2]?1:0));
     for(const [i,k] of km){const dm=ps.slice(i).match(/^\S+( \S+)? di /);if(dm&&!pos.some(p=>(p[0]<=i+dm[0].length&&i+dm[0].length<p[1])||p[0]===i+dm[0].length-3||p[0]===i+dm[0].length+ps.slice(i+dm[0].length).split(' ')[0].length+1)){const w=ps.slice(i+dm[0].length).split(' ')[0];if(maiusc.has(w)&&!N_CLUBS.has(w))continue}/* "l'infortunio di Kvaratskhelia": è di un altro */
-      {const m2=ps.slice(i).match(/^(infortunio|infortunat\w*|lesione|stop) (?!(di|del|della|dello|dell|al|alla|per|in|da|su|e|a) )(\S+)/);if(m2&&maiusc.has(m2[3])&&!N_CLUBS.has(m2[3])&&!pos.some(p=>p[0]===i+m2[1].length+1))continue}/* "infortunio Chukwueze: cosa succede con Moreira" */
+      {const m2=ps.slice(i).match(/^(infortunio|infortunat\w*|lesione|stop) (?!(di|del|della|dello|dell|al|alla|per|in|da|su|e|a) )(\S+)/);if(m2&&maiusc.has(m2[3])&&!N_CLUBS.has(m2[3])&&!pos.some(p=>p[0]===i+m2[1].length+1||p[0]===i+m2[1].length+m2[3].length+2))continue}/* "infortunio Chukwueze: cosa succede con Moreira" */
       if(!pos.length){F.add(k);continue}
       let j=0,bd=1e9;pos.forEach((p,x)=>{const d=Math.min(Math.abs(p[0]-i),Math.abs(p[1]-i));if(d<bd){bd=d;j=x}});
       {/* "l'infortunio di Gila": va a Gila */const dx=dm?pos.findIndex(p=>p[0]===i+dm[0].length):-1;if(dx>=0)j=dx}
@@ -513,7 +513,7 @@ function newsAssegna(ti,gioc,sa){sa=sa||{};if(N_SPORT.test(' '+nrmN(String(ti||'
       for(const x of grp)add(pos[x][2],k)}}
   if(solo&&F.size&&!K.size)K.set([...nomi][0],F);
   const PR={ok:0,out:1,dub:2};const out=[];
-  for(const [cn,keys] of chi){const L=new Set(K.get(cn)||[]);const calm=L.delete('calm');if(!L.size)continue;let k=L.has('neg')?'out':[...L].sort((a,b)=>PR[a]-PR[b])[0];if(calm&&k==='out')k='dub';/* "lesione, ma c'è ottimismo": resta a rischio */for(const key of keys)out.push([key,k])}
+  for(const [cn,keys] of chi){const L=new Set(K.get(cn)||[]);const calm=L.delete('calm');if(L.delete('fine')&&!L.size)L.add('ok');/* "squalifica scontata": rientro, se non c'è anche un infortunio */if(!L.size)continue;let k=L.has('neg')?'out':[...L].sort((a,b)=>PR[a]-PR[b])[0];if(calm&&k==='out')k='dub';/* "lesione, ma c'è ottimismo": resta a rischio */for(const key of keys)out.push([key,k])}
   return out}
 const nkey=p=>p._nk||(p._nk=nrmN(surnameOf(p.nome))+'|'+p.club);
 const NINJ=(()=>{try{const o=JSON.parse(localStorage.getItem('b11newsinj')||'{}'),L=Date.now()-7*864e5;for(const k in o)if(!(Date.parse(o[k].d)>L))delete o[k];return o}catch(e){return {}}})();
@@ -537,8 +537,13 @@ const unavWhy=p=>{const f=newsFlag(p);if(f&&f.k==='out')return /squalific|espuls
 const unav=p=>p.stato==='out'||p.stato==='squal'||(newsFlag(p)||{}).k==='out'||!!unavWhy(p)&&p.p<=10;
 /* a rischio: notizie di un acciacco o "in dubbio" per un problema fisico. Va in panchina se c'è un compagno di reparto sano con almeno il 25%. */
 /* stessa etichetta ovunque per lo stato di un mio giocatore */
-const statoTag=p=>unav(p)?`<span class="tag out">${unavWhy(p)==='squalificato'?'SQUALIF.':'INFORT.'}</span>`:risk(p)?'<span class="tag dub">A RISCHIO</span>':'';
-const risk=p=>!unav(p)&&((newsFlag(p)||{}).k==='dub'||p.stato==='dub'&&INJW.test(nrm(p.news)));
+const statoTag=p=>unav(p)?`<span class="tag out">${unavWhy(p)==='squalificato'?'SQUALIF.':'INFORT.'}</span>`:risk(p)?'<span class="tag dub">A RISCHIO</span>':voce(p)?'<span class="tag">SOLO VOCE</span>':'';
+const N_UFF=/\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|bollettino medico|nota ufficiale|(?<!attende l )(?<!attesa per l )(?<!in attesa dell )esito degli esami|esami strumentali hanno evidenziato)\b/;
+/* regola delle fonti di Jordi: una notizia "a rischio" pesa sui consigli solo se la confermano 2 fonti indipendenti o una ufficiale.
+   Con una fonte sola è SOLO VOCE: si vede, ma non sposta la formazione (un titolo capito male non fa danni). */
+const nVer=f=>!!f&&((f.nf||0)>=2||N_UFF.test(nrmN(f.t||''))||(f.f||[]).some(x=>N_UFF.test(nrmN(x[1]||''))));
+const voce=p=>{const f=newsFlag(p);return !unav(p)&&!!f&&f.k==='dub'&&!nVer(f)};
+const risk=p=>!unav(p)&&((newsFlag(p)||{}).k==='dub'&&!voce(p)||p.stato==='dub'&&INJW.test(nrm(p.news)));
 const tier=p=>lowP(p)?2:risk(p)?1:0;
 /* chi è fuori per le notizie non gioca neanche nelle proiezioni (KPI, Live, sfide, analisi) */
 function applyAvail(){for(const p of P){if(p._pr0==null){p._pr0=p.pr;p._ev0=p.ev}const u=unav(p);p.pr=u?0:p._pr0;p.ev=u?0:p._ev0}}
@@ -844,7 +849,7 @@ function static_(){
    /* solo vere notizie, una riga: fuori, a rischio, ballottaggio, mercato (le % di titolarità sono già su figurine e Rosa) */
    const cut=s=>{s=String(s||'');return s.length>90?s.slice(0,88)+'…':s};
    const nline=(p,rm)=>{const f=newsFlag(p);if(unav(p))return (unavWhy(p)==='squalificato'?'Squalificato':unavWhy(p)==='infortunato'?'Infortunato':'Non gioca')+(f?': '+cut(f.t):p.news&&!/^Infortunato\.?$|^Squalificato\.?$/.test(p.news)?': '+cut(String(p.news).replace(/^Infortunato:\s*/,'')):'');
-     if(risk(p)||p.stato==='dub')return 'A rischio: '+cut(f?f.t:String(p.news||'').replace(/^In dubbio:\s*/,''));if(p.stato==='bal')return 'Ballottaggio ('+p.p+'%)';
+     if(risk(p)||p.stato==='dub')return 'A rischio: '+cut(f?f.t:String(p.news||'').replace(/^In dubbio:\s*/,''));if(voce(p))return 'Solo voce, da confermare: '+cut(f.t);if(p.stato==='bal')return 'Ballottaggio ('+p.p+'%)';
      const x=rm[0];return x?(ST[x.stato]||x.stato)+(x.verso&&!['resta','rinnovo'].includes(x.verso)&&x.stato!=='rinnovo'?' → '+x.verso:'')+': '+cut(x.testo):''};
    const NO=[...P].map(p=>({p,rm:RMp(p.id),k:unav(p)?0:p.stato==='dub'||risk(p)?1:p.stato==='bal'?2:RMp(p.id).length?3:5})).filter(o=>o.k<5).sort((a,b)=>a.k-b.k||a.p.p-b.p.p);
    document.getElementById('news').innerHTML=NO.map(({p,rm})=>`<div class="ni">${face(p,'')}<div><b>${esc(p.nome)}</b> ${crest(p.club)}<p>${esc(nline(p,rm))}</p></div></div>`).join('')||'<p class="note">Nessuna novità sui tuoi giocatori.</p>'}
@@ -1171,7 +1176,6 @@ async function newsTick(force){if(!feedDesk||!feedDesk.childProcess)return;if(!f
     try{newsInj(a)}catch(e){}
     NL.pl=dd(a.map(tag).filter(x=>x.who.length)).slice(0,40);NL.mk=dd(b.map(tag).filter(x=>x.k>=1||x.who.length)).slice(0,30);NL.err='';NL.ok=Date.now()}catch(e){NL.err='Notizie non raggiungibili.'}
   drawNewsLive();segApply()}
-const N_UFF=/\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|bollettino medico|nota ufficiale|(?<!attende l )(?<!attesa per l )(?<!in attesa dell )esito degli esami|esami strumentali hanno evidenziato)\b/;
 /* Fonti indipendenti: siti diversi con titoli diversi (lo stesso articolo ripreso da due siti conta una volta). Uguale a fonti_indipendenti del robot. */
 function fontiInd(f){const sc=[];for(const [sito,tit] of f){const w=new Set(nrmN(tit).split(' ').filter(Boolean)),s0=nrmN(sito||'');if(sc.some(([a,b])=>{if(a===s0)return true;let i=0;for(const x of w)if(b.has(x))i++;return i/Math.max(1,new Set([...w,...b]).size)>.6}))continue;sc.push([s0,w])}return sc.length}
 /* Notizie appena lette dall'app: aggiornano NINJ e, se cambia qualcosa per i tuoi giocatori, rifanno il consiglio. */

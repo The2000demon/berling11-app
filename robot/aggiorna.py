@@ -470,7 +470,7 @@ def highlights(partite, gia):
 # ---------------------------------------------------------------- notizie: infortuni e squalifiche
 # Stesse regole della pagina (src/template.html, newsKind): se cambiate qui, cambiate anche lì.
 _CL0 = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese'
-N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo|squalifica scontata|dopo la squalifica)\b')
+N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
 N_NEG = re.compile(r'\b(non (e|sara) (disponibile|convocato|recuperato|al meglio|in grado|a disposizione|tra i convocati|in campo)|non (ce la fa|recupera|convocat\w*|disponibil\w*|a disposizione|ci sara|gioca|giochera)|(rientr|torn)\w* (tra|a (fine |meta )?(\d+ )?(gennaio|febbraio|marzo|aprile|maggio)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
 N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|salta (il |l |la )?(' + _CL0 + r')|saltera|fuori (per (infortunio|squalifica|un mese|qualche|alcune|diverse|\d+)|fino|almeno)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
 N_DUB = re.compile(r'\b(infortunio|infortunat[oaie]|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|non al meglio|precauzion\w*)\b')
@@ -482,13 +482,14 @@ N_CLUB = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|gen
 N_ALIAS = {'juve': 'juventus', 'hellas': 'verona'}
 _CL = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese'
 # frasi che contengono parole chiave ma non dicono che il giocatore nominato è fuori
-N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|(mett|mand|sped)\w* (ko|k o|in dubbio)|futuro (in dubbio|a rischio)|stop per motivi (di )?regolament\w*|stop a (?!causa|lungo|tempo)|degli stop|colpo d infortunio|(io|sono) (squalificat\w*|infortunat\w*)|fabrizio romano|non e in dubbio)\b')
+N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|(mett|mand|sped)\w* (ko|k o) (l|la|il|lo|i|gli|le|un|una)\b|(mett|mand|sped)\w* in dubbio|futuro (in dubbio|a rischio)|stop per motivi (di )?regolament\w*|e stop a|degli stop|colpo d infortunio|(io|sono) (squalificat\w*|infortunat\w*)|fabrizio romano|non e in dubbio)\b')
 # notizie di mercato/prestito: "può tornare a gennaio: possibile stop anticipato al prestito" non è un infortunio
 N_LOAN = re.compile(r'\b(prestito|riscatt\w*|calciomercato|mercato|rientro alla base|ritorno alla base|ritorno anticipato)\b')
 N_LOAN_W = re.compile(r'\b(torn\w*|rientr\w*)\b(?!\s+(in gruppo|in campo|dall\W?infortunio|a disposizione|ad allenarsi|tra i convocati|disponibile))', re.I)
 N_TORNA_MESE = re.compile(r'\b(torn|rientr)\w* a (fine |meta )?(gennaio|febbraio|marzo|aprile|maggio)\b')
+N_FINE = re.compile(r'\b(squalifica scontata|dopo la squalifica)\b')  # rientro, se il titolo non dice altro
 N_DOMANDA = re.compile(r'[^,:;!?|.]*\?')
-N_SPORT = re.compile(r'\b(fortitudo|virtus|basket|pallavolo|volley|eurolega|olimpia milano|serie a2|pallacanestro|rugby|hockey)\b')  # altri sport ("Fortitudo Bologna: Galassi out")
+N_SPORT = re.compile(r'\b(fortitudo|virtus bologna|virtus segafredo|segafredo|basket|pallavolo|volley|eurolega|olimpia milano|serie a2|pallacanestro|rugby|hockey)\b')  # altri sport ("Fortitudo Bologna: Galassi out")
 N_SQUAL = re.compile(r'\b(squalific\w*|espuls\w*|giudice sportivo|turno di stop)\b')
 N_SEP = re.compile(r'[,:;!?|]|\.\s|\s[-–]\s')
 N_QUOTE = re.compile(r'"[^"]*"|“[^”]*”|«[^»]*»')
@@ -499,8 +500,14 @@ def news_match(t):
     'ok' recuperato, 'calm' rassicurante. Le parole dentro una negazione ("non convocato") contano solo come negazione."""
     t = N_SQ.sub(lambda m: m.group(1) + ' ' + 'x' * len(m.group(2)), t)
     t = N_MASK.sub(lambda m: 'x' * len(m.group(0)), t)
+    fine = [m.start() for m in N_FINE.finditer(t)]
+    t2 = N_FINE.sub(lambda m: 'x' * len(m.group(0)), t)
+    if fine and (N_OUT.search(t2) or N_DUB.search(t2) or N_NEG.search(t2)):
+        fine = []  # "dopo la squalifica arriva l'infortunio": vale come prima (squalifica + infortunio)
+    else:
+        t = t2
     neg = [(m.start(), m.end()) for m in N_NEG.finditer(t)]
-    M = [(a, 'neg') for a, _ in neg]
+    M = [(a, 'neg') for a, _ in neg] + [(a, 'fine') for a in fine]
     for rx, k in ((N_OK, 'ok'), (N_OUT, 'out'), (N_DUB, 'dub'), (N_CALM, 'calm')):
         for m in rx.finditer(t):
             if not any(a <= m.start() < b for a, b in neg):
@@ -608,7 +615,7 @@ def news_assegna(titolo, gioc, sa=None):
             if dj and not any(p[0] <= i + dj.end() < p[1] or p[0] in (i + dj.end() - 3, i + dj.end() + len(w1) + 1) for p in pos) and w1 in maiusc - N_CLUB_SET:
                 continue  # "dopo l'infortunio di Kvaratskhelia": è di un altro, anche se non è in Serie A
             m2 = re.match(r'(infortunio|infortunat\w*|lesione|stop) (?!(di|del|della|dello|dell|al|alla|per|in|da|su|e|a) )(\S+)', ps[i:])
-            if m2 and m2.group(3) in maiusc - N_CLUB_SET and not any(p[0] == i + m2.start(3) for p in pos):
+            if m2 and m2.group(3) in maiusc - N_CLUB_SET and not any(p[0] in (i + m2.start(3), i + m2.end(3) + 1) for p in pos):
                 continue  # "infortunio Chukwueze: cosa succede con Moreira"
             if not pos:
                 F.add(k)
@@ -633,6 +640,9 @@ def news_assegna(titolo, gioc, sa=None):
         L = set(K.get(cn) or ())
         calm = 'calm' in L
         L.discard('calm')
+        if 'fine' in L:  # "squalifica scontata": rientro, ma non se il titolo parla anche di un infortunio
+            L.discard('fine')
+            L = L or {'ok'}
         if not L:
             continue
         k = 'out' if 'neg' in L else min(L, key=lambda k: {'ok': 0, 'out': 1, 'dub': 2}[k])
