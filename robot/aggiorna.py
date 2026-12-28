@@ -518,10 +518,17 @@ def surname(nome):
             c = s.get('cols') or []
             if 'cg' in c:
                 i = c.index('cg')
-                _CG['m'] = {r[1]: r[i] for r in s.get('p', []) if len(r) > i and r[i]}
+                _CG['m'] = {r[1]: r[i].split('|') for r in s.get('p', []) if len(r) > i and r[i]}
         except (OSError, ValueError):
             pass
-    return _CG['m'].get(nome) or re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', nome or '').strip()
+    return (_CG['m'].get(nome) or [None])[0] or re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', nome or '').strip()
+
+
+def forme(nome):
+    """Tutte le forme del cognome con cui un titolo può nominare il giocatore: la principale (surname) e gli alias
+    del listone ("Juan David Cabal": David Cabal, Cabal), già filtrati perché indichino un giocatore solo."""
+    surname(nome)
+    return _CG['m'].get(nome) or [surname(nome)]
 
 
 def seriea_cognomi():
@@ -532,7 +539,8 @@ def seriea_cognomi():
         return {}
     out = {}
     for row in s.get('p', []):
-        out.setdefault(nrm(surname(row[1])), set()).add(row[3])
+        for f in forme(row[1]):
+            out.setdefault(nrm(f), set()).add(row[3])
     return out
 
 
@@ -679,7 +687,7 @@ def notizie(d, items=None, prima=None, tutti=None):
         key = cn + '|' + p['club']
         if len(cn) >= 4 and key not in seen:
             seen.add(key)
-            gioc.append((key, cn, p['club']))
+            gioc += [(key, nrm(f), p['club']) for f in forme(p['nome']) if len(nrm(f)) >= 4]  # anche gli alias (Cabal, Kalulu), stessa chiave
     if items is None:
         items = []
         parole = '(infortunio OR infortunato OR lesione OR ko OR stop OR squalificato OR squalifica OR "in dubbio" OR recuperato OR affaticamento OR "a parte")'
@@ -903,12 +911,60 @@ def mercato_stato(t):
 GIORNALISTI = {'romano', 'di marzio', 'moretto', 'pedulla', 'schira', 'longo', 'sconcerti', 'criscitiello'}
 
 
-def nome_coerente(titolo, nome, serve_nome=False):
+def nome_completo_coerente(titolo, nome, cn):
+    """Listone con nome completo ("Luis Henrique", "Tiago Gabriel"), cn = forma del cognome trovata nel titolo.
+    È un altro giocatore se nel titolo il cognome è preceduto da un nome proprio diverso da quello del listone
+    ("Luiz Henrique", "Roberto Fernandez") o se la forma è seguita da un'altra parola maiuscola che non è un club e
+    nel listone non c'è ("Gabriel Sara": lì Gabriel è il nome proprio)."""
+    nn = nrm(nome).split()
+    cn = cn or nrm(surname(nome))
+    k = len(cn.split())
+    pos = next((i for i in range(len(nn) - k + 1) if ' '.join(nn[i:i + k]) == cn), None)
+    if pos is None or pos == 0:
+        return True  # forma senza nome proprio davanti nel listone (nome d'arte, una parola): niente da confrontare
+    NP = nomi_propri()
+    pezzi = [p for p in re.split(r'[,:;|–—!?"«»()\-]', titolo)]
+    for pz in pezzi:
+        w = re.findall(r"[^\W\d_]+", pz)
+        n = [nrm(x) for x in w]
+        # parola maiuscola che fa da nome proprio: nota come nome, oppure non a inizio frase (lì è maiuscola comunque)
+        nome_p = lambda i: (w[i][:1].isupper() and len(w[i]) > 2 and n[i] not in N_CLUB_SET and n[i] not in ESTERE_N_LOW and n[i] not in N_ALIAS
+                            and n[i] not in GIORNALISTI and (n[i] in NP or i > 0))
+        for i in range(len(n) - k + 1):
+            if ' '.join(n[i:i + k]) != cn:
+                continue
+            if i > 0 and nome_p(i - 1) and n[i - 1] not in nn:
+                return False  # "Luiz Henrique" non è Luis Henrique, "Roberto Fernandez" non è Enzo Fernandez
+            j = i + k
+            if j < len(n) and k == 1 and cn in NP and pos + k == len(nn) and nome_p(j) and n[j] not in nn and n[j] not in seriea_cognomi():
+                return False  # "Gabriel Sara": Gabriel è il nome proprio di un altro, non Tiago Gabriel
+    return True
+
+
+NOMI_BASE = set('''luiz luis roberto gabriel juan david pierre jose carlos marco marcos luca andrea matteo alessandro francesco lorenzo
+giovanni antonio mario paulo paolo pedro joao diego nicolas lucas mateo matias tiago thiago rafael bruno felipe enzo kevin christian
+federico simone stefano daniele davide riccardo tommaso nicolo emanuele gianluca fabio samuel alexis ivan victor vitor santiago
+sebastian martin joaquin angel ruben sergio mohamed ahmed ibrahim moussa youssef jonathan alex alejandro manuel miguel rodrigo
+fernando ricardo eduardo leonardo gustavo henrique arthur kenan dusan nikola luka filip mattia giorgio pietro michele'''.split())
+_NP = {'t': None, 'v': set()}
+
+
+def nomi_propri():
+    """Nomi propri: quelli comuni più i primi nomi del listone coi nomi completi (dove il cognome di confronto non è il nome)."""
+    surname('')
+    if _NP['t'] != _CG['t']:
+        _NP['t'] = _CG['t']
+        _NP['v'] = NOMI_BASE | {nrm(n).split()[0] for n, f in _CG['m'].items() if n and nrm(n) != nrm(f[0]) and not re.search(r'[A-Z][a-z]?\.', n)}
+    return _NP['v']
+
+
+def nome_coerente(titolo, nome, serve_nome=False, cn=None):
     """'Fernandez T.' del listone non è il 'Roberto Fernandez' del titolo: se il listone ha l'iniziale e nel titolo il
-    cognome è preceduto da un nome proprio con un'altra iniziale, è un altro giocatore."""
+    cognome è preceduto da un nome proprio con un'altra iniziale, è un altro giocatore. Coi nomi completi
+    (football-data) si confronta il nome proprio intero (Luiz Henrique non è Luis Henrique)."""
     m = re.match(r'^(.*?)\s+([A-Z][a-z]?)\.$', nome.strip())
     if not m:
-        return True
+        return nome_completo_coerente(titolo, nome, cn) if not serve_nome else True
     cn, ini = nrm(m.group(1)), nrm(m.group(2))
     w = re.findall(r"[^\W\d_]+", titolo)
     n = [nrm(x) for x in w]
@@ -962,11 +1018,15 @@ def mercato_assegna(titolo, rows, escl=()):
     vende = {m.group(2) for m in M_VENDE.finditer(t)} | {m.group(2) for m in M_VENDE2.finditer(t)}  # "il Newcastle chiede 50 milioni": chi vende, non chi compra
     club_t -= {N_ALIAS.get(v, v) for v in vende}
     est = {e for e in est if nrm(e) not in vende}
-    hit = {}
+    per_r = {}
     for r in rows:
-        cn = nrm(surname(r[1]))
-        if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc and cn not in GIORNALISTI and cn not in escl:
-            hit.setdefault(cn, []).append(r)
+        for cn in (nrm(f) for f in forme(r[1])):  # la forma più lunga trovata nel titolo ("Kalulu Kyatengwa" prima di "Kalulu")
+            if len(cn) >= 4 and ' ' + cn + ' ' in t and cn.split(' ')[-1] in maiusc and cn not in GIORNALISTI and cn not in escl:
+                if r[0] not in per_r or len(cn) > len(per_r[r[0]][0]):
+                    per_r[r[0]] = (cn, r)
+    hit = {}
+    for cn, r in per_r.values():
+        hit.setdefault(cn, []).append(r)
     if len(hit) != 1:
         return None
     (cn, rs), = hit.items()
@@ -976,7 +1036,7 @@ def mercato_assegna(titolo, rows, escl=()):
             return None
     r = rs[0]
     mio = inv.get(r[3])
-    if not nome_coerente(titolo, r[1]):
+    if not nome_coerente(titolo, r[1], cn=cn):
         return None
     if re.search(r'\s[A-Z][a-z]?\.$', r[1].strip()) and mio not in club_t | da and not nome_coerente(titolo, r[1], serve_nome=True):
         return None  # cognome con omonimi (iniziale nel listone): serve il nome o il suo club nel titolo

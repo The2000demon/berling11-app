@@ -343,10 +343,44 @@ def cognome_cmp(nome, completo):
     """Cognome con cui notizie, mercato e pagina riconoscono il giocatore nei titoli, ricavato una volta sola qui.
     Toglie le iniziali ("L. Martínez", "Martinez L."). Con i nomi completi (football-data: "Giovanni Di Lorenzo")
     toglie il primo nome e tiene il resto, così i cognomi doppi restano interi ("Di Lorenzo", "De Bruyne")."""
+    return cognome_forme(nome, completo)[0]
+
+
+def cognome_forme(nome, completo):
+    """[forma principale, altre forme possibili]. Coi nomi di 3 o più parole i giornali usano spesso una sola parte:
+    "Juan David Cabal" -> Cabal, "Pierre Kalulu Kyatengwa" -> Kalulu. Le altre forme vengono filtrate in alias_cognomi."""
     n = re.sub(r'^(?:[A-Z]\.\s*)+', '', (nome or '').strip())
     n = re.sub(r'\s+[A-Z][a-z]{0,2}\.$', '', n).strip()
     w = n.split()
-    return ' '.join(w[1:]) if completo and len(w) > 1 else n
+    if not (completo and len(w) > 1):
+        return [n]
+    c = w[1:]
+    out = [' '.join(c)]
+    if len(c) > 1:
+        out += [' '.join(c[i:]) for i in range(1, len(c)) if c[i - 1].lower() not in PARTICELLE]  # "David Cabal" -> "Cabal", non "Di Lorenzo" -> "Lorenzo"
+        if c[0].lower() not in PARTICELLE:
+            out.append(c[0])  # prima parte del cognome: "Kalulu Kyatengwa" -> "Kalulu"
+    return [x for i, x in enumerate(out) if x and x not in out[:i]]
+
+
+PARTICELLE = {'de', 'di', 'da', 'del', 'della', 'van', 'von', 'der', 'den', 'dos', 'das', 'do', 'du', 'le', 'la', 'el', 'al', 'ben', 'mac', 'mc', 'st', 'ter', 'ten'}
+
+
+def alias_cognomi(nomi, completo):
+    """{nome: 'principale|alias|...'}: un alias resta solo se nel listone indica un giocatore solo e non è il nome
+    proprio di nessuno (niente "David" che è anche David Neres)."""
+    k = lambda x: unicodedata.normalize('NFD', x).encode('ascii', 'ignore').decode().lower()
+    F = {n: cognome_forme(n, completo) for n in nomi}
+    conta, propri = {}, set()
+    for n, f in F.items():
+        for x in set(k(y) for y in f):
+            conta[x] = conta.get(x, 0) + 1
+        w = (n or '').split()
+        if completo and len(w) > 1:
+            propri.add(k(w[0]))
+    return {n: '|'.join([f[0]] + [x for x in f[1:] if conta.get(k(x)) == 1 and k(x) not in propri and len(x) >= 4]) for n, f in F.items()}
+
+
 PESI5 = [.35, .25, .18, .12, .10]
 
 
@@ -417,8 +451,7 @@ def per_pagina(S, formazioni=None):
             fm = round(mv + bon / pres, 2)
         rows.append([pid, nome, ru, SIGLE.get(club, club[:3].upper()), pres, mv, fm, gol, 1 if rig_club.get(club, (0, None))[1] == pid else 0,
                      ass, amm, esp, gs if ru == 'P' else 0, rigP if ru == 'P' else 0, rigS + rigM, cs.get(k, 0) if ru == 'P' else 0,
-                     round(100 * tit / club_n[club]) if club_n.get(club) else 0, mi, tiri, eta,
-                     cognome_cmp(nome, S.get('p_da') == 'football-data.org')])
+                     round(100 * tit / club_n[club]) if club_n.get(club) else 0, mi, tiri, eta])
         u5 = (S.get('u5') or {}).get(k) or []
         fo = None
         if formazioni is not None and club in formazioni:
@@ -429,4 +462,7 @@ def per_pagina(S, formazioni=None):
         X[k] = {'p': None, 'st': None, 'ult5': '', 'voti5': ''} if base else {'p': p, 'st': st, 'ult5': ult5, 'voti5': voti5}
         if k in inf_all:
             X[k]['inj'] = inf_all[k]
+    CG = alias_cognomi([r[1] for r in rows], S.get('p_da') == 'football-data.org')
+    for r in rows:
+        r.append(CG[r[1]])
     return {'cols': PCOLS, 'p': rows, 'x': X, 'fonte': S.get('fonte'), 'fonti': S.get('fonti') or [], 'base': base, 'agg': (S.get('agg') or '')[:10]}
