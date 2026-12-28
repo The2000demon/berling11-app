@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T08:23:45+01:00",
+ "aggiornato": "2026-12-28T08:37:34+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12389,9 +12389,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Goncalves si ferma per infortunio: i tempi di recupero",
-   "s": "Fantamagazine",
-   "d": "2026-12-27T14:14+00:00",
+   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
+   "s": "LaViola.it",
+   "d": "2026-12-27T16:12+00:00",
    "f": [
     [
      "FantaMaster",
@@ -12483,22 +12483,38 @@
    "k0": "out"
   },
   "mancini|roma": {
-   "k": "out",
-   "t": "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina tra Venezia e Milan",
-   "s": "Roma Giallorossa",
-   "d": "2026-12-28T06:21+00:00",
+   "k": "dub",
+   "t": "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia",
+   "s": "Voce Giallorossa",
+   "d": "2026-12-28T07:21+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Roma Giallorossa",
-     "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina "
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 3,
+   "k0": "dub"
   },
   "mandas|lazio": {
    "k": "dub",
@@ -12726,20 +12742,6 @@
     ]
    ],
    "nf": 3,
-   "k0": "dub"
-  },
-  "thuram|juventus": {
-   "k": "dub",
-   "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
-   "s": "Calciomercato.it",
-   "d": "2026-12-26T16:26+00:00",
-   "f": [
-    [
-     "Calciomercato.it",
-     "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve"
-    ]
-   ],
-   "nf": 1,
    "k0": "dub"
   },
   "vergara|napoli": {
