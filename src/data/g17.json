@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T14:21:08+01:00",
+ "aggiornato": "2026-12-28T14:34:55+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12307,22 +12307,23 @@
    "k0": "out"
   },
   "comuzzo|torino": {
-   "k": "ok",
-   "t": "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse...",
+   "k": "dub",
+   "t": "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\"",
    "s": "Toro News",
-   "d": "2026-12-27T16:00+00:00",
+   "d": "2026-12-27T06:00+00:00",
    "f": [
     [
-     "Toro News",
-     "Difesa granata, tra emergenza e mercato: Comuzzo rientra, contatti per Ebosse..."
+     "gazzettaGranata",
+     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
     ],
     [
-     "Firenze Viola",
-     "Dopo l'espulsione di San Siro, Comuzzo pronto a tornare titolare col Torino: ecco come sta il classe"
+     "Toro News",
+     "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\""
     ]
    ],
-   "nf": 2,
-   "k0": "ok"
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "davis|udinese": {
    "k": "out",
@@ -12417,28 +12418,28 @@
    "d": "2026-12-28T13:06+00:00",
    "f": [
     [
-     "Esperia Tv",
+     "Vivicentro",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Tuttosport",
-     "Dimarco, l'esito dell'infortunio preoccupa l'Inter: la situazione verso Lazio e Juve"
-    ],
-    [
-     "Calciomercato.it",
-     "Tegola Dimarco per Chivu: salta il big match scudetto e Juve a rischio | CM"
-    ],
-    [
-     "Europacalcio",
-     "Infortunio Dimarco, è risentimento: la nota dell’Inter"
-    ],
-    [
-     "bet365 - Scommesse sportive online",
-     "Inter, infortunio Dimarco: l’esito degli esami e i tempi di recupero"
-    ],
-    [
-     "vetrina tv",
+     "Nonsolocalcio",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+    ],
+    [
+     "Notizie.it",
+     "Inter, Dimarco ha un risentimento: salta Sassuolo e Lazio"
+    ],
+    [
+     "Goal.com",
+     "Brutte notizie per l’Inter, risentimento all’adduttore per Dimarco: quante partite salta e chi può s"
+    ],
+    [
+     "InfoOggi",
+     "Dimarco, risentimento all'adduttore: l'Inter valuta le condizioni del difensore"
     ]
    ],
    "nf": 5,
@@ -12460,9 +12461,9 @@
   },
   "dovbyk|bologna": {
    "k": "dub",
-   "t": "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-28T12:48+00:00",
+   "t": "Qui Casteldebole – Dovbyk e Orsolini ancora a parte",
+   "s": "Calcio Bologna",
+   "d": "2026-12-28T13:30+00:00",
    "f": [
     [
      "AsRomaLive.it",
@@ -12471,9 +12472,13 @@
     [
      "Corriere dello Sport",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "Calcio Bologna",
+     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   },
   "ferguson|bologna": {
@@ -12634,31 +12639,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12766,16 +12771,20 @@
   },
   "orsolini|bologna": {
    "k": "dub",
-   "t": "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte",
-   "s": "Corriere dello Sport",
-   "d": "2026-12-28T12:48+00:00",
+   "t": "Qui Casteldebole – Dovbyk e Orsolini ancora a parte",
+   "s": "Calcio Bologna",
+   "d": "2026-12-28T13:30+00:00",
    "f": [
     [
      "Corriere dello Sport",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "Calcio Bologna",
+     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "ostigard|genoa": {
@@ -12859,6 +12868,20 @@
    ],
    "nf": 2,
    "k0": "out"
+  },
+  "rrahmani|napoli": {
+   "k": "dub",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T20:00+00:00",
+   "f": [
+    [
+     "Napoli Magazine",
+     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "saelemaekers|milan": {
    "k": "out",
