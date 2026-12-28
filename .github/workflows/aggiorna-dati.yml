@@ -27,7 +27,12 @@ jobs:
       - run: pip install -q beautifulsoup4 cryptography
       - name: Prova lettura notizie (avvisa se il classificatore sbaglia)
         continue-on-error: true
-        run: python robot/test/test_notizie.py && python robot/test/test_squalifiche.py && python robot/test/test_mercato.py && python robot/test/test_statistiche.py && python robot/test/test_fonti.py && python robot/test/test_cognomi.py && python robot/test/test_profili.py && python src/build.py >/dev/null && node robot/test/test_pagina_base.js
+        run: |
+          # tutte le prove partono anche se una fallisce; il passo è rosso se almeno una sbaglia
+          r=0
+          for t in test_notizie test_squalifiche test_mercato test_statistiche test_fonti test_cognomi test_profili; do python robot/test/$t.py || { echo "::warning::$t sbaglia"; r=1; }; done
+          python src/build.py >/dev/null && node robot/test/test_pagina_base.js || { echo "::warning::test_pagina_base sbaglia"; r=1; }
+          exit $r
       - name: Aggiorna
         env:
           MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}

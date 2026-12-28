@@ -537,13 +537,9 @@ const unavWhy=p=>{const f=newsFlag(p);if(f&&f.k==='out')return /squalific|espuls
 const unav=p=>p.stato==='out'||p.stato==='squal'||(newsFlag(p)||{}).k==='out'||!!unavWhy(p)&&p.p<=10;
 /* a rischio: notizie di un acciacco o "in dubbio" per un problema fisico. Va in panchina se c'è un compagno di reparto sano con almeno il 25%. */
 /* stessa etichetta ovunque per lo stato di un mio giocatore */
-const statoTag=p=>unav(p)?`<span class="tag out">${unavWhy(p)==='squalificato'?'SQUALIF.':'INFORT.'}</span>`:risk(p)?'<span class="tag dub">A RISCHIO</span>':voce(p)?'<span class="tag">SOLO VOCE</span>':'';
+const statoTag=p=>unav(p)?`<span class="tag out">${unavWhy(p)==='squalificato'?'SQUALIF.':'INFORT.'}</span>`:risk(p)?'<span class="tag dub">A RISCHIO</span>':'';
 const N_UFF=/\b(giudice sportivo|comunicato (ufficiale|del club|della societa)|bollettino medico|nota ufficiale|(?<!attende l )(?<!attesa per l )(?<!in attesa dell )esito degli esami|esami strumentali hanno evidenziato)\b/;
-/* regola delle fonti di Jordi: una notizia "a rischio" pesa sui consigli solo se la confermano 2 fonti indipendenti o una ufficiale.
-   Con una fonte sola è SOLO VOCE: si vede, ma non sposta la formazione (un titolo capito male non fa danni). */
-const nVer=f=>!!f&&((f.nf||0)>=2||N_UFF.test(nrmN(f.t||''))||(f.f||[]).some(x=>N_UFF.test(nrmN(x[1]||''))));
-const voce=p=>{const f=newsFlag(p);return !unav(p)&&!!f&&f.k==='dub'&&!nVer(f)};
-const risk=p=>!unav(p)&&((newsFlag(p)||{}).k==='dub'&&!voce(p)||p.stato==='dub'&&INJW.test(nrm(p.news)));
+const risk=p=>!unav(p)&&((newsFlag(p)||{}).k==='dub'||p.stato==='dub'&&INJW.test(nrm(p.news)));
 const tier=p=>lowP(p)?2:risk(p)?1:0;
 /* chi è fuori per le notizie non gioca neanche nelle proiezioni (KPI, Live, sfide, analisi) */
 function applyAvail(){for(const p of P){if(p._pr0==null){p._pr0=p.pr;p._ev0=p.ev}const u=unav(p);p.pr=u?0:p._pr0;p.ev=u?0:p._ev0}}
@@ -849,7 +845,7 @@ function static_(){
    /* solo vere notizie, una riga: fuori, a rischio, ballottaggio, mercato (le % di titolarità sono già su figurine e Rosa) */
    const cut=s=>{s=String(s||'');return s.length>90?s.slice(0,88)+'…':s};
    const nline=(p,rm)=>{const f=newsFlag(p);if(unav(p))return (unavWhy(p)==='squalificato'?'Squalificato':unavWhy(p)==='infortunato'?'Infortunato':'Non gioca')+(f?': '+cut(f.t):p.news&&!/^Infortunato\.?$|^Squalificato\.?$/.test(p.news)?': '+cut(String(p.news).replace(/^Infortunato:\s*/,'')):'');
-     if(risk(p)||p.stato==='dub')return 'A rischio: '+cut(f?f.t:String(p.news||'').replace(/^In dubbio:\s*/,''));if(voce(p))return 'Solo voce, da confermare: '+cut(f.t);if(p.stato==='bal')return 'Ballottaggio ('+p.p+'%)';
+     if(risk(p)||p.stato==='dub')return 'A rischio: '+cut(f?f.t:String(p.news||'').replace(/^In dubbio:\s*/,''));if(p.stato==='bal')return 'Ballottaggio ('+p.p+'%)';
      const x=rm[0];return x?(ST[x.stato]||x.stato)+(x.verso&&!['resta','rinnovo'].includes(x.verso)&&x.stato!=='rinnovo'?' → '+x.verso:'')+': '+cut(x.testo):''};
    const NO=[...P].map(p=>({p,rm:RMp(p.id),k:unav(p)?0:p.stato==='dub'||risk(p)?1:p.stato==='bal'?2:RMp(p.id).length?3:5})).filter(o=>o.k<5).sort((a,b)=>a.k-b.k||a.p.p-b.p.p);
    document.getElementById('news').innerHTML=NO.map(({p,rm})=>`<div class="ni">${face(p,'')}<div><b>${esc(p.nome)}</b> ${crest(p.club)}<p>${esc(nline(p,rm))}</p></div></div>`).join('')||'<p class="note">Nessuna novità sui tuoi giocatori.</p>'}

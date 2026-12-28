@@ -7,22 +7,26 @@
  {
   "giocatore": "bastoni|inter",
   "titolo": "Inter il punto sugli infortunati | Bastoni dal 1' in Supercoppa Calhanoglu recuperato",
-  "atteso": "ok"
+  "atteso": "ok",
+  "noto": null
  },
  {
   "giocatore": "berardi|sassuolo",
   "titolo": "Berardi squalificato con l'Inter: D'Aversa punta su Volpato",
-  "atteso": "out"
+  "atteso": "out",
+  "noto": null
  },
  {
   "giocatore": "berardi|sassuolo",
   "titolo": "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter",
-  "atteso": "out"
+  "atteso": "out",
+  "noto": null
  },
  {
   "giocatore": "berardi|sassuolo",
   "titolo": "Giudice Sportivo, Berardi salta l'Inter: squalificato anche Tonelli. Le decisioni per la 17ª giornata",
-  "atteso": "out"
+  "atteso": "out",
+  "noto": null
  },
  {
   "giocatore": "bernardeschi|bologna",
@@ -442,7 +446,8 @@
  {
   "giocatore": "moreira|milan",
   "titolo": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
-  "atteso": null
+  "atteso": null,
+  "noto": "out"
  },
  {
   "giocatore": "neres|napoli",
@@ -522,7 +527,8 @@
  {
   "giocatore": "romano|cagliari",
   "titolo": "Infortunio Gila Romano | Ecco come cambiano i piani del Milan in vista del mercato di gennaio",
-  "atteso": null
+  "atteso": null,
+  "noto": "dub"
  },
  {
   "giocatore": "rrahmani|napoli",
@@ -542,7 +548,8 @@
  {
   "giocatore": "saelemaekers|milan",
   "titolo": "Gila è solo l'ultimo: quanti infortunati in casa Milan da Gabbia a Saelemaekers",
-  "atteso": "dub"
+  "atteso": "dub",
+  "noto": null
  },
  {
   "giocatore": "soule|roma",

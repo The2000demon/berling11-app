@@ -1,13 +1,12 @@
 """Prova del classificatore notizie: titoli veri (18-28/12/2026) con l'etichetta giusta scritta a mano.
 Controlla anche che robot (Python) e pagina (JS, src/template.html) diano lo stesso risultato.
-Uso: python robot/test/test_notizie.py   (esce con errore se gli sbagli superano MAX_ERR o se JS e Python differiscono)"""
+Uso: python robot/test/test_notizie.py   (esce con errore se c'è un errore nuovo, non segnato "noto" in titoli_notizie.json, o se JS e Python differiscono)"""
 import json, os, subprocess, sys
 QUI = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(QUI))
 sys.path.insert(0, os.path.join(ROOT, 'robot'))
 import aggiorna as A  # noqa: E402
 
-MAX_ERR = 6
 T = json.load(open(os.path.join(QUI, 'titoli_notizie.json'), encoding='utf-8'))
 sa = A.seriea_cognomi()
 gioc = []
@@ -16,10 +15,12 @@ for x in T:
         cn, club = x['giocatore'].split('|')
         gioc.append((x['giocatore'], cn, club))
 py = [dict(A.news_assegna(x['titolo'], gioc, sa)).get(x['giocatore']) for x in T]
+# errori già noti ("noto": esito sbagliato di oggi) non bloccano: blocca solo un errore nuovo o un noto che cambia
 err = [(x, r) for x, r in zip(T, py) if r != x['atteso']]
+nuovi = [(x, r) for x, r in err if 'noto' not in x or x['noto'] != r]
 for x, r in err:
-    print('SBAGLIATO %-22s %-5s (giusto %s) | %s' % (x['giocatore'], r, x['atteso'], x['titolo'][:90]))
-print('errori: %d su %d' % (len(err), len(T)))
+    print('%s %-22s %-5s (giusto %s) | %s' % ('SBAGLIATO' if (x, r) in nuovi else 'noto     ', x['giocatore'], r, x['atteso'], x['titolo'][:90]))
+print('errori: %d su %d (nuovi %d)' % (len(err), len(T), len(nuovi)))
 js = subprocess.run(['node', os.path.join(QUI, 'test_notizie.js')], capture_output=True, text=True)
 diff = 0
 if js.returncode == 0:
@@ -37,4 +38,4 @@ pr = {'raimondo|frosinone': {'k': 'out', 'k0': 'out', 'nf': 2, 's': 'a', 'd': or
 o = A.notizie({'giocatori': [{'nome': 'Raimondo', 'club': 'frosinone'}]}, items=[], prima=pr)[0].get('raimondo|frosinone') or {}
 rilettura = o.get('k') == 'dub' and o.get('nf') == 1 and o.get('s') == 'b'
 print('rilettura notizie salvate:', 'ok' if rilettura else 'SBAGLIATA %s' % o)
-sys.exit(1 if len(err) > MAX_ERR or diff or not rilettura else 0)
+sys.exit(1 if nuovi or diff or not rilettura else 0)
