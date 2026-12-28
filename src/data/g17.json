@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T02:35:08+01:00",
+ "aggiornato": "2026-12-28T04:25:33+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12458,18 +12458,37 @@
   },
   "mancini|roma": {
    "k": "dub",
-   "t": "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina",
-   "s": "Fantamagazine",
-   "d": "2026-12-27T17:36+00:00",
+   "t": "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T18:00+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 5,
+   "k0": "dub"
   },
   "mandas|lazio": {
    "k": "dub",
@@ -12524,18 +12543,38 @@
    "k0": "out"
   },
   "molina|roma": {
-   "k": "out",
-   "t": "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina",
-   "s": "Fantamagazine",
-   "d": "2026-12-27T17:36+00:00",
+   "k": "dub",
+   "t": "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T18:00+00:00",
    "f": [
     [
-     "Fantamagazine",
-     "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 1,
-   "k0": "out"
+   "nf": 5,
+   "k0": "dub"
   },
   "moreira|milan": {
    "k": "dub",
