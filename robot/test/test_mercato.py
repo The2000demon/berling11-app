@@ -55,9 +55,12 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
     ('CALCIOMERCATO | Luis Henrique torna di moda per la Roma: contatti mai interrotti', ('Luis Henrique', 'roma', 'trattativa')),
     ("André-Napoli, cosa manca. No a Thorstvedt: l'identikit del secondo obiettivo di Manna", ('Thorstvedt', 'napoli', 'voce')),  # ambiguo: al massimo voce, mai sfumata
 ]
+# omonimi fuori listone già nel Radiomercato salvato (come fa mercato())
+RM0 = json.load(open(os.path.join(ROOT, 'src', 'data', 'g17.json'), encoding='utf-8')).get('radiomercato') or []
+fuori = {A.nrm(str(x.get('chi') or '')).split(' ')[-1] for x in RM0 if x.get('fid') is None and x.get('chi') and ',' not in x['chi']} - {''}
 err = 0
 for t, att in CASI:
-    r = A.mercato_assegna(t, rows, escl)
+    r = A.mercato_assegna(t, rows, escl, fuori)
     got = None if not r else (r[0][1], r[1], r[2])
     ok = (got is None) if att is None else (got is not None and (got[0].startswith(att[0]) or A.nrm(A.surname(got[0])).startswith(A.nrm(att[0]))) and got[1:] == att[1:])
     if not ok:

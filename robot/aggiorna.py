@@ -1021,7 +1021,7 @@ def nome_coerente(titolo, nome, serve_nome=False, cn=None):
     return not serve_nome
 
 
-def mercato_assegna(titolo, rows, escl=()):
+def mercato_assegna(titolo, rows, escl=(), fuori=()):
     """Titolo di una notizia di mercato -> (riga listone, squadra interessata, stato) o None.
     stato: ufficiale, trattativa, voce, sfumata, smentita, rinnovo. Squadra: club italiano (chiave), squadra estera
     (nome), 'estero' o, per i rinnovi, il club del giocatore. Conta solo se il titolo nomina un solo giocatore del
@@ -1081,6 +1081,8 @@ def mercato_assegna(titolo, rows, escl=()):
     mio = inv.get(r[3])
     if not nome_coerente(titolo, r[1], cn=cn):
         return None
+    if cn.split(' ')[-1] in fuori and mio not in club_t | da and not (len(nrm(r[1]).split()) > 1 and ' ' + nrm(r[1]).split()[0] + ' ' in t):
+        return None  # nel Radiomercato c'è un omonimo fuori listone (Balde del Barcellona): serve il nome proprio o il club
     if re.search(r'\s[A-Z][a-z]?\.$', r[1].strip()) and mio not in club_t | da and not nome_coerente(titolo, r[1], serve_nome=True):
         return None  # cognome con omonimi (iniziale nel listone): serve il nome o il suo club nel titolo
     if st == 'rinnovo':
@@ -1256,8 +1258,9 @@ def mercato(d, L, items=None):
     escl = {nrm(a) for a in (d.get('allenatori') or {}).values()}
     gruppi = {}
     cogn_l = {nrm(surname(r[1])).split(' ')[-1] for r in rows}
+    fuori = {nrm(str(x.get('chi') or '')).split(' ')[-1] for x in RM if x.get('fid') is None and x.get('chi') and ',' not in x['chi']} - {''}
     for it in sorted({(x['t'], x['s'], x['d'], x.get('l', '')) for x in items}, key=lambda x: x[2]):
-        res = mercato_assegna(it[0], rows, escl)
+        res = mercato_assegna(it[0], rows, escl, fuori)
         if res:
             r, dest, st = res
             gruppi.setdefault((r[0], dest), []).append((it, r, st))

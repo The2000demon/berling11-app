@@ -10,7 +10,7 @@ import statistiche as S  # noqa: E402
 GIOC = [('Luis Henrique', 'C', 'inter'), ('Valentín Fernández', 'D', 'como'), ('Tiago Gabriel', 'D', 'lecce'),
         ('Juan David Cabal', 'D', 'juventus'), ('Pierre Kalulu Kyatengwa', 'D', 'juventus'), ('David Neres', 'A', 'napoli'),
         ('Donyell Malen', 'A', 'roma'), ('Marcus Thuram', 'A', 'inter'), ('Mateus Fernandes', 'C', 'lazio'), ('Sebastiano Esposito', 'A', 'cagliari'), ('Pio Esposito', 'A', 'inter'),
-        ('Rafael Marín', 'D', 'napoli'), ('Khéphren Thuram-Ulien', 'C', 'juventus'), ('Lorenzo Lucca', 'A', 'napoli'), ('Giovanni Di Lorenzo', 'D', 'napoli')]
+        ('Rafael Marín', 'D', 'napoli'), ('Keïta Baldé', 'A', 'monza'), ('Khéphren Thuram-Ulien', 'C', 'juventus'), ('Lorenzo Lucca', 'A', 'napoli'), ('Giovanni Di Lorenzo', 'D', 'napoli')]
 nomi = [g[0] for g in GIOC]
 CG = S.alias_cognomi(nomi, True, {g[0]: A.CODE[g[2]] for g in GIOC})
 rows = []
@@ -62,6 +62,12 @@ for t, att in CASI:
     r = A.mercato_assegna('Calciomercato: ' + t, rows)
     got = None if not r else (r[0][1], r[1], r[2])
     check(got == att, '%s atteso %s | %s' % (got, att, t))
+
+# omonimo fuori listone già nel Radiomercato (Balde del Barcellona): serve il nome proprio o il club
+r = A.mercato_assegna('Dalla Spagna: il Napoli offre 18 milioni per Balde', rows, (), {'balde'})
+check(r is None, 'Balde del Barcellona dato a Keïta Baldé: %s' % (r and r[0][1]))
+r = A.mercato_assegna('Calciomercato: Keita Balde verso il Torino?', rows, (), {'balde'})
+check(r is not None and r[0][1] == 'Keïta Baldé', 'Keita Balde col nome proprio: %s' % (r and r[0][1]))
 
 # infortuni: gli alias portano alla stessa chiave del giocatore; omonimi e cognomi col trattino decisi da nome e club
 d = {'giocatori': [], 'lega': {}}

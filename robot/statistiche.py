@@ -283,10 +283,17 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
         except Exception as e:
             log('football-data.org marcatori non letti:', e)
         # senza API-Football: rose da football-data.org, con gol/assist/rigori dei marcatori
-        if S.get('p_da') != 'API-Football' and (not S.get('p') or S.get('marc_v') != 3 or time.time() - S.get('t_gioc', 0) > 12 * 3600):
+        if S.get('p_da') != 'API-Football' and (not S.get('p') or S.get('marc_v') != 4 or time.time() - S.get('t_gioc', 0) > 12 * 3600):
             try:
                 R = fonti.fd_rose(fd, stag)
                 rows, prof = [], {}
+                # elenco marcatori "completo" solo se non è pieno e i suoi gol coprono quasi tutti quelli delle partite finite
+                # (autogol a parte): altrimenti chi manca ha gol sconosciuti, non 0 (474 su 498: mancavano Carlos Augusto, Éderson...)
+                tot = sum(sum(int(x) for x in m[4].split('-')) for L in (S.get('partite') or {}).values() for m in L
+                          if m[3] == 'fin' and m[4] and re.match(r'^\d+-\d+$', m[4]))
+                somma = sum(v['gol'] for k, v in marc.items() if isinstance(k, str) and k.startswith('id:'))
+                completo_m = bool(marc) and '_min' not in marc and tot > 0 and somma >= .97 * tot
+                log('marcatori: %d gol in elenco su %d nelle partite finite (%s)' % (somma, tot, 'completo' if completo_m else 'non completo: chi manca ha gol sconosciuti'))
                 for pid, (i_, nome, r, c, eta, *pr) in R.items():
                     if any(pr):
                         prof[str(pid)] = pr  # [nascita, posizione, nazionalità] per il profilo (profili.py)
@@ -296,12 +303,12 @@ def aggiorna(path, log=print, api=None, oggi=None, fd=None, get=None):
                     if mk:
                         rows.append([pid, nome, r, c, mk.get('pres', 0), 0, 0, mk.get('gol', 0), mk.get('ass', 0), 0, 0, 0, mk.get('rig', 0), 0, 0, None, 0, eta])
                     else:  # non tra i marcatori: se l'elenco è completo (non pieno) 0 gol; assist e presenze sconosciuti (None)
-                        z = None if '_min' in marc or not marc else 0
+                        z = 0 if completo_m else None
                         rows.append([pid, nome, r, c, None, 0, 0, z, None, 0, 0, 0, z, 0, 0, None, 0, eta])
                 if rows:
                     S['cols'], S['p'], S['t_gioc'], S['p_da'] = COLS, sorted(rows, key=lambda r: (r[3], 'PDCA'.index(r[2]), r[1])), int(time.time()), 'football-data.org'
                     S['prof'] = prof
-                    S['marc_min'], S['marc_v'] = marc.get('_min'), 3  # marc_v: cambia quando cambia come si leggono i marcatori
+                    S['marc_min'], S['marc_v'] = marc.get('_min'), 4  # marc_v: cambia quando cambia come si leggono i marcatori
             except Exception as e:
                 log('football-data.org rose non lette:', e)
     if marc and S.get('p_da') == 'API-Football':
