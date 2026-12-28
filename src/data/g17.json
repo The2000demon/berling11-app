@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T16:13:13+01:00",
+ "aggiornato": "2026-12-28T16:27:01+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12236,9 +12236,9 @@
   },
   "carlos augusto|inter": {
    "k": "ok",
-   "t": "Carlos Augusto torna ad allenarsi, Romano: \"Attesa la convocazione già contro il Sassuolo\"",
-   "s": "L'Interista",
-   "d": "2026-12-27T16:00+00:00",
+   "t": "Inter-Sassuolo, Carlos Augusto torna dopo l'infortunio. Il piano per il rientro",
+   "s": "Sassuolo News",
+   "d": "2026-12-27T11:28+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -12398,38 +12398,38 @@
    "k0": "dub"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Tegola Inter: Dimarco salta Sassuolo e Lazio",
-   "s": "Radio Sportiva",
-   "d": "2026-12-28T15:00+00:00",
+   "k": "dub",
+   "t": "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce",
+   "s": "notizie-inter.it",
+   "d": "2026-12-28T15:23+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le gerarchie di Chivu"
+     "SetteCalcio",
+     "Inter, infortunio Dimarco: diagnosi e partite a rischio"
     ],
     [
-     "Sassuolo News",
-     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
+     "Tuttocampo",
+     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
+     "Lazionews.eu",
+     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
     ],
     [
-     "Tu Futbolero",
-     "Federico Dimarco, almeno due settimane di stop con l'Inter"
+     "Virgilio",
+     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
     ],
     [
-     "Lazio News 24",
-     "L’Inter perde Dimarco: risentimento all’adduttore della coscia destra, salterà la Lazio"
+     "Goal.com",
+     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
     ],
     [
-     "Radio Sportiva",
-     "Tegola Inter: Dimarco salta Sassuolo e Lazio"
+     "notizie-inter.it",
+     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
     ]
    ],
    "nf": 6,
-   "k0": "out"
+   "k0": "dub"
   },
   "doekhi|lazio": {
    "k": "out",
@@ -12451,9 +12451,9 @@
   },
   "dovbyk|bologna": {
    "k": "dub",
-   "t": "Qui Casteldebole – Dovbyk e Orsolini ancora a parte",
-   "s": "Calcio Bologna",
-   "d": "2026-12-28T13:30+00:00",
+   "t": "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus",
+   "s": "Vu Nere Bologna",
+   "d": "2026-12-28T15:10+00:00",
    "f": [
     [
      "AsRomaLive.it",
@@ -12470,9 +12470,13 @@
     [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "ferguson|bologna": {
@@ -12637,31 +12641,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 5,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12722,31 +12726,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
      "Roma Giallorossa",
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -12785,9 +12789,9 @@
   },
   "orsolini|bologna": {
    "k": "dub",
-   "t": "Qui Casteldebole – Dovbyk e Orsolini ancora a parte",
-   "s": "Calcio Bologna",
-   "d": "2026-12-28T13:30+00:00",
+   "t": "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus",
+   "s": "Vu Nere Bologna",
+   "d": "2026-12-28T15:10+00:00",
    "f": [
     [
      "Corriere dello Sport",
@@ -12800,9 +12804,17 @@
     [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
+    ],
+    [
+     "SOS Fanta",
+     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
+    ],
+    [
+     "Vu Nere Bologna",
+     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
     ]
    ],
-   "nf": 3,
+   "nf": 5,
    "k0": "dub"
   },
   "ostigard|genoa": {
