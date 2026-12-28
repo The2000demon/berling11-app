@@ -847,8 +847,8 @@ const etaDa=n=>{const m=/^(\d{4})-(\d\d)-(\d\d)/.exec(n||'');if(!m)return null;c
 function profilo(fid,nome,club,r,conStat){const P=PROF[profKey(fid,nome,club)];const Q=P||{},lf=fid!=null&&fid!==''?fid:Q.lf;const o=lf!=null?lstRows().find(x=>x.fid==lf):null;
   if(!P&&!conStat)return '';
   const eta=etaDa(Q.nasc)??(o&&o.eta!=null?o.eta:null);
-  const tipo=[Q.pos||(Q.ruoli||[]).join(' / ')||({P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'})[r||(o&&o.r)]||'',Q.piede==='sinistro'?'mancino':Q.piede?'piede '+Q.piede:'',Q.alt?(Q.alt/100).toFixed(2).replace('.',',')+' m':''].filter(Boolean).join(', ');
-  const sub=[eta!=null?eta+' anni':'',Q.naz_wd||''].filter(Boolean).join(' · ');
+  const tipo=(t=>t.charAt(0).toUpperCase()+t.slice(1))([(['Portiere','Difensore','Centrocampista','Attaccante'].includes(Q.pos)&&(Q.ruoli||[]).length?'':Q.pos)||(Q.ruoli||[]).join(' / ')||({P:'Portiere',D:'Difensore',C:'Centrocampista',A:'Attaccante'})[r||(o&&o.r)]||'',Q.piede==='sinistro'?'mancino':Q.piede?'piede '+Q.piede:'',Q.alt?(Q.alt/100).toFixed(2).replace('.',',')+' m':''].filter(Boolean).join(', '));
+  const sub=[eta!=null?eta+' anni':'',Q.naz_it||Q.naz_wd||''].filter(Boolean).join(' · ');
   let h=tipo||sub?`<p class="prt">${tipo?'<b>'+esc(tipo)+'</b>':''}${tipo&&sub?' · ':''}${esc(sub)}</p>`:'';
   if(conStat&&o&&!(STBASE&&o.r==='P')){const C=STBASE?[['gol','gol'],['ass','assist'],['rigt','rigori segnati','rigore segnato']]:[['pv','presenze','presenza'],['mv','rating'],['gol',o.r==='P'?'gol subiti':'gol'],['ass','assist'],['min','minuti','minuto'],['amm','ammonizioni','ammonizione']];
     h+=`<div class="stats">${C.map(([k,l,l1])=>{const v=k==='gol'&&o.r==='P'&&!STBASE?o.gs:o[k];return `<div><b>${v==null||v===''?'—':k==='mv'?fmt(v):v}</b><span>${v===1&&l1?l1:l}</span></div>`}).join('')}</div>`}

@@ -26,6 +26,29 @@ API = 'https://www.wikidata.org/w/api.php'
 UA = 'FantaBussola-robot/1.0 (https://github.com/The2000demon/berling11-app)'
 CALCIATORE = 'Q937857'
 RINNOVA, RIPROVA, MAXL = 30 * 86400, 7 * 86400, 25
+VERSIONE = 2  # alzarla quando cambia cosa si legge: i profili già salvati si rileggono subito
+# nazionalità di football-data (la nazionale per cui gioca) in italiano; se manca vale quella di Wikidata
+NAZ_IT = {'Italy': 'Italia', 'Albania': 'Albania', 'Kosovo': 'Kosovo', 'Argentina': 'Argentina', 'Brazil': 'Brasile',
+          'Uruguay': 'Uruguay', 'Colombia': 'Colombia', 'Chile': 'Cile', 'Paraguay': 'Paraguay', 'Ecuador': 'Ecuador',
+          'Venezuela': 'Venezuela', 'Peru': 'Perù', 'Mexico': 'Messico', 'United States': 'Stati Uniti', 'USA': 'Stati Uniti',
+          'Canada': 'Canada', 'Spain': 'Spagna', 'Portugal': 'Portogallo', 'France': 'Francia', 'Germany': 'Germania',
+          'Netherlands': 'Paesi Bassi', 'Belgium': 'Belgio', 'England': 'Inghilterra', 'Scotland': 'Scozia',
+          'Wales': 'Galles', 'Northern Ireland': 'Irlanda del Nord', 'Republic of Ireland': 'Irlanda', 'Ireland': 'Irlanda',
+          'Switzerland': 'Svizzera', 'Austria': 'Austria', 'Denmark': 'Danimarca', 'Sweden': 'Svezia', 'Norway': 'Norvegia',
+          'Finland': 'Finlandia', 'Iceland': 'Islanda', 'Poland': 'Polonia', 'Czech Republic': 'Repubblica Ceca',
+          'Czechia': 'Repubblica Ceca', 'Slovakia': 'Slovacchia', 'Slovenia': 'Slovenia', 'Croatia': 'Croazia',
+          'Serbia': 'Serbia', 'Bosnia and Herzegovina': 'Bosnia ed Erzegovina', 'Bosnia-Herzegovina': 'Bosnia ed Erzegovina',
+          'Montenegro': 'Montenegro', 'North Macedonia': 'Macedonia del Nord', 'Greece': 'Grecia', 'Turkey': 'Turchia',
+          'Türkiye': 'Turchia', 'Romania': 'Romania', 'Bulgaria': 'Bulgaria', 'Hungary': 'Ungheria', 'Ukraine': 'Ucraina',
+          'Russia': 'Russia', 'Georgia': 'Georgia', 'Armenia': 'Armenia', 'Israel': 'Israele', 'Morocco': 'Marocco',
+          'Algeria': 'Algeria', 'Tunisia': 'Tunisia', 'Egypt': 'Egitto', 'Nigeria': 'Nigeria', 'Ghana': 'Ghana',
+          'Senegal': 'Senegal', 'Ivory Coast': "Costa d'Avorio", "Côte d'Ivoire": "Costa d'Avorio", 'Cameroon': 'Camerun',
+          'Mali': 'Mali', 'Guinea': 'Guinea', 'Gambia': 'Gambia', 'Gabon': 'Gabon', 'Congo DR': 'RD del Congo',
+          'DR Congo': 'RD del Congo', 'Angola': 'Angola', 'Burkina Faso': 'Burkina Faso', 'Cape Verde': 'Capo Verde',
+          'Equatorial Guinea': 'Guinea Equatoriale', 'Japan': 'Giappone', 'Korea Republic': 'Corea del Sud',
+          'South Korea': 'Corea del Sud', 'Australia': 'Australia', 'Uzbekistan': 'Uzbekistan', 'Iran': 'Iran',
+          'Costa Rica': 'Costa Rica', 'Panama': 'Panamá', 'Jamaica': 'Giamaica', 'Luxembourg': 'Lussemburgo',
+          'Lithuania': 'Lituania', 'Latvia': 'Lettonia', 'Estonia': 'Estonia', 'Malta': 'Malta', 'Cyprus': 'Cipro'}
 POS_IT = {'Goalkeeper': 'Portiere', 'Centre-Back': 'Difensore centrale', 'Left-Back': 'Terzino sinistro',
           'Right-Back': 'Terzino destro', 'Defence': 'Difensore', 'Defensive Midfield': 'Mediano',
           'Central Midfield': 'Centrocampista centrale', 'Attacking Midfield': 'Trequartista',
@@ -47,7 +70,8 @@ def cognome(nome):
 
 
 # nome della squadra su Wikidata -> chiave club, a parole intere ("Internazionale Milano" non è il Milan)
-CLUB_WD = {'inter': 'internazionale', 'barcellona': 'barcelona', 'lipsia': 'leipzig', 'siviglia': 'sevilla',
+CLUB_WD = {'inter': 'internazionale', 'barcellona': 'barcelona', 'lipsia': 'leipzig', 'rb lipsia': 'leipzig',
+           'siviglia': 'sevilla',
            'bayern monaco': 'bayern', 'atletico madrid': 'atletico'}
 
 
@@ -179,7 +203,15 @@ def da_wikidata(e, get, lab=None):
                 visti.add(n)
                 P['premi'].append([a, n])
     P['wd'] = e.get('id')
+    for k in ('P8006', 'P552', 'P166'):
+        if _claims(e, k):
+            DIAG.append(k)
+    if pv and not P.get('piede'):  # per capire al giro vero perché il piede non si riconosce
+        DIAG.append('%s piede non riconosciuto: %s' % (e.get('id'), en))
     return P
+
+
+DIAG = []
 
 
 def nome_intero(chi, testo):
@@ -238,10 +270,12 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
             P.update({kk: v for kk, v in zip(('nasc', 'pos', 'naz'), fd) if v})
             if P.get('pos') in POS_IT:
                 P['pos'] = POS_IT[P['pos']]
+            if P.get('naz') in NAZ_IT:
+                P['naz_it'] = NAZ_IT[P['naz']]
         if fid is not None:
             P['lf'] = fid  # riga del listone per le statistiche
         t = P.get('t', 0)
-        if letti < MAXL and adesso - t > (RINNOVA if P.get('wd') else RIPROVA):
+        if letti < MAXL and (P.get('v') != VERSIONE or adesso - t > (RINNOVA if P.get('wd') else RIPROVA)):
             letti += 1
             try:
                 e, lab = cerca(nome, club, P.get('nasc'), get)
@@ -250,7 +284,7 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
                     if P.get('nasc') and W.get('nasc') != P['nasc']:
                         W.pop('nasc', None)
                     P.update(W)
-                P['t'] = int(adesso)
+                P['t'], P['v'] = int(adesso), VERSIONE
             except OSError as ex:  # rete o Wikidata giù (anche risposta non JSON, vedi _get): riprova al prossimo giro
                 log('profilo %s non letto, Wikidata riprova al prossimo giro: %s' % (nome, str(ex)[:120]))
                 letti = MAXL  # niente altri tentativi in questo giro
@@ -260,5 +294,10 @@ def aggiorna(d, Lst, S, log=print, get=_get, adesso=None):
         nuovi[k] = P  # l'età la calcola la pagina dalla data di nascita, così resta giusta senza riscrivere i dati
     d['profili'] = nuovi
     if letti:
-        log('profili letti da Wikidata:', letti)
+        conta = lambda c: sum(1 for P in nuovi.values() if P.get(c))
+        log('profili letti da Wikidata: %d (in tutto con Wikidata %d, piede %d, altezza %d, premi %d)' % (
+            letti, conta('wd'), conta('piede'), conta('alt'), conta('premi')))
+        log('profili, proprietà trovate su Wikidata: %s' % {k: DIAG.count(k) for k in ('P8006', 'P552', 'P166')},
+            '|', '; '.join(x for x in DIAG if ' ' in x)[:600])
+    DIAG.clear()
     return letti
