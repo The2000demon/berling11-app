@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T12:03:14+01:00",
+ "aggiornato": "2026-12-28T12:17:05+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12408,14 +12408,10 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Inter, Dimarco in dubbio per Sassuolo e Lazio: attesa per la risonanza",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T10:45+00:00",
+   "t": "Inter, apprensione per Dimarco: condizioni da valutare in vista di Sassuolo e Lazio",
+   "s": "DirettaFanta",
+   "d": "2026-12-28T11:10+00:00",
    "f": [
-    [
-     "懂球帝",
-     "Serie A: Dimarco, accertamenti lunedì per l'infortunio; Augusto verso il rientro"
-    ],
     [
      "Sassuolo News",
      "Inter-Sassuolo, Chivu in ansia per Dimarco: quando gli esami. Anche Carlos Augusto in dubbio"
@@ -12435,6 +12431,10 @@
     [
      "TUTTOmercatoWEB",
      "Inter, Dimarco in dubbio per Sassuolo e Lazio: attesa per la risonanza"
+    ],
+    [
+     "DirettaFanta",
+     "Inter, apprensione per Dimarco: condizioni da valutare in vista di Sassuolo e Lazio"
     ]
    ],
    "nf": 5,
@@ -12514,22 +12514,26 @@
    "k0": "dub"
   },
   "gila|milan": {
-   "k": "out",
-   "t": "Milan, operazione riuscita per Gila: ai box per almeno 9-10 mesi",
-   "s": "Planetwin365 news",
-   "d": "2026-12-27T19:51+00:00",
+   "k": "dub",
+   "t": "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»",
+   "s": "懂球帝",
+   "d": "2026-12-27T14:59+00:00",
    "f": [
     [
-     "Tuttosport",
-     "Milan su Palma, chieste informazioni all’Udinese: la dirigenza accelera dopo il ko di Gila"
+     "Milan News",
+     "Stramaccioni: \"L'infortunio di Gila è una perdita rilevante e limita le rotazioni difensive. Va rimp"
     ],
     [
-     "Planetwin365 news",
-     "Milan, operazione riuscita per Gila: ai box per almeno 9-10 mesi"
+     "Tribuna.com",
+     "Infortunio Gila, Stramaccioni: \"Prendere difensori a gennaio è durissima, ma è un giocatore va rimpi"
+    ],
+    [
+     "懂球帝",
+     "Serie A: L'esperto di L'Équipe: «Il Milan non deve comprare un difensore dopo l'infortunio di Gila»"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 3,
+   "k0": "dub"
   },
   "goncalves|fiorentina": {
    "k": "dub",
@@ -12633,28 +12637,28 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+    ],
+    [
      "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ]
    ],
    "nf": 4,
