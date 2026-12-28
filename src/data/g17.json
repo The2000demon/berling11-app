@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T18:21:19+01:00",
+ "aggiornato": "2026-12-28T18:35:26+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5337,50 +5337,54 @@
    "d": "2026-12-28T17:16+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
-    ],
-    [
-     "S&H Magazine",
+     "vetrina tv",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "notizie-inter.it",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "SetteCalcio",
+     "Inter, infortunio Dimarco: diagnosi e partite a rischio"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Tuttocampo",
+     "Serie A. Inter, infortunio Dimarco, le ultime sulle sue condizioni"
     ],
     [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+     "Lazionews.eu",
+     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
     ],
     [
-     "Il Sole 24 ORE",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
+     "Virgilio",
+     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
+    ],
+    [
+     "Goal.com",
+     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo",
-   "s": "SOS Fanta",
-   "d": "2026-12-28T14:00+00:00",
+   "k": "dub",
+   "t": "Lazio, allarme Doekhi: possibile stop lungo",
+   "s": "FantaMaster",
+   "d": "2026-12-28T17:29+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Lazio, Taylor c'è per la Fiorentina: Doekhi e Sutalo out"
+     "LaViola.it",
+     "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
     ],
     [
-     "SOS Fanta",
-     "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo"
+     "Bottadiculo",
+     "Lazio, Doekhi in ansia per il soleo: si teme uno stop di almeno un mese"
+    ],
+    [
+     "FantaMaster",
+     "Lazio, allarme Doekhi: possibile stop lungo"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 3,
+   "k0": "dub"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -5407,6 +5411,10 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
    "nf": 5,
@@ -5746,31 +5754,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Rivista LA ROMA",
+     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
     [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+     "Romanews.eu",
+     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 3,
+   "nf": 5,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5845,31 +5853,31 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
-    ],
-    [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
      "Roma Giallorossa",
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ]
    ],
-   "nf": 2,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5931,6 +5939,10 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
    "nf": 5,
@@ -6164,10 +6176,6 @@
    "d": "2026-12-28T16:00+00:00",
    "f": [
     [
-     "Espressione24",
-     "Roma, infortunio di Wesley preoccupa: c’è lesione, salta derby e Juve. Quando torna"
-    ],
-    [
      "TUTTOmercatoWEB",
      "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
     ],
@@ -6186,6 +6194,10 @@
     [
      "AllRoma",
      "Allenamento Roma: Wesley lavora a parte, Pellegrini torna in gruppo"
+    ],
+    [
+     "Pagine Romaniste",
+     "Roma allenamento Trigoria: Pellegrini segna, Wesley a parte"
     ]
    ],
    "nf": 6,
@@ -7539,8 +7551,9 @@
    ],
    "naz_wd": "Bulgaria",
    "wd": "Q52088347",
-   "t": 1798457490,
-   "naz_it": "Bulgaria"
+   "t": 1798479317,
+   "naz_it": "Bulgaria",
+   "v": 2
   },
   "f10001757": {
    "nasc": "1998-01-03",
@@ -7553,29 +7566,50 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28377792",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798479317,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10272065": {
    "nasc": "2007-06-12",
    "pos": "Attaccante",
    "naz": "Spain",
    "lf": 10272065,
-   "naz_it": "Spagna"
+   "naz_it": "Spagna",
+   "naz_wd": "Spagna",
+   "wd": "Q130260178",
+   "t": 1798479317,
+   "v": 2
   },
   "f10144950": {
    "nasc": "2003-02-08",
    "pos": "Difensore",
    "naz": "Italy",
    "naz_it": "Italia",
-   "lf": 10144950
+   "lf": 10144950,
+   "alt": 186,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q110137666",
+   "t": 1798479317,
+   "v": 2
   },
   "f10043285": {
    "nasc": "1999-08-02",
    "pos": "Attaccante",
    "naz": "Greece",
    "naz_it": "Grecia",
-   "lf": 10043285
+   "lf": 10043285,
+   "alt": 186,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Grecia",
+   "wd": "Q55357101",
+   "t": 1798479317,
+   "v": 2
   },
   "f10188644": {
    "nasc": "2002-10-25",
@@ -7597,14 +7631,26 @@
    "pos": "Centrocampista",
    "naz": "Albania",
    "naz_it": "Albania",
-   "lf": 10217676
+   "lf": 10217676,
+   "naz_wd": "Albania",
+   "wd": "Q120491938",
+   "t": 1798479317,
+   "v": 2
   },
   "f10004119": {
    "nasc": "1996-07-13",
    "pos": "Attaccante",
    "naz": "Scotland",
    "naz_it": "Scozia",
-   "lf": 10004119
+   "lf": 10004119,
+   "alt": 175,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Scozia",
+   "wd": "Q18683792",
+   "t": 1798479317,
+   "v": 2
   },
   "f10145309": {
    "nasc": "2000-03-22",
@@ -7617,16 +7663,18 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q110832821",
-   "t": 1798457288,
-   "naz_it": "Italia"
+   "t": 1798479317,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10008354": {
    "nasc": "1995-11-16",
    "pos": "Centrocampista",
    "naz": "Cameroon",
    "lf": 10008354,
-   "t": 1798457490,
-   "naz_it": "Camerun"
+   "t": 1798479317,
+   "naz_it": "Camerun",
+   "v": 2
   },
   "f10128007": {
    "nasc": "2001-04-19",
@@ -7639,15 +7687,18 @@
    ],
    "naz_wd": "Danimarca",
    "wd": "Q70007561",
-   "t": 1798457490,
-   "naz_it": "Danimarca"
+   "t": 1798479317,
+   "naz_it": "Danimarca",
+   "v": 2
   },
   "f10156819": {
    "nasc": "2000-03-15",
    "pos": "Attaccante",
    "naz": "Portugal",
    "naz_it": "Portogallo",
-   "lf": 10156819
+   "lf": 10156819,
+   "t": 1798479317,
+   "v": 2
   },
   "f10188920": {
    "nasc": "2005-08-03",
@@ -7657,15 +7708,20 @@
    "alt": 185,
    "naz_wd": "Serbia",
    "wd": "Q115110251",
-   "t": 1798457490,
-   "naz_it": "Serbia"
+   "t": 1798479317,
+   "naz_it": "Serbia",
+   "v": 2
   },
   "f10192114": {
    "nasc": "2006-06-02",
    "pos": "Attaccante",
    "naz": "Italy",
    "naz_it": "Italia",
-   "lf": 10192114
+   "lf": 10192114,
+   "naz_wd": "Italia",
+   "wd": "Q123176679",
+   "t": 1798479317,
+   "v": 2
   }
  }
 }
