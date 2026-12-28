@@ -15,7 +15,7 @@ si confrontano: i disaccordi finiscono in S['disaccordi'] e nel log; vince la fo
 e un risultato che la fonte principale non ha ancora si usa ma si segnala.
 La classifica non si prende da nessuno: si calcola dai risultati.
 """
-import datetime as dt, json, os, re, urllib.request
+import urllib.error, time, datetime as dt, json, os, re, urllib.request
 from zoneinfo import ZoneInfo
 
 try:
@@ -67,12 +67,37 @@ def fd_chiave():
 class FD:
     BASE = 'https://api.football-data.org/v4'
 
-    def __init__(self, key, get=_get):
-        self.key, self._get, self.n = key, get, 0
+    def __init__(self, key, get=_get, dorme=time.sleep):
+        self.key, self._get, self.n, self.dorme = key, get, 0, dorme
 
     def get(self, path):
+        """Chiave nell'intestazione X-Auth-Token. Rallenta da solo leggendo le intestazioni della risposta
+        (X-Requests-Available-Minute, X-RequestCounter-Reset), come chiede football-data.org; su 429 aspetta e riprova."""
         self.n += 1
-        return self._get(self.BASE + path, {'X-Auth-Token': self.key})
+        if self._get is not _get:  # prove: get finto
+            return self._get(self.BASE + path, {'X-Auth-Token': self.key})
+        req = urllib.request.Request(self.BASE + path, headers={'Accept': 'application/json', 'User-Agent': 'FantaBussola-robot', 'X-Auth-Token': self.key})
+        for tent in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    dati = json.loads(r.read().decode('utf-8'))
+                    self._rallenta(r.headers)
+                    return dati
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or tent == 2:
+                    raise
+                self.dorme(min(65, self._num(e.headers.get('X-RequestCounter-Reset'), 61) + 1))
+
+    @staticmethod
+    def _num(x, base):
+        try:
+            return int(x)
+        except (TypeError, ValueError):
+            return base
+
+    def _rallenta(self, h):
+        if self._num(h.get('X-Requests-Available-Minute'), 9) <= 1:
+            self.dorme(min(65, self._num(h.get('X-RequestCounter-Reset'), 61) + 1))
 
 
 FD_STATO = {'FINISHED': 'fin', 'AWARDED': 'fin', 'IN_PLAY': 'live', 'PAUSED': 'live', 'LIVE': 'live'}
