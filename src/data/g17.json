@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T01:39:40+01:00",
+ "aggiornato": "2026-12-28T02:21:23+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12310,32 +12310,6 @@
    ],
    "nf": 1,
    "k0": "dub"
-  },
-  "esposito|sassuolo": {
-   "k": "ok",
-   "t": "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Verschaeren in panchina\"",
-   "s": "Telenord",
-   "d": "2026-12-26T11:31+00:00",
-   "f": [
-    [
-     "L'Interista",
-     "Una settimana per ritrovare energie: col Sassuolo può tornare titolare Esposito"
-    ],
-    [
-     "Napolissimo.it",
-     "Napoli, Esposito è tornato titolare: 174 minuti e due vittorie"
-    ],
-    [
-     "Telenord",
-     "Sampdoria, D'Angelo: \"Contro il Verona giocheremo a viso aperto. Esposito recuperato, Insigne e Vers"
-    ],
-    [
-     "Sampdoria News 24",
-     "Conferenza stampa D'Angelo: «Abbiamo recuperato Esposito, Verschaeren e Insigne ci saranno in panchi"
-    ]
-   ],
-   "nf": 4,
-   "k0": "ok"
   },
   "ferguson|bologna": {
    "k": "dub",
