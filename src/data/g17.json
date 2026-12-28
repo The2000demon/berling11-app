@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T09:19:05+01:00",
+ "aggiornato": "2026-12-28T09:32:54+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12501,31 +12501,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
     ],
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12675,16 +12675,24 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti",
-   "s": "Fantamagazine",
-   "d": "2026-12-28T07:53+00:00",
+   "t": "Rabiot, unico infortunato del Milan con chance per il Monza",
+   "s": "Tu Futbolero",
+   "d": "2026-12-28T08:26+00:00",
    "f": [
     [
      "Fantamagazine",
      "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
     ]
    ],
-   "nf": 1,
+   "nf": 3,
    "k0": "dub"
   },
   "raimondo|frosinone": {
