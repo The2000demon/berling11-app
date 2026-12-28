@@ -1,5 +1,5 @@
 # Genera app.json (partite + giocatori) per l'app Android da data/gNN.json.
-# Uso: python3 android/make_data.py data/g15.json OUT_DIR
+# Uso: python3 android/make_data.py data/gNN.json OUT_DIR
 import json,sys,time,datetime
 d=json.load(open(sys.argv[1]));L=d.get('lega') or {};mia=L.get('mia','')
 opp=next((x for a in L.get('abbinamenti',[]) if mia in a for x in a if x!=mia),'')

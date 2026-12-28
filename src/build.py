@@ -1,10 +1,10 @@
 """Costruisce la pagina formazione: unisce template + dati giornata + figurine/loghi in un solo HTML.
-Uso: python build.py data/g15.json  ->  dist/formazione-g15.html (e dist/index.html)
+Uso: python build.py data/gNN.json  ->  dist/formazione-gNN.html (e dist/index.html); senza argomento usa la giornata più alta
 """
-import json, os, sys
+import glob, json, os, re, sys
 
 base = os.path.dirname(os.path.abspath(__file__))
-data_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(base, 'data', 'g15.json')
+data_path = sys.argv[1] if len(sys.argv) > 1 else max(glob.glob(os.path.join(base, 'data', 'g[0-9]*.json')), key=lambda f: int(re.sub(r'\D', '', os.path.basename(f))))
 
 def load(p, default):
     try:

@@ -1270,6 +1270,26 @@ def mercato(d, L, items=None):
             if len(c) == 1:
                 x['fid'], x['club'] = c[0][0], inv.get(c[0][3])
                 x.pop('nuovo', None)
+    # stessa voce due volte (es. "Malen" e "Donyell Malen" dopo il cambio di listone): resta la più recente, con le fonti unite
+    tieni = {}
+    for x in sorted(RM, key=lambda x: x.get('iso') or ''):
+        k = (x['fid'] if x.get('fid') is not None else nrm(str(x.get('chi') or '')).split(' ')[-1] + '|' + str(x.get('club')),
+             nrm(str(x.get('verso') or '')))
+        o = tieni.get(k)
+        if o:
+            f = [list(t) for t in dict.fromkeys(tuple(t) for t in (o.get('f') or []) + (x.get('f') or []))]
+            for c in ('fanta', 'testo'):
+                if not x.get(c) and o.get(c):
+                    x[c] = o[c]
+            if f:
+                x['f'] = f
+                res = mercato_stato_certo([tuple(t) for t in f])
+                if res:
+                    x['stato'], x['nf'] = res[0], res[1]
+        tieni[k] = x
+    if len(tieni) < len(RM):
+        log('mercato: unite %d voci doppie' % (len(RM) - len(tieni)))
+        RM[:] = [x for x in RM if any(x is v for v in tieni.values())]
     escl = {nrm(a) for a in (d.get('allenatori') or {}).values()}
     gruppi = {}
     cogn_l = {nrm(surname(r[1])).split(' ')[-1] for r in rows}
