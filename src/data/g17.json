@@ -6221,7 +6221,7 @@
   "probabili_ts": "2026-12-22T22:00+00:00"
  },
  "squadra": "BERLING-11",
- "aggiornato": "2026-12-28T06:17:59+01:00",
+ "aggiornato": "2026-12-28T06:31:46+01:00",
  "fonti": [
   {
    "nome": "Probabili Fantacalcio.it",
@@ -12497,14 +12497,6 @@
    "d": "2026-12-27T18:00+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
-    ],
-    [
      "Gianluca Di Marzio",
      "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
@@ -12519,9 +12511,17 @@
     [
      "Giallorossi.net",
      "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "LaRoma24",
+     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 3,
+   "nf": 2,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -12583,10 +12583,6 @@
    "d": "2026-12-27T18:00+00:00",
    "f": [
     [
-     "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Rivista LA ROMA",
      "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
     ],
@@ -12605,9 +12601,13 @@
     [
      "Roma Giallorossa",
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -12657,20 +12657,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "pellegrini|roma": {
-   "k": "ok",
-   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
-   "s": "Il Messaggero",
-   "d": "2026-12-27T15:43+00:00",
-   "f": [
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
   },
   "pessina|monza": {
    "k": "ok",
@@ -12811,9 +12797,9 @@
   },
   "wesley|roma": {
    "k": "ok",
-   "t": "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Mancini e Molina",
-   "s": "Il Messaggero",
-   "d": "2026-12-27T15:43+00:00",
+   "t": "As Roma, si svuota l'infermeria. Quando rientrano Wesley, Mancini, Pellegrini e Molina",
+   "s": "RomaToday",
+   "d": "2026-12-27T12:11+00:00",
    "f": [
     [
      "RomaToday",
