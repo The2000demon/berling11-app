@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-28T12:31:41+01:00",
+ "aggiornato": "2026-12-28T12:36:26+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4395,9 +4395,9 @@
   },
   "augusto|inter": {
    "k": "ok",
-   "t": "Carlos Augusto torna ad allenarsi, Romano: \"Attesa la convocazione già contro il Sassuolo\"",
-   "s": "L'Interista",
-   "d": "2026-12-27T16:00+00:00",
+   "t": "Carlos Augusto non si ferma nemmeno durante le vacanze: il brasiliano accelera per tornare a disposizione di Chivu! L'indizio social",
+   "s": "Inter News 24",
+   "d": "2026-12-27T17:12+00:00",
    "f": [
     [
      "SOS Fanta",
@@ -4788,9 +4788,9 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Goncalves si ferma per infortunio: i tempi di recupero",
-   "s": "Fantamagazine",
-   "d": "2026-12-27T14:14+00:00",
+   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
+   "s": "LaViola.it",
+   "d": "2026-12-27T16:12+00:00",
    "f": [
     [
      "FantaMaster",
@@ -4864,6 +4864,20 @@
    "k0": "out",
    "dc": 1
   },
+  "jones|inter": {
+   "k": "dub",
+   "t": "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione sul centrocampista",
+   "s": "Inter News 24",
+   "d": "2026-12-27T11:15+00:00",
+   "f": [
+    [
+     "Inter News 24",
+     "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione s"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "kean|como": {
    "k": "out",
    "t": "Como, quando torna Kean dall'infortunio: i nuovi tempi di recupero",
@@ -4930,6 +4944,20 @@
    "nf": 2,
    "k0": "dub"
   },
+  "lucca|napoli": {
+   "k": "dub",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T20:00+00:00",
+   "f": [
+    [
+     "Napoli Magazine",
+     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "mancini|roma": {
    "k": "dub",
    "t": "Gasp ritrova Wesley e Pellegrini. A parte Mancini",
@@ -4937,31 +4965,31 @@
    "d": "2026-12-28T07:35+00:00",
    "f": [
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+    ],
+    [
      "LaRoma24",
-     "Trigoria: Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
-    ],
-    [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "mandas|lazio": {
@@ -5013,9 +5041,9 @@
   },
   "molina|roma": {
    "k": "out",
-   "t": "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina",
-   "s": "Fantamagazine",
-   "d": "2026-12-27T17:36+00:00",
+   "t": "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina tra Venezia e Milan",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-28T06:21+00:00",
    "f": [
     [
      "Fantamagazine",
@@ -5178,6 +5206,20 @@
    "k0": "out",
    "dc": 1
   },
+  "rrahmani|napoli": {
+   "k": "dub",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T20:00+00:00",
+   "f": [
+    [
+     "Napoli Magazine",
+     "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "saelemaekers|milan": {
    "k": "out",
    "t": "VIDEO – Milan, Saelemaekers non si ferma: lavoro a Milanello per tornare a marzo",
@@ -5223,6 +5265,20 @@
     ]
    ],
    "nf": 2,
+   "k0": "dub"
+  },
+  "thuram|juventus": {
+   "k": "dub",
+   "t": "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve",
+   "s": "Calciomercato.it",
+   "d": "2026-12-26T16:26+00:00",
+   "f": [
+    [
+     "Calciomercato.it",
+     "Infortunio Thuram, cambiano i tempi di recupero: colpo di scena Juve"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "varela|monza": {
@@ -5291,6 +5347,38 @@
    ],
    "nf": 3,
    "k0": "dub"
+  },
+  "yildiz|juventus": {
+   "k": "dub",
+   "t": "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve",
+   "s": "Calcio Napoli 1926",
+   "d": "2026-12-27T21:54+00:00",
+   "f": [
+    [
+     "Calcio Napoli 1926",
+     "Yildiz-PSG, c’entra l’infortunio di Kvaratskhelia: il muro della Juve"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
+  "zapata|torino": {
+   "k": "dub",
+   "t": "Torino, Mandragora e Ismajli saltano il Venezia: Zapata in dubbio",
+   "s": "Bottadiculo",
+   "d": "2026-12-28T10:23+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Torino, Zapata punta il Venezia ma resta in dubbio. Out Mandragora e Ismajli"
+    ],
+    [
+     "Bottadiculo",
+     "Torino, Mandragora e Ismajli saltano il Venezia: Zapata in dubbio"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   }
  },
  "ko_prec": {
@@ -5329,7 +5417,9 @@
    "alt": 184,
    "naz_wd": "Portogallo",
    "wd": "Q135395605",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Portogallo",
+   "v": 2
   },
   "n:endrick|": {
    "nasc": "2006-07-21",
@@ -5339,19 +5429,24 @@
    ],
    "naz_wd": "Brasile",
    "wd": "Q110644260",
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "n:andre|": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "n:kostov|": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "n:raum|": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "n:balde|": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "f10265567": {
    "nasc": "2007-03-15",
@@ -5363,7 +5458,9 @@
    ],
    "naz_wd": "Inghilterra",
    "wd": "Q133866377",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Inghilterra",
+   "v": 2
   },
   "f10007571": {
    "nasc": "1997-03-03",
@@ -5376,10 +5473,13 @@
    ],
    "naz_wd": "Brasile",
    "wd": "Q27801691",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Brasile",
+   "v": 2
   },
   "n:nouri|": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "f10032703": {
    "nasc": "1995-06-18",
@@ -5392,7 +5492,9 @@
    ],
    "naz_wd": "Spagna",
    "wd": "Q20719582",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Spagna",
+   "v": 2
   },
   "f10007457": {
    "nasc": "1999-01-19",
@@ -5405,10 +5507,13 @@
    ],
    "naz_wd": "Paesi Bassi",
    "wd": "Q24084301",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Paesi Bassi",
+   "v": 2
   },
   "n:thuram|inter": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "f10003368": {
    "nasc": "1995-04-03",
@@ -5421,7 +5526,9 @@
    ],
    "naz_wd": "Francia",
    "wd": "Q18962",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Francia",
+   "v": 2
   },
   "f10171448": {
    "nasc": "1999-07-07",
@@ -5431,10 +5538,13 @@
    "alt": 181,
    "naz_wd": "Paesi Bassi",
    "wd": "Q108783669",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Paesi Bassi",
+   "v": 2
   },
   "n:aynaoui|roma": {
-   "t": 1798456218
+   "t": 1798457768,
+   "v": 2
   },
   "f10023127": {
    "nasc": "1994-02-24",
@@ -5447,7 +5557,9 @@
    ],
    "naz_wd": "Albania",
    "wd": "Q16147481",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Kosovo",
+   "v": 2
   },
   "f10040305": {
    "nasc": "2000-09-10",
@@ -5460,7 +5572,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q105620383",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10176758": {
    "nasc": "2002-05-19",
@@ -5470,7 +5584,9 @@
    "alt": 191,
    "naz_wd": "Spagna",
    "wd": "Q114222941",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Spagna",
+   "v": 2
   },
   "f10007843": {
    "nasc": "1997-10-04",
@@ -5483,7 +5599,9 @@
    ],
    "naz_wd": "Croazia",
    "wd": "Q17501875",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Croazia",
+   "v": 2
   },
   "f10153990": {
    "nasc": "2003-12-11",
@@ -5496,7 +5614,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q109184766",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10003313": {
    "nasc": "1994-05-28",
@@ -5510,7 +5630,9 @@
    ],
    "naz_wd": "Inghilterra",
    "wd": "Q2025900",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Inghilterra",
+   "v": 2
   },
   "f10115074": {
    "nasc": "2001-12-14",
@@ -5523,7 +5645,9 @@
    ],
    "naz_wd": "Brasile",
    "wd": "Q85782624",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Brasile",
+   "v": 2
   },
   "f10188644": {
    "nasc": "2002-10-25",
@@ -5536,7 +5660,9 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q125925137",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10170891": {
    "nasc": "2004-09-18",
@@ -5549,7 +5675,9 @@
    ],
    "naz_wd": "Argentina",
    "wd": "Q108114747",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Argentina",
+   "v": 2
   },
   "f10278014": {
    "nasc": "2007-06-29",
@@ -5558,7 +5686,9 @@
    "lf": 10278014,
    "naz_wd": "Italia",
    "wd": "Q53450103",
-   "t": 1798456218
+   "t": 1798457768,
+   "naz_it": "Italia",
+   "v": 2
   },
   "f10008990": {
    "nasc": "1999-03-31",
@@ -5571,7 +5701,8 @@
    ],
    "naz_wd": "Kosovo",
    "wd": "Q42303600",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Kosovo"
   },
   "f10041384": {
    "nasc": "2001-09-05",
@@ -5584,7 +5715,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q59914648",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10191705": {
    "nasc": "2003-01-06",
@@ -5594,7 +5726,8 @@
    "alt": 189,
    "naz_wd": "Italia",
    "wd": "Q119292800",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "n:provstgaard|lazio": {
    "t": 1798457185
@@ -5614,7 +5747,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28974273",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "n:rao|": {
    "t": 1798457185
@@ -5630,7 +5764,8 @@
    ],
    "naz_wd": "Grecia",
    "wd": "Q47088449",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Grecia"
   },
   "f10000043": {
    "nasc": "1985-09-09",
@@ -5662,7 +5797,8 @@
     ]
    ],
    "wd": "Q483837",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Croazia"
   },
   "f10275197": {
    "nasc": "2008-04-25",
@@ -5671,7 +5807,8 @@
    "lf": 10275197,
    "naz_wd": "Italia",
    "wd": "Q135528882",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10007565": {
    "nasc": "1999-06-17",
@@ -5684,7 +5821,8 @@
    ],
    "naz_wd": "Paesi Bassi",
    "wd": "Q29441778",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Paesi Bassi"
   },
   "f10002006": {
    "nasc": "1994-04-07",
@@ -5697,7 +5835,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q15964494",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10185011": {
    "nasc": "2002-09-20",
@@ -5710,7 +5849,8 @@
    ],
    "naz_wd": "Francia",
    "wd": "Q114840161",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Francia"
   },
   "f10102591": {
    "nasc": "2001-01-27",
@@ -5723,14 +5863,16 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q63244084",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10179164": {
    "nasc": "2003-09-06",
    "pos": "Difensore",
    "naz": "Brazil",
    "lf": 10179164,
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Brasile"
   },
   "n:athekame|milan": {
    "t": 1798457185
@@ -5746,7 +5888,8 @@
    ],
    "naz_wd": "Danimarca",
    "wd": "Q52158000",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Danimarca"
   },
   "f10024217": {
    "nasc": "1997-06-21",
@@ -5759,7 +5902,8 @@
    ],
    "naz_wd": "Ucraina",
    "wd": "Q20066885",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Ucraina"
   },
   "f10114054": {
    "nasc": "2002-07-02",
@@ -5772,7 +5916,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q62076054",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10179558": {
    "nasc": "2003-01-10",
@@ -5785,14 +5930,16 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q112081015",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10172293": {
    "nasc": "2004-01-01",
    "pos": "Portiere",
    "naz": "Italy",
    "lf": 10172293,
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "n:vitinha|genoa": {
    "t": 1798457185
@@ -5805,7 +5952,8 @@
    "alt": 185,
    "naz_wd": "Italia",
    "wd": "Q107999124",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "f10189227": {
    "nasc": "2004-01-12",
@@ -5818,7 +5966,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q137598926",
-   "t": 1798457185
+   "t": 1798457185,
+   "naz_it": "Italia"
   },
   "n:mota|monza": {
    "nasc": "1998-05-02",
@@ -5841,7 +5990,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q22237703",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10001837": {
    "nasc": "1996-04-17",
@@ -5854,7 +6004,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28973528",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10246518": {
    "nasc": "2006-04-11",
@@ -5863,7 +6014,8 @@
    "lf": 10246518,
    "naz_wd": "Slovenia",
    "wd": "Q136318830",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Serbia"
   },
   "f10081085": {
    "nasc": "2000-02-18",
@@ -5882,7 +6034,8 @@
     ]
    ],
    "wd": "Q56257819",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Marocco"
   },
   "f10007905": {
    "nasc": "1996-12-08",
@@ -5895,7 +6048,8 @@
    ],
    "naz_wd": "Scozia",
    "wd": "Q29624459",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Scozia"
   },
   "f10182192": {
    "nasc": "2004-08-06",
@@ -5908,7 +6062,8 @@
    ],
    "naz_wd": "Portogallo",
    "wd": "Q110616805",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Belgio"
   },
   "f10001852": {
    "nasc": "1999-05-11",
@@ -5921,7 +6076,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q64031831",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10250304": {
    "nasc": "2007-08-14",
@@ -5935,7 +6091,8 @@
    ],
    "naz_wd": "Argentina",
    "wd": "Q123289726",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Argentina"
   },
   "f10102395": {
    "nasc": "2001-05-17",
@@ -5954,7 +6111,8 @@
     ]
    ],
    "wd": "Q64029237",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Francia"
   },
   "f10263662": {
    "nasc": "2006-11-11",
@@ -5967,7 +6125,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q128895710",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "n:yildiz|juventus": {
    "t": 1798457288
@@ -5983,7 +6142,8 @@
    ],
    "naz_wd": "Brasile",
    "wd": "Q38693097",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Brasile"
   },
   "f10001776": {
    "nasc": "1992-09-01",
@@ -5996,7 +6156,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q824938",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10136113": {
    "nasc": "2001-10-11",
@@ -6009,14 +6170,16 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q84247209",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10016474": {
    "nasc": "1998-11-17",
    "pos": "Difensore",
    "naz": "Brazil",
    "lf": 10016474,
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Brasile"
   },
   "f10001757": {
    "nasc": "1998-01-03",
@@ -6029,7 +6192,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28377792",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10001754": {
    "nasc": "1994-02-08",
@@ -6042,7 +6206,8 @@
    ],
    "naz_wd": "Turchia",
    "wd": "Q763465",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Turchia"
   },
   "f10153130": {
    "nasc": "1998-06-24",
@@ -6057,7 +6222,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q108491198",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10117606": {
    "nasc": "2000-12-28",
@@ -6070,7 +6236,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q99836889",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10252872": {
    "nasc": "2008-03-13",
@@ -6080,7 +6247,8 @@
    "alt": 194,
    "naz_wd": "Germania",
    "wd": "Q130385243",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Germania"
   },
   "f10124865": {
    "nasc": "2000-02-20",
@@ -6093,7 +6261,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q69656941",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10145893": {
    "nasc": "2000-05-25",
@@ -6106,7 +6275,8 @@
    ],
    "naz_wd": "Belgio",
    "wd": "Q97724521",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Belgio"
   },
   "f10044033": {
    "nasc": "1999-03-13",
@@ -6119,7 +6289,8 @@
    ],
    "naz_wd": "Norvegia",
    "wd": "Q61721648",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Norvegia"
   },
   "f10145309": {
    "nasc": "2000-03-22",
@@ -6132,7 +6303,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q110832821",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10151933": {
    "nasc": "2003-11-16",
@@ -6142,7 +6314,8 @@
    "alt": 190,
    "naz_wd": "Italia",
    "wd": "Q130545519",
-   "t": 1798457288
+   "t": 1798457288,
+   "naz_it": "Italia"
   },
   "f10188357": {
    "nasc": "2004-05-13",
@@ -6155,14 +6328,16 @@
    ],
    "naz_wd": "Danimarca",
    "wd": "Q114390965",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Danimarca"
   },
   "f10008354": {
    "nasc": "1995-11-16",
    "pos": "Centrocampista",
    "naz": "Cameroon",
    "lf": 10008354,
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Camerun"
   },
   "f10002193": {
    "nasc": "1993-08-03",
@@ -6175,7 +6350,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q6789694",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Italia"
   },
   "f10007873": {
    "nasc": "2001-01-30",
@@ -6188,7 +6364,8 @@
    ],
    "naz_wd": "Inghilterra",
    "wd": "Q59913917",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Inghilterra"
   },
   "f10250948": {
    "nasc": "2007-11-30",
@@ -6201,7 +6378,8 @@
    ],
    "naz_wd": "Francia",
    "wd": "Q131322446",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Francia"
   },
   "f10128007": {
    "nasc": "2001-04-19",
@@ -6214,7 +6392,8 @@
    ],
    "naz_wd": "Danimarca",
    "wd": "Q70007561",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Danimarca"
   },
   "f10003654": {
    "nasc": "1991-06-28",
@@ -6233,14 +6412,16 @@
     ]
    ],
    "wd": "Q357984",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Belgio"
   },
   "f10003040": {
    "nasc": "1998-05-02",
    "pos": "Attaccante",
    "naz": "Portugal",
    "lf": 10003040,
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Portogallo"
   },
   "f10000777": {
    "nasc": "1999-03-11",
@@ -6253,7 +6434,8 @@
    ],
    "naz_wd": "Camerun",
    "wd": "Q30103130",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Camerun"
   },
   "f10246341": {
    "nasc": "2004-12-26",
@@ -6263,7 +6445,8 @@
    "alt": 196,
    "naz_wd": "Portogallo",
    "wd": "Q130453642",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Portogallo"
   },
   "f10180180": {
    "nasc": "2001-04-10",
@@ -6273,7 +6456,8 @@
    "alt": 180,
    "naz_wd": "Spagna",
    "wd": "Q110114075",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Spagna"
   },
   "f10227048": {
    "nasc": "2005-05-08",
@@ -6283,7 +6467,8 @@
    "alt": 171,
    "naz_wd": "Spagna",
    "wd": "Q115806025",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Spagna"
   },
   "f10002046": {
    "nasc": "1993-11-15",
@@ -6297,7 +6482,8 @@
    ],
    "naz_wd": "Argentina",
    "wd": "Q166317",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Argentina"
   },
   "f10192307": {
    "nasc": "2004-07-27",
@@ -6307,7 +6493,8 @@
    "alt": 190,
    "naz_wd": "Italia",
    "wd": "Q106691309",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Italia"
   },
   "f10150669": {
    "nasc": "2002-11-29",
@@ -6320,7 +6507,8 @@
    ],
    "naz_wd": "Inghilterra",
    "wd": "Q99304192",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Stati Uniti"
   },
   "f10002017": {
    "nasc": "1999-03-31",
@@ -6333,7 +6521,8 @@
    ],
    "naz_wd": "Danimarca",
    "wd": "Q26251603",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Danimarca"
   },
   "f10008462": {
    "nasc": "2000-02-07",
@@ -6346,7 +6535,8 @@
    ],
    "naz_wd": "Francia",
    "wd": "Q42907495",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Francia"
   },
   "f10015110": {
    "nasc": "1997-09-11",
@@ -6359,7 +6549,8 @@
    ],
    "naz_wd": "Germania",
    "wd": "Q29427316",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Croazia"
   },
   "f10150791": {
    "nasc": "2002-12-14",
@@ -6372,7 +6563,8 @@
    ],
    "naz_wd": "Portogallo",
    "wd": "Q99617367",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Portogallo"
   },
   "f10188920": {
    "nasc": "2005-08-03",
@@ -6382,7 +6574,8 @@
    "alt": 185,
    "naz_wd": "Serbia",
    "wd": "Q115110251",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Serbia"
   },
   "f10097879": {
    "nasc": "2001-02-12",
@@ -6395,7 +6588,8 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q56810114",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Italia"
   },
   "f10008768": {
    "nasc": "2001-03-17",
@@ -6408,14 +6602,16 @@
    ],
    "naz_wd": "Italia",
    "wd": "Q28051511",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Italia"
   },
   "f10192142": {
    "nasc": "2006-10-22",
    "pos": "Centrocampista",
    "naz": "Italy",
    "lf": 10192142,
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Italia"
   },
   "f10053281": {
    "nasc": "1998-11-17",
@@ -6428,7 +6624,8 @@
    ],
    "naz_wd": "Paesi Bassi",
    "wd": "Q40854589",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Paesi Bassi"
   },
   "f10020842": {
    "nasc": "2000-11-09",
@@ -6441,13 +6638,15 @@
    ],
    "naz_wd": "Bulgaria",
    "wd": "Q52088347",
-   "t": 1798457490
+   "t": 1798457490,
+   "naz_it": "Bulgaria"
   },
   "f10272065": {
    "nasc": "2007-06-12",
    "pos": "Attaccante",
    "naz": "Spain",
-   "lf": 10272065
+   "lf": 10272065,
+   "naz_it": "Spagna"
   }
  }
 }

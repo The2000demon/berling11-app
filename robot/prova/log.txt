@@ -80,15 +80,12 @@ fonti in disaccordo: {'g': '21', 'partita': 'genoa-parma', 'cosa': 'orario', 'va
 fonti in disaccordo: {'g': '21', 'partita': 'frosinone-milan', 'cosa': 'orario', 'valori': {'football-data.org': '2027-01-24T17:00', 'openfootball': '2027-01-24T14:00'}}
 fonti in disaccordo: {'g': '21', 'partita': 'juventus-cagliari', 'cosa': 'orario', 'valori': {'football-data.org': '2027-01-24T19:45', 'openfootball': '2027-01-24T14:00'}}
 fonti in disaccordo: {'g': '21', 'partita': 'monza-lazio', 'cosa': 'orario', 'valori': {'football-data.org': '2027-01-25T19:45', 'openfootball': '2027-01-24T14:00'}}
+marcatori: 482 gol in elenco su 498 nelle partite finite (non completo: chi manca ha gol sconosciuti)
 statistiche: fonti football-data.org + openfootball, 572 giocatori, 0 partite nuove, 82 disaccordi, richieste API-Football 0
-notizie bologna non lette: HTTP Error 429: Too Many Requests
-notizie inter non lette: HTTP Error 429: Too Many Requests
-notizie juventus non lette: HTTP Error 429: Too Many Requests
-notizie napoli non lette: HTTP Error 429: Too Many Requests
-notizie torino non lette: HTTP Error 429: Too Many Requests
-notizie udinese non lette: HTTP Error 429: Too Many Requests
-notizie venezia non lette: HTTP Error 429: Too Many Requests
-notizie: 730 titoli letti, 43 giocatori segnalati
-profili letti da Wikidata: 25
-dati cambiati: True | live cambiato: True | ricostruisco pagina: False
+notizie: 1144 titoli letti, 49 giocatori segnalati
+profili letti da Wikidata: 25 (in tutto con Wikidata 81, piede 1, altezza 77, premi 4)
+profili, proprietà trovate su Wikidata: {'P8006': 0, 'P552': 0, 'P166': 0} | 
+dati cambiati: True | live cambiato: True | ricostruisco pagina: True
+/home/runner/work/berling11-app/berling11-app/src/dist/formazione-g17.html 758246 byte
+app.json 0 giocatori 10 partite, opp 
 manifest firmato, 23 file

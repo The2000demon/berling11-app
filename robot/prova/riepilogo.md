@@ -617,21 +617,21 @@
 - Lion Lauberbach -> Lauberbach|Lion Lauberbach
 
 ## Profili: 101
-- f10252836 {"nasc": "2005-01-30", "pos": "Attaccante", "naz": "Portugal", "lf": 10252836, "alt": 184, "naz_wd": "Portogallo", "wd": "Q135395605", "t": 1798456218}
-- n:endrick| {"nasc": "2006-07-21", "alt": 173, "ruoli": ["attaccante"], "naz_wd": "Brasile", "wd": "Q110644260", "t": 1798456218}
-- n:andre| {"t": 1798456218}
-- n:kostov| {"t": 1798456218}
-- n:raum| {"t": 1798456218}
-- n:balde| {"t": 1798456218}
-- f10265567 {"nasc": "2007-03-15", "pos": "Attaccante", "naz": "England", "lf": 10265567, "ruoli": ["attaccante"], "naz_wd": "Inghilterra", "wd": "Q133866377", "t": 1798456218}
-- f10007571 {"nasc": "1997-03-03", "pos": "Attaccante", "naz": "Brazil", "lf": 10007571, "alt": 175, "ruoli": ["mezzala"], "naz_wd": "Brasile", "wd": "Q27801691", "t": 1798456218}
-- n:nouri| {"t": 1798456218}
-- f10032703 {"nasc": "1995-06-18", "pos": "Difensore", "naz": "Spain", "lf": 10032703, "alt": 184, "ruoli": ["difensore"], "naz_wd": "Spagna", "wd": "Q20719582", "t": 1798456218}
-- f10007457 {"nasc": "1999-01-19", "pos": "Attaccante", "naz": "Netherlands", "lf": 10007457, "alt": 179, "ruoli": ["attaccante"], "naz_wd": "Paesi Bassi", "wd": "Q24084301", "t": 1798456218}
-- n:thuram|inter {"t": 1798456218}
-- f10003368 {"nasc": "1995-04-03", "pos": "Centrocampista", "naz": "France", "lf": 10003368, "alt": 191, "ruoli": ["centrocampista"], "naz_wd": "Francia", "wd": "Q18962", "t": 1798456218}
-- f10171448 {"nasc": "1999-07-07", "pos": "Attaccante", "naz": "Netherlands", "lf": 10171448, "alt": 181, "naz_wd": "Paesi Bassi", "wd": "Q108783669", "t": 1798456218}
-- n:aynaoui|roma {"t": 1798456218}
+- f10252836 {"nasc": "2005-01-30", "pos": "Attaccante", "naz": "Portugal", "lf": 10252836, "alt": 184, "naz_wd": "Portogallo", "wd": "Q135395605", "t": 1798457768, "naz_it": "Portogallo", "v": 2}
+- n:endrick| {"nasc": "2006-07-21", "alt": 173, "ruoli": ["attaccante"], "naz_wd": "Brasile", "wd": "Q110644260", "t": 1798457768, "v": 2}
+- n:andre| {"t": 1798457768, "v": 2}
+- n:kostov| {"t": 1798457768, "v": 2}
+- n:raum| {"t": 1798457768, "v": 2}
+- n:balde| {"t": 1798457768, "v": 2}
+- f10265567 {"nasc": "2007-03-15", "pos": "Attaccante", "naz": "England", "lf": 10265567, "ruoli": ["attaccante"], "naz_wd": "Inghilterra", "wd": "Q133866377", "t": 1798457768, "naz_it": "Inghilterra", "v": 2}
+- f10007571 {"nasc": "1997-03-03", "pos": "Attaccante", "naz": "Brazil", "lf": 10007571, "alt": 175, "ruoli": ["mezzala"], "naz_wd": "Brasile", "wd": "Q27801691", "t": 1798457768, "naz_it": "Brasile", "v": 2}
+- n:nouri| {"t": 1798457768, "v": 2}
+- f10032703 {"nasc": "1995-06-18", "pos": "Difensore", "naz": "Spain", "lf": 10032703, "alt": 184, "ruoli": ["difensore"], "naz_wd": "Spagna", "wd": "Q20719582", "t": 1798457768, "naz_it": "Spagna", "v": 2}
+- f10007457 {"nasc": "1999-01-19", "pos": "Attaccante", "naz": "Netherlands", "lf": 10007457, "alt": 179, "ruoli": ["attaccante"], "naz_wd": "Paesi Bassi", "wd": "Q24084301", "t": 1798457768, "naz_it": "Paesi Bassi", "v": 2}
+- n:thuram|inter {"t": 1798457768, "v": 2}
+- f10003368 {"nasc": "1995-04-03", "pos": "Centrocampista", "naz": "France", "lf": 10003368, "alt": 191, "ruoli": ["centrocampista"], "naz_wd": "Francia", "wd": "Q18962", "t": 1798457768, "naz_it": "Francia", "v": 2}
+- f10171448 {"nasc": "1999-07-07", "pos": "Attaccante", "naz": "Netherlands", "lf": 10171448, "alt": 181, "naz_wd": "Paesi Bassi", "wd": "Q108783669", "t": 1798457768, "naz_it": "Paesi Bassi", "v": 2}
+- n:aynaoui|roma {"t": 1798457768, "v": 2}
 
 ## Radiomercato: 121 voci automatiche, con id del listone: 113
-## Notizie infortuni: 47 giocatori
+## Notizie infortuni: 53 giocatori
