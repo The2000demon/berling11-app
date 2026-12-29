@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T07:26:40+01:00",
+ "aggiornato": "2026-12-29T07:40:37+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5136,31 +5136,31 @@
    "d": "2026-12-29T04:19+00:00",
    "f": [
     [
-     "bet365 - Scommesse sportive online",
-     "Inter, infortunio Dimarco: l’esito degli esami e i tempi di recupero"
+     "notizie-inter.it",
+     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
     ],
     [
-     "Lazionews.eu",
-     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
+     "RadioRoma.it",
+     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
     ],
     [
-     "Il Difforme",
-     "Inter, infortunio Dimarco: salta la Lazio, obiettivo rientro contro la Juve"
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
     ],
     [
-     "Cremonaoggi",
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
+    ],
+    [
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
-    ],
-    [
-     "OglioPoNews",
+     "Spot and Web",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5356,6 +5356,20 @@
    "nf": 3,
    "k0": "dub"
   },
+  "hermoso|roma": {
+   "k": "dub",
+   "t": "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-29T06:00+00:00",
+   "f": [
+    [
+     "IlRomanista.eu",
+     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "hien|atalanta": {
    "k": "dub",
    "t": "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l’infortunio",
@@ -5465,28 +5479,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
    "nf": 5,
@@ -5558,38 +5572,26 @@
    "k0": "out"
   },
   "molina|roma": {
-   "k": "dub",
-   "t": "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte",
-   "s": "Siamo la Roma",
-   "d": "2026-12-28T14:13+00:00",
+   "k": "out",
+   "t": "Roma, verso il Frosinone tra recuperi e gestione: Pellegrini e Wesley tornano, utilizzo part-time per Hermoso. Out Mancini e Molina",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-29T06:03+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
+     "Fantamagazine",
+     "Roma, novità per Wesley e Pellegrini: stop per Mancini e Molina"
     ],
     [
      "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Roma, infermeria al lavoro per il tour de force di gennaio: i tempi di recupero di Mancini e Molina "
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Il Messaggero",
-     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Roma Giallorossa",
+     "Roma, verso il Frosinone tra recuperi e gestione: Pellegrini e Wesley tornano, utilizzo part-time pe"
     ]
    ],
-   "nf": 4,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "moreira|milan": {
    "k": "dub",
@@ -5676,9 +5678,9 @@
   },
   "pellegrini|roma": {
    "k": "ok",
-   "t": "Allenamento Roma: Wesley lavora a parte, Pellegrini torna in gruppo",
-   "s": "AllRoma",
-   "d": "2026-12-28T15:59+00:00",
+   "t": "Roma, verso il Frosinone tra recuperi e gestione: Pellegrini e Wesley tornano, utilizzo part-time per Hermoso. Out Mancini e Molina",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-29T06:03+00:00",
    "f": [
     [
      "Il Messaggero",
@@ -5768,28 +5770,28 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
-    ],
-    [
      "Milan News 24",
      "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
     ],
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ]
    ],
    "nf": 6,
@@ -5920,38 +5922,26 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "dub",
-   "t": "Roma, buone notizie da Trigoria: Pellegrini ritrova il gol in partitella, Wesley lavora a parte",
-   "s": "Pagine Romaniste",
-   "d": "2026-12-28T16:00+00:00",
+   "k": "ok",
+   "t": "Roma, verso il Frosinone tra recuperi e gestione: Pellegrini e Wesley tornano, utilizzo part-time per Hermoso. Out Mancini e Molina",
+   "s": "Roma Giallorossa",
+   "d": "2026-12-29T06:03+00:00",
    "f": [
     [
-     "TUTTOmercatoWEB",
-     "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
+     "RomaToday",
+     "As Roma, si svuota l'infermeria. Quando rientrano Wesley, Mancini, Pellegrini e Molina"
     ],
     [
-     "Voce Giallorossa",
-     "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (F"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, Gasperini ritrova Pellegrini dopo oltre due mesi. Wesley torna a lavorare a parte, gestione pe"
-    ],
-    [
-     "AllRoma",
-     "Allenamento Roma: Wesley lavora a parte, Pellegrini torna in gruppo"
-    ],
-    [
-     "Pagine Romaniste",
-     "Roma, buone notizie da Trigoria: Pellegrini ritrova il gol in partitella, Wesley lavora a parte"
+     "Roma Giallorossa",
+     "Roma, verso il Frosinone tra recuperi e gestione: Pellegrini e Wesley tornano, utilizzo part-time pe"
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 3,
+   "k0": "ok"
   },
   "yildiz|juventus": {
    "k": "ok",
