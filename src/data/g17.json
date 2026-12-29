@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T10:57:21+01:00",
+ "aggiornato": "2026-12-29T11:11:41+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5211,28 +5211,28 @@
    "d": "2026-12-29T09:09+00:00",
    "f": [
     [
-     "StadioSport.it",
-     "Inter, Dimarco salta Sassuolo e Lazio"
-    ],
-    [
-     "GoldBetlive",
-     "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
-    ],
-    [
-     "Tribuna.com",
-     "❌Stop Dimarco e altre 3 notizie TOP sull'Inter che potresti esserti perso"
-    ],
-    [
-     "Sassuolo News",
-     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
-    ],
-    [
-     "Pazzi di Fanta",
-     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
-    ],
-    [
      "Tuttosport",
      "Dimarco ko, le condizioni verso la Juve. Chivu intanto ritrova l'amuleto Inter"
+    ],
+    [
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
+    ],
+    [
+     "Passione Inter",
+     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
+    ],
+    [
+     "Tutto Juve",
+     "Inter, tegola Dimarco: salta Sassuolo e Lazio, in dubbio per la Juventus"
     ]
    ],
    "nf": 6,
@@ -5432,18 +5432,10 @@
   },
   "hermoso|roma": {
    "k": "dub",
-   "t": "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait",
-   "s": "Tu Futbolero",
-   "d": "2026-12-29T07:47+00:00",
+   "t": "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio",
+   "s": "RadioRoma.it",
+   "d": "2026-12-29T10:04+00:00",
    "f": [
-    [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
-     "TuttoASRoma.it",
-     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
-    ],
     [
      "Howl.Link",
      "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
@@ -5459,6 +5451,14 @@
     [
      "Forzaroma.info",
      "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
+    ],
+    [
+     "IlRomanista.eu",
+     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
     ]
    ],
    "nf": 5,
@@ -5664,6 +5664,10 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
+    ],
+    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5676,19 +5680,15 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5796,20 +5796,6 @@
    "nf": 3,
    "k0": "ok"
   },
-  "pessina|monza": {
-   "k": "ok",
-   "t": "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa",
-   "s": "Monza-News",
-   "d": "2026-12-27T12:57+00:00",
-   "f": [
-    [
-     "Monza-News",
-     "Monza, il 2026 in pillole - parte seconda: ecco Jurić, riecco Pessina, ma Varela è la sorpresa"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
-  },
   "pierotti|lecce": {
    "k": "dub",
    "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
@@ -5864,18 +5850,6 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
-     "Fantamagazine",
-     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot, unico infortunato del Milan con chance per il Monza"
     ],
@@ -5886,6 +5860,18 @@
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ]
    ],
    "nf": 6,
@@ -5893,9 +5879,9 @@
   },
   "raspadori|atalanta": {
    "k": "ok",
-   "t": "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri",
-   "s": "Tutto Atalanta",
-   "d": "2026-12-29T06:15+00:00",
+   "t": "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese",
+   "s": "Mondo Udinese",
+   "d": "2026-12-29T09:28+00:00",
    "f": [
     [
      "Tu Futbolero",
@@ -5912,9 +5898,13 @@
     [
      "Tutto Atalanta",
      "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
+    ],
+    [
+     "Mondo Udinese",
+     "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "ok"
   },
   "rrahmani|napoli": {
