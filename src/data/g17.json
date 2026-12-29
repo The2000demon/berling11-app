@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T17:47:41+01:00",
+ "aggiornato": "2026-12-29T18:01:38+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5343,38 +5343,6 @@
    "nf": 1,
    "k0": "dub"
   },
-  "augusto|inter": {
-   "k": "dub",
-   "t": "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto",
-   "s": "FC Inter 1908",
-   "d": "2026-12-29T16:12+00:00",
-   "f": [
-    [
-     "FC Inter 1908",
-     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
-  "baturina|como": {
-   "k": "dub",
-   "t": "Como, incognita Baturina: cosa trapela tra l'infortunio e l'interesse dall'estero",
-   "s": "Gonfia la Rete",
-   "d": "2026-12-29T11:45+00:00",
-   "f": [
-    [
-     "Gonfia la Rete",
-     "Como, incognita Baturina: cosa trapela tra l'infortunio e l'interesse dall'estero"
-    ],
-    [
-     "FantaMaster",
-     "Como, cessione Baturina: allarme fantacalcio, i dettagli"
-    ]
-   ],
-   "nf": 2,
-   "k0": "dub"
-  },
   "berisha|lecce": {
    "k": "dub",
    "t": "Allenamento mattutino, Berisha prosegue il lavoro a parte",
@@ -5498,9 +5466,9 @@
   },
   "davis|udinese": {
    "k": "out",
-   "t": "Davis si ferma per lesione muscolare: i tempi di recupero",
-   "s": "Fantamagazine",
-   "d": "2026-12-29T10:32+00:00",
+   "t": "Udinese, Davis salta l'Atalanta: anche Zanoli resta in dubbio per la ripresa",
+   "s": "Atalanta Oggi",
+   "d": "2026-12-28T11:02+00:00",
    "f": [
     [
      "Gonfia la Rete",
@@ -5567,60 +5535,49 @@
    "k0": "ok"
   },
   "dimarco|inter": {
-   "k": "dub",
-   "t": "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto",
-   "s": "FC Inter 1908",
-   "d": "2026-12-29T16:12+00:00",
+   "k": "out",
+   "t": "Inter, esami Dimarco: salta Sassuolo e Lazio, obiettivo Juventus",
+   "s": "Notizie Inter",
+   "d": "2026-12-29T10:42+00:00",
    "f": [
     [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "StadioSport.it",
+     "Inter, Dimarco salta Sassuolo e Lazio"
     ],
     [
-     "OglioPoNews",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
+     "Tutto Juve",
+     "Inter, tegola Dimarco: salta Sassuolo e Lazio, in dubbio per la Juventus"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, le condizioni verso la Juve. Chivu intanto ritrova l'amuleto Inter"
     ],
     [
      "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
-    ],
-    [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
-    ],
-    [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "Inter, esami Dimarco: salta Sassuolo e Lazio, obiettivo Juventus"
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 4,
+   "k0": "out"
   },
   "doekhi|lazio": {
    "k": "dub",
-   "t": "Lazio, allarme Doekhi: possibile stop lungo",
-   "s": "FantaMaster",
-   "d": "2026-12-28T21:28+00:00",
+   "t": "Doekhi, allarme al Lazio: possibile stop lungo per il difensore",
+   "s": "Tu Futbolero",
+   "d": "2026-12-28T17:44+00:00",
    "f": [
     [
-     "LaViola.it",
-     "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
-    ],
-    [
-     "Bottadiculo",
-     "Lazio, Doekhi in ansia per il soleo: si teme uno stop di almeno un mese"
-    ],
-    [
-     "FantaMaster",
-     "Lazio, allarme Doekhi: possibile stop lungo"
+     "Tu Futbolero",
+     "Doekhi, allarme al Lazio: possibile stop lungo per il difensore"
     ]
    ],
-   "nf": 3,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -5628,10 +5585,6 @@
    "s": "Tutto Juve",
    "d": "2026-12-29T14:00+00:00",
    "f": [
-    [
-     "Calcio Bologna",
-     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
-    ],
     [
      "Tutto Juve",
      "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
@@ -5651,9 +5604,13 @@
     [
      "SetteCalcio",
      "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
+    ],
+    [
+     "Corriere dello Sport",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "estupinan|milan": {
@@ -5949,34 +5906,6 @@
    "k0": "out",
    "dc": 1
   },
-  "massolin|cagliari": {
-   "k": "ok",
-   "t": "Massolin, addio al Cagliari: rientra all’Inter, il Modena ci pensa",
-   "s": "notizie-inter.it",
-   "d": "2026-12-29T15:39+00:00",
-   "f": [
-    [
-     "notizie-inter.it",
-     "Massolin, addio al Cagliari: rientra all’Inter, il Modena ci pensa"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
-  },
-  "mastantuono|fiorentina": {
-   "k": "dub",
-   "t": "Fiorentina, Mastantuono torna al Viola Park ma lavora a parte: futuro ancora in bilico",
-   "s": "Firenze e dintorni",
-   "d": "2026-12-28T06:37+00:00",
-   "f": [
-    [
-     "Firenze e dintorni",
-     "Fiorentina, Mastantuono torna al Viola Park ma lavora a parte: futuro ancora in bilico"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "mckennie|juventus": {
    "k": "dub",
    "t": "Juventus | Riecco Yildiz, out McKennie e novità Thuram: le ultime dall'allenamento",
@@ -6055,18 +5984,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
-    ],
-    [
-     "Corriere dello Sport",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ],
@@ -6077,6 +5994,18 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "SOS Fanta",
+     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "DirettaFanta",
+     "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
     ]
    ],
    "nf": 6,
@@ -6141,28 +6070,6 @@
    "nf": 1,
    "k0": "dub"
   },
-  "pongracic|fiorentina": {
-   "k": "ok",
-   "t": "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-27T16:53+00:00",
-   "f": [
-    [
-     "Tu Futbolero",
-     "Marin Pongracic torna in gruppo alla Fiorentina dopo quasi due mesi"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi"
-    ],
-    [
-     "Firenze Viola",
-     "Fiorentina, riecco Pongracic. Il Corriere dello Sport: \"Vanoli ora può valutare la difesa a tre\""
-    ]
-   ],
-   "nf": 3,
-   "k0": "ok"
-  },
   "provstgaard|lazio": {
    "k": "out",
    "t": "Lazio, Zaccagni e Provstgaard a rischio squalifica: l’Inter è nel mirino",
@@ -6206,10 +6113,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
-    ],
-    [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
     ],
@@ -6228,6 +6131,10 @@
     [
      "Blasting News",
      "Atalanta, Raspadori recuperato per la trasferta di Udine"
+    ],
+    [
+     "Tu Futbolero",
+     "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
     ]
    ],
    "nf": 5,
@@ -6315,9 +6222,9 @@
   },
   "taylor|lazio": {
    "k": "dub",
-   "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
-   "s": "Lazionews.eu",
-   "d": "2026-12-28T08:00+00:00",
+   "t": "Infortunio Taylor: c'è già il verdetto per Fiorentina-Lazio, aggiornamenti Sutalo e Doekhi",
+   "s": "Football Addict",
+   "d": "2026-12-27T21:47+00:00",
    "f": [
     [
      "Lazionews.eu",
@@ -6333,6 +6240,20 @@
     ]
    ],
    "nf": 2,
+   "k0": "dub"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "Retesport",
+   "d": "2026-12-29T04:16+00:00",
+   "f": [
+    [
+     "Retesport",
+     "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "vergara|napoli": {
@@ -6389,9 +6310,9 @@
   },
   "yildiz|juventus": {
    "k": "ok",
-   "t": "Juventus alla Continassa, Yildiz recuperato e in gruppo verso Bologna",
-   "s": "Blasting News",
-   "d": "2026-12-28T19:08+00:00",
+   "t": "Juventus, Yildiz torna in gruppo verso il Bologna: sul PSG nessuna offerta",
+   "s": "Bottadiculo",
+   "d": "2026-12-28T20:28+00:00",
    "f": [
     [
      "Blasting News",
