@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T17:19:44+01:00",
+ "aggiornato": "2026-12-29T17:33:41+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5343,6 +5343,20 @@
    "nf": 1,
    "k0": "dub"
   },
+  "augusto|inter": {
+   "k": "dub",
+   "t": "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto",
+   "s": "FC Inter 1908",
+   "d": "2026-12-29T16:12+00:00",
+   "f": [
+    [
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "baturina|como": {
    "k": "dub",
    "t": "Como, incognita Baturina: cosa trapela tra l'infortunio e l'interesse dall'estero",
@@ -5551,36 +5565,36 @@
   },
   "dimarco|inter": {
    "k": "dub",
-   "t": "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo",
-   "s": "Sisal",
-   "d": "2026-12-29T14:01+00:00",
+   "t": "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto",
+   "s": "FC Inter 1908",
+   "d": "2026-12-29T16:12+00:00",
    "f": [
     [
-     "Cremonaoggi",
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+    ],
+    [
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
+    ],
+    [
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
-    ],
-    [
-     "OglioPoNews",
+     "Spot and Web",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ],
     [
-     "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5612,10 +5626,6 @@
    "d": "2026-12-29T14:00+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
-    ],
-    [
      "Corriere dello Sport",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ],
@@ -5634,9 +5644,13 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "estupinan|milan": {
@@ -6038,18 +6052,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
-    ],
-    [
-     "Calcio Bologna",
-     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
-    ],
-    [
-     "Vu Nere Bologna",
-     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
-    ],
-    [
      "SOS Fanta",
      "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
     ],
@@ -6060,9 +6062,21 @@
     [
      "DirettaFanta",
      "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
+    ],
+    [
+     "SetteCalcio",
+     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
+    ],
+    [
+     "Corriere dello Sport",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "Tutto Juve",
+     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -6189,10 +6203,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Blasting News",
-     "Atalanta, Raspadori recuperato per la trasferta di Udine"
-    ],
-    [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
     ],
@@ -6211,6 +6221,10 @@
     [
      "Mondo Udinese",
      "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
+    ],
+    [
+     "Adnkronos",
+     "Atalanta, recuperato Raspadori per Udine"
     ]
    ],
    "nf": 6,
