@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T17:05:29+01:00",
+ "aggiornato": "2026-12-29T17:19:44+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5361,40 +5361,6 @@
    "nf": 2,
    "k0": "dub"
   },
-  "berardi|sassuolo": {
-   "k": "out",
-   "t": "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter",
-   "s": "FC Inter 1908",
-   "d": "2026-12-22T16:13+00:00",
-   "f": [
-    [
-     "Virgilio",
-     "Giudice Sportivo Serie A: Berardi salta l'Inter, la squalifica a Oulai, che stangata al Lecce"
-    ],
-    [
-     "365Scores",
-     "Giudice sportivo, Berardi salta l'Inter. Fermi anche Oulai e Juan Jesus"
-    ],
-    [
-     "Sassuolo News",
-     "Giudice Sportivo, Berardi salta l'Inter: squalificato anche Tonelli. Le decisioni per la 17ª giornat"
-    ],
-    [
-     "FC Inter 1908",
-     "Giudice Sportivo - Turno di stop per Berardi: salterà la gara contro l'Inter"
-    ],
-    [
-     "懂球帝",
-     "Berardi squalificato, salterà Sassuolo-Inter: tre stop e Lecce multato di 10000 euro"
-    ],
-    [
-     "懂球帝",
-     "Serie A, Oulai, Berardi e Juan Jesus squalificati: a Juan Jesus anche 1500 euro di multa"
-    ]
-   ],
-   "nf": 5,
-   "k0": "out"
-  },
   "berisha|lecce": {
    "k": "dub",
    "t": "Allenamento mattutino, Berisha prosegue il lavoro a parte",
@@ -5590,31 +5556,31 @@
    "d": "2026-12-29T14:01+00:00",
    "f": [
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
-    ],
-    [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
-    ],
-    [
-     "Il Sole 24 ORE",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
-    ],
-    [
-     "Cremaoggi",
+     "Cremonaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Spot and Web",
+     "Goal.com",
+     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+    ],
+    [
+     "OglioPoNews",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Sisal",
-     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
+     "RadioRoma.it",
+     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+    ],
+    [
+     "Notizie Inter",
+     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5646,10 +5612,6 @@
    "d": "2026-12-29T14:00+00:00",
    "f": [
     [
-     "Eventi e News",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
      "SetteCalcio",
      "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
     ],
@@ -5668,9 +5630,13 @@
     [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "estupinan|milan": {
@@ -5781,61 +5747,23 @@
    "nf": 4,
    "k0": "out"
   },
-  "goncalves|fiorentina": {
-   "k": "dub",
-   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
-   "s": "LaViola.it",
-   "d": "2026-12-27T16:12+00:00",
-   "f": [
-    [
-     "FantaMaster",
-     "Infortunio Goncalves: svelata la data del possibile ritorno in campo"
-    ],
-    [
-     "Fantamagazine",
-     "Goncalves si ferma per infortunio: i tempi di recupero"
-    ],
-    [
-     "LaViola.it",
-     "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park"
-    ]
-   ],
-   "nf": 3,
-   "k0": "dub"
-  },
   "hermoso|roma": {
-   "k": "dub",
-   "t": "Roma, Wesley ancora in gruppo. Hermoso si allena a parte",
-   "s": "Alfredo Pedullà",
-   "d": "2026-12-29T16:00+00:00",
+   "k": "out",
+   "t": "Verso Roma-Frosinone, Hermoso out a Trigoria. Parzialmente in gruppo Wesley, Mancini spera",
+   "s": "Siamo la Roma",
+   "d": "2026-12-29T15:59+00:00",
    "f": [
     [
-     "TuttoASRoma.it",
-     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
+     "Pagine Romaniste",
+     "Wesley recupero Roma: parziale in gruppo, Hermoso out"
     ],
     [
-     "Howl.Link",
-     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
-    ],
-    [
-     "Tu Futbolero",
-     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
-    ],
-    [
-     "RadioRoma.it",
-     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
-    ],
-    [
-     "SoloLaRoma",
-     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
-    ],
-    [
-     "Alfredo Pedullà",
-     "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
+     "Siamo la Roma",
+     "Verso Roma-Frosinone, Hermoso out a Trigoria. Parzialmente in gruppo Wesley, Mancini spera"
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "hien|atalanta": {
    "k": "dub",
@@ -6110,18 +6038,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
-    ],
-    [
-     "Corriere dello Sport",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ],
@@ -6132,6 +6048,18 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "SOS Fanta",
+     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "DirettaFanta",
+     "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
     ]
    ],
    "nf": 6,
@@ -6237,38 +6165,22 @@
    "k0": "out"
   },
   "rabiot|milan": {
-   "k": "dub",
-   "t": "Monza-Milan, Rabiot ancora in dubbio ma Amorim non vuole rischiare",
-   "s": "Milanisti Channel",
-   "d": "2026-12-29T15:17+00:00",
+   "k": "out",
+   "t": "Milan senza Rabiot alla ripresa: francese ancora a parte, salta Monza ma può rientrare con la Fiorentina",
+   "s": "Goal.com",
+   "d": "2026-12-29T16:09+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+     "Tutto Napoli",
+     "Milan, brutte notizie per Amorim: Rabiot ancora ai box, ecco quando torna"
     ],
     [
-     "TUTTOmercatoWEB",
-     "Milan, Rabiot ancora a parte. La gestione del suo rientro in vista del Monza"
-    ],
-    [
-     "MilanPress.it",
-     "MP – Milan, oggi Rabiot si è allenato a parte. La sua presenza contro il Monza…"
-    ],
-    [
-     "Milanisti Channel",
-     "Le ultime da Milanello: Rabiot ancora a parte, obiettivo in campo con la Fiorentina (VIDEO)"
-    ],
-    [
-     "Blasting News",
-     "Milan, Rabiot si allena a parte: la decisione per la trasferta di Monza"
-    ],
-    [
-     "Tu Futbolero",
-     "Adrien Rabiot in dubbio per Monza-Milan: problema muscolare"
+     "Goal.com",
+     "Milan senza Rabiot alla ripresa: francese ancora a parte, salta Monza ma può rientrare con la Fioren"
     ]
    ],
-   "nf": 6,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "raspadori|atalanta": {
    "k": "ok",
@@ -6276,10 +6188,6 @@
    "s": "Atalanta Oggi",
    "d": "2026-12-29T11:18+00:00",
    "f": [
-    [
-     "Adnkronos",
-     "Atalanta, recuperato Raspadori per Udine"
-    ],
     [
      "Blasting News",
      "Atalanta, Raspadori recuperato per la trasferta di Udine"
@@ -6299,9 +6207,13 @@
     [
      "Tutto Atalanta",
      "Raspadori torna in gruppo: l'Atalanta riparte verso Udine"
+    ],
+    [
+     "Mondo Udinese",
+     "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "ok"
   },
   "rodriguez|como": {
