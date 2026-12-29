@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T15:12:34+01:00",
+ "aggiornato": "2026-12-29T15:26:23+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5195,9 +5195,9 @@
   },
   "berisha|lecce": {
    "k": "dub",
-   "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-28T17:30+00:00",
+   "t": "Allenamento mattutino, Berisha prosegue il lavoro a parte",
+   "s": "Calcio Lecce",
+   "d": "2026-12-29T14:17+00:00",
    "f": [
     [
      "SoloLecce",
@@ -5206,9 +5206,13 @@
     [
      "TUTTOmercatoWEB",
      "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ],
+    [
+     "Calcio Lecce",
+     "Allenamento mattutino, Berisha prosegue il lavoro a parte"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   },
   "britschgi|parma": {
@@ -5283,10 +5287,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
-    ],
-    [
      "FantaMaster",
      "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all’asta di riparazione"
     ],
@@ -5305,6 +5305,10 @@
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Atalanta, Carnesecchi ancora a parte: resta in dubbio per Udine. Raspadori è recuperato"
     ]
    ],
    "nf": 4,
@@ -5412,59 +5416,59 @@
   },
   "dimarco|inter": {
    "k": "out",
-   "t": "Inter-Sassuolo, Dimarco ko per infortunio. Chivu spera nel rientro di Carlos Augusto",
-   "s": "Sassuolo News",
-   "d": "2026-12-29T11:59+00:00",
+   "t": "Inter, quando torna Dimarco dall’infortunio: i nuovi tempi di recupero",
+   "s": "FantaMaster",
+   "d": "2026-12-29T12:30+00:00",
    "f": [
     [
-     "Sassuolo News",
-     "Inter-Sassuolo, Dimarco ko per infortunio. Chivu spera nel rientro di Carlos Augusto"
-    ],
-    [
-     "Sassuolo News",
-     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
-    ],
-    [
-     "Tu Futbolero",
-     "Federico Dimarco, almeno due settimane di stop con l'Inter"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
-    ],
-    [
-     "Tutto Juve",
-     "Inter, tegola Dimarco: salta Sassuolo e Lazio, in dubbio per la Juventus"
-    ],
-    [
-     "notizie-inter.it",
-     "Inter, esami Dimarco: salta Sassuolo e Lazio, obiettivo Juventus"
-    ]
-   ],
-   "nf": 5,
-   "k0": "out"
-  },
-  "doekhi|lazio": {
-   "k": "out",
-   "t": "Doekhi, allarme al Lazio: possibile stop lungo per il difensore",
-   "s": "Tu Futbolero",
-   "d": "2026-12-28T17:44+00:00",
-   "f": [
-    [
-     "Tu Futbolero",
-     "Lazio, Taylor c'è per la Fiorentina: Doekhi e Sutalo out"
+     "Passione Inter",
+     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
     ],
     [
      "SOS Fanta",
-     "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo"
+     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
     ],
     [
-     "Tu Futbolero",
-     "Doekhi, allarme al Lazio: possibile stop lungo per il difensore"
+     "StadioSport.it",
+     "Inter, Dimarco salta Sassuolo e Lazio"
+    ],
+    [
+     "Tuttosport",
+     "Dimarco ko, le condizioni verso la Juve. Chivu intanto ritrova l'amuleto Inter"
+    ],
+    [
+     "FC Inter News",
+     "VIDEO - APPIANO NEWS: DIMARCO stop, CHIVU monco a SINISTRA"
+    ],
+    [
+     "FantaMaster",
+     "Inter, quando torna Dimarco dall’infortunio: i nuovi tempi di recupero"
     ]
    ],
-   "nf": 2,
+   "nf": 6,
    "k0": "out"
+  },
+  "doekhi|lazio": {
+   "k": "dub",
+   "t": "Lazio, allarme Doekhi: possibile stop lungo",
+   "s": "FantaMaster",
+   "d": "2026-12-28T21:28+00:00",
+   "f": [
+    [
+     "LaViola.it",
+     "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
+    ],
+    [
+     "Bottadiculo",
+     "Lazio, Doekhi in ansia per il soleo: si teme uno stop di almeno un mese"
+    ],
+    [
+     "FantaMaster",
+     "Lazio, allarme Doekhi: possibile stop lungo"
+    ]
+   ],
+   "nf": 3,
+   "k0": "dub"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -5472,10 +5476,6 @@
    "s": "Tutto Juve",
    "d": "2026-12-29T14:00+00:00",
    "f": [
-    [
-     "Vu Nere Bologna",
-     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
-    ],
     [
      "Eventi e News",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
@@ -5495,6 +5495,10 @@
     [
      "Tutto Juve",
      "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ]
    ],
    "nf": 5,
@@ -5534,30 +5538,12 @@
    "nf": 3,
    "k0": "dub"
   },
-  "fabbian|parma": {
-   "k": "ok",
-   "t": "Gilardino ritrova anche Fabbian: squalifica scontata, il numero 80 porta alternative",
-   "s": "Parma Live",
-   "d": "2026-12-27T14:39+00:00",
-   "f": [
-    [
-     "Parma Live",
-     "Gilardino ritrova anche Fabbian: squalifica scontata, il numero 80 porta alternative"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
-  },
   "ferguson|bologna": {
    "k": "dub",
    "t": "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 giocatori a parte",
    "s": "Tutto Juve",
    "d": "2026-12-29T14:00+00:00",
    "f": [
-    [
-     "Napoli Magazine",
-     "TMW - Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter"
-    ],
     [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
@@ -5571,12 +5557,16 @@
      "Cataldi, il Bologna accelera dopo l’infortunio di Ferguson: Palladino lo vuole subito"
     ],
     [
-     "Alfredo Pedullà",
-     "Bologna, ripresa degli allenamenti verso la Juventus. Quattro giocatori lavorano a parte, terapie pe"
-    ],
-    [
      "Tutto Juve",
      "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Bologna, ripresa degli allenamenti verso la Juventus. Quattro giocatori lavorano a parte, terapie pe"
     ]
    ],
    "nf": 5,
@@ -5643,18 +5633,6 @@
    "d": "2026-12-29T10:17+00:00",
    "f": [
     [
-     "Romanews.eu",
-     "Verso Roma-Frosinone, Pellegrini recuperato e Hermoso in dubbio: le ultime su Wesley e gli altri inf"
-    ],
-    [
-     "Howl.Link",
-     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
-    ],
-    [
-     "SoloLaRoma",
-     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
-    ],
-    [
      "IlRomanista.eu",
      "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
     ],
@@ -5665,6 +5643,18 @@
     [
      "Tu Futbolero",
      "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
+    ],
+    [
+     "Voce Giallorossa",
+     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
+    ],
+    [
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
     ]
    ],
    "nf": 6,
@@ -5873,8 +5863,8 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
+     "Gianluca Di Marzio",
+     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
     ],
     [
      "Corriere dello Sport",
@@ -5889,12 +5879,12 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
-    ],
-    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 4,
@@ -5941,14 +5931,6 @@
    "d": "2026-12-29T14:00+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
-    ],
-    [
-     "Vu Nere Bologna",
-     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
-    ],
-    [
      "Eventi e News",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ],
@@ -5963,6 +5945,14 @@
     [
      "Tutto Juve",
      "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
+    ],
+    [
+     "Calcio Bologna",
+     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
     ]
    ],
    "nf": 5,
@@ -6062,33 +6052,33 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Milan, Rabiot ancora a parte: nessun rischio inutile per il Monza",
-   "s": "Radio Rossonera",
-   "d": "2026-12-29T13:12+00:00",
+   "t": "Adrien Rabiot lavora a parte: convocazione col Monza ancora da decidere",
+   "s": "IlFaroOnline",
+   "d": "2026-12-29T14:02+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
+     "Fantapazz News",
+     "Milan: Rabiot e Estupinan ancora a parte"
     ],
     [
-     "eg news",
-     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+     "Sky Sport",
+     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
+     "La Gazzetta dello Sport",
+     "Milan, Rabiot ancora a parte ma c'è speranza per il Monza"
     ],
     [
-     "FantaMaster",
-     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+     "Milan News",
+     "Da Milanello, Rabiot ancora a parte: non saranno presi rischi inutili"
     ],
     [
-     "TUTTOmercatoWEB",
-     "Milan, Rabiot ancora a parte. La gestione del suo rientro in vista del Monza"
+     "Radio Rossonera",
+     "Milan, Rabiot ancora a parte: nessun rischio inutile per il Monza"
     ],
     [
-     "MilanPress.it",
-     "MP – Milan, oggi Rabiot si è allenato a parte. La sua presenza contro il Monza…"
+     "IlFaroOnline",
+     "Adrien Rabiot lavora a parte: convocazione col Monza ancora da decidere"
     ]
    ],
    "nf": 6,
@@ -6100,10 +6090,6 @@
    "s": "Atalanta Oggi",
    "d": "2026-12-29T11:18+00:00",
    "f": [
-    [
-     "Mondo Udinese",
-     "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
-    ],
     [
      "Adnkronos",
      "Atalanta, recuperato Raspadori per Udine"
@@ -6123,6 +6109,10 @@
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "Tutto Atalanta",
+     "Raspadori torna in gruppo: l'Atalanta riparte verso Udine"
     ]
    ],
    "nf": 5,
@@ -6196,7 +6186,7 @@
    "k": "dub",
    "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
    "s": "Lazionews.eu",
-   "d": "2026-12-28T08:00+00:00",
+   "d": "2026-12-28T19:03+00:00",
    "f": [
     [
      "Lazionews.eu",
