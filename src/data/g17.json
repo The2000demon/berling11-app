@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T01:50:51+01:00",
+ "aggiornato": "2026-12-29T02:04:56+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4856,25 +4856,6 @@
    "nf": 1,
    "k0": "dub"
   },
-  "akanji|inter": {
-   "k": "dub",
-   "t": "Dallo sfogo di Akanji al costo degli stop: un colpo d’infortunio",
-   "s": "Football Addict",
-   "d": "2026-12-27T08:52+00:00",
-   "f": [
-    [
-     "Corriere dello Sport",
-     "Dallo sfogo di Akanji al costo degli stop: un colpo d’infortunio"
-    ],
-    [
-     "Football Addict",
-     "Dallo sfogo di Akanji al costo degli stop: un colpo d’infortunio"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
-  },
   "almqvist|parma": {
    "k": "dub",
    "t": "Parma, a parte Almqvist, Britschgi e Diego Carlos: difficile recuperino per il Napoli",
@@ -4884,20 +4865,6 @@
     [
      "TUTTOmercatoWEB",
      "Parma, a parte Almqvist, Britschgi e Diego Carlos: difficile recuperino per il Napoli"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
-  "amorim|genoa": {
-   "k": "dub",
-   "t": "Seedorf rialza il Corinthians e mette in dubbio la difesa a tre del Milan di Amorim",
-   "s": "Spazio Milan",
-   "d": "2026-12-28T12:00+00:00",
-   "f": [
-    [
-     "Spazio Milan",
-     "Seedorf rialza il Corinthians e mette in dubbio la difesa a tre del Milan di Amorim"
     ]
    ],
    "nf": 1,
@@ -4984,25 +4951,6 @@
    ],
    "nf": 2,
    "k0": "dub"
-  },
-  "beto|fiorentina": {
-   "k": "dub",
-   "t": "Beto verso il Cagliari: stop per motivi di regolamento",
-   "s": "https://www.cagliaricalcio-news.it/",
-   "d": "2026-12-23T15:14+00:00",
-   "f": [
-    [
-     "www.cagliaricalcio-news.it",
-     "Beto verso il Cagliari: stop per motivi di regolamento"
-    ],
-    [
-     "https://www.cagliaricalcio-news.it/",
-     "Beto verso il Cagliari: stop per motivi di regolamento"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "britschgi|parma": {
    "k": "dub",
@@ -5095,7 +5043,7 @@
    "k0": "out"
   },
   "comuzzo|torino": {
-   "k": "dub",
+   "k": "ok",
    "t": "Corriere Torino: \"Comuzzo si prepara al rientro dopo la squalifica\"",
    "s": "Toro News",
    "d": "2026-12-27T06:00+00:00",
@@ -5110,8 +5058,7 @@
     ]
    ],
    "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "k0": "ok"
   },
   "davis|udinese": {
    "k": "out",
@@ -5206,14 +5153,6 @@
    "d": "2026-12-28T18:45+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
-    ],
-    [
-     "Passione Inter",
-     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
-    ],
-    [
      "GoldBetlive",
      "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
     ],
@@ -5228,6 +5167,14 @@
     [
      "Pazzi di Fanta",
      "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
+    ],
+    [
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
     ]
    ],
    "nf": 6,
@@ -5278,31 +5225,16 @@
      "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
     ],
     [
-     "AsRomaLive.it",
-     "Chiesa, Garnacho, Dovbyk, infortunio Dorgu: il punto della sera"
-    ],
-    [
      "Corriere dello Sport",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "Calcio Bologna",
+     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
     ]
    ],
    "nf": 5,
    "k0": "dub"
-  },
-  "elphege|parma": {
-   "k": "dub",
-   "t": "Va al Parma lo scontro diretto del Tardini, Elphege mette ko la Fiorentina",
-   "s": "https://radiomusicaitaliana.it/",
-   "d": "2026-12-27T00:34+00:00",
-   "f": [
-    [
-     "https://radiomusicaitaliana.it/",
-     "Va al Parma lo scontro diretto del Tardini, Elphege mette ko la Fiorentina"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "estupinan|milan": {
    "k": "dub",
@@ -5339,7 +5271,7 @@
    "k0": "dub"
   },
   "fabbian|parma": {
-   "k": "dub",
+   "k": "ok",
    "t": "Gilardino ritrova anche Fabbian: squalifica scontata, il numero 80 porta alternative",
    "s": "Parma Live",
    "d": "2026-12-27T14:39+00:00",
@@ -5350,8 +5282,7 @@
     ]
    ],
    "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "k0": "ok"
   },
   "ferguson|bologna": {
    "k": "dub",
@@ -5386,21 +5317,6 @@
    ],
    "nf": 4,
    "k0": "dub"
-  },
-  "galassi|lazio": {
-   "k": "dub",
-   "t": "Fortitudo Bologna, Cavina fa il punto sull’infermeria: Galassi out, Fantinelli in dubbio per Sassari",
-   "s": "Vu Nere Bologna",
-   "d": "2026-12-28T13:28+00:00",
-   "f": [
-    [
-     "Vu Nere Bologna",
-     "Fortitudo Bologna, Cavina fa il punto sull’infermeria: Galassi out, Fantinelli in dubbio per Sassari"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "gandelman|lecce": {
    "k": "dub",
@@ -5461,21 +5377,6 @@
    "nf": 3,
    "k0": "dub"
   },
-  "hermoso|roma": {
-   "k": "dub",
-   "t": "Gasperini: “Hermoso prova oggi. Derby? Errori arbitrali anormali. Io squalificato, altri promossi”",
-   "s": "Corriere Giallorosso",
-   "d": "2026-12-23T18:13+00:00",
-   "f": [
-    [
-     "Corriere Giallorosso",
-     "Gasperini: “Hermoso prova oggi. Derby? Errori arbitrali anormali. Io squalificato, altri promossi”"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
-  },
   "hien|atalanta": {
    "k": "out",
    "t": "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out",
@@ -5519,20 +5420,6 @@
    ],
    "nf": 2,
    "k0": "out"
-  },
-  "jones|inter": {
-   "k": "dub",
-   "t": "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione sul centrocampista",
-   "s": "Inter News 24",
-   "d": "2026-12-27T11:15+00:00",
-   "f": [
-    [
-     "Inter News 24",
-     "Jones torna in Premier League? Un altro inglese con il futuro in dubbio: il punto della situazione s"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "kean|como": {
    "k": "out",
@@ -5584,9 +5471,9 @@
   },
   "lucca|napoli": {
    "k": "dub",
-   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
-   "s": "Mundo Napoli Sport 24",
-   "d": "2026-12-28T08:45+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T15:00+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -5607,47 +5494,32 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 5,
    "k0": "dub"
-  },
-  "mandas|lazio": {
-   "k": "dub",
-   "t": "Supercoppa alla Lazio, due gol di Isaksen e un super Mandas spediscono ko l’Inter. Gattuso sta mettendo sottosopra il calcio italiano",
-   "s": "Il Bar Sport di Fabrizio Bocca",
-   "d": "2026-12-22T22:07+00:00",
-   "f": [
-    [
-     "Il Bar Sport di Fabrizio Bocca",
-     "Supercoppa alla Lazio, due gol di Isaksen e un super Mandas spediscono ko l’Inter. Gattuso sta mette"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "mandragora|torino": {
    "k": "dub",
@@ -5721,10 +5593,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5737,15 +5605,19 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5789,10 +5661,6 @@
    "d": "2026-12-28T15:10+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
-    ],
-    [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
     ],
@@ -5811,6 +5679,10 @@
     [
      "Calcio Bologna",
      "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ]
    ],
    "nf": 5,
@@ -5921,18 +5793,6 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
-    ],
-    [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Fantamagazine",
-     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
     ],
@@ -5943,6 +5803,18 @@
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ]
    ],
    "nf": 6,
@@ -5972,9 +5844,9 @@
   },
   "rrahmani|napoli": {
    "k": "dub",
-   "t": "Napoli, indiscrezioni da Castel Volturno: Rrahmani e Lucca avrebbero lavorato a parte",
-   "s": "Mundo Napoli Sport 24",
-   "d": "2026-12-28T08:45+00:00",
+   "t": "IL MATTINO - Napoli, allenamento a parte per Rrahmani e Lucca in vista del mercato",
+   "s": "Napoli Magazine",
+   "d": "2026-12-27T15:00+00:00",
    "f": [
     [
      "Napoli Magazine",
@@ -6001,24 +5873,6 @@
    ],
    "nf": 1,
    "k0": "out"
-  },
-  "sagrado|venezia": {
-   "k": "dub",
-   "t": "L'Avellino sonda Sagrado per sostituire l'infortunato Missori",
-   "s": "Tu Futbolero",
-   "d": "2026-12-28T23:41+00:00",
-   "f": [
-    [
-     "Tu Futbolero",
-     "L'Avellino sonda Sagrado per sostituire l'infortunato Missori"
-    ],
-    [
-     "Tutto Venezia Sport",
-     "Venezia e Avellino discutono il rientro dell'infortunato Fila ma non solo: sondaggio degli irpini pe"
-    ]
-   ],
-   "nf": 2,
-   "k0": "dub"
   },
   "sutalo|lazio": {
    "k": "dub",
@@ -6059,21 +5913,6 @@
    ],
    "nf": 2,
    "k0": "dub"
-  },
-  "varela|monza": {
-   "k": "dub",
-   "t": "Inter, Lautaro no al Barcellona e stop a Varela: Chivu punta su Pio Esposito",
-   "s": "Spazio Inter",
-   "d": "2026-12-26T15:15+00:00",
-   "f": [
-    [
-     "Spazio Inter",
-     "Inter, Lautaro no al Barcellona e stop a Varela: Chivu punta su Pio Esposito"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "vergara|napoli": {
    "k": "out",
