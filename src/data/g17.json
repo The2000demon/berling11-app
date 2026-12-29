@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T08:22:32+01:00",
+ "aggiornato": "2026-12-29T08:36:24+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -4953,19 +4953,20 @@
    "nf": 2,
    "k0": "dub"
   },
-  "britschgi|parma": {
+  "buongiorno|napoli": {
    "k": "dub",
-   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
-   "s": "Parma Live",
-   "d": "2026-12-28T18:12+00:00",
+   "t": "Napoli, Buongiorno verso il rientro a metà gennaio. Giovane, stop previsto oltre un mese",
+   "s": "MondoNapoli",
+   "d": "2026-12-29T07:28+00:00",
    "f": [
     [
-     "Parma Live",
-     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+     "MondoNapoli",
+     "Napoli, Buongiorno verso il rientro a metà gennaio. Giovane, stop previsto oltre un mese"
     ]
    ],
    "nf": 1,
-   "k0": "dub"
+   "k0": "out",
+   "dc": 1
   },
   "cabal|juventus": {
    "k": "dub",
@@ -4976,20 +4977,6 @@
     [
      "Torino Top News",
      "Juventus, Aït-Nouri e Dorgu per la fascia sinistra: il nodo di gennaio dopo l’infortunio di Cabal"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
-  "carlos|parma": {
-   "k": "dub",
-   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
-   "s": "Parma Live",
-   "d": "2026-12-28T18:12+00:00",
-   "f": [
-    [
-     "Parma Live",
-     "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
     ]
    ],
    "nf": 1,
@@ -5136,31 +5123,31 @@
    "d": "2026-12-29T04:19+00:00",
    "f": [
     [
-     "Virgilio",
-     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
+     "notizie-inter.it",
+     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
     ],
     [
-     "Il Difforme",
-     "Inter, infortunio Dimarco: salta la Lazio, obiettivo rientro contro la Juve"
+     "RadioRoma.it",
+     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
     ],
     [
-     "Cremonaoggi",
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+    ],
+    [
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
+    ],
+    [
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
-    ],
-    [
-     "OglioPoNews",
+     "Spot and Web",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5252,20 +5239,6 @@
    ],
    "nf": 3,
    "k0": "dub"
-  },
-  "fabbian|parma": {
-   "k": "ok",
-   "t": "Gilardino ritrova anche Fabbian: squalifica scontata, il numero 80 porta alternative",
-   "s": "Parma Live",
-   "d": "2026-12-27T14:39+00:00",
-   "f": [
-    [
-     "Parma Live",
-     "Gilardino ritrova anche Fabbian: squalifica scontata, il numero 80 porta alternative"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
   },
   "ferguson|bologna": {
    "k": "dub",
@@ -5483,28 +5456,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Roma Giallorossa",
-     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
+     "Giallorossi.net",
+     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "LaRoma24",
-     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Voce Giallorossa",
+     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
     ]
    ],
    "nf": 5,
@@ -5582,18 +5555,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Rivista LA ROMA",
-     "Roma, buone notizie alla ripresa. Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
-     "Corriere dello Sport",
-     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
-    ],
-    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
@@ -5602,8 +5563,20 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+    ],
+    [
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 4,
@@ -5786,28 +5759,28 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Milan News 24",
-     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
-    ],
-    [
-     "Sky Sport",
-     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
-    ],
-    [
      "eg news",
      "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
     ],
     [
      "FantaMaster",
      "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "Fantapazz News",
+     "Milan: Rabiot e Estupinan ancora a parte"
+    ],
+    [
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
     ]
    ],
    "nf": 6,
@@ -5815,9 +5788,9 @@
   },
   "raspadori|atalanta": {
    "k": "ok",
-   "t": "Raspadori torna in gruppo: l'Atalanta riparte verso Udine",
+   "t": "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri",
    "s": "Tutto Atalanta",
-   "d": "2026-12-28T21:40+00:00",
+   "d": "2026-12-29T06:15+00:00",
    "f": [
     [
      "Tu Futbolero",
@@ -5830,6 +5803,10 @@
     [
      "Tutto Atalanta",
      "Raspadori torna in gruppo: l'Atalanta riparte verso Udine"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
     ]
    ],
    "nf": 3,
@@ -5944,10 +5921,6 @@
    "d": "2026-12-29T07:04+00:00",
    "f": [
     [
-     "Voce Giallorossa",
-     "Roma-Frosinone - Wesley verso il ritorno da titolare dopo l'infortunio"
-    ],
-    [
      "LaRoma24",
      "Trigoria: Wesley lavora a parte, Pellegrini per gran parte in gruppo. Gestione fisica per Hermoso (F"
     ],
@@ -5966,9 +5939,13 @@
     [
      "Voce Giallorossa",
      "Infortunio Wesley - Possibile convocazione contro il Frosinone"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Roma, ripresa degli allenamenti a Trigoria: Wesley parzialmente in gruppo, in due a parte"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "yildiz|juventus": {
