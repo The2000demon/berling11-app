@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T13:06:11+01:00",
+ "aggiornato": "2026-12-29T13:20:21+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5213,16 +5213,20 @@
   },
   "britschgi|parma": {
    "k": "dub",
-   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
-   "s": "Parma Live",
-   "d": "2026-12-28T18:12+00:00",
+   "t": "Ripresi degli allenamenti a Collecchio: Almqvist, Britschgi e Diego Carlos lavorano a parte",
+   "s": "Forza Parma",
+   "d": "2026-12-29T12:10+00:00",
    "f": [
     [
      "Parma Live",
      "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+    ],
+    [
+     "Forza Parma",
+     "Ripresi degli allenamenti a Collecchio: Almqvist, Britschgi e Diego Carlos lavorano a parte"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "buongiorno|napoli": {
@@ -5256,16 +5260,20 @@
   },
   "carlos|parma": {
    "k": "dub",
-   "t": "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte",
-   "s": "Parma Live",
-   "d": "2026-12-28T18:12+00:00",
+   "t": "Ripresi degli allenamenti a Collecchio: Almqvist, Britschgi e Diego Carlos lavorano a parte",
+   "s": "Forza Parma",
+   "d": "2026-12-29T12:10+00:00",
    "f": [
     [
      "Parma Live",
      "Oggi la ripresa degli allenamenti: Almqvist, Britschgi e Diego Carlos ancora a parte"
+    ],
+    [
+     "Forza Parma",
+     "Ripresi degli allenamenti a Collecchio: Almqvist, Britschgi e Diego Carlos lavorano a parte"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "carnesecchi|atalanta": {
@@ -5409,28 +5417,28 @@
    "d": "2026-12-29T11:59+00:00",
    "f": [
     [
-     "Passione Inter",
-     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Dimarco salta Sassuolo e Lazio"
-    ],
-    [
-     "Tuttosport",
-     "Dimarco ko, le condizioni verso la Juve. Chivu intanto ritrova l'amuleto Inter"
-    ],
-    [
-     "FC Inter News",
-     "VIDEO - APPIANO NEWS: DIMARCO stop, CHIVU monco a SINISTRA"
-    ],
-    [
      "Sassuolo News",
-     "Inter-Sassuolo, Dimarco ko per infortunio. Chivu spera nel rientro di Carlos Augusto"
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
+    ],
+    [
+     "Tu Futbolero",
+     "Federico Dimarco, almeno due settimane di stop con l'Inter"
+    ],
+    [
+     "La Gazzetta dello Sport",
+     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
+    ],
+    [
+     "Tutto Juve",
+     "Inter, tegola Dimarco: salta Sassuolo e Lazio, in dubbio per la Juventus"
+    ],
+    [
+     "notizie-inter.it",
+     "Inter, esami Dimarco: salta Sassuolo e Lazio, obiettivo Juventus"
     ]
    ],
    "nf": 6,
@@ -5635,31 +5643,31 @@
    "d": "2026-12-29T10:17+00:00",
    "f": [
     [
-     "Howl.Link",
-     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
-    ],
-    [
-     "SoloLaRoma",
-     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
-     "TuttoASRoma.it",
-     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
-    ],
-    [
      "Siamo la Roma",
      "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
     ],
     [
      "Tu Futbolero",
      "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
+    ],
+    [
+     "IlRomanista.eu",
+     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
+    ],
+    [
+     "Forzaroma.info",
+     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
+    ],
+    [
+     "Romanews.eu",
+     "Verso Roma-Frosinone, Pellegrini recuperato e Hermoso in dubbio: le ultime su Wesley e gli altri inf"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "hien|atalanta": {
@@ -5864,10 +5872,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5880,15 +5884,19 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -6067,33 +6075,33 @@
   },
   "rabiot|milan": {
    "k": "dub",
-   "t": "Milan, Rabiot ancora a parte ma c'è speranza per il Monza",
-   "s": "La Gazzetta dello Sport",
-   "d": "2026-12-29T10:38+00:00",
+   "t": "Milan, Rabiot ancora a parte. La gestione del suo rientro in vista del Monza",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-29T12:15+00:00",
    "f": [
     [
-     "Sky Sport",
-     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
     ],
     [
-     "Bottadiculo",
-     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
     ],
     [
-     "Tu Futbolero",
-     "Rabiot, unico infortunato del Milan con chance per il Monza"
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
     ],
     [
-     "Milan News 24",
-     "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ],
     [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Milan, Rabiot ancora a parte ma c'è speranza per il Monza"
+     "TUTTOmercatoWEB",
+     "Milan, Rabiot ancora a parte. La gestione del suo rientro in vista del Monza"
     ]
    ],
    "nf": 6,
@@ -6105,10 +6113,6 @@
    "s": "Blasting News",
    "d": "2026-12-29T11:16+00:00",
    "f": [
-    [
-     "Tutto Atalanta",
-     "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
-    ],
     [
      "Mondo Udinese",
      "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
@@ -6128,6 +6132,10 @@
     [
      "Bottadiculo",
      "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
+    ],
+    [
+     "Tutto Atalanta",
+     "Raspadori torna in gruppo: l'Atalanta riparte verso Udine"
     ]
    ],
    "nf": 5,
