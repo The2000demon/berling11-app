@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T05:03:39+01:00",
+ "aggiornato": "2026-12-29T05:17:33+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5154,31 +5154,31 @@
    "d": "2026-12-29T00:07+00:00",
    "f": [
     [
-     "OglioPoNews",
+     "Lazionews.eu",
+     "Infortunio Dimarco, il comunicato dell’Inter: salta la Lazio"
+    ],
+    [
+     "Virgilio",
+     "Inter, l’ultima tegola per Chivu: l’infortunio di Dimarco tiene in ansia i nerazzurri, i tempi di re"
+    ],
+    [
+     "Il Difforme",
+     "Inter, infortunio Dimarco: salta la Lazio, obiettivo rientro contro la Juve"
+    ],
+    [
+     "Cremonaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "notizie-inter.it",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Goal.com",
+     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
-    ],
-    [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
-    ],
-    [
-     "Il Sole 24 ORE",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
-    ],
-    [
-     "Cremaoggi",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
+     "La Gazzetta dello Sport",
+     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
     ]
    ],
-   "nf": 4,
+   "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5354,29 +5354,18 @@
   },
   "goncalves|fiorentina": {
    "k": "dub",
-   "t": "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park",
-   "s": "LaViola.it",
-   "d": "2026-12-27T16:12+00:00",
+   "t": "Pedro Gonçalves ko: il rientro non prima di metà gennaio",
+   "s": "Tu Futbolero",
+   "d": "2026-12-27T13:26+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Infortunio Goncalves: svelata la data del possibile ritorno in campo"
-    ],
-    [
-     "Fantamagazine",
-     "Goncalves si ferma per infortunio: i tempi di recupero"
-    ],
-    [
-     "LaViola.it",
-     "Pongracic e Njie in gruppo, Goncalves ancora a parte: le ultime dal Viola Park"
-    ],
-    [
-     "Football Addict",
-     "Infortunio Goncalves: svelata la data del possibile ritorno in campo"
+     "Tu Futbolero",
+     "Pedro Gonçalves ko: il rientro non prima di metà gennaio"
     ]
    ],
-   "nf": 3,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "hien|atalanta": {
    "k": "out",
@@ -5495,28 +5484,28 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
+     "Corriere dello Sport",
+     "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
+    ],
+    [
      "Romanews.eu",
      "Roma, ripresa a Trigoria verso il Frosinone: Wesley e Pellegrini parzialmente in gruppo, a parte Man"
     ],
     [
-     "Voce Giallorossa",
-     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
-    ],
-    [
-     "Giallorossi.net",
-     "DA TRIGORIA | La Roma riparte: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini"
+     "Roma Giallorossa",
+     "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Napoli Magazine",
-     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
+     "LaRoma24",
+     "Gasp ritrova Wesley e Pellegrini. A parte Mancini"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Mancini - Rientro in gruppo entro il fine settimana: punta al Venezia"
+     "Siamo la Roma",
+     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
     ]
    ],
    "nf": 5,
@@ -5535,20 +5524,6 @@
     [
      "Torino Granata",
      "Torino, Fitz-Jim ora può rilanciarsi: l’infortunio di Mandragora apre la sfida con Casadei"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
-  "mastantuono|fiorentina": {
-   "k": "dub",
-   "t": "Fiorentina, Mastantuono torna al Viola Park ma lavora a parte: futuro ancora in bilico",
-   "s": "Firenze e dintorni",
-   "d": "2026-12-28T06:37+00:00",
-   "f": [
-    [
-     "Firenze e dintorni",
-     "Fiorentina, Mastantuono torna al Viola Park ma lavora a parte: futuro ancora in bilico"
     ]
    ],
    "nf": 1,
@@ -5594,10 +5569,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5610,15 +5581,19 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5754,24 +5729,6 @@
    "nf": 1,
    "k0": "dub"
   },
-  "pongracic|fiorentina": {
-   "k": "ok",
-   "t": "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi",
-   "s": "TUTTOmercatoWEB",
-   "d": "2026-12-27T16:53+00:00",
-   "f": [
-    [
-     "Tu Futbolero",
-     "Marin Pongracic torna in gruppo alla Fiorentina dopo quasi due mesi"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Fiorentina, buone notizie per Vanoli: Pongracic torna in gruppo dopo quasi due mesi"
-    ]
-   ],
-   "nf": 2,
-   "k0": "ok"
-  },
   "provstgaard|lazio": {
    "k": "dub",
    "t": "Serie A: Lazio, Oliver Provstgaard a rischio squalifica per il match con l'Inter",
@@ -5794,28 +5751,28 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
-     "Fantamagazine",
-     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot, unico infortunato del Milan con chance per il Monza"
-    ],
-    [
      "Milan News 24",
      "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
     ],
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Bottadiculo",
+     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
+    ],
+    [
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ]
    ],
    "nf": 6,
