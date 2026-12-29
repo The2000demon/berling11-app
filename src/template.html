@@ -812,9 +812,11 @@ function static_(){
    {const GR=new Map(),sk=x=>nrm(surnameOf(String(x.chi||'')))+'|'+(x.club||''),FK={};for(const z of RM)if(z.x.fid!=null)FK[sk(z.x)]='f'+z.x.fid;for(const z of RM){const x=z.x;const k=x.fid!=null?'f'+x.fid:FK[sk(x)]||sk(x);if(!GR.has(k))GR.set(k,{w:z.w,v:[]});GR.get(k).v.push(x)}
     const ago=t=>{const d=Math.floor((Date.now()-t)/864e5);return d<=0?'oggi':d===1?'ieri':d+' giorni fa'};
     const dst=v=>CODE[v]?crest(v)+' '+esc(CODE[v]):v==='rinnovo'?'Rinnovo':esc(v==='estero'?'estero':String(v).charAt(0).toUpperCase()+String(v).slice(1));
-    /* ordine (richiesta Jordi): i miei giocatori, poi ufficiali/rinnovi, trattative, voci, in fondo sfumate e smentite; poi più recenti */
-    const RK={ufficiale:1,rinnovo:1,rientro:1,trattativa:2,voce:3,dubbio:3,sfumata:4,smentita:4};const GV=[...GR.values()];GV.forEach(g=>g.v.sort((a,b)=>rmWhen(b)-rmWhen(a)));
-    GV.sort((a,b)=>(a.w.k==='mio'?0:1)-(b.w.k==='mio'?0:1)||(RK[a.v[0].stato]||3)-(RK[b.v[0].stato]||3)||rmWhen(b.v[0])-rmWhen(a.v[0]));
+    /* ordine (richiesta Jordi 29/12): i miei giocatori, poi rinnovi confermati, acquisti/cessioni confermati, trattative, in dubbio,
+       voci (anche i rinnovi solo voce), in fondo sfumate e smentite; a pari stato le più recenti. Il giocatore va al posto della sua notizia più forte. */
+    const RK={rinnovo:1,ufficiale:2,rientro:2,trattativa:3,dubbio:4,voce:5,sfumata:6,smentita:6};const rk=y=>RK[y.stato]||5;const GV=[...GR.values()];
+    GV.forEach(g=>{g.v.sort((a,b)=>rmWhen(b)-rmWhen(a));g.r=Math.min(...g.v.map(rk))});
+    GV.sort((a,b)=>(a.w.k==='mio'?0:1)-(b.w.k==='mio'?0:1)||a.r-b.r||rmWhen(b.v[0])-rmWhen(a.v[0]));
     /* filtri per ruolo e squadra (richiesta Jordi 28/12): squadra = club del giocatore o squadra interessata */
     const rmBar=GR.size?`<div class="lstf" id="rmf"><select data-rmsq aria-label="Squadra"><option value="">Tutte le squadre</option>${Object.keys(CODE).sort().map(c=>`<option value="${c}"${RMF.sq===c?' selected':''}>${esc(c[0].toUpperCase()+c.slice(1))}</option>`).join('')}</select>
       <div class="chips lstr" role="group" aria-label="Ruolo">${[['','Tutti'],['P','P'],['D','D'],['C','C'],['A','A']].map(([k,l])=>`<button type="button" data-rmfr="${k}" aria-pressed="${RMF.r===k}"${k?` aria-label="${{P:'Portieri',D:'Difensori',C:'Centrocampisti',A:'Attaccanti'}[k]}"`:''}>${l}</button>`).join('')}</div></div><p class="note" id="rmnone" hidden>Nessuna voce per questo filtro.</p>`:'';
@@ -823,7 +825,7 @@ function static_(){
      const T=new Map(),CK={};Object.entries(CODE).forEach(([k,c])=>{CK[nrm(c)]=k;CK[k]=k});CK.juve='juventus';
      for(const y of v){if(!y.verso||y.verso==='resta')continue;/* voci a mano: "Inter, Napoli e Juventus" = una squadra per chip; per squadra conta la voce più recente */
       for(const part of String(y.verso).split(/\s*,\s*|\s+e\s+/)){const pn=nrm(part.replace(/\(.*?\)/g,'').trim());if(!pn||pn==='in uscita')continue;const key=CK[pn]||pn;if(!T.has(key))T.set(key,Object.assign({},y,{verso:key===pn&&!CODE[key]?part.replace(/\(.*?\)/g,'').trim():key}))}}
-     const teams=T.size?`<p class="rmt">${[...T.values()].map(y=>`<span class="rmc">${y.verso==='rinnovo'?(y.stato==='rinnovo'?'':'Rinnovo '):dst(y.verso)+' '}<span class="rs ${y.stato}">${ST[y.stato]||esc(y.stato)}</span></span>`).join('')}</p>`:'';
+     const teams=T.size?`<p class="rmt">${[...T.values()].sort((a,b)=>rk(a)-rk(b)).map(y=>`<span class="rmc">${y.verso==='rinnovo'?(y.stato==='rinnovo'?'':'Rinnovo '):dst(y.verso)+' '}<span class="rs ${y.stato}">${ST[y.stato]||esc(y.stato)}</span></span>`).join('')}</p>`:'';
      /* rientro dal prestito: perché può giocare = chi esce (confermato) dalla squadra che lo riprende */
      const esc0=x.stato==='rientro'&&CODE[x.verso]?RMOK.filter(y=>y.club===x.verso&&['ufficiale','trattativa'].includes(y.stato)&&y.verso&&!['resta','rinnovo',x.verso].includes(y.verso)).map(y=>y.chi):[];
      const spazio=esc0.length?`<p class="note">Spazio libero, in uscita: ${esc([...new Set(esc0)].join(', '))}</p>`:'';
