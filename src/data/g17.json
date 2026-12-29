@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T18:58:01+01:00",
+ "aggiornato": "2026-12-29T19:13:25+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -352,28 +352,6 @@
      "Scalvini nel mirino del Milan, ma la clausola blocca i piani",
      "voce",
      "2026-12-21T12:22+00:00"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Castro S.",
-   "club": "roma",
-   "verso": "Fenerbahce",
-   "stato": "voce",
-   "testo": "Calciomercato Roma, il Fenerbahçe punta Castro: primi contatti con l’agente",
-   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNml1aDJpa2FLQmFyQ2lxYzZVU2plYXpTdHZEZFFMYWpIRkJ2cEstWXFFQnBpOEYzbF9XUHJpdTRCbEUyY2VSUGsteW1uLTZHUkg4cHF0UVZTSWZIaGx1azVCLXBoMEp2SVA5eklzTEc2SlpyTzI2TjJHcjZ6eDJmdkdQUlF1a2NoVm9HSVhlcjN1ZHAyYXhnY2xTcXA?oc=5",
-   "sito": "AllRoma",
-   "data": "21/12",
-   "iso": "2026-12-21T18:51+00:00",
-   "fid": 10170891,
-   "nf": 1,
-   "f": [
-    [
-     "AllRoma",
-     "Calciomercato Roma, il Fenerbahçe punta Castro: primi contatti con l’agente",
-     "trattativa",
-     "2026-12-21T18:51+00:00"
     ]
    ],
    "auto": true
@@ -2332,29 +2310,6 @@
    "auto": true
   },
   {
-   "chi": "Oumar Solet",
-   "club": "udinese",
-   "verso": "inter",
-   "stato": "voce",
-   "testo": "Inter, Solet torna nel mirino: l’Udinese abbassa la richiesta",
-   "fonte": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeU9pT2pkRUhneWRPWFRLcGEzUURfN29Ob1RRaGpQRUZDNEsyWUliZG9rNjU3QjBJTndpeWZTYmFMbnI1cmhRLUZEdWRrLUFUTlpXRmxRNWNHTXY0M045UC11b1lnM3hzcFdMYzR3RVFpTW1LbHdnellJejE3WGFVN0lWZFJVYVRCTFJGMw?oc=5",
-   "sito": "notizie-inter.it",
-   "data": "27/12",
-   "iso": "2026-12-27T15:27+00:00",
-   "fid": 10008462,
-   "nf": 1,
-   "f": [
-    [
-     "notizie-inter.it",
-     "Inter, Solet torna nel mirino: l’Udinese abbassa la richiesta",
-     "voce",
-     "2026-12-27T15:27+00:00",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeU9pT2pkRUhneWRPWFRLcGEzUURfN29Ob1RRaGpQRUZDNEsyWUliZG9rNjU3QjBJTndpeWZTYmFMbnI1cmhRLUZEdWRrLUFUTlpXRmxRNWNHTXY0M045UC11b1lnM3hzcFdMYzR3RVFpTW1LbHdnellJejE3WGFVN0lWZFJVYVRCTFJGMw?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Rafa Marin",
    "club": "napoli",
    "verso": "atalanta",
@@ -2669,36 +2624,6 @@
    "auto": true
   },
   {
-   "chi": "Seydou Fini",
-   "club": "frosinone",
-   "verso": "Palermo",
-   "stato": "voce",
-   "testo": "Seydou Fini, ipotesi del Palermo per il mercato invernale",
-   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTRmU2JNSVdWV3cwVUFlTlVWUDFpaDNGTm5JMllqaHZRQVJqaHN0QW8tUmdVSmNDVGF4cWNvdGlhNnd1dG1fOGQ2Rm9BeGhxSHNDWUExWVVZMnVvZW9ISlhsLXVnVWhNUzd0X3hNQ2s3b3lUSHNBZFphUHUtdEllaUFmeFQxbTNmTnppYkZxUWFqblhobnVodUFZRDVrSTVZd0hCTw?oc=5",
-   "sito": "Tu Futbolero",
-   "data": "28/12",
-   "iso": "2026-12-28T16:43+00:00",
-   "fid": 10192114,
-   "nf": 2,
-   "f": [
-    [
-     "TuttoFrosinone.com",
-     "Calciomercato Frosinone, spunta l'ipotesi Palermo per Seydou Fini",
-     "voce",
-     "2026-12-28T16:15+00:00",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckNvTHRlbW83aHNSOE8wbGlwam5sY2V5TVoyWm1qNElaUlBvTWNyM2VjQk5lQk9VN0JQaTFaXzhYUXRSVWdHZVAtLXFVX3BzUkJBS0syVUlzQUJfTkhyNGJ6Mk1ob3RqdEFYU1lWNU40bTRsYmpqczhDQjhQeXhodk9rNDkwTWphZDhIckNFME5pcDVHT0NRRTVuS0hFNjZNTzVVWjQ2YmNOTXJjamc?oc=5"
-    ],
-    [
-     "Tu Futbolero",
-     "Seydou Fini, ipotesi del Palermo per il mercato invernale",
-     "voce",
-     "2026-12-28T16:43+00:00",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTRmU2JNSVdWV3cwVUFlTlVWUDFpaDNGTm5JMllqaHZRQVJqaHN0QW8tUmdVSmNDVGF4cWNvdGlhNnd1dG1fOGQ2Rm9BeGhxSHNDWUExWVVZMnVvZW9ISlhsLXVnVWhNUzd0X3hNQ2s3b3lUSHNBZFphUHUtdEllaUFmeFQxbTNmTnppYkZxUWFqblhobnVodUFZRDVrSTVZd0hCTw?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Matteo Palma",
    "club": "udinese",
    "verso": "milan",
@@ -2764,67 +2689,6 @@
      "voce",
      "2026-12-26T22:30+00:00",
      "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIRzZZRVhtUVd6djNlVm44OEgwSmxxTGJhcDRuZ2VfSWtHWkFBLS1tZ3V4UWw1NkNYSzNQaW5NSmQ1Q1ZhS3o4N3c1TUdXVzZVU1ZYZ29NNXhQOW1pelRYbUJ4NlQ2d2VCNjdnRU5FYjdHV29fbFAxNjNjcmM?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Lorenzo Bernasconi",
-   "club": "atalanta",
-   "verso": "juventus",
-   "stato": "trattativa",
-   "testo": "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
-   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVm5YaXlMa1BZVDdmOUNiemdRZmpQeWd2RzJiXzdMdmZFc054RENUc1VwV1laRXJzZ216U3FuOFNTaU13VjBoWDNMTkpHTW5MdS11NjZZY2xXWnU0ODZXU0VuelZ5NER2OW5sR1BWdlZxQlJ3bXhVbVEyaktweWZLaVZvLVVuWDhxS291OHNQQ1NCNFYxNzRucWhfTDlETnR6blVJQWdTdmtWc1ZfRTctYVRyMzkyUjFkSmVz?oc=5",
-   "sito": "Tifo Juventus",
-   "data": "23/12",
-   "iso": "2026-12-23T21:00+00:00",
-   "fid": 10151933,
-   "nf": 2,
-   "f": [
-    [
-     "Juventus News 24",
-     "La Juve non molla Bernasconi, contatti in corso: l'esterno dell'Atalanta è più di un'idea per gennaio",
-     "trattativa",
-     "2026-12-22T15:24+00:00"
-    ],
-    [
-     "Tutto Atalanta",
-     "Bernasconi-Juventus, il nodo stranieri può riaprire la pista di gennaio",
-     "voce",
-     "2026-12-23T13:15+00:00"
-    ],
-    [
-     "Tifo Juventus",
-     "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
-     "trattativa",
-     "2026-12-23T21:00+00:00"
-    ],
-    [
-     "Tutto Atalanta",
-     "Juventus, la fascia sinistra è una priorità: Bernasconi resta un obiettivo complicato",
-     "voce",
-     "2026-12-24T12:30+00:00"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Juventus, Bernasconi spinge per il trasferimento: ma la richiesta dell'Atalanta…",
-     "voce",
-     "2026-12-26T10:51+00:00",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQzFNQTBsN0p3QnQ0dnRiS3hKeDJGcGZOUVQ2VFJjcVhiYXBPWENBVXc5bkJoNGhOeHdvRzMzbS1hVTBRTXljNE5HdU9xUWIwZFpGbnpXc2YybDEzWHVmMzEtbGtCbkMwNzhMTTFsM1VzbWVDb0lhbG9MWHVSYUNYNk5nMG82MVByN2lCcmZhSVFVY0QzN000SFJ3Qmdjb0pObkRtaFRhT2kxbGxlZnhWN3cySjcwSG9yeXl5Ty0wNnk3MnpLV0MyeWY3YjZmX2QxSUY1QzJ4ZTVNM2ViSU0xLQ?oc=5"
-    ],
-    [
-     "Tutto Juve",
-     "Bernasconi nel mirino della Juventus, l'Atalanta prende tempo",
-     "voce",
-     "2026-12-28T16:20+00:00",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQU5SSFZrSENVX1RYMkltQUt2WHdKZTN6YVFSb2hZOUJyMnF6cHIzY1RvQnRuSWpYN1A4OWtwTUtDUzRzY3o4a0tuTEVDSDNQUVVHTUMxSXlzV2I0eVJGenZjdlVad2UzMEI5aFphU3Bac0JOSW9qcjYxUXZNanlMSlN5bGVEZjFhNlVfUW1lQVpVZTQ?oc=5"
-    ],
-    [
-     "Tifo Juventus",
-     "Juventus, Bernasconi nel mirino: decide l'Atalanta a gennaio",
-     "voce",
-     "2026-12-28T19:00+00:00",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUZJVUR2M0tnSVNqNUlnZGNCWXRteEIxdndZbktCODMySElZMm95UHZwUUppX2NwUnpSbzRWbVZOVVNVUWpQWU0tZmhJS0kyYzRrOVdQNU1lT1ZtZEVQTEVHeTE3Q2VJTEpNYzM1b0Jma1pEMkNYM0NMZ0FmemtBajlkVVctN2NKemZ4a1EzeFRCbDN6TWpvZ1RqRWpETEMtTXhEZlBvd296b193RWhHVXl5clQwZw?oc=5"
     ]
    ],
    "auto": true
@@ -2915,99 +2779,6 @@
      "voce",
      "2026-12-28T12:16+00:00",
      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVBwMEUyQjFFVGpocTBFRFR5YkhwUVRkdmlzY09ncHdjemFlX0czeWVEZEZOTWl3SGlzeWpiUTJKc2ZfWVVHVUNMZlR6akdsdFNXNHAxREZFZjFsQ3ZWWkIzWnlSM2hUOXZfRlMxYUVFeGRpMnh1NDNaWldQanZMTVNNeTFnZ2NmajRySjVuMTVZRVZzWGUxenFITEx2ZE1QZEE?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "David Neres",
-   "club": "napoli",
-   "verso": "estero",
-   "stato": "voce",
-   "testo": "Neres saluta il Napoli e il fantacalcio: pronta offerta da oltre 10 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGREUWs1OGpLTTZQUndRZ0xJMkFiQ3h5STZTcjJoOWcyTDhIbGd0aHkxSVNYY3VhRVpibEV4VkVjcHVmZXlRemdVbnQzLUN1RUN4TmtUQUFzbnA5N3ZTcGo0ZXVLLVRJXy0yU3JiRVZjcS1OWEVZdmk2OU14bHNON0NfaS13LWNGV1hhbA?oc=5",
-   "sito": "FantaMaster",
-   "data": "28/12",
-   "iso": "2026-12-28T17:18+00:00",
-   "fid": 10007571,
-   "nf": 1,
-   "f": [
-    [
-     "FantaMaster",
-     "Neres saluta il Napoli e il fantacalcio: pronta offerta da oltre 10 milioni",
-     "trattativa",
-     "2026-12-28T17:18+00:00",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGREUWs1OGpLTTZQUndRZ0xJMkFiQ3h5STZTcjJoOWcyTDhIbGd0aHkxSVNYY3VhRVpibEV4VkVjcHVmZXlRemdVbnQzLUN1RUN4TmtUQUFzbnA5N3ZTcGo0ZXVLLVRJXy0yU3JiRVZjcS1OWEVZdmk2OU14bHNON0NfaS13LWNGV1hhbA?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Matteo Politano",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Calciomercato Napoli, il Besiktas insiste: prima offerta per Politano",
-   "fonte": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3BqbDFiME96UUpHNnU1TF8yU0pTRVlkU29ELXpnZk1hOWVROW1RaGRxbzhVSEdQM0tGQ2tRd0xVZXVYRnV5VEwzOGhPcXJOMmRoT0M0ZTdIOWhicHV6NjBOdWRNODV4c01UVmdGV2dkcGd1TVVKd0pqUmVvazc1Y1U5MkxDUGNYbjFYb2Fra082a00?oc=5",
-   "sito": "TGNEWS24",
-   "data": "28/12",
-   "iso": "2026-12-28T14:46+00:00",
-   "fid": 10002193,
-   "nf": 4,
-   "f": [
-    [
-     "AreaNapoli",
-     "SKY - Il Besiktas è pronto a formulare un'offerta ufficiale per Politano",
-     "trattativa",
-     "2026-12-27T14:22+00:00",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDNDVGR3a2oyTHhFZjJ4RXdQVVZ5N0V3RVoyeHhMRFE4eEhXOVRUSGI4b1JiV1NPVzBzeS1jRXhBVjFTVEM4S3VqN2JBYmtmNkE3MGdEZjNIZ2FmcEtYYmt5eDRCVXJsc1pmanJNVEFsTVZQOXZ4OS1CTlJ5b3BkcG9EREFzTkRqSUZQdWNZb3JTcS1FLUp2eFBKQXA4X0NjeEVHSlBqamxmM2ZxbXpNT3BPdDdnNW9YRm5yaXIzZ2tmQ1JKdXdLdm4xbC1oQQ?oc=5"
-    ],
-    [
-     "MondoNapoli",
-     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
-     "trattativa",
-     "2026-12-27T14:37+00:00"
-    ],
-    [
-     "AreaNapoli",
-     "Politano-Besiktas, è arrivata l'offerta ufficiale al Napoli: perché non convince",
-     "trattativa",
-     "2026-12-27T21:52+00:00",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR0NlTXZyMkltSS1JbEJBbHJwREkxVU5LdWJocjJaSUtMUUY4X3V5aXN4Uk5hTUxpSFlvb1BsSEZaemMyV2pYVnVrZnlzRFpzdlRiRWtsbW0zczdFdnRSbkw4WHJsZWw0SnpIeTBHM19PR2Nqc1pFdzhqWnA5SlRJUlNmWTRoWF9WSlBRWjdobUVnZUFUTnRnYXBPOXEweEd1TmNvMXRPaWN2UUs1MXNtNWhkYUFUdVEzWTRBQi1MVDBtZzh5LXlSemxB?oc=5"
-    ],
-    [
-     "MondoNapoli",
-     "Politano-Besiktas, Pedullà: offerta sotto gli 8 milioni, ma il Napoli non lo ha messo in vendita",
-     "trattativa",
-     "2026-12-27T22:07+00:00"
-    ],
-    [
-     "MondoNapoli",
-     "Pedullà: il Besiktas avrebbe offerto meno di 8 milioni per Politano, il Napoli non vende",
-     "trattativa",
-     "2026-12-27T22:07+00:00",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnpsaVdZS0ZUNWU2QW1mTHNPQU1naW9STzhkWmIyQWJOZkhIR0RmQ2VJLTl0cDl2akZUVGlXYnVNS3VlNFEzZGI0d2NWRndMZWJkZ3hVSW12UHE0RUNJTjlfcnFDYTg3RWxWTmlkeUUxN2ZyYmxyOVF4dTJWSmVxeHZxVWZsSGQycEFOLWJ4S3FubzZSWTI5LUo1MHJFN013M3lpNnlQcmg?oc=5"
-    ],
-    [
-     "CalcioNapoli24",
-     "Politano-Besiktas, Tuttosport: il Napoli chiede 5mln per cederlo, attesa in settimana la prima offerta ufficiale",
-     "trattativa",
-     "2026-12-28T10:15+00:00",
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2YyR2IzVjJhX3RGM3o0b21CdjdqRTY0UTJ0enhuWXVwMExaN1hGVG92WlRHa25YQ0w0cmhXRjRIMmNBQXFTN3l6R1NCNW4xSmxZcExfZkNHR0tTVkRvN2l3aXc1VFNiY0VWNUpMdEJGeDVIbjQxampydVZ2VkpBLTZXdmkzcjR6Vm5hQjAxMkluRHNsUEFaYi1ReFJYdXNhQUFoM0QzM1hGa2wzQnlQbW1uVDNtZDZXOVN3eWZIQngyYlRhZktfclJxcHRoWnZjdFZjRTJ3UWhaLWM?oc=5"
-    ],
-    [
-     "tgnews24.com",
-     "Calciomercato Napoli, il Besiktas insiste: prima offerta per Politano",
-     "trattativa",
-     "2026-12-28T14:46+00:00",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3BqbDFiME96UUpHNnU1TF8yU0pTRVlkU29ELXpnZk1hOWVROW1RaGRxbzhVSEdQM0tGQ2tRd0xVZXVYRnV5VEwzOGhPcXJOMmRoT0M0ZTdIOWhicHV6NjBOdWRNODV4c01UVmdGV2dkcGd1TVVKd0pqUmVvazc1Y1U5MkxDUGNYbjFYb2Fra082a00?oc=5"
-    ],
-    [
-     "TGNEWS24",
-     "Calciomercato Napoli, il Besiktas insiste: prima offerta per Politano",
-     "trattativa",
-     "2026-12-28T14:46+00:00",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3BqbDFiME96UUpHNnU1TF8yU0pTRVlkU29ELXpnZk1hOWVROW1RaGRxbzhVSEdQM0tGQ2tRd0xVZXVYRnV5VEwzOGhPcXJOMmRoT0M0ZTdIOWhicHV6NjBOdWRNODV4c01UVmdGV2dkcGd1TVVKd0pqUmVvazc1Y1U5MkxDUGNYbjFYb2Fra082a00?oc=5"
     ]
    ],
    "auto": true
@@ -3802,29 +3573,6 @@
    "auto": true
   },
   {
-   "chi": "Carlos Augusto",
-   "club": "inter",
-   "verso": "sassuolo",
-   "stato": "voce",
-   "testo": "Carlos Augusto accelera ad Appiano: obiettivo Sassuolo",
-   "fonte": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGZOdUcxOFdFRDlmeHpQa3NLSmFibzl1RUswU2UzVjZUT1BuaUp1czNkTnJQYnhVSFd3UGZsNFdMZXVJRkVJUmg4T1lHeTdOMXZpekdOTDY0OEU5TnB4QkMwOENCZVFNSTU1ZjZFNEFWNko5Y3F4bnVUMWd6RjVmU0lTbUI?oc=5",
-   "sito": "notizie-inter.it",
-   "data": "28/12",
-   "iso": "2026-12-28T15:25+00:00",
-   "fid": 10011224,
-   "nf": 1,
-   "f": [
-    [
-     "notizie-inter.it",
-     "Carlos Augusto accelera ad Appiano: obiettivo Sassuolo",
-     "trattativa",
-     "2026-12-28T15:25+00:00",
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGZOdUcxOFdFRDlmeHpQa3NLSmFibzl1RUswU2UzVjZUT1BuaUp1czNkTnJQYnhVSFd3UGZsNFdMZXVJRkVJUmg4T1lHeTdOMXZpekdOTDY0OEU5TnB4QkMwOENCZVFNSTU1ZjZFNEFWNko5Y3F4bnVUMWd6RjVmU0lTbUI?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Darryl Bakola",
    "club": "sassuolo",
    "verso": "napoli",
@@ -4106,271 +3854,6 @@
    "auto": true
   },
   {
-   "chi": "Kenan Yıldız",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "trattativa",
-   "testo": "Juventus, Sportmediaset: il PSG prepara l’assalto a Yildiz, offerta fino a 100 milioni ma Carnevali ne vuole 130",
-   "fonte": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQk5ONVpDcmxqMEV1NGFOQ0VwTDAwQ3BuRGh6VDRQUkN6VVdFQWhNdUdJOTZyM29pSTJDaWdQUEY2d2M0cmxEQTRFMzlFRTVwTHBwbVRRVU5KaVdDODhfSVVGb0c0LVFlNVVRUUNtbXc0VEExQ2JoQVFVcWc5a2NWR0o2VWYwWWdoNHlhZVY5cFJPWmNDM25KbUdZbTB4SVVOVnNiUEZzN3Bxd3dhbFJqY2Q3ZXFqaENwX1dhVWRZa0VVeVNKaHVxaGZn?oc=5",
-   "sito": "Tutto Juve",
-   "data": "29/12",
-   "iso": "2026-12-29T14:10+00:00",
-   "fid": 10191712,
-   "nf": 5,
-   "f": [
-    [
-     "SportPress24",
-     "Juventus, il PSG prepara l’assalto a Yildiz: offerta in arrivo",
-     "trattativa",
-     "2026-12-29T08:20+00:00",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0JCdS1PT3hEa09IQXJTa2RPSHRWQlNHN2pvWXE2TDhvZkN5NnpCTGdPSU0xVmNNN2RXdW9ZQTVMb2VGX2lkZUw0dHJrc3hJVU1ERjNibzgxaDJqbHdDU3hGWlVGVlhIZG1SUzR2WGN3TlVkZ2tZaVhkamxuemNUMTVTQVNaUDV3VF9XdHVUeDF0MXA5aG1SbERZaUI0dXRua0NV?oc=5"
-    ],
-    [
-     "FantaMaster",
-     "Juventus, cessione Yildiz: oggi l’offerta ufficiale del PSG, le ultimissime",
-     "trattativa",
-     "2026-12-29T08:51+00:00",
-     "https://news.google.com/rss/articles/CBMickFVX3lxTFBIclgtbno5Wi1MSUcyeHhmY1k1RVVFMHFIdXBaZER4UU1mUHhvYmxhcjlxQzRrLTF3a3VIUGpWbFlaanJQSTl4aWlLVWJGZ1JvVkJ5ZmlRcE81QkpWNHNvdDFGQkdYOTZqeTNONnlQNTliQQ?oc=5"
-    ],
-    [
-     "www.lottomatica.sport",
-     "Calciomercato Juve | Yildiz-Psg ci siamo: pronta l’offerta",
-     "trattativa",
-     "2026-12-29T09:53+00:00",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSk1KdE1EVmRHaHJkaTRDMjhfTmhHNk5oT013NTBWTWJ1Z3JrN0dESDNmOVN1bjVJaGVKcnZOQUwyMlplcFd1THFlWG9PMEhRdlA3ZkNQT24tbGRhbFVPREw3OTlldUxnczhiSnFQRVFJNHJVUm1ZVnh1Zy1wV0pRcjVVMlZKNWxVRnVZRXJVbUtMdEViaTJWbmdFMlA2LWJBcHNuYmhYVURydw?oc=5"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Juve | Yildiz-Psg ci siamo: pronta l’offerta",
-     "trattativa",
-     "2026-12-29T10:01+00:00",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSk1KdE1EVmRHaHJkaTRDMjhfTmhHNk5oT013NTBWTWJ1Z3JrN0dESDNmOVN1bjVJaGVKcnZOQUwyMlplcFd1THFlWG9PMEhRdlA3ZkNQT24tbGRhbFVPREw3OTlldUxnczhiSnFQRVFJNHJVUm1ZVnh1Zy1wV0pRcjVVMlZKNWxVRnVZRXJVbUtMdEViaTJWbmdFMlA2LWJBcHNuYmhYVURydw?oc=5"
-    ],
-    [
-     "Tutto Juve",
-     "Yildiz, DAZN: 40 milioni di differenza tra domanda ed offerta del PSG",
-     "trattativa",
-     "2026-12-29T10:20+00:00",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVAyNjVKa0oxS0Q4UzRGSmxQcEJFWWdRRHdHZXVnbXdRWld1UE0xMUlYWkZjc21iZ1RCT1ltZFVveDI1bEt3R0xQdnpCUjZzUFdKSkNyNW9lcGdUQTRORFA2WlpBYmpZSUs1dTc0SHhLc1FrVWVQcjlhNHo3TWN4T3FpcE9qVUNpbWgycmpuZ1N1Y0FwYmVr?oc=5"
-    ],
-    [
-     "Il Giornale d'Italia",
-     "Calciomercato Juventus-Yildiz, arriva l'offerta ufficiale del Psg (e scende in campo anche Jorge Mendes) - Quel silenzio",
-     "trattativa",
-     "2026-12-29T12:59+00:00",
-     "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcDFQVEFjNE40OFk5RnRvMWJQMzZKYXR0OURQU0lUTlZ6Wlh6ZE5PeGYtMGdxQllGSnVtMDdLOTVXNEpMdWZkaEFzUXdtblZDWVVNeTJXTXRlWFdkNWpQNDRGUkpZbEx1Rk12UWpJREc3WVptcnlIY3lsTHUzZ3U3QnhTMVV0QkFjZTV5V3VHRDdsamlBaUtTZjg4S3ZOLTRQUzJ4S2w5U0c5T0gtOVJiT3Z6U0U1WFZ2X1JhbjVWUXYwS0RDWDhoUFBOYXBtd1N4SXdGZVc0QXpudXA0ZHcyMG8zV0NfWVBHd2N6amphTUhOazdXZmpCODVNUVpRb1NZTUdHR3hEck9pSE5S?oc=5"
-    ],
-    [
-     "Tutto Juve",
-     "Marchetti: “La Juventus per Yildiz vuole come minimo un’offerta a tre cifre. Il Psg riflette”",
-     "trattativa",
-     "2026-12-29T13:10+00:00",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlpwVk5RX2M3RV9nQmxIZXc4a1loQ09uNjlZQ2w3cDNFV0V2MVVOOTd6VlNxTk12R3NjcDc1ak9OUnIxdGJmWG9MWDRpaEJyZWxURUVIbzFFY2NfckJFQjhMQ2NnTHJYYi13ZG9KWmtpTVZhR01nWFZ5QnlES1BIRGpMME93c3phQml3cTJlZjlXRUJKRVdPcVNqZWFOTlpwbjBiUThyOUNKNXNicHJKV2loblZ5SkNKX0E?oc=5"
-    ],
-    [
-     "Tutto Juve",
-     "Juventus, Sportmediaset: il PSG prepara l’assalto a Yildiz, offerta fino a 100 milioni ma Carnevali ne vuole 130",
-     "trattativa",
-     "2026-12-29T14:10+00:00",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQk5ONVpDcmxqMEV1NGFOQ0VwTDAwQ3BuRGh6VDRQUkN6VVdFQWhNdUdJOTZyM29pSTJDaWdQUEY2d2M0cmxEQTRFMzlFRTVwTHBwbVRRVU5KaVdDODhfSVVGb0c0LVFlNVVRUUNtbXc0VEExQ2JoQVFVcWc5a2NWR0o2VWYwWWdoNHlhZVY5cFJPWmNDM25KbUdZbTB4SVVOVnNiUEZzN3Bxd3dhbFJqY2Q3ZXFqaENwX1dhVWRZa0VVeVNKaHVxaGZn?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Vitinha",
-   "club": "genoa",
-   "verso": "cagliari",
-   "stato": "dubbio",
-   "testo": "Calciomercato Cagliari, Pedullà: Vitinha obiettivo concreto, il Genoa respinge la prima offerta. E piace Shpendi",
-   "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEQ2SUxtV3BTbFB1aEZsOFFNalRzc2s1WnB3NUNZUjVJMGJYZjVBMmRrMzFCS0tjV2g1T3JCOTVuSUUybURod0RtWjA2RE8zbWRqNmxLVVp0QXMtOTdrczJpMHVDeGktLTJMRXFid3ZmSGZoZnM0emdad3IwUVlqaDZzZXlPaENKTnBRSVNHeFdRTzh4Z2NfWFhmNnhnT3RfVWJzQ2lOdW5VRzFTbHlYSDVqOGlsOTcwc0YtZ2Zib0hmaEFVSlE5enBzS0FHeDBoZmZxd1RCZHpkVkhmRkxETQ?oc=5",
-   "sito": "Sportitalia",
-   "data": "29/12",
-   "iso": "2026-12-29T10:39+00:00",
-   "fid": 10156819,
-   "nf": 2,
-   "f": [
-    [
-     "Genoa Oggi",
-     "Calciomercato Genoa, Vitinha nel mirino del Cagliari: i sardi cercano rinforzi in attacco",
-     "voce",
-     "2026-12-23T16:41+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Cagliari, Vitinha: la pista che risponde alla richiesta di Pisacane",
-     "voce",
-     "2026-12-27T06:30+00:00",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVoyTUpubC1IOXpkSVJBYmtHYlFuQUhvXzY1MnVnSWwweS1ucktmcGhZNFpURkRwcWZhSzBNbkt2MGVBZnNVUE1jaC12ak0tbVpQQTVZYTBhYk1vMFBCUXpuNERKUWJCZ1NTQkRKaUR5Y0owc0JUOWhoWGZBY0t0ODV3Q0xfT1ZOYjBXNzdYbEktZUJOUjQyVndSNnJJZG5acGVpai00U2hCVGRRb2wxUWxvWTlZRmh5aERJOWJxNDJiTTk0OURXTTd5VQ?oc=5"
-    ],
-    [
-     "RaiNews",
-     "Da oggi trattative ufficiali, il Cagliari segue Vitinha",
-     "trattativa",
-     "2026-12-28T15:02+00:00",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdVE4cXhGaXBVa1FRd09hb2lYb2lhcDZCRTROZWdiOEI4RDd4Sms5TXlJWmFLeVJVVExUQ2w4bmtZXzVMamhRZ21XUklwU0pncGM0X09tTmt4MUJoWDJSeklWRjNLalZvMzY4QXRNdndNdjdvX2JTa1YzUVhDMmRUeXF5aGs4YW92NV9yRzNpbkxUamZkdUVMVjlhcDBCcjV3U0J2MVhXdlJEUVFCWlcySVNyVE9JQmNRdEVObl91NV9jNWpNVm1uR0sxMGJ6OTRiRmtmTkpVVHU0WkRSc2Y1YThHa9IB6AFBVV95cUxNSHc4NnJsVG9fZ3U1WEwwZUVQa2M4VmwxZm5rUWJmN2lxY2o3VlpQVDhwTTVZbHhVWWZ3TnlRZXpHRjQ0dUhkT3Q2eFQ3NU9OeHpiMl8yTklmRjI1NGV5T3d6S0hMQ01sSFlTRVZSZDhKdm1pUy1HVnJuX2pYSHR3cWRsSUdVVkxJSkF0cUJ2UlFqdXhmbmttZFFyd1IzUnpwZTJPUHZidlJZVGRWaTd1VU9OU1ZlTUU1eHU2X2UwOHBEWDFwRGhrdGx5emZHZ3drV25SRkpNaTB4aXAxQWk5RW1DUHVfbEVk?oc=5"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Cagliari in pole per Vitinha del Genoa: offerta a titolo definitivo. La situazione",
-     "trattativa",
-     "2026-12-29T10:16+00:00",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGxIazNHdDBfamFzN0RtcExWZmNDLVh0ZWprcVliZlQwZzJnd04yM0xIRDIxc29Ub0lSVVFpOWo0LVU2T2R1S0R1ZVV3UHlhQVRhdjFwT05GazhzTWZjWVNWZzBSQ3B5YUtER20tWWd4d0hObDQ0QjllVkh4d24xLTZ1eTJLQ3Vxcmp2S0xGMGlFeHdvUzJWbEU2cDZuaWpPa0ljUXNKUjFoZw?oc=5"
-    ],
-    [
-     "Sportitalia",
-     "Calciomercato Cagliari, Pedullà: Vitinha obiettivo concreto, il Genoa respinge la prima offerta. E piace Shpendi",
-     "sfumata",
-     "2026-12-29T10:39+00:00",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEQ2SUxtV3BTbFB1aEZsOFFNalRzc2s1WnB3NUNZUjVJMGJYZjVBMmRrMzFCS0tjV2g1T3JCOTVuSUUybURod0RtWjA2RE8zbWRqNmxLVVp0QXMtOTdrczJpMHVDeGktLTJMRXFid3ZmSGZoZnM0emdad3IwUVlqaDZzZXlPaENKTnBRSVNHeFdRTzh4Z2NfWFhmNnhnT3RfVWJzQ2lOdW5VRzFTbHlYSDVqOGlsOTcwc0YtZ2Zib0hmaEFVSlE5enBzS0FHeDBoZmZxd1RCZHpkVkhmRkxETQ?oc=5"
-    ],
-    [
-     "Pianeta Genoa 1893",
-     "Il Cagliari vuole Vitinha a titolo definitivo",
-     "voce",
-     "2026-12-29T10:56+00:00",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1dsTFR4UWl2c0RlY1VFUXN5cmdTdHR1bmZuQks4XzRIN2lCZDBUbGlVTXBwOGlEX05TTWJERzZLdWxhS1hTTlFhVURDSGE4X29UOFN6cWpOVXRSa3lSYjU3MWlPNGl5NVFRbkRaMl9pSWUtblFaUkp6VVBFNEdRMmpTcG1fOHgtaWdES3hELVViNFh2T2c?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Hakan Çalhanoğlu",
-   "club": "inter",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "FCIN1908 / Inter-Calhanoglu, rinnovo a un passo: fissato l'Incontro decisivo",
-   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT0YtX0tGbFY1YXh0TWhYVmRkVFBZY3lKLW1KTGEtd2pHN0gzam1VMDExZFpPV2JrUFFtajVjcGZyMTdOaDIzM1VFNllEa3dySEswdjVRU2VIMUc3cHE4bU1ESGxaYm5ONldpRkIwU3BHLXRZME5VSlU1MWF6LWtSNF9IWF8wUWczQkxOc1IwZ1ZjS2RRY1Zha2JPN05iRHF2a2s2akREUzhORFRWRGpIeGJkMmNDaG4wc2U4QXBlOG1FZV9EN1HSAcsBQVVfeXFMUGdtbnZZVjhJbkZOZUt2cDZ2czdTVjh0WHkzcTNTY1pNSzRLcXptVkpXOURSNGhaZTc2dDNCQ0JOQXFFODBLOEtWSFZBdWgtYjNKVjR0RFJoR0FXT09oTHNUMll6OVBtbmFqM1prVy1pb1d1Q0p3eWppZkY0X0lNbTh1WEhWTm9yVjhvSWVValNPbHlmWVNZNS1DbXBEMHU5TWtKazIxczUxR3Q5X19TanJIc25Pai1PWjJGNDlSZ0RyTkhMYzF2c1NNdFU?oc=5",
-   "sito": "FC Inter 1908",
-   "data": "29/12",
-   "iso": "2026-12-29T14:57+00:00",
-   "fid": 10001754,
-   "nf": 6,
-   "f": [
-    [
-     "Eurosport.it",
-     "Inter-Çalhanoglu ai dettagli per il rinnovo, biennale con ingaggio ribassato",
-     "rinnovo",
-     "2026-12-24T14:12+00:00"
-    ],
-    [
-     "Sportal.it",
-     "Mercato Inter, Hakan Calhanoglu è tornato per rimanere: rinnovo vicino",
-     "rinnovo",
-     "2026-12-24T16:28+00:00"
-    ],
-    [
-     "CalcioStyle",
-     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
-     "rinnovo",
-     "2026-12-25T11:00+00:00"
-    ],
-    [
-     "Notizie Inter",
-     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
-     "rinnovo",
-     "2026-12-25T13:49+00:00"
-    ],
-    [
-     "notizie-inter.it",
-     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
-     "rinnovo",
-     "2026-12-25T17:27+00:00"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Calhanoglu rinnova: firma a gennaio",
-     "rinnovo",
-     "2026-12-25T17:28+00:00"
-    ],
-    [
-     "FC Inter 1908",
-     "Inter, Calhanoglu insostituibile. Rinnovo? Fumata bianca in arrivo: tempi e dettagli dell'accordo",
-     "rinnovo",
-     "2026-12-27T07:15+00:00",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG56Z1pZYVhHQUNIUEJGdXpkc2ZmVzRfLU1VenExblBuOG5KZk5sdHl3SnJEbXVzZlg5M3Qxc0g0NmVEZzhpbkVvVUpDc3RQeFpoSnByN1czUHo5el9saUwxMXVzeF9nRkJSZkFyaE5xUTFOYWZqZ3VyelpuX0l2VjNLcGFXWk5DbU1nalF5cURENG1CejEwa2RXYVkyVUo1ZVFkVEJmTzdzOTBLVzFaX2lR0gG3AUFVX3lxTE13SDI2QkFINDBUTXpVVWhNTjIwNDdzYnk5UURxaF9OcTZmSjhjUGh2dEdoTi12WWJaajRYMjFFMEIxLWhEV21rN2owWGNOVDNzT1AwdHBreDZsdFlSVFd2TFU0ZWhJcVhQa0tvMC0zSHFBYkdIOGhsS0s5dlhaY0k5cXZuY1JXNFBzdUpHUXJXZ0d3enpTMzhJOG5Rd0dwZWRQRWU0VUtoWU1wNTJISlk4d004UlhLdw?oc=5"
-    ],
-    [
-     "FC Inter 1908",
-     "FCIN1908 / Inter-Calhanoglu, rinnovo a un passo: fissato l'Incontro decisivo",
-     "rinnovo",
-     "2026-12-29T14:57+00:00",
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT0YtX0tGbFY1YXh0TWhYVmRkVFBZY3lKLW1KTGEtd2pHN0gzam1VMDExZFpPV2JrUFFtajVjcGZyMTdOaDIzM1VFNllEa3dySEswdjVRU2VIMUc3cHE4bU1ESGxaYm5ONldpRkIwU3BHLXRZME5VSlU1MWF6LWtSNF9IWF8wUWczQkxOc1IwZ1ZjS2RRY1Zha2JPN05iRHF2a2s2akREUzhORFRWRGpIeGJkMmNDaG4wc2U4QXBlOG1FZV9EN1HSAcsBQVVfeXFMUGdtbnZZVjhJbkZOZUt2cDZ2czdTVjh0WHkzcTNTY1pNSzRLcXptVkpXOURSNGhaZTc2dDNCQ0JOQXFFODBLOEtWSFZBdWgtYjNKVjR0RFJoR0FXT09oTHNUMll6OVBtbmFqM1prVy1pb1d1Q0p3eWppZkY0X0lNbTh1WEhWTm9yVjhvSWVValNPbHlmWVNZNS1DbXBEMHU5TWtKazIxczUxR3Q5X19TanJIc25Pai1PWjJGNDlSZ0RyTkhMYzF2c1NNdFU?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Kevin De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "sfumata",
-   "testo": "De Bruyne aspetta il PSV: De Laurentiis ha già rifiutato un’offerta",
-   "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVaTmZPeHFndlNiVjREY1hjdFN5M0RnaUNzdEFqbTdFdFNFRWhlREVLS2h1enpTbzNfb3ZDVldmdzF6eXRxTE53clZhTjJUYUcxN212VHNnTnFDNjNCalhjOTBTWFNfMTV5dzZlZWJfeTlvaUlUMUd1SFNmWnBEYUJJU2ZockJ0MndfcGZBQ3liYWp2N1o1VkZUSGhyWEZLcDFDbmdIQnVIaVE0LUlSMGlUWDE4YVFZV1Fn?oc=5",
-   "sito": "Tutto Napoli",
-   "data": "28/12",
-   "iso": "2026-12-28T15:20+00:00",
-   "fid": 10003654,
-   "nf": 2,
-   "f": [
-    [
-     "Tutto Napoli",
-     "De Bruyne-PSV, Sky: il Napoli aspetta l'offerta giusta, non prevista chiusura immediata",
-     "trattativa",
-     "2026-12-27T15:00+00:00",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOFNDUnVJY2pwYjBMZXVJbmUwWWhDWkxjUU1Ea0dYaDI4RG04WUhGRGtHUEFfYi1kYnRNT2dmUmZON01CTURkdUlSX2xvNWdhUHBNWnQ3WHNNWWJxNzVvR2lEOG9VSURrMUNSR3UtdXhTY1BKaHFZcUwzeUdlTENpN0tlVWp0dFV2N3N4OWVadXRxQXFmU1djcTh4bnhiamx5UkJDV09DSmRCOW90bEN4eTZrUEs0Ym8?oc=5"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne-PSV, il Napoli avrebbe respinto 3 milioni più 2 di bonus: olandesi attesi al rilancio",
-     "sfumata",
-     "2026-12-27T18:38+00:00"
-    ],
-    [
-     "StadioSport.it",
-     "De Bruyne, PSV rilancia 7 milioni: Napoli accetta",
-     "trattativa",
-     "2026-12-27T20:02+00:00"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne-PSV, offerta migliorata al Napoli: spunta già la data del possibile esordio",
-     "trattativa",
-     "2026-12-27T22:15+00:00",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUNTbU92LV81Y2w0bm1RclBWOHRWVTdjNllCNDBuR3lsenJGM29wSlI4dzZwTENEc2h0dzNfQWYwR3VCdlZnZzNBTlV2VTdXbFZCc0syU1R6bWNhaDg4a2pMSDJSbXRaWUdaSmFJSmZTNUpvaHZzNUZSQ0FDZlRCa0R0V0FTTkdUUkM5dGRaMzVOcXhaTjEyZXpHeEhPWkN5OXd0UDJtZFU1RGQyb2lvQnR1TmhSNmFQV3c?oc=5"
-    ],
-    [
-     "AreaNapoli",
-     "De Bruyne-Napoli, addio. Il PSV ha alzato l'offerta, affare in chiusura",
-     "trattativa",
-     "2026-12-28T07:12+00:00",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDRSRjh1c002cTRlVlJydUxyT2EzX2VRNTRBVGI4dVA3enFZa3h0QXMwMVZ1UF9BTHlTeUVJeTJaMElJNFdEdHVXY0E1RmpVYUxUbllaN0VlVS1PbVlycE5RSXRzRHNzUXJvZ0pMYWV4YlNkS05tNWRkX0FIYUxadDNJT0RBUS1pNFRJRmFNaElReVQyZWtmQ3lqblN2aWVmMnpOX2lFU1NhM0JmbE1lSTJOSUpkUnIzaDlxVg?oc=5"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne è a un passo dalla firma con il PSV: l'annuncio di Schira",
-     "trattativa",
-     "2026-12-28T08:30+00:00",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1JFZFVzRWROUU1tYi1od3p0VzJhZ0I1Rm9BUk5yZ25zclNrOVpoVEw3LU03cnhKMXhMT1hIMGxIN3pRdGxiZ2xsby1vLVJJeGEyN1BjSTVqX2pSci1GckpqaEliR1BQSGl6OVlkbk1TdWNXang4Wk5YajAtbjFyMkhtQ3FCY0l4a1VsMktza1NXbnlNVktuTy1sYmtGZw?oc=5"
-    ],
-    [
-     "Bottadiculo",
-     "De Bruyne, il PSV rilancia: 5 milioni più bonus al Napoli. Manna accelera per André",
-     "trattativa",
-     "2026-12-28T10:48+00:00",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWRaYzR4eHJMQ2tkdFgtTHNjYzZRcktOS0h6UVAwTVAzVFNnS1JPQkV5U3BzTWdLbkRvMUlaQ1dteU0yU0lUQWJ4OG9ydTRubDFtVy1SeE10Sk5lYUlUZ2huWV9JVC1xQXVNYkhFbHVuTlRROVNMaS1EZlZNYjA2YnBHZ1NTaENOT1pzOFZZMGtrTUhUQnh5Qm5hbXVEU2daZGxWbUFuTHUxNGM2?oc=5"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne aspetta il PSV: De Laurentiis ha già rifiutato un’offerta",
-     "sfumata",
-     "2026-12-28T15:20+00:00",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVaTmZPeHFndlNiVjREY1hjdFN5M0RnaUNzdEFqbTdFdFNFRWhlREVLS2h1enpTbzNfb3ZDVldmdzF6eXRxTE53clZhTjJUYUcxN212VHNnTnFDNjNCalhjOTBTWFNfMTV5dzZlZWJfeTlvaUlUMUd1SFNmWnBEYUJJU2ZockJ0MndfcGZBQ3liYWp2N1o1VkZUSGhyWEZLcDFDbmdIQnVIaVE0LUlSMGlUWDE4YVFZV1Fn?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Amir Rrahmani",
    "club": "napoli",
    "verso": "Besiktas",
@@ -4443,78 +3926,6 @@
    "auto": true
   },
   {
-   "chi": "Lorenzo Lucca",
-   "club": "napoli",
-   "verso": "genoa",
-   "stato": "trattativa",
-   "testo": "Lucca al Genoa, accordo trovato con il Napoli",
-   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWV4cjVwN2JsMU9Ea0o0dnA5SzcwbnNkcktLZkJkdThxbXZ4QVgzb00waXhHNVViSEVHb1I3aHUxU3pickZES0ktazg1QjFtLUQxcTExTG5UVFJVMEFnYTlrcFNDdmJ1ZklzV3dCc2MwOHV3dXJfeUo2aDNrOHdTMktkNnhQM1NDWC03VWhVdkZxX1k2?oc=5",
-   "sito": "Pianeta Genoa 1893",
-   "data": "29/12",
-   "iso": "2026-12-29T14:55+00:00",
-   "fid": 10040305,
-   "nf": 8,
-   "f": [
-    [
-     "Notizie Napoli Calcio",
-     "Lucca-Genoa, contatti diretti con l’agente: prestito fino a giugno",
-     "trattativa",
-     "2026-12-27T13:28+00:00",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU5EYzFldG1qbUpLZG5wajRRd0VKbGZraGZ3Z2NjRWlsZFltZlA4S1ROeDNJb3dSZ2pNc0pRcWZOd0R4VnhTY3ZWRjF0ZnJIbEE2WjFVS3hrWWdGY0U3SlM2cGp4bllMQ1FRbFlxY0ZRMGw3UW9ZdEVWQnRkdXlYYzdObGU0SnREckNRUHJMSEpiLW9ueG5GclpmcEV0anBxSV9qLQ?oc=5"
-    ],
-    [
-     "https://tuttonapolicalcio.it/",
-     "Napoli, contatti Genoa-agente Lucca: trattativa per l’attaccante",
-     "trattativa",
-     "2026-12-27T21:37+00:00",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFZNYmpCenVGUEVDMG5JSjA2dnlwaWZJRFlZVnFxcUViRDRpYlpueW1pS2lhNFU5aVBVNlRKSnZkSW5DdGN0NGhVdUp3VmtoRGpPRVl6MC14QkNLMVh6RVphZmZCN0dhNmQzSjI4R3FtR0x5dEluU3VDSE5NYW91dWk1UGthTGVoSktKc1RFbnRjZDlQR3dYU2hWYjlpYUpoUmttZw?oc=5"
-    ],
-    [
-     "Videoinformazioni",
-     "Calciomercato Napoli, De Rossi ha detto sì a Lucca: Genoa in pole, ci sono altri due club di Serie A",
-     "trattativa",
-     "2026-12-28T12:10+00:00",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYWpfcE1pbGFOUl9NT3dIYzlOQWUzN0RCendIM3ViaWUzOGcxcy1CRjcwTFA2WUpvblBhdkxBQUlXOEpfS01QajBwckNYOXJiazNmZTFUNzhHRzkyeE9EZzZiN19WYm5tQ0tpeTM2QlAzaGdFaWFOWUphZXRfV2FPU2FaSDZRWl9qc19BZk85SHBmRWEzZXpTX1NFd0hEUEpGMER6ZmUzbXluU2FPY25ta2ZQZTFvbVBtLUZvODJmY29qVDBzV3p3?oc=5"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Lucca-Genoa, è fatta: accordo tra le parti. La formula dell'affare",
-     "trattativa",
-     "2026-12-29T14:19+00:00",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnFDdzRjYk9UcFJ0NEduaGNSMTZJZDJWZThCYXIza0VaQWVRZE42MEF1aHN6VEE3MHV3bzgwOXRvSGxhTzRjbUo5NlZmbTVUdDloQmtyaktJeWhyUXFDMWlVbnM1TGdrbUJ6bDk5dEMzNTd3aXBqeGdZeHZBcmtSY3djNUdRUVhjcHZ0SUhKRDlPZnZWVmluWi1mb9IBoAFBVV95cUxPVmF4X3V3eVpVeUhfZk53cWw0bVA5aG5SV21GN3R4emZkVHhmdFlYN0puSUxoNndkRVNtSnFET0ZwWW9TUHRwYVlYYnRjUC1pdi11cHdleGxsTDB2aDlCemE4a1NxMUdrdHhOVWhLeFFJSHZZdVhDNXZnMU9hcHFJbi1la1Bvb25HMU42TW16U0N0aFlrbUlYRkhXZmFMeXlC?oc=5"
-    ],
-    [
-     "Napoli Network",
-     "Di Marzio: Lucca al Genoa, affare fatto per l’attaccante",
-     "trattativa",
-     "2026-12-29T14:19+00:00",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd0RDS0pzMEhjbUx5SHB6bFZSMGU1T0V3SVNzbHVvOXRhVGJxdmZrTkZwQlYyNGVyQjRjNVAyZ2VZU1BnWDRJNlZNXzVHRXRPRDRBYzE2UzhkRS1zV2t2Ny1QTUlmLWJZYk9SNWUyb0JsRzRHanFtYks3cEJPUGpSRllsbE0zaXczNU5zYmg5SHZfd1I4bTdNdUZXcFR5dXpqMldpN1JhYzE?oc=5"
-    ],
-    [
-     "Stadionews.it",
-     "Lucca cambia squadra: a un passo il trasferimento al Genoa",
-     "trattativa",
-     "2026-12-29T14:36+00:00",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQldhNFVvOEZvd0VwNEUyUEFJa3kzR2NMREZxVktuWW0xYW1ZTnAydFdLY3BYdU8zZ3BOSjlnWEItbDNMTnU2a2lfbzhjWDUtaXJ6ekR3YXI4OE8xOEZGTkpqc3k1Qmw4X3RObHNpRi12NUptZlRXdzNpQUNhbEVHc2hGTldQZVR4aDZ5Qw?oc=5"
-    ],
-    [
-     "Spazio Napoli",
-     "Lucca al Genoa: accordo raggiunto, c'è il prestito",
-     "trattativa",
-     "2026-12-29T14:44+00:00",
-     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdld0UThNMEJ0MTBoQXAyZHV6bjdsU1FNMUZza1QwMGxldm9vNnR3aDAyT3dYQ0N4NlhfaDg1WDRpTVZCb0Z5cU5uM09vaUc3dUdhdXFQS0VpanRnTXBJb1k3U3RxOXBZR2pHRmNaYXFDcXdEeHBjeXJ6OEpKM1ZrcF9B?oc=5"
-    ],
-    [
-     "Pianeta Genoa 1893",
-     "Lucca al Genoa, accordo trovato con il Napoli",
-     "trattativa",
-     "2026-12-29T14:55+00:00",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWV4cjVwN2JsMU9Ea0o0dnA5SzcwbnNkcktLZkJkdThxbXZ4QVgzb00waXhHNVViSEVHb1I3aHUxU3pickZES0ktazg1QjFtLUQxcTExTG5UVFJVMEFnYTlrcFNDdmJ1ZklzV3dCc2MwOHV3dXJfeUo2aDNrOHdTMktkNnhQM1NDWC03VWhVdkZxX1k2?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Tiago Gabriel",
    "club": "lecce",
    "verso": "milan",
@@ -4581,71 +3992,6 @@
    "auto": true
   },
   {
-   "chi": "Artem Dovbyk",
-   "club": "bologna",
-   "verso": "Valencia",
-   "stato": "trattativa",
-   "testo": "Dovbyk, accordo totale con il Valencia",
-   "fonte": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3Y3bFJ5dDBNaUduSWZWVENMN3Z3UVlEakdBd1E1eXJzOFV5UEk1clFNcVV4WmxCeHRiOThBUUE0TGpwWjg4NWwtNEd1Rm9hR0RZc2Zab3I4bkpFbHREM2hvYnppTmxRNWhqMzJKS21XdnB4NnZkSkJMcGFrVTdEMg?oc=5",
-   "sito": "Forza Parma",
-   "data": "29/12",
-   "iso": "2026-12-29T14:54+00:00",
-   "fid": 10024217,
-   "nf": 5,
-   "f": [
-    [
-     "Vu Nere Bologna",
-     "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
-     "trattativa",
-     "2026-12-27T20:07+00:00",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTM4WEJObnJHUE5nUWtKVDRQZ3RXNm90NDQ4eG1fa1hLT1o5dTQyb3RBSkhTQlVvcHpZdFBuUWdXNUxRUE0wZml0bTNaTVo3MXZxdTNkSGFKVkdXNDlZaTN1bnJPakh0Z043RDc3QnZnSTVBX0ZqdC1ITVV4LWxsNDdpcnN3Y09ianRlNTVhRWhua0ZQNGtZSVUwQ2ZCSG52cmJPWg?oc=5"
-    ],
-    [
-     "Forzaroma.info",
-     "Dovbyk in uscita, arriva la prima offerta del Valencia: affare in prestito con diritto",
-     "trattativa",
-     "2026-12-28T12:31+00:00",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEZmSzFLTThvMGttVHJnczY5MFBEZlpUc1N5cFFBTU0xVTNPcHJrdVo2YUhMQXc2U0pyeVpUbkNQTVp3dWVTdm1oazdka0dhNGNxSk9MdXo1Y3NZakhkNDhvZl9IcjVlZWtNM0tOQlJiR3pMY2ZqWmxzU3FBLVBSWUNlS0FLbUdWY001OTVwRnpWeld4X3Uta0NlNk83OWFNdmtWdUFwbV9GMnlRdmZSMm56M0t0SWRIQzluNFNBSEZxaUxza1NpMDN0ZzJ3YjDSAdQBQVVfeXFMTVByNklQVU5kQU40cm9BRW16VkxOWlo3bUZqWDZsWHNnYXAzb0xvX3Z1Rk5IbmFWcWN6dlR4dWJvOUdqM2pGVjBtbklwN3JSXy1KYTUwZ3NjLURQUjU0MUpLdnpweDd2ejVpbnE3bVhrWlVXQUtlRXIyeGlldmpYdnR1UnJsUWFXQlV3a0dWa2lrV21zTkZoaFhvZ00xZDdzamFRUXdfM3hFakdEQ3dFbVZ5bFlOVzhVcDZxcTVjTHJ4ekd0WXF4NlBJZndEc2wxeURqb1A?oc=5"
-    ],
-    [
-     "Vu Nere Bologna",
-     "Calciomercato Bologna, il Valencia accelera per Dovbyk: prestito e riscatto da 16-18 milioni",
-     "trattativa",
-     "2026-12-28T19:06+00:00",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOTZBWWV2N0FYNWR4R2JvTW5PWnNJSUNnU0FETE5aSkhtUU00c2UxeTlmLXBIUTFYVFZOMnZrNkdPdlBnWFlMbWdYaVo1TDZCVG5tdjd3aGFUczdJTmFwRTJreElUcXNBeko1WjJ2VmdFQVJCSUxZNVRZWDZ0c1BtZDlkMnJNN2pONzdCVDNmcmlMTWQxLU5ReGhiSVNnUHZyalAyOWdR?oc=5"
-    ],
-    [
-     "Romanews.eu",
-     "Dovbyk apre al ritorno in Liga: il Valencia in pole",
-     "trattativa",
-     "2026-12-29T09:34+00:00",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaZHAtWHZ6VDU3VV94cEJDaUJmZDVoa0lYdlNkbzlaOVNZc183dkliS1ViUmtMbnhyYnV0QjBTMk1aTUQwWUxDamxnZ3VxZi0yaUdGR3NtZ1loX2tzOXVmY1E4bFZlSzhPa3I3WHg4dUN5TEhlQUVRNV9MWU8ydw?oc=5"
-    ],
-    [
-     "Forzaroma.info",
-     "Dovbyk, accordo trovato col Valencia. Cosa manca per chiudere l'affare",
-     "trattativa",
-     "2026-12-29T11:20+00:00",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXFZUElROExkSHhqTTZlRlhfa0dTNmdxTU5vZm1OZ002LW56aXg4YkdJcFNncWI5bU43YUxmcHRNRGEwM0ZwVkJwWW9wV1hfaXozTlFCSkFBRWNGSVgzamhyeXMxMXRuOGFjRkpUbTVYVG5wYVRKSDFVOVpCc1NkLVpuSDI0QTIzNVFiUEVqSlFqRFFWZTBCck5pZHFMUEFTR0c2eFRHTHNrelJyVGEybUxrOEVmWTh20gG-AUFVX3lxTE1RNVpKM3hLd1d2RVh4MzhCOE5Ga0tHYVFDMXQ3TjhxR1BtLW96S0NodHptbmpucTZYWWZEZEJvNTJZczZoSVJiUncwTXhDNzVHRHlaZ29acldPODdiQ2FLQVA4ZUZIc194bjVqMHNXWHJBMnVRZUlhX2JDQURfUE9LVlowc3JycVM0T1FpNTJWWEU5OV9WaTBqY2hwNnplRE9IaGVfZVNpVk5BejAzcDAzX1dRTy1iYjVYOXZsTUE?oc=5"
-    ],
-    [
-     "IlRomanista.eu",
-     "C'è l'accordo tra Dovbyk e il Valencia: le ultime dalla Spagna",
-     "trattativa",
-     "2026-12-29T11:51+00:00",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXRhbkZtQjNOWXo0Y21FRDYtRlJhNWttRlZXdjk0UGswcEpJYXNtTkdWWEl0N1pham4yQUVwa0wyaVNIYXAzRjZMUUxpQTN0V1lnZHNNVUZ4djRlc01fQ2d6ZGVzcEpIWnhCbHNyVVJOVzdPT1F3VngzZjQxeG9aZzR2cFJ4Y2R3dUxSMldUb2NKbW1qNzRSbHZNbmJjWHhNa0MzZWNB?oc=5"
-    ],
-    [
-     "Forza Parma",
-     "Dovbyk, accordo totale con il Valencia",
-     "trattativa",
-     "2026-12-29T14:54+00:00",
-     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3Y3bFJ5dDBNaUduSWZWVENMN3Z3UVlEakdBd1E1eXJzOFV5UEk1clFNcVV4WmxCeHRiOThBUUE0TGpwWjg4NWwtNEd1Rm9hR0RZc2Zab3I4bkpFbHREM2hvYnppTmxRNWhqMzJKS21XdnB4NnZkSkJMcGFrVTdEMg?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Alphadjo Cisse",
    "club": "milan",
    "verso": "rinnovo",
@@ -4671,36 +4017,6 @@
      "rinnovo",
      "2026-12-29T14:14+00:00",
      "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmxiN2RLNHhfUVQ2bDh4cVZOOVNPXzZFR0lLYS1KXzd5X3ZpR3RNNGxkTmE0TkNTMkx6eUxsbnRGVmdrUnpUcVYtMk5EVzhseEdqX3VuQzFQSXdwRjZ0QzgwN0tGMU9mR1FRRXhCX1lwbzlWeWN5YkhLRVNxS2gyWVc5Z3pxT1l1WU52RkJKN3ppN1RxV0cxSw?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Gustavo Varela",
-   "club": "monza",
-   "verso": "juventus",
-   "stato": "trattativa",
-   "testo": "Juventus, Varela è l'obiettivo. Contatti con il Monza",
-   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5",
-   "sito": "Tifo Juventus",
-   "data": "29/12",
-   "iso": "2026-12-29T13:30+00:00",
-   "fid": 10252836,
-   "nf": 2,
-   "f": [
-    [
-     "FantaMaster",
-     "La Juventus fa sul serio per Varela: pronta l’offerta al Monza",
-     "trattativa",
-     "2026-12-28T09:33+00:00",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamU0Z04xVEJSX2R3b204ek1QNm1sR0dDbmtoQjY0QzUzdFJzRE1JUXVKMXFxWXpZLV9DSWFmNGZ2b3N3YlltaDVOTkZTYjNqM0NkNzdlU0hHNGJxVnZET3dEeXlFNldfYktJaW5FSUUxdl9uVF9Eb1YwNUNJU29CQWxxTFNLYzJnTndsR1pUQWw?oc=5"
-    ],
-    [
-     "Tifo Juventus",
-     "Juventus, Varela è l'obiettivo. Contatti con il Monza",
-     "trattativa",
-     "2026-12-29T13:30+00:00",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
     ]
    ],
    "auto": true
@@ -4745,78 +4061,6 @@
      "voce",
      "2026-12-29T13:25+00:00",
      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZUNUNTZmdUJwZDljbE1fLUxINXVzX2VIMWRjQVViNnVTeThEM0F2Y3QtZ3JBZUp5ZjFaUHNNTW10REhmaVBFcUNKeEZ6Q09mSVhXSE45SkRPQkNUQVpTQ0Eydy1qOHo4aTNPRHRlODNZVExFVDZGTkNNWFMxbThJQThleTgtOUZtYnJNUHZtZjF5QnprSnVrSmtpTnBEZVNBVlJ1U1l5NUw5RUdyNzYxTkh0SjVyS0lXN2pZU1IwdzE5c2lJZ3h3U3dheXR0ZWVucFF2VmptSQ?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Mario Hermoso",
-   "club": "roma",
-   "verso": "rinnovo",
-   "stato": "rinnovo",
-   "testo": "Calciomercato Roma - Accordo economico con Hermoso per il rinnovo fino al 2029",
-   "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2NDOS03eEt6OTd5cXJvMko0WjI4WExTVlJtSkc2Ykh1UGo3SGJua212QkQySDdUTXhzR1c4OGN2enpmanMxdHJOQzREQkpPWThzZEJTaTFpWXBlLWt5WV9LSHRzOVk2QmowM2JKd2lVSzJqSDJHN1VGa3J0eGlfaHB6SDZ3Y1pyLVp4ajFWNmpDaWJnUktpMzhuczFKN2ZOS1hZWGJfWHVEenRVdE1ZWg?oc=5",
-   "sito": "Voce Giallorossa",
-   "data": "29/12",
-   "iso": "2026-12-29T13:25+00:00",
-   "fid": 10032703,
-   "nf": 6,
-   "f": [
-    [
-     "Roma Giallorossa",
-     "Roma, accordo totale con Hermoso per il rinnovo fino al 2029: attesa solo la firma. Decisivo il pressing di Gasperini",
-     "rinnovo",
-     "2026-12-29T07:00+00:00",
-     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcTNLYjducHRnTklPSjlsemVMcHd1YTlpX2dqOGNRZThSSjBEczAyQWlaUHZBTS1RQVNxLU9ENUgwdEJXYWp6ZlhCdXRBUVVnNnFiOVZGVnU2TlFjLUpWWXNjME5FUHRKRzNNeVhTek04VHlOaWVtamlTa0Y1aGo1ajdzb3JiODU0YWRQcEtlNmVacEt0aTJzZDJoTVZ0d3B0QnU1UHJEb3FjMFA1QUtPYlZmd3NiUUZkMURhaHFNRVdYTzFmY0FodlFIZzJudXo0MVQtaWtDYWFoNzc4Qy1IQzQ3RkpxTHhzQUJudTdia05BalpWTUgzc1pn?oc=5"
-    ],
-    [
-     "LaRoma24",
-     "Roma, accordo raggiunto per il rinnovo di Hermoso fino al 2029: mancano solo dettagli burocratici",
-     "rinnovo",
-     "2026-12-29T07:21+00:00",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUtzb0FfaDBIMU5SNVplMW1KQURnUTBlblZpTy1tVG9BX1p0RnU4NFh0NkxLTzMyeDRKNjdDQUViajhFZmU0UnYxNmFfdjFtb3NXeW9lXzV0QXd6VHRDeVRJTVh6VHJ4UGVHbGhsaE1Mb05OeURCUURMWkoyV08xazhvWWpTZXBYb0kwQVNpdUJac09ndDNmR0lSdE1tV0JkSWhaTXhQVTQ2cnN0U3RJVXM2QW1XY2RaYjlweDNTTmFaUWhUNnk4REtrcFJ5TUE?oc=5"
-    ],
-    [
-     "LaRoma24",
-     "Calciomercato Roma: accordo raggiunto per il rinnovo di Hermoso fino al 2029. Mancano solo dettagli burocratici",
-     "rinnovo",
-     "2026-12-29T07:21+00:00",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODU4aDBQSEVkU0NEajhaOTczTmtoRjVUcDAzYUtaSk5BemFwOXg4Zkg2U3p1RjVrTHVMbG80R3FPbTktcWlHN0lMZGZWR2hrZ2s1Z2pYZ3JuN1ZrS1hMdXQxdnRzdW1ZdHo5V2c5b0JsWnJpWmVSaHZWbWtnc0xLdElzVUNPYXJlTGJRR2xReG1NTHp2azM5MGlWT0d3dVZkUFpmRTFLQWg0SERlb0tXVWc5UWd1UU9lSWo1MGM4RE50X2FMaDllQjA1OHlhMVRnWWd3?oc=5"
-    ],
-    [
-     "Pagine Romaniste",
-     "Roma, accordo con Hermoso per il rinnovo fino al 2029",
-     "rinnovo",
-     "2026-12-29T07:30+00:00",
-     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmlBS0tETnhTTjNyNzVmUGFoQVVDRnRuUURwWXpoU3BYVk1HaV80M25NU1hQT1JJSTdDNFNSQXRzQmVHbHJJVnZyQzVtcV9hMHFrX2VZNjFOY1A5NTBYLXdzbk5XUmxWZktkc0l4Y01BOHl6bWZVS2s2OVd1U0xESENSV0prUDVm?oc=5"
-    ],
-    [
-     "Romanews.eu",
-     "Roma, rinnovo di Hermoso sempre più vicino: raggiunto l’accordo economico",
-     "rinnovo",
-     "2026-12-29T07:32+00:00",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5d1lmbW90YzZJOXI0Wi1jSGllWDczODNJaDIyaHZuZzNFNTBjNU8wejhYNERJMnVOX005NFVLQWxmWk9rSkFQaWVoQm5oWHl3WHZ0Slo1cTk3MEQzVVpDQnpGVnFCTFNtSDBXUmxfTGVUTlBzNWhF?oc=5"
-    ],
-    [
-     "Rivista LA ROMA",
-     "Roma, Hermoso a un passo dal rinnovo. Accordo raggiunto fino al 2029, manca solo la firma",
-     "rinnovo",
-     "2026-12-29T09:01+00:00",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSUpHR1dXRVNuNlptMGljWUVtcWUxcGMwR2U0ZzZ5MnN2Uk1sUFVLOWZucWxpdFJ5VkREamE4S0NvRVNIUmFWdFBJMXVVOGRYYnBWWlVOclpCdW81NmQ5R3Q3cHF2aElRR2xMWXd1UXI0UVNhdDFOVG5xZXBPdkEzU0JvYURuNjUyb0J3SUdzM0kxZV9wbmxadk1FdWwybkxZZEpDSlY4cGFlOXNfVG0xYVV3eG9yTWZhUExYUnVkNS12dw?oc=5"
-    ],
-    [
-     "AllRoma",
-     "Calciomercato Roma, accordo per il rinnovo di Hermoso. Ecco cosa manca",
-     "rinnovo",
-     "2026-12-29T10:52+00:00",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWw2ZDVsODVfbi0zLXpNZWMtM25WakF0bjB4QjNDdUtKd3hTX0tkRXFfYWEtWWhvN09MT3NlRmJyTnI2NHlpN3RUUWtEamI3YUxRdlpJcFZaUHMyOXRPS3RKWEFyZzJXU1l1THRiXzREWS04WVdYem1KTFFuZ2d4RTZQNmFNLWJwVkR4TkJQR0ljOWNxazVj?oc=5"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Accordo economico con Hermoso per il rinnovo fino al 2029",
-     "rinnovo",
-     "2026-12-29T13:25+00:00",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2NDOS03eEt6OTd5cXJvMko0WjI4WExTVlJtSkc2Ykh1UGo3SGJua212QkQySDdUTXhzR1c4OGN2enpmanMxdHJOQzREQkpPWThzZEJTaTFpWXBlLWt5WV9LSHRzOVk2QmowM2JKd2lVSzJqSDJHN1VGa3J0eGlfaHB6SDZ3Y1pyLVp4ajFWNmpDaWJnUktpMzhuczFKN2ZOS1hZWGJfWHVEenRVdE1ZWg?oc=5"
     ]
    ],
    "auto": true
@@ -4995,36 +4239,6 @@
    "auto": true
   },
   {
-   "chi": "Mbala N'Zola",
-   "club": "cagliari",
-   "verso": "lecce",
-   "stato": "dubbio",
-   "testo": "Intreccio di mercato tra Lecce e Cagliari: Nzola verso l'addio ai rossoblù, il Salento resta alla finestra in caso di cessioni",
-   "fonte": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaC1iTlJjRGlKaEx5TTdvckM4ckdQVmtKSnJoa2xGRDZGYmgwMnVtSHAtS2ppRXdaTFlCNldzQmdDZm5sbjdfR21wakI1QkQ4MTVySkVsdDduaWxYZHpLM0RyLURCYXg0LThkX0JHbkR1SHA0SDVFRTMzcDgweFlVNXhqOA?oc=5",
-   "sito": "Cagliari News 24",
-   "data": "29/12",
-   "iso": "2026-12-29T13:27+00:00",
-   "fid": 10003011,
-   "nf": 1,
-   "f": [
-    [
-     "Antenna Sud",
-     "Lecce, urgono rinforzi in attacco: M’Bala Nzola pista calda",
-     "voce",
-     "2026-12-29T13:04+00:00",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0FWMWl4anBQUTlqd0JrRmZfMVhLeVI4R3FzdnFHcFRiSVM4b3RLdldDcHFXdjFRV05aMUl5bEQxbmw1emNad3U4U01MaFhSMW9kMk4yRVpSTnBjZUJMZUpXenF4QWZhelpGT2JEME4zc01zSVlWdTVhb1ZGUWFKRVZ0NTFpQkZjdXotbg?oc=5"
-    ],
-    [
-     "Cagliari News 24",
-     "Intreccio di mercato tra Lecce e Cagliari: Nzola verso l'addio ai rossoblù, il Salento resta alla finestra in caso di ce",
-     "sfumata",
-     "2026-12-29T13:27+00:00",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaC1iTlJjRGlKaEx5TTdvckM4ckdQVmtKSnJoa2xGRDZGYmgwMnVtSHAtS2ppRXdaTFlCNldzQmdDZm5sbjdfR21wakI1QkQ4MTVySkVsdDduaWxYZHpLM0RyLURCYXg0LThkX0JHbkR1SHA0SDVFRTMzcDgweFlVNXhqOA?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Yanis Massolin",
    "club": "cagliari",
    "verso": "monza",
@@ -5089,6 +4303,992 @@
      "voce",
      "2026-12-29T14:30+00:00",
      "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHJVb2RaOV9acjNSanp1d1VfcUhoNFU2ZWZ6V0VrLWQ3bmxPeEpETzVQWmdJNHBaTVIxQ3VLODFUOTRZcHFtNVVCQnAzbldMcS1ldDlWY2U3aEtzY1IxVjRWV05JbDVielh0WENMc3R2bm5TSFBOcXVHdWRBSWpTc0FhZDZQNjVVSEZHSnd4eXlmR2xXWmpHNlNyWkI2WVVrcGxOVGJUT2Z5VG5rbExkd1ptemZzTUVXM2pEaWN4YWs4bVpIZXlYTEtXcw?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kenan Yıldız",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "trattativa",
+   "testo": "PSG, offerta per Yildiz entro il 30 dicembre: la Juventus parte da 100 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzRZVGt4UEZ1YVFoTzFLcHgzUUtXUHFuRlktLTUzZ20xMUF6RzVRdVVrOHhzVmstamZyc2gteUlVUkVlbUJYcHJ1ZlZHLWt0b0tjWUN1V0dkdWFWY2tBWlVWZVNFYUxCY0R1SUx2WjlsZDg0QlljWmw5TlFTWGNwaXJHOFVRbFptWFRjTXpOQU5DeDJyN3pmeTBHRkNVYTB1Q1I1UDMwNA?oc=5",
+   "sito": "Bottadiculo",
+   "data": "29/12",
+   "iso": "2026-12-29T15:33+00:00",
+   "fid": 10191712,
+   "nf": 5,
+   "f": [
+    [
+     "FantaMaster",
+     "Juventus, cessione Yildiz: oggi l’offerta ufficiale del PSG, le ultimissime",
+     "trattativa",
+     "2026-12-29T08:51+00:00",
+     "https://news.google.com/rss/articles/CBMickFVX3lxTFBIclgtbno5Wi1MSUcyeHhmY1k1RVVFMHFIdXBaZER4UU1mUHhvYmxhcjlxQzRrLTF3a3VIUGpWbFlaanJQSTl4aWlLVWJGZ1JvVkJ5ZmlRcE81QkpWNHNvdDFGQkdYOTZqeTNONnlQNTliQQ?oc=5"
+    ],
+    [
+     "www.lottomatica.sport",
+     "Calciomercato Juve | Yildiz-Psg ci siamo: pronta l’offerta",
+     "trattativa",
+     "2026-12-29T09:53+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSk1KdE1EVmRHaHJkaTRDMjhfTmhHNk5oT013NTBWTWJ1Z3JrN0dESDNmOVN1bjVJaGVKcnZOQUwyMlplcFd1THFlWG9PMEhRdlA3ZkNQT24tbGRhbFVPREw3OTlldUxnczhiSnFQRVFJNHJVUm1ZVnh1Zy1wV0pRcjVVMlZKNWxVRnVZRXJVbUtMdEViaTJWbmdFMlA2LWJBcHNuYmhYVURydw?oc=5"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Juve | Yildiz-Psg ci siamo: pronta l’offerta",
+     "trattativa",
+     "2026-12-29T10:01+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSk1KdE1EVmRHaHJkaTRDMjhfTmhHNk5oT013NTBWTWJ1Z3JrN0dESDNmOVN1bjVJaGVKcnZOQUwyMlplcFd1THFlWG9PMEhRdlA3ZkNQT24tbGRhbFVPREw3OTlldUxnczhiSnFQRVFJNHJVUm1ZVnh1Zy1wV0pRcjVVMlZKNWxVRnVZRXJVbUtMdEViaTJWbmdFMlA2LWJBcHNuYmhYVURydw?oc=5"
+    ],
+    [
+     "Tutto Juve",
+     "Yildiz, DAZN: 40 milioni di differenza tra domanda ed offerta del PSG",
+     "trattativa",
+     "2026-12-29T10:20+00:00",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVAyNjVKa0oxS0Q4UzRGSmxQcEJFWWdRRHdHZXVnbXdRWld1UE0xMUlYWkZjc21iZ1RCT1ltZFVveDI1bEt3R0xQdnpCUjZzUFdKSkNyNW9lcGdUQTRORFA2WlpBYmpZSUs1dTc0SHhLc1FrVWVQcjlhNHo3TWN4T3FpcE9qVUNpbWgycmpuZ1N1Y0FwYmVr?oc=5"
+    ],
+    [
+     "Il Giornale d'Italia",
+     "Calciomercato Juventus-Yildiz, arriva l'offerta ufficiale del Psg (e scende in campo anche Jorge Mendes) - Quel silenzio",
+     "trattativa",
+     "2026-12-29T12:59+00:00",
+     "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcDFQVEFjNE40OFk5RnRvMWJQMzZKYXR0OURQU0lUTlZ6Wlh6ZE5PeGYtMGdxQllGSnVtMDdLOTVXNEpMdWZkaEFzUXdtblZDWVVNeTJXTXRlWFdkNWpQNDRGUkpZbEx1Rk12UWpJREc3WVptcnlIY3lsTHUzZ3U3QnhTMVV0QkFjZTV5V3VHRDdsamlBaUtTZjg4S3ZOLTRQUzJ4S2w5U0c5T0gtOVJiT3Z6U0U1WFZ2X1JhbjVWUXYwS0RDWDhoUFBOYXBtd1N4SXdGZVc0QXpudXA0ZHcyMG8zV0NfWVBHd2N6amphTUhOazdXZmpCODVNUVpRb1NZTUdHR3hEck9pSE5S?oc=5"
+    ],
+    [
+     "Tutto Juve",
+     "Marchetti: “La Juventus per Yildiz vuole come minimo un’offerta a tre cifre. Il Psg riflette”",
+     "trattativa",
+     "2026-12-29T13:10+00:00",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNlpwVk5RX2M3RV9nQmxIZXc4a1loQ09uNjlZQ2w3cDNFV0V2MVVOOTd6VlNxTk12R3NjcDc1ak9OUnIxdGJmWG9MWDRpaEJyZWxURUVIbzFFY2NfckJFQjhMQ2NnTHJYYi13ZG9KWmtpTVZhR01nWFZ5QnlES1BIRGpMME93c3phQml3cTJlZjlXRUJKRVdPcVNqZWFOTlpwbjBiUThyOUNKNXNicHJKV2loblZ5SkNKX0E?oc=5"
+    ],
+    [
+     "Tutto Juve",
+     "Juventus, Sportmediaset: il PSG prepara l’assalto a Yildiz, offerta fino a 100 milioni ma Carnevali ne vuole 130",
+     "trattativa",
+     "2026-12-29T14:10+00:00",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQk5ONVpDcmxqMEV1NGFOQ0VwTDAwQ3BuRGh6VDRQUkN6VVdFQWhNdUdJOTZyM29pSTJDaWdQUEY2d2M0cmxEQTRFMzlFRTVwTHBwbVRRVU5KaVdDODhfSVVGb0c0LVFlNVVRUUNtbXc0VEExQ2JoQVFVcWc5a2NWR0o2VWYwWWdoNHlhZVY5cFJPWmNDM25KbUdZbTB4SVVOVnNiUEZzN3Bxd3dhbFJqY2Q3ZXFqaENwX1dhVWRZa0VVeVNKaHVxaGZn?oc=5"
+    ],
+    [
+     "Bottadiculo",
+     "PSG, offerta per Yildiz entro il 30 dicembre: la Juventus parte da 100 milioni",
+     "trattativa",
+     "2026-12-29T15:33+00:00",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzRZVGt4UEZ1YVFoTzFLcHgzUUtXUHFuRlktLTUzZ20xMUF6RzVRdVVrOHhzVmstamZyc2gteUlVUkVlbUJYcHJ1ZlZHLWt0b0tjWUN1V0dkdWFWY2tBWlVWZVNFYUxCY0R1SUx2WjlsZDg0QlljWmw5TlFTWGNwaXJHOFVRbFptWFRjTXpOQU5DeDJyN3pmeTBHRkNVYTB1Q1I1UDMwNA?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Vitinha",
+   "club": "genoa",
+   "verso": "cagliari",
+   "stato": "dubbio",
+   "testo": "Calciomercato Cagliari, Pedullà: Vitinha obiettivo concreto, il Genoa respinge la prima offerta. E piace Shpendi",
+   "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEQ2SUxtV3BTbFB1aEZsOFFNalRzc2s1WnB3NUNZUjVJMGJYZjVBMmRrMzFCS0tjV2g1T3JCOTVuSUUybURod0RtWjA2RE8zbWRqNmxLVVp0QXMtOTdrczJpMHVDeGktLTJMRXFid3ZmSGZoZnM0emdad3IwUVlqaDZzZXlPaENKTnBRSVNHeFdRTzh4Z2NfWFhmNnhnT3RfVWJzQ2lOdW5VRzFTbHlYSDVqOGlsOTcwc0YtZ2Zib0hmaEFVSlE5enBzS0FHeDBoZmZxd1RCZHpkVkhmRkxETQ?oc=5",
+   "sito": "Sportitalia",
+   "data": "29/12",
+   "iso": "2026-12-29T10:35+00:00",
+   "fid": 10156819,
+   "nf": 2,
+   "f": [
+    [
+     "Genoa Oggi",
+     "Calciomercato Genoa, Vitinha nel mirino del Cagliari: i sardi cercano rinforzi in attacco",
+     "voce",
+     "2026-12-23T16:41+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Cagliari, Vitinha: la pista che risponde alla richiesta di Pisacane",
+     "voce",
+     "2026-12-27T06:30+00:00",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVoyTUpubC1IOXpkSVJBYmtHYlFuQUhvXzY1MnVnSWwweS1ucktmcGhZNFpURkRwcWZhSzBNbkt2MGVBZnNVUE1jaC12ak0tbVpQQTVZYTBhYk1vMFBCUXpuNERKUWJCZ1NTQkRKaUR5Y0owc0JUOWhoWGZBY0t0ODV3Q0xfT1ZOYjBXNzdYbEktZUJOUjQyVndSNnJJZG5acGVpai00U2hCVGRRb2wxUWxvWTlZRmh5aERJOWJxNDJiTTk0OURXTTd5VQ?oc=5"
+    ],
+    [
+     "RaiNews",
+     "Da oggi trattative ufficiali, il Cagliari segue Vitinha",
+     "trattativa",
+     "2026-12-28T15:02+00:00",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdVE4cXhGaXBVa1FRd09hb2lYb2lhcDZCRTROZWdiOEI4RDd4Sms5TXlJWmFLeVJVVExUQ2w4bmtZXzVMamhRZ21XUklwU0pncGM0X09tTmt4MUJoWDJSeklWRjNLalZvMzY4QXRNdndNdjdvX2JTa1YzUVhDMmRUeXF5aGs4YW92NV9yRzNpbkxUamZkdUVMVjlhcDBCcjV3U0J2MVhXdlJEUVFCWlcySVNyVE9JQmNRdEVObl91NV9jNWpNVm1uR0sxMGJ6OTRiRmtmTkpVVHU0WkRSc2Y1YThHa9IB6AFBVV95cUxNSHc4NnJsVG9fZ3U1WEwwZUVQa2M4VmwxZm5rUWJmN2lxY2o3VlpQVDhwTTVZbHhVWWZ3TnlRZXpHRjQ0dUhkT3Q2eFQ3NU9OeHpiMl8yTklmRjI1NGV5T3d6S0hMQ01sSFlTRVZSZDhKdm1pUy1HVnJuX2pYSHR3cWRsSUdVVkxJSkF0cUJ2UlFqdXhmbmttZFFyd1IzUnpwZTJPUHZidlJZVGRWaTd1VU9OU1ZlTUU1eHU2X2UwOHBEWDFwRGhrdGx5emZHZ3drV25SRkpNaTB4aXAxQWk5RW1DUHVfbEVk?oc=5"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Cagliari in pole per Vitinha del Genoa: offerta a titolo definitivo. La situazione",
+     "trattativa",
+     "2026-12-29T10:16+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGxIazNHdDBfamFzN0RtcExWZmNDLVh0ZWprcVliZlQwZzJnd04yM0xIRDIxc29Ub0lSVVFpOWo0LVU2T2R1S0R1ZVV3UHlhQVRhdjFwT05GazhzTWZjWVNWZzBSQ3B5YUtER20tWWd4d0hObDQ0QjllVkh4d24xLTZ1eTJLQ3Vxcmp2S0xGMGlFeHdvUzJWbEU2cDZuaWpPa0ljUXNKUjFoZw?oc=5"
+    ],
+    [
+     "Sportitalia",
+     "Calciomercato Cagliari, Pedullà: Vitinha obiettivo concreto, il Genoa respinge la prima offerta. E piace Shpendi",
+     "sfumata",
+     "2026-12-29T10:35+00:00",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEQ2SUxtV3BTbFB1aEZsOFFNalRzc2s1WnB3NUNZUjVJMGJYZjVBMmRrMzFCS0tjV2g1T3JCOTVuSUUybURod0RtWjA2RE8zbWRqNmxLVVp0QXMtOTdrczJpMHVDeGktLTJMRXFid3ZmSGZoZnM0emdad3IwUVlqaDZzZXlPaENKTnBRSVNHeFdRTzh4Z2NfWFhmNnhnT3RfVWJzQ2lOdW5VRzFTbHlYSDVqOGlsOTcwc0YtZ2Zib0hmaEFVSlE5enBzS0FHeDBoZmZxd1RCZHpkVkhmRkxETQ?oc=5"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Il Cagliari vuole Vitinha a titolo definitivo",
+     "voce",
+     "2026-12-29T10:56+00:00",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1dsTFR4UWl2c0RlY1VFUXN5cmdTdHR1bmZuQks4XzRIN2lCZDBUbGlVTXBwOGlEX05TTWJERzZLdWxhS1hTTlFhVURDSGE4X29UOFN6cWpOVXRSa3lSYjU3MWlPNGl5NVFRbkRaMl9pSWUtblFaUkp6VVBFNEdRMmpTcG1fOHgtaWdES3hELVViNFh2T2c?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Hakan Çalhanoğlu",
+   "club": "inter",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Il rinnovo di Calhanoglu è a un passo: fissato l’incontro decisivo a gennaio. Tutti i dettagli",
+   "fonte": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3JKR1RjVDNjVk1uWEZ6QVBSQUhTNjhScUFZZDZ5b24xcUpKdF8yYU5XS2d0VDYzWUFzc1JqR0swYWFTbk5FLXVSenRqamRRTjlJdkZuYVNOVFFha1RGSUg1WHJUMGEyTTZHaTluNFF0Vm9ULTVaUHB4cGp5akU0Y2l3SVE?oc=5",
+   "sito": "Inter News 24",
+   "data": "29/12",
+   "iso": "2026-12-29T16:15+00:00",
+   "fid": 10001754,
+   "nf": 6,
+   "f": [
+    [
+     "CalcioStyle",
+     "Calhanoglu-Inter, rinnovo vicino: biennale fino al 2028",
+     "rinnovo",
+     "2026-12-25T11:00+00:00"
+    ],
+    [
+     "Notizie Inter",
+     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
+     "rinnovo",
+     "2026-12-25T13:49+00:00"
+    ],
+    [
+     "notizie-inter.it",
+     "Inter-Calhanoglu, rinnovo vicino: restano da definire durata e ingaggio",
+     "rinnovo",
+     "2026-12-25T17:27+00:00"
+    ],
+    [
+     "StadioSport.it",
+     "Inter, Calhanoglu rinnova: firma a gennaio",
+     "rinnovo",
+     "2026-12-25T17:28+00:00"
+    ],
+    [
+     "FC Inter 1908",
+     "Inter, Calhanoglu insostituibile. Rinnovo? Fumata bianca in arrivo: tempi e dettagli dell'accordo",
+     "rinnovo",
+     "2026-12-27T07:15+00:00",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG56Z1pZYVhHQUNIUEJGdXpkc2ZmVzRfLU1VenExblBuOG5KZk5sdHl3SnJEbXVzZlg5M3Qxc0g0NmVEZzhpbkVvVUpDc3RQeFpoSnByN1czUHo5el9saUwxMXVzeF9nRkJSZkFyaE5xUTFOYWZqZ3VyelpuX0l2VjNLcGFXWk5DbU1nalF5cURENG1CejEwa2RXYVkyVUo1ZVFkVEJmTzdzOTBLVzFaX2lR0gG3AUFVX3lxTE13SDI2QkFINDBUTXpVVWhNTjIwNDdzYnk5UURxaF9OcTZmSjhjUGh2dEdoTi12WWJaajRYMjFFMEIxLWhEV21rN2owWGNOVDNzT1AwdHBreDZsdFlSVFd2TFU0ZWhJcVhQa0tvMC0zSHFBYkdIOGhsS0s5dlhaY0k5cXZuY1JXNFBzdUpHUXJXZ0d3enpTMzhJOG5Rd0dwZWRQRWU0VUtoWU1wNTJISlk4d004UlhLdw?oc=5"
+    ],
+    [
+     "FC Inter 1908",
+     "FCIN1908 / Inter-Calhanoglu, rinnovo a un passo: fissato l'Incontro decisivo",
+     "rinnovo",
+     "2026-12-29T14:57+00:00",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT0YtX0tGbFY1YXh0TWhYVmRkVFBZY3lKLW1KTGEtd2pHN0gzam1VMDExZFpPV2JrUFFtajVjcGZyMTdOaDIzM1VFNllEa3dySEswdjVRU2VIMUc3cHE4bU1ESGxaYm5ONldpRkIwU3BHLXRZME5VSlU1MWF6LWtSNF9IWF8wUWczQkxOc1IwZ1ZjS2RRY1Zha2JPN05iRHF2a2s2akREUzhORFRWRGpIeGJkMmNDaG4wc2U4QXBlOG1FZV9EN1HSAcsBQVVfeXFMUGdtbnZZVjhJbkZOZUt2cDZ2czdTVjh0WHkzcTNTY1pNSzRLcXptVkpXOURSNGhaZTc2dDNCQ0JOQXFFODBLOEtWSFZBdWgtYjNKVjR0RFJoR0FXT09oTHNUMll6OVBtbmFqM1prVy1pb1d1Q0p3eWppZkY0X0lNbTh1WEhWTm9yVjhvSWVValNPbHlmWVNZNS1DbXBEMHU5TWtKazIxczUxR3Q5X19TanJIc25Pai1PWjJGNDlSZ0RyTkhMYzF2c1NNdFU?oc=5"
+    ],
+    [
+     "notizie-inter.it",
+     "Inter-Calhanoglu, rinnovo vicino: incontro decisivo a gennaio",
+     "rinnovo",
+     "2026-12-29T15:39+00:00",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXhNZHNPUWZlMHBqRFlkUS0tS3NqeFhYUjJYakFGajIyZy1fY3E3UzBLRWl6Z1NySUVVblhaVXBIQ0pXV3Q5OEN1NXFObksyaHNpOGZuVi1xRGhjdVZTMUIxWTZFanpkczVfYWJoSGh6ZmJabTlwTlRLYkhLRlJRTHZWc21BR3c4bjZ6LS1n?oc=5"
+    ],
+    [
+     "Inter News 24",
+     "Il rinnovo di Calhanoglu è a un passo: fissato l’incontro decisivo a gennaio. Tutti i dettagli",
+     "rinnovo",
+     "2026-12-29T16:15+00:00",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3JKR1RjVDNjVk1uWEZ6QVBSQUhTNjhScUFZZDZ5b24xcUpKdF8yYU5XS2d0VDYzWUFzc1JqR0swYWFTbk5FLXVSenRqamRRTjlJdkZuYVNOVFFha1RGSUg1WHJUMGEyTTZHaTluNFF0Vm9ULTVaUHB4cGp5akU0Y2l3SVE?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kevin De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne-PSV, manca l'accordo sull'ingaggio: le cifre",
+   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaW1GdGQxM3A1Zzh3ME13YUdENUlzekE1cVkwanFFamMxM1hDRkkyYWdNaVRGNUJ6OEhJQzRya1V1VkVZMGxsS0doNUxOb3Y4SVp3YmpMa2M0cDBDdHVscGhGTjdHVzk1UTdtQmpyWm40MXhsTlV6enpWMWZ4NENuN3lkUlhiVVY4bExfRlVfVjJaV0N2aWoxTXE1SHI5ZU0xejNJMldCVQ?oc=5",
+   "sito": "AreaNapoli",
+   "data": "29/12",
+   "iso": "2026-12-29T15:10+00:00",
+   "fid": 10003654,
+   "nf": 4,
+   "f": [
+    [
+     "MondoNapoli",
+     "De Bruyne-PSV, il Napoli avrebbe respinto 3 milioni più 2 di bonus: olandesi attesi al rilancio",
+     "sfumata",
+     "2026-12-27T18:38+00:00"
+    ],
+    [
+     "StadioSport.it",
+     "De Bruyne, PSV rilancia 7 milioni: Napoli accetta",
+     "trattativa",
+     "2026-12-27T20:02+00:00"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne-PSV, offerta migliorata al Napoli: spunta già la data del possibile esordio",
+     "trattativa",
+     "2026-12-27T22:15+00:00",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUNTbU92LV81Y2w0bm1RclBWOHRWVTdjNllCNDBuR3lsenJGM29wSlI4dzZwTENEc2h0dzNfQWYwR3VCdlZnZzNBTlV2VTdXbFZCc0syU1R6bWNhaDg4a2pMSDJSbXRaWUdaSmFJSmZTNUpvaHZzNUZSQ0FDZlRCa0R0V0FTTkdUUkM5dGRaMzVOcXhaTjEyZXpHeEhPWkN5OXd0UDJtZFU1RGQyb2lvQnR1TmhSNmFQV3c?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne-Napoli, addio. Il PSV ha alzato l'offerta, affare in chiusura",
+     "trattativa",
+     "2026-12-28T07:12+00:00",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVDRSRjh1c002cTRlVlJydUxyT2EzX2VRNTRBVGI4dVA3enFZa3h0QXMwMVZ1UF9BTHlTeUVJeTJaMElJNFdEdHVXY0E1RmpVYUxUbllaN0VlVS1PbVlycE5RSXRzRHNzUXJvZ0pMYWV4YlNkS05tNWRkX0FIYUxadDNJT0RBUS1pNFRJRmFNaElReVQyZWtmQ3lqblN2aWVmMnpOX2lFU1NhM0JmbE1lSTJOSUpkUnIzaDlxVg?oc=5"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne è a un passo dalla firma con il PSV: l'annuncio di Schira",
+     "trattativa",
+     "2026-12-28T08:30+00:00",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1JFZFVzRWROUU1tYi1od3p0VzJhZ0I1Rm9BUk5yZ25zclNrOVpoVEw3LU03cnhKMXhMT1hIMGxIN3pRdGxiZ2xsby1vLVJJeGEyN1BjSTVqX2pSci1GckpqaEliR1BQSGl6OVlkbk1TdWNXang4Wk5YajAtbjFyMkhtQ3FCY0l4a1VsMktza1NXbnlNVktuTy1sYmtGZw?oc=5"
+    ],
+    [
+     "Bottadiculo",
+     "De Bruyne, il PSV rilancia: 5 milioni più bonus al Napoli. Manna accelera per André",
+     "trattativa",
+     "2026-12-28T10:48+00:00",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWRaYzR4eHJMQ2tkdFgtTHNjYzZRcktOS0h6UVAwTVAzVFNnS1JPQkV5U3BzTWdLbkRvMUlaQ1dteU0yU0lUQWJ4OG9ydTRubDFtVy1SeE10Sk5lYUlUZ2huWV9JVC1xQXVNYkhFbHVuTlRROVNMaS1EZlZNYjA2YnBHZ1NTaENOT1pzOFZZMGtrTUhUQnh5Qm5hbXVEU2daZGxWbUFuTHUxNGM2?oc=5"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne aspetta il PSV: De Laurentiis ha già rifiutato un’offerta",
+     "sfumata",
+     "2026-12-28T15:20+00:00",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWVaTmZPeHFndlNiVjREY1hjdFN5M0RnaUNzdEFqbTdFdFNFRWhlREVLS2h1enpTbzNfb3ZDVldmdzF6eXRxTE53clZhTjJUYUcxN212VHNnTnFDNjNCalhjOTBTWFNfMTV5dzZlZWJfeTlvaUlUMUd1SFNmWnBEYUJJU2ZockJ0MndfcGZBQ3liYWp2N1o1VkZUSGhyWEZLcDFDbmdIQnVIaVE0LUlSMGlUWDE4YVFZV1Fn?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne-PSV, manca l'accordo sull'ingaggio: le cifre",
+     "trattativa",
+     "2026-12-29T15:10+00:00",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaW1GdGQxM3A1Zzh3ME13YUdENUlzekE1cVkwanFFamMxM1hDRkkyYWdNaVRGNUJ6OEhJQzRya1V1VkVZMGxsS0doNUxOb3Y4SVp3YmpMa2M0cDBDdHVscGhGTjdHVzk1UTdtQmpyWm40MXhsTlV6enpWMWZ4NENuN3lkUlhiVVY4bExfRlVfVjJaV0N2aWoxTXE1SHI5ZU0xejNJMldCVQ?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Matteo Politano",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "dubbio",
+   "testo": "Napoli, frenata sulla cessione di Politano. \"Il Besiktas ha un altro obiettivo\"",
+   "fonte": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1VfRnJ2VzVYb0lBNWM1YzVhVzhtd3NobV9UU1BXaXI5MkhBaFhOaVpueHlWcHZ6QUMxa2tWQUZJSWk3NjVRZEFGZnkybENic0toZC0wSEdlVUg5TDFtZE9JQW1Hektxb2NFZXY3S2I5aHozb1ZzVUlLMTRIdnlZRnBSMEVzQ29mUW9RWGpUT1VTUlBNTVUtaUlXOS1TYXJJWno1SndZTzNrbjlEbHlMOFNCWnZ6TXR3bDAyLUtTaDhCR3hrMUE?oc=5",
+   "sito": "AreaNapoli",
+   "data": "29/12",
+   "iso": "2026-12-29T17:18+00:00",
+   "fid": 10002193,
+   "nf": 4,
+   "f": [
+    [
+     "MondoNapoli",
+     "Politano, il Besiktas avrebbe offerto 4 milioni netti fino al 2028: lui chiederebbe il 2029",
+     "trattativa",
+     "2026-12-27T14:37+00:00"
+    ],
+    [
+     "AreaNapoli",
+     "Politano-Besiktas, è arrivata l'offerta ufficiale al Napoli: perché non convince",
+     "trattativa",
+     "2026-12-27T21:52+00:00",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR0NlTXZyMkltSS1JbEJBbHJwREkxVU5LdWJocjJaSUtMUUY4X3V5aXN4Uk5hTUxpSFlvb1BsSEZaemMyV2pYVnVrZnlzRFpzdlRiRWtsbW0zczdFdnRSbkw4WHJsZWw0SnpIeTBHM19PR2Nqc1pFdzhqWnA5SlRJUlNmWTRoWF9WSlBRWjdobUVnZUFUTnRnYXBPOXEweEd1TmNvMXRPaWN2UUs1MXNtNWhkYUFUdVEzWTRBQi1MVDBtZzh5LXlSemxB?oc=5"
+    ],
+    [
+     "MondoNapoli",
+     "Politano-Besiktas, Pedullà: offerta sotto gli 8 milioni, ma il Napoli non lo ha messo in vendita",
+     "trattativa",
+     "2026-12-27T22:07+00:00"
+    ],
+    [
+     "MondoNapoli",
+     "Pedullà: il Besiktas avrebbe offerto meno di 8 milioni per Politano, il Napoli non vende",
+     "trattativa",
+     "2026-12-27T22:07+00:00",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnpsaVdZS0ZUNWU2QW1mTHNPQU1naW9STzhkWmIyQWJOZkhIR0RmQ2VJLTl0cDl2akZUVGlXYnVNS3VlNFEzZGI0d2NWRndMZWJkZ3hVSW12UHE0RUNJTjlfcnFDYTg3RWxWTmlkeUUxN2ZyYmxyOVF4dTJWSmVxeHZxVWZsSGQycEFOLWJ4S3FubzZSWTI5LUo1MHJFN013M3lpNnlQcmg?oc=5"
+    ],
+    [
+     "CalcioNapoli24",
+     "Politano-Besiktas, Tuttosport: il Napoli chiede 5mln per cederlo, attesa in settimana la prima offerta ufficiale",
+     "trattativa",
+     "2026-12-28T10:15+00:00",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2YyR2IzVjJhX3RGM3o0b21CdjdqRTY0UTJ0enhuWXVwMExaN1hGVG92WlRHa25YQ0w0cmhXRjRIMmNBQXFTN3l6R1NCNW4xSmxZcExfZkNHR0tTVkRvN2l3aXc1VFNiY0VWNUpMdEJGeDVIbjQxampydVZ2VkpBLTZXdmkzcjR6Vm5hQjAxMkluRHNsUEFaYi1ReFJYdXNhQUFoM0QzM1hGa2wzQnlQbW1uVDNtZDZXOVN3eWZIQngyYlRhZktfclJxcHRoWnZjdFZjRTJ3UWhaLWM?oc=5"
+    ],
+    [
+     "tgnews24.com",
+     "Calciomercato Napoli, il Besiktas insiste: prima offerta per Politano",
+     "trattativa",
+     "2026-12-28T14:46+00:00",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3BqbDFiME96UUpHNnU1TF8yU0pTRVlkU29ELXpnZk1hOWVROW1RaGRxbzhVSEdQM0tGQ2tRd0xVZXVYRnV5VEwzOGhPcXJOMmRoT0M0ZTdIOWhicHV6NjBOdWRNODV4c01UVmdGV2dkcGd1TVVKd0pqUmVvazc1Y1U5MkxDUGNYbjFYb2Fra082a00?oc=5"
+    ],
+    [
+     "TGNEWS24",
+     "Calciomercato Napoli, il Besiktas insiste: prima offerta per Politano",
+     "trattativa",
+     "2026-12-28T14:46+00:00",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3BqbDFiME96UUpHNnU1TF8yU0pTRVlkU29ELXpnZk1hOWVROW1RaGRxbzhVSEdQM0tGQ2tRd0xVZXVYRnV5VEwzOGhPcXJOMmRoT0M0ZTdIOWhicHV6NjBOdWRNODV4c01UVmdGV2dkcGd1TVVKd0pqUmVvazc1Y1U5MkxDUGNYbjFYb2Fra082a00?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "Napoli, frenata sulla cessione di Politano. \"Il Besiktas ha un altro obiettivo\"",
+     "sfumata",
+     "2026-12-29T17:18+00:00",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb1VfRnJ2VzVYb0lBNWM1YzVhVzhtd3NobV9UU1BXaXI5MkhBaFhOaVpueHlWcHZ6QUMxa2tWQUZJSWk3NjVRZEFGZnkybENic0toZC0wSEdlVUg5TDFtZE9JQW1Hektxb2NFZXY3S2I5aHozb1ZzVUlLMTRIdnlZRnBSMEVzQ29mUW9RWGpUT1VTUlBNTVUtaUlXOS1TYXJJWno1SndZTzNrbjlEbHlMOFNCWnZ6TXR3bDAyLUtTaDhCR3hrMUE?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lorenzo Lucca",
+   "club": "napoli",
+   "verso": "genoa",
+   "stato": "dubbio",
+   "testo": "Sfuma anche Lucca: è tutto fatto per il passaggio al Genoa in prestito con diritto di riscatto",
+   "fonte": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM2M1aDZyQkozSDBPYTdmMTFsZXpaSHF3QlYyd2l0UGxkbXhfb2xzamgyRGxUQVRmLU1nclQ0RjZDOEZESHFmZEhLWTVtRnZsOEt5aDh3LWZncWtJdjFXNFNJWU5mUkR6c2k4bGRRZURZbDVQbU9BV1hONkxpdFllcWNQenJJdVIyb3J1RkwyMkhrbGpBSVowMWZ2WUlFZVZGdnRXQlhGR2pVN1JLeWpmcjY4TTVrVFR1d3NtTjVJRGNkUFdvQk1Dc2ZhTHE4QTQzMGRRX3RsWQ?oc=5",
+   "sito": "Parma Live",
+   "data": "29/12",
+   "iso": "2026-12-29T17:22+00:00",
+   "fid": 10040305,
+   "nf": 7,
+   "f": [
+    [
+     "Napoli Network",
+     "Di Marzio: Lucca al Genoa, affare fatto per l’attaccante",
+     "trattativa",
+     "2026-12-29T14:38+00:00",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd0RDS0pzMEhjbUx5SHB6bFZSMGU1T0V3SVNzbHVvOXRhVGJxdmZrTkZwQlYyNGVyQjRjNVAyZ2VZU1BnWDRJNlZNXzVHRXRPRDRBYzE2UzhkRS1zV2t2Ny1QTUlmLWJZYk9SNWUyb0JsRzRHanFtYks3cEJPUGpSRllsbE0zaXczNU5zYmg5SHZfd1I4bTdNdUZXcFR5dXpqMldpN1JhYzE?oc=5"
+    ],
+    [
+     "Spazio Napoli",
+     "Lucca al Genoa: accordo raggiunto, c'è il prestito",
+     "trattativa",
+     "2026-12-29T14:44+00:00",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdld0UThNMEJ0MTBoQXAyZHV6bjdsU1FNMUZza1QwMGxldm9vNnR3aDAyT3dYQ0N4NlhfaDg1WDRpTVZCb0Z5cU5uM09vaUc3dUdhdXFQS0VpanRnTXBJb1k3U3RxOXBZR2pHRmNaYXFDcXdEeHBjeXJ6OEpKM1ZrcF9B?oc=5"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Lucca al Genoa, accordo trovato con il Napoli",
+     "trattativa",
+     "2026-12-29T14:55+00:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWV4cjVwN2JsMU9Ea0o0dnA5SzcwbnNkcktLZkJkdThxbXZ4QVgzb00waXhHNVViSEVHb1I3aHUxU3pickZES0ktazg1QjFtLUQxcTExTG5UVFJVMEFnYTlrcFNDdmJ1ZklzV3dCc2MwOHV3dXJfeUo2aDNrOHdTMktkNnhQM1NDWC03VWhVdkZxX1k2?oc=5"
+    ],
+    [
+     "CalcioNapoli24",
+     "Lucca-Genoa, atteso in città nelle prossime ore: il Napoli vanta il controriscatto sul prestito, le cifre",
+     "trattativa",
+     "2026-12-29T15:26+00:00",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVzRnV185dWNyV0tEdmxlNEJObjVMMDdzYXVTZUJ0UlltenE5c21SMDdSU1V2a2dDWTdQSXk1QWhlLXVMQVJqZllhYjMtanJwWHlXTVNKUGRzQmtBWjF2NXUzQWdMa1EtOVk3RURJVUNkeExscVhBLTd6NGZHbm1rNDhfQ1VEQmEwb0dCMG9VbkJvTUgydlJMNXMtM3JrQ1FXcVpWX3hXaFpZMjBYQlBTblZuVFVRcUZscEtvRGFNZw?oc=5"
+    ],
+    [
+     "365Scores",
+     "Lucca verso il Genoa: il Napoli lo cede in prestito a gennaio",
+     "trattativa",
+     "2026-12-29T16:13+00:00",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTNVSnBhbmxzYkpxY1NQWGliNi1VNGZpaFp3MjRUZDFDblBQVEhqUEw1aUYzMUtFc29tcFFiR1RBQ0dtU0lnWjBzc3g0OGgwOF93bUwyTDFlU0h0RGdBN1g5aVBwLVl6VFNnMGIyY3J5cWE1Zk5FTTlHV1J2ckU0bHpQNEZEMmRxa0U5cDdoRTFlWWlldWhFSW9YZjdZRjFuNEozVTE1a3dXLWtYOEE?oc=5"
+    ],
+    [
+     "IlSussidiario.net",
+     "Calciomercato Genoa News | Fatta per Lucca: la formula dell’affare con il Napoli (oggi 29 dicembre 2026)",
+     "trattativa",
+     "2026-12-29T17:02+00:00",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUWxBeWw4cWdORzliTWZQLWxxeDAwTTRMWnlaRUM1ZEFTZkl5bDFaVzl6eUE3eGpjTFZ6N0lGUTdGWUw4Y1RDYnJFaERqb3A1ZDNNR0ZWd3B6QjZ6VWhiREZlTjlSY0xCTkx2T2dZazRWMnh6VG5lWnQxSUw1VURHcVFSYk9uNVdsc1lHVHpoVzhkX3M4MExXOFM2bjlPODdMaUk5ZDdEQUJjZG5FNFVMNDduWGlHa3hoanV6Z05tckVGR3hxMGE1WVRieEE2NmJIeS1fZUgwcTVXd9IB3wFBVV95cUxPRHVLclB5eUJBZWppVXQyZ3lEaTBidGRxQVd0bXZxTDg5OTZsN19vOVB1UDI1RkpyM2RFODA1MnE3MHhjVk1jOV95VVpGOFl1d2t6UkNEeHFKQ2Q5X1JlZ25PQzZncG55VFRReGJVSlFGeW1UX1N3VzVzblNoUTkzTGdzaGZKWVducV9QRklOT1pSQzBtU2ZBUkpTeWtzTjJNRWkxZFV5R2VPeXVLaGQyUVA4VDl4NW1YZVdNRW5obVdfQnhlM0l5WGZoWUtQV1FmTnRuMzRiNlMxNHVlZnRv?oc=5"
+    ],
+    [
+     "Il Napoli Online",
+     "Lucca al Genoa: accordo raggiunto, visite mediche nelle prossime ore",
+     "trattativa",
+     "2026-12-29T17:20+00:00",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXVrdjlnbmNrdlBpcXBoNVVXT1BXZHpWc0NQT1A2ZFJQUUkwbW1rWDBkLUFqdlpFOWsxNTVSb3JuYmFzWkNXSWlyakJiZ3Z4RkRWR2xmYjJzWDJFWHh3U0ZXbU9mZ1V1aWZyM09YZkdHeEtoUUhSRy1vOW52X2RBYlFfdG9Cd2lRMnVvOGlrTzNJMGtuRzF4bkx1OHdqNHJhN0pyU0tETWFLcVFhZEE?oc=5"
+    ],
+    [
+     "Parma Live",
+     "Sfuma anche Lucca: è tutto fatto per il passaggio al Genoa in prestito con diritto di riscatto",
+     "sfumata",
+     "2026-12-29T17:22+00:00",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM2M1aDZyQkozSDBPYTdmMTFsZXpaSHF3QlYyd2l0UGxkbXhfb2xzamgyRGxUQVRmLU1nclQ0RjZDOEZESHFmZEhLWTVtRnZsOEt5aDh3LWZncWtJdjFXNFNJWU5mUkR6c2k4bGRRZURZbDVQbU9BV1hONkxpdFllcWNQenJJdVIyb3J1RkwyMkhrbGpBSVowMWZ2WUlFZVZGdnRXQlhGR2pVN1JLeWpmcjY4TTVrVFR1d3NtTjVJRGNkUFdvQk1Dc2ZhTHE4QTQzMGRRX3RsWQ?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Oumar Solet",
+   "club": "udinese",
+   "verso": "inter",
+   "stato": "voce",
+   "testo": "Inter, Solet torna nel mirino: l’Udinese abbassa la richiesta",
+   "fonte": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeU9pT2pkRUhneWRPWFRLcGEzUURfN29Ob1RRaGpQRUZDNEsyWUliZG9rNjU3QjBJTndpeWZTYmFMbnI1cmhRLUZEdWRrLUFUTlpXRmxRNWNHTXY0M045UC11b1lnM3hzcFdMYzR3RVFpTW1LbHdnellJejE3WGFVN0lWZFJVYVRCTFJGMw?oc=5",
+   "sito": "notizie-inter.it",
+   "data": "27/12",
+   "iso": "2026-12-27T15:27+00:00",
+   "fid": 10008462,
+   "nf": 2,
+   "f": [
+    [
+     "Notizie Inter",
+     "Inter, Solet torna nel mirino: l’Udinese abbassa la richiesta",
+     "voce",
+     "2026-12-27T15:25+00:00",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeU9pT2pkRUhneWRPWFRLcGEzUURfN29Ob1RRaGpQRUZDNEsyWUliZG9rNjU3QjBJTndpeWZTYmFMbnI1cmhRLUZEdWRrLUFUTlpXRmxRNWNHTXY0M045UC11b1lnM3hzcFdMYzR3RVFpTW1LbHdnellJejE3WGFVN0lWZFJVYVRCTFJGMw?oc=5"
+    ],
+    [
+     "notizie-inter.it",
+     "Inter, Solet torna nel mirino: l’Udinese abbassa la richiesta",
+     "voce",
+     "2026-12-27T15:27+00:00",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeU9pT2pkRUhneWRPWFRLcGEzUURfN29Ob1RRaGpQRUZDNEsyWUliZG9rNjU3QjBJTndpeWZTYmFMbnI1cmhRLUZEdWRrLUFUTlpXRmxRNWNHTXY0M045UC11b1lnM3hzcFdMYzR3RVFpTW1LbHdnellJejE3WGFVN0lWZFJVYVRCTFJGMw?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Artem Dovbyk",
+   "club": "bologna",
+   "verso": "Valencia",
+   "stato": "trattativa",
+   "testo": "Dovbyk, accordo totale con il Valencia",
+   "fonte": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3Y3bFJ5dDBNaUduSWZWVENMN3Z3UVlEakdBd1E1eXJzOFV5UEk1clFNcVV4WmxCeHRiOThBUUE0TGpwWjg4NWwtNEd1Rm9hR0RZc2Zab3I4bkpFbHREM2hvYnppTmxRNWhqMzJKS21XdnB4NnZkSkJMcGFrVTdEMg?oc=5",
+   "sito": "Forza Parma",
+   "data": "29/12",
+   "iso": "2026-12-29T14:54+00:00",
+   "fid": 10024217,
+   "nf": 5,
+   "f": [
+    [
+     "Vu Nere Bologna",
+     "Dovbyk Valencia Bologna: proposta ufficiale all'agente, opzione da 18 milioni",
+     "trattativa",
+     "2026-12-27T20:07+00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTM4WEJObnJHUE5nUWtKVDRQZ3RXNm90NDQ4eG1fa1hLT1o5dTQyb3RBSkhTQlVvcHpZdFBuUWdXNUxRUE0wZml0bTNaTVo3MXZxdTNkSGFKVkdXNDlZaTN1bnJPakh0Z043RDc3QnZnSTVBX0ZqdC1ITVV4LWxsNDdpcnN3Y09ianRlNTVhRWhua0ZQNGtZSVUwQ2ZCSG52cmJPWg?oc=5"
+    ],
+    [
+     "Forzaroma.info",
+     "Dovbyk in uscita, arriva la prima offerta del Valencia: affare in prestito con diritto",
+     "trattativa",
+     "2026-12-28T12:31+00:00",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEZmSzFLTThvMGttVHJnczY5MFBEZlpUc1N5cFFBTU0xVTNPcHJrdVo2YUhMQXc2U0pyeVpUbkNQTVp3dWVTdm1oazdka0dhNGNxSk9MdXo1Y3NZakhkNDhvZl9IcjVlZWtNM0tOQlJiR3pMY2ZqWmxzU3FBLVBSWUNlS0FLbUdWY001OTVwRnpWeld4X3Uta0NlNk83OWFNdmtWdUFwbV9GMnlRdmZSMm56M0t0SWRIQzluNFNBSEZxaUxza1NpMDN0ZzJ3YjDSAdQBQVVfeXFMTVByNklQVU5kQU40cm9BRW16VkxOWlo3bUZqWDZsWHNnYXAzb0xvX3Z1Rk5IbmFWcWN6dlR4dWJvOUdqM2pGVjBtbklwN3JSXy1KYTUwZ3NjLURQUjU0MUpLdnpweDd2ejVpbnE3bVhrWlVXQUtlRXIyeGlldmpYdnR1UnJsUWFXQlV3a0dWa2lrV21zTkZoaFhvZ00xZDdzamFRUXdfM3hFakdEQ3dFbVZ5bFlOVzhVcDZxcTVjTHJ4ekd0WXF4NlBJZndEc2wxeURqb1A?oc=5"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Calciomercato Bologna, il Valencia accelera per Dovbyk: prestito e riscatto da 16-18 milioni",
+     "trattativa",
+     "2026-12-28T19:06+00:00",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOTZBWWV2N0FYNWR4R2JvTW5PWnNJSUNnU0FETE5aSkhtUU00c2UxeTlmLXBIUTFYVFZOMnZrNkdPdlBnWFlMbWdYaVo1TDZCVG5tdjd3aGFUczdJTmFwRTJreElUcXNBeko1WjJ2VmdFQVJCSUxZNVRZWDZ0c1BtZDlkMnJNN2pONzdCVDNmcmlMTWQxLU5ReGhiSVNnUHZyalAyOWdR?oc=5"
+    ],
+    [
+     "Romanews.eu",
+     "Dovbyk apre al ritorno in Liga: il Valencia in pole",
+     "trattativa",
+     "2026-12-29T09:34+00:00",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaZHAtWHZ6VDU3VV94cEJDaUJmZDVoa0lYdlNkbzlaOVNZc183dkliS1ViUmtMbnhyYnV0QjBTMk1aTUQwWUxDamxnZ3VxZi0yaUdGR3NtZ1loX2tzOXVmY1E4bFZlSzhPa3I3WHg4dUN5TEhlQUVRNV9MWU8ydw?oc=5"
+    ],
+    [
+     "Forzaroma.info",
+     "Dovbyk, accordo trovato col Valencia. Cosa manca per chiudere l'affare",
+     "trattativa",
+     "2026-12-29T11:20+00:00",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXFZUElROExkSHhqTTZlRlhfa0dTNmdxTU5vZm1OZ002LW56aXg4YkdJcFNncWI5bU43YUxmcHRNRGEwM0ZwVkJwWW9wV1hfaXozTlFCSkFBRWNGSVgzamhyeXMxMXRuOGFjRkpUbTVYVG5wYVRKSDFVOVpCc1NkLVpuSDI0QTIzNVFiUEVqSlFqRFFWZTBCck5pZHFMUEFTR0c2eFRHTHNrelJyVGEybUxrOEVmWTh20gG-AUFVX3lxTE1RNVpKM3hLd1d2RVh4MzhCOE5Ga0tHYVFDMXQ3TjhxR1BtLW96S0NodHptbmpucTZYWWZEZEJvNTJZczZoSVJiUncwTXhDNzVHRHlaZ29acldPODdiQ2FLQVA4ZUZIc194bjVqMHNXWHJBMnVRZUlhX2JDQURfUE9LVlowc3JycVM0T1FpNTJWWEU5OV9WaTBqY2hwNnplRE9IaGVfZVNpVk5BejAzcDAzX1dRTy1iYjVYOXZsTUE?oc=5"
+    ],
+    [
+     "IlRomanista.eu",
+     "C'è l'accordo tra Dovbyk e il Valencia: le ultime dalla Spagna",
+     "trattativa",
+     "2026-12-29T11:46+00:00",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXRhbkZtQjNOWXo0Y21FRDYtRlJhNWttRlZXdjk0UGswcEpJYXNtTkdWWEl0N1pham4yQUVwa0wyaVNIYXAzRjZMUUxpQTN0V1lnZHNNVUZ4djRlc01fQ2d6ZGVzcEpIWnhCbHNyVVJOVzdPT1F3VngzZjQxeG9aZzR2cFJ4Y2R3dUxSMldUb2NKbW1qNzRSbHZNbmJjWHhNa0MzZWNB?oc=5"
+    ],
+    [
+     "Forza Parma",
+     "Dovbyk, accordo totale con il Valencia",
+     "trattativa",
+     "2026-12-29T14:54+00:00",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3Y3bFJ5dDBNaUduSWZWVENMN3Z3UVlEakdBd1E1eXJzOFV5UEk1clFNcVV4WmxCeHRiOThBUUE0TGpwWjg4NWwtNEd1Rm9hR0RZc2Zab3I4bkpFbHREM2hvYnppTmxRNWhqMzJKS21XdnB4NnZkSkJMcGFrVTdEMg?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Gustavo Varela",
+   "club": "monza",
+   "verso": "juventus",
+   "stato": "trattativa",
+   "testo": "Juventus, Varela è il grande obiettivo. Contatti con il Monza",
+   "fonte": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "29/12",
+   "iso": "2026-12-29T13:30+00:00",
+   "fid": 10252836,
+   "nf": 2,
+   "f": [
+    [
+     "FantaMaster",
+     "La Juventus fa sul serio per Varela: pronta l’offerta al Monza",
+     "trattativa",
+     "2026-12-28T09:33+00:00",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamU0Z04xVEJSX2R3b204ek1QNm1sR0dDbmtoQjY0QzUzdFJzRE1JUXVKMXFxWXpZLV9DSWFmNGZ2b3N3YlltaDVOTkZTYjNqM0NkNzdlU0hHNGJxVnZET3dEeXlFNldfYktJaW5FSUUxdl9uVF9Eb1YwNUNJU29CQWxxTFNLYzJnTndsR1pUQWw?oc=5"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, Varela è l'obiettivo. Contatti con il Monza",
+     "trattativa",
+     "2026-12-29T13:30+00:00",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, Varela è il grande obiettivo. Contatti con il Monza",
+     "trattativa",
+     "2026-12-29T13:30+00:00",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Carlos Augusto",
+   "club": "inter",
+   "verso": "sassuolo",
+   "stato": "voce",
+   "testo": "Carlos Augusto accelera ad Appiano: obiettivo Sassuolo",
+   "fonte": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGZOdUcxOFdFRDlmeHpQa3NLSmFibzl1RUswU2UzVjZUT1BuaUp1czNkTnJQYnhVSFd3UGZsNFdMZXVJRkVJUmg4T1lHeTdOMXZpekdOTDY0OEU5TnB4QkMwOENCZVFNSTU1ZjZFNEFWNko5Y3F4bnVUMWd6RjVmU0lTbUI?oc=5",
+   "sito": "Notizie Inter",
+   "data": "28/12",
+   "iso": "2026-12-28T15:25+00:00",
+   "fid": 10011224,
+   "nf": 2,
+   "f": [
+    [
+     "notizie-inter.it",
+     "Carlos Augusto accelera ad Appiano: obiettivo Sassuolo",
+     "trattativa",
+     "2026-12-28T15:25+00:00",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGZOdUcxOFdFRDlmeHpQa3NLSmFibzl1RUswU2UzVjZUT1BuaUp1czNkTnJQYnhVSFd3UGZsNFdMZXVJRkVJUmg4T1lHeTdOMXZpekdOTDY0OEU5TnB4QkMwOENCZVFNSTU1ZjZFNEFWNko5Y3F4bnVUMWd6RjVmU0lTbUI?oc=5"
+    ],
+    [
+     "Notizie Inter",
+     "Carlos Augusto accelera ad Appiano: obiettivo Sassuolo",
+     "trattativa",
+     "2026-12-28T15:25+00:00",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGZOdUcxOFdFRDlmeHpQa3NLSmFibzl1RUswU2UzVjZUT1BuaUp1czNkTnJQYnhVSFd3UGZsNFdMZXVJRkVJUmg4T1lHeTdOMXZpekdOTDY0OEU5TnB4QkMwOENCZVFNSTU1ZjZFNEFWNko5Y3F4bnVUMWd6RjVmU0lTbUI?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Seydou Fini",
+   "club": "frosinone",
+   "verso": "Palermo",
+   "stato": "voce",
+   "testo": "Corriere dello Sport: “Palermo, Fini nel mirino”",
+   "fonte": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2JUUElLaDN0M2hSU0ZZQ0Ytdmw5T1pjdEtTaHRMZFZLUlVRSThTbFcydTlFTXFEeDlNdkdsdWdMZ0IyTnZNNThHdGNrU2haMEdmMWljbUtqbWk0Rm1HbEQ1THdfeXVfc18wUjRUNXd2VzBHdkVRa1Y3UWlfVW1taXFsZDAwX0xXOVZxMjdjdXMtZXduLWZnLUU4MGhaQ2huOXRqamkxMVRpZw?oc=5",
+   "sito": "I love Palermo Calcio",
+   "data": "29/12",
+   "iso": "2026-12-29T05:15+00:00",
+   "fid": 10192114,
+   "nf": 3,
+   "f": [
+    [
+     "TuttoFrosinone.com",
+     "Calciomercato Frosinone, spunta l'ipotesi Palermo per Seydou Fini",
+     "voce",
+     "2026-12-28T16:15+00:00",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQckNvTHRlbW83aHNSOE8wbGlwam5sY2V5TVoyWm1qNElaUlBvTWNyM2VjQk5lQk9VN0JQaTFaXzhYUXRSVWdHZVAtLXFVX3BzUkJBS0syVUlzQUJfTkhyNGJ6Mk1ob3RqdEFYU1lWNU40bTRsYmpqczhDQjhQeXhodk9rNDkwTWphZDhIckNFME5pcDVHT0NRRTVuS0hFNjZNTzVVWjQ2YmNOTXJjamc?oc=5"
+    ],
+    [
+     "Tu Futbolero",
+     "Seydou Fini, ipotesi del Palermo per il mercato invernale",
+     "voce",
+     "2026-12-28T16:43+00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTRmU2JNSVdWV3cwVUFlTlVWUDFpaDNGTm5JMllqaHZRQVJqaHN0QW8tUmdVSmNDVGF4cWNvdGlhNnd1dG1fOGQ2Rm9BeGhxSHNDWUExWVVZMnVvZW9ISlhsLXVnVWhNUzd0X3hNQ2s3b3lUSHNBZFphUHUtdEllaUFmeFQxbTNmTnppYkZxUWFqblhobnVodUFZRDVrSTVZd0hCTw?oc=5"
+    ],
+    [
+     "I love Palermo Calcio",
+     "Corriere dello Sport: “Palermo, Fini nel mirino”",
+     "voce",
+     "2026-12-29T05:15+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2JUUElLaDN0M2hSU0ZZQ0Ytdmw5T1pjdEtTaHRMZFZLUlVRSThTbFcydTlFTXFEeDlNdkdsdWdMZ0IyTnZNNThHdGNrU2haMEdmMWljbUtqbWk0Rm1HbEQ1THdfeXVfc18wUjRUNXd2VzBHdkVRa1Y3UWlfVW1taXFsZDAwX0xXOVZxMjdjdXMtZXduLWZnLUU4MGhaQ2huOXRqamkxMVRpZw?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lorenzo Bernasconi",
+   "club": "atalanta",
+   "verso": "juventus",
+   "stato": "voce",
+   "testo": "Juventus, Bernasconi nel mirino: decide l'Atalanta a gennaio",
+   "fonte": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUZJVUR2M0tnSVNqNUlnZGNCWXRteEIxdndZbktCODMySElZMm95UHZwUUppX2NwUnpSbzRWbVZOVVNVUWpQWU0tZmhJS0kyYzRrOVdQNU1lT1ZtZEVQTEVHeTE3Q2VJTEpNYzM1b0Jma1pEMkNYM0NMZ0FmemtBajlkVVctN2NKemZ4a1EzeFRCbDN6TWpvZ1RqRWpETEMtTXhEZlBvd296b193RWhHVXl5clQwZw?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "28/12",
+   "iso": "2026-12-28T19:00+00:00",
+   "fid": 10151933,
+   "nf": 4,
+   "f": [
+    [
+     "Tutto Atalanta",
+     "Bernasconi-Juventus, il nodo stranieri può riaprire la pista di gennaio",
+     "voce",
+     "2026-12-23T13:15+00:00"
+    ],
+    [
+     "Tifo Juventus",
+     "Calciomercato Juventus, si spinge per Bernasconi: trattativa e numeri del terzino",
+     "trattativa",
+     "2026-12-23T21:00+00:00"
+    ],
+    [
+     "Tutto Atalanta",
+     "Juventus, la fascia sinistra è una priorità: Bernasconi resta un obiettivo complicato",
+     "voce",
+     "2026-12-24T12:30+00:00"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Juventus, Bernasconi spinge per il trasferimento: ma la richiesta dell'Atalanta…",
+     "voce",
+     "2026-12-26T10:51+00:00",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQzFNQTBsN0p3QnQ0dnRiS3hKeDJGcGZOUVQ2VFJjcVhiYXBPWENBVXc5bkJoNGhOeHdvRzMzbS1hVTBRTXljNE5HdU9xUWIwZFpGbnpXc2YybDEzWHVmMzEtbGtCbkMwNzhMTTFsM1VzbWVDb0lhbG9MWHVSYUNYNk5nMG82MVByN2lCcmZhSVFVY0QzN000SFJ3Qmdjb0pObkRtaFRhT2kxbGxlZnhWN3cySjcwSG9yeXl5Ty0wNnk3MnpLV0MyeWY3YjZmX2QxSUY1QzJ4ZTVNM2ViSU0xLQ?oc=5"
+    ],
+    [
+     "Tutto Juve",
+     "Bernasconi nel mirino della Juventus, l'Atalanta prende tempo",
+     "voce",
+     "2026-12-28T16:20+00:00",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQU5SSFZrSENVX1RYMkltQUt2WHdKZTN6YVFSb2hZOUJyMnF6cHIzY1RvQnRuSWpYN1A4OWtwTUtDUzRzY3o4a0tuTEVDSDNQUVVHTUMxSXlzV2I0eVJGenZjdlVad2UzMEI5aFphU3Bac0JOSW9qcjYxUXZNanlMSlN5bGVEZjFhNlVfUW1lQVpVZTQ?oc=5"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, Bernasconi nel mirino: decide l'Atalanta a gennaio",
+     "voce",
+     "2026-12-28T19:00+00:00",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUZJVUR2M0tnSVNqNUlnZGNCWXRteEIxdndZbktCODMySElZMm95UHZwUUppX2NwUnpSbzRWbVZOVVNVUWpQWU0tZmhJS0kyYzRrOVdQNU1lT1ZtZEVQTEVHeTE3Q2VJTEpNYzM1b0Jma1pEMkNYM0NMZ0FmemtBajlkVVctN2NKemZ4a1EzeFRCbDN6TWpvZ1RqRWpETEMtTXhEZlBvd296b193RWhHVXl5clQwZw?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mario Hermoso",
+   "club": "roma",
+   "verso": "rinnovo",
+   "stato": "rinnovo",
+   "testo": "Calciomercato Roma, Hermoso ha Rinnovato Fino al 2029: Manca Solo l’Annuncio Ufficiale!",
+   "fonte": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxN20zWmtOb1hhdTdmS0FiQ1ZwLXhRb2tkQkxDOW5lWUJyQ1FWQTZidUJFQXJDZ0JrbzZwU2F2UkxRdFVNLURXN3BkR3dBZ1p5WUNMQjNZeGZZbmFmbUFuWTVkOERxbjdnZDc2a3JB?oc=5",
+   "sito": "Top Scommesse",
+   "data": "29/12",
+   "iso": "2026-12-29T15:19+00:00",
+   "fid": 10032703,
+   "nf": 6,
+   "f": [
+    [
+     "LaRoma24",
+     "Roma, accordo raggiunto per il rinnovo di Hermoso fino al 2029: mancano solo dettagli burocratici",
+     "rinnovo",
+     "2026-12-29T07:21+00:00",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUtzb0FfaDBIMU5SNVplMW1KQURnUTBlblZpTy1tVG9BX1p0RnU4NFh0NkxLTzMyeDRKNjdDQUViajhFZmU0UnYxNmFfdjFtb3NXeW9lXzV0QXd6VHRDeVRJTVh6VHJ4UGVHbGhsaE1Mb05OeURCUURMWkoyV08xazhvWWpTZXBYb0kwQVNpdUJac09ndDNmR0lSdE1tV0JkSWhaTXhQVTQ2cnN0U3RJVXM2QW1XY2RaYjlweDNTTmFaUWhUNnk4REtrcFJ5TUE?oc=5"
+    ],
+    [
+     "LaRoma24",
+     "Calciomercato Roma: accordo raggiunto per il rinnovo di Hermoso fino al 2029. Mancano solo dettagli burocratici",
+     "rinnovo",
+     "2026-12-29T07:21+00:00",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODU4aDBQSEVkU0NEajhaOTczTmtoRjVUcDAzYUtaSk5BemFwOXg4Zkg2U3p1RjVrTHVMbG80R3FPbTktcWlHN0lMZGZWR2hrZ2s1Z2pYZ3JuN1ZrS1hMdXQxdnRzdW1ZdHo5V2c5b0JsWnJpWmVSaHZWbWtnc0xLdElzVUNPYXJlTGJRR2xReG1NTHp2azM5MGlWT0d3dVZkUFpmRTFLQWg0SERlb0tXVWc5UWd1UU9lSWo1MGM4RE50X2FMaDllQjA1OHlhMVRnWWd3?oc=5"
+    ],
+    [
+     "Pagine Romaniste",
+     "Roma, accordo con Hermoso per il rinnovo fino al 2029",
+     "rinnovo",
+     "2026-12-29T07:30+00:00",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmlBS0tETnhTTjNyNzVmUGFoQVVDRnRuUURwWXpoU3BYVk1HaV80M25NU1hQT1JJSTdDNFNSQXRzQmVHbHJJVnZyQzVtcV9hMHFrX2VZNjFOY1A5NTBYLXdzbk5XUmxWZktkc0l4Y01BOHl6bWZVS2s2OVd1U0xESENSV0prUDVm?oc=5"
+    ],
+    [
+     "Romanews.eu",
+     "Roma, rinnovo di Hermoso sempre più vicino: raggiunto l’accordo economico",
+     "rinnovo",
+     "2026-12-29T07:32+00:00",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5d1lmbW90YzZJOXI0Wi1jSGllWDczODNJaDIyaHZuZzNFNTBjNU8wejhYNERJMnVOX005NFVLQWxmWk9rSkFQaWVoQm5oWHl3WHZ0Slo1cTk3MEQzVVpDQnpGVnFCTFNtSDBXUmxfTGVUTlBzNWhF?oc=5"
+    ],
+    [
+     "Rivista LA ROMA",
+     "Roma, Hermoso a un passo dal rinnovo. Accordo raggiunto fino al 2029, manca solo la firma",
+     "rinnovo",
+     "2026-12-29T09:01+00:00",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSUpHR1dXRVNuNlptMGljWUVtcWUxcGMwR2U0ZzZ5MnN2Uk1sUFVLOWZucWxpdFJ5VkREamE4S0NvRVNIUmFWdFBJMXVVOGRYYnBWWlVOclpCdW81NmQ5R3Q3cHF2aElRR2xMWXd1UXI0UVNhdDFOVG5xZXBPdkEzU0JvYURuNjUyb0J3SUdzM0kxZV9wbmxadk1FdWwybkxZZEpDSlY4cGFlOXNfVG0xYVV3eG9yTWZhUExYUnVkNS12dw?oc=5"
+    ],
+    [
+     "AllRoma",
+     "Calciomercato Roma, accordo per il rinnovo di Hermoso. Ecco cosa manca",
+     "rinnovo",
+     "2026-12-29T11:12+00:00",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWw2ZDVsODVfbi0zLXpNZWMtM25WakF0bjB4QjNDdUtKd3hTX0tkRXFfYWEtWWhvN09MT3NlRmJyTnI2NHlpN3RUUWtEamI3YUxRdlpJcFZaUHMyOXRPS3RKWEFyZzJXU1l1THRiXzREWS04WVdYem1KTFFuZ2d4RTZQNmFNLWJwVkR4TkJQR0ljOWNxazVj?oc=5"
+    ],
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Accordo economico con Hermoso per il rinnovo fino al 2029",
+     "rinnovo",
+     "2026-12-29T13:25+00:00",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2NDOS03eEt6OTd5cXJvMko0WjI4WExTVlJtSkc2Ykh1UGo3SGJua212QkQySDdUTXhzR1c4OGN2enpmanMxdHJOQzREQkpPWThzZEJTaTFpWXBlLWt5WV9LSHRzOVk2QmowM2JKd2lVSzJqSDJHN1VGa3J0eGlfaHB6SDZ3Y1pyLVp4ajFWNmpDaWJnUktpMzhuczFKN2ZOS1hZWGJfWHVEenRVdE1ZWg?oc=5"
+    ],
+    [
+     "Top Scommesse",
+     "Calciomercato Roma, Hermoso ha Rinnovato Fino al 2029: Manca Solo l’Annuncio Ufficiale!",
+     "rinnovo",
+     "2026-12-29T15:19+00:00",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxN20zWmtOb1hhdTdmS0FiQ1ZwLXhRb2tkQkxDOW5lWUJyQ1FWQTZidUJFQXJDZ0JrbzZwU2F2UkxRdFVNLURXN3BkR3dBZ1p5WUNMQjNZeGZZbmFmbUFuWTVkOERxbjdnZDc2a3JB?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "David Neres",
+   "club": "napoli",
+   "verso": "estero",
+   "stato": "trattativa",
+   "testo": "Neres verso l'addio: offerti 12mln al Napoli e c'è già il nome del sostituto",
+   "fonte": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmluUFlST180OHFrRV9wVG4wWHRFWjIzWHI1WEFKWl9fS2Zham94dDVQbUFsVGUtMTNTV1Z4VUc1Q3dZYzdlTktDcHNsLXl4Ym5FbDFFT0UxVVlkR2h3T2RwNlVlbTJNVU5RNHJwcnpodW1fd21Hb3N6Rm5BYUtST1pYUTd3bEZaZXZGLTRSYWxqZENkeVdMSkludDFfLU0?oc=5",
+   "sito": "Tutto Napoli",
+   "data": "29/12",
+   "iso": "2026-12-29T11:20+00:00",
+   "fid": 10007571,
+   "nf": 2,
+   "f": [
+    [
+     "FantaMaster",
+     "Neres saluta il Napoli e il fantacalcio: pronta offerta da oltre 10 milioni",
+     "trattativa",
+     "2026-12-28T17:18+00:00",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGREUWs1OGpLTTZQUndRZ0xJMkFiQ3h5STZTcjJoOWcyTDhIbGd0aHkxSVNYY3VhRVpibEV4VkVjcHVmZXlRemdVbnQzLUN1RUN4TmtUQUFzbnA5N3ZTcGo0ZXVLLVRJXy0yU3JiRVZjcS1OWEVZdmk2OU14bHNON0NfaS13LWNGV1hhbA?oc=5"
+    ],
+    [
+     "Tutto Napoli",
+     "Neres verso l'addio: offerti 12mln al Napoli e c'è già il nome del sostituto",
+     "trattativa",
+     "2026-12-29T11:20+00:00",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNmluUFlST180OHFrRV9wVG4wWHRFWjIzWHI1WEFKWl9fS2Zham94dDVQbUFsVGUtMTNTV1Z4VUc1Q3dZYzdlTktDcHNsLXl4Ym5FbDFFT0UxVVlkR2h3T2RwNlVlbTJNVU5RNHJwcnpodW1fd21Hb3N6Rm5BYUtST1pYUTd3bEZaZXZGLTRSYWxqZENkeVdMSkludDFfLU0?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kevin De Bruyne",
+   "club": "napoli",
+   "verso": "parma",
+   "stato": "voce",
+   "testo": "Calciomercato Napoli: André a un passo, De Bruyne vicino all’addio. Allegri studia la svolta 3-5-2 per Parma",
+   "fonte": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxbGc0RjAwWk9ucnJkSGZBSDhoeHpyS191MGRXQ1RjR1kyWFFfOXE4NzRlNW1EQmxlZVNz?oc=5",
+   "sito": "Howl.Link",
+   "data": "29/12",
+   "iso": "2026-12-29T12:14+00:00",
+   "fid": 10003654,
+   "nf": 1,
+   "f": [
+    [
+     "Howl.Link",
+     "Calciomercato Napoli: André a un passo, De Bruyne vicino all’addio. Allegri studia la svolta 3-5-2 per Parma",
+     "trattativa",
+     "2026-12-29T12:14+00:00",
+     "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxbGc0RjAwWk9ucnJkSGZBSDhoeHpyS191MGRXQ1RjR1kyWFFfOXE4NzRlNW1EQmxlZVNz?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Ousmane Diallo",
+   "club": "parma",
+   "verso": "roma",
+   "stato": "voce",
+   "testo": "Calciomercato Roma News | Idea doppio colpo dalla Premier, Garnacho e Diallo (29 dicembre 2026)",
+   "fonte": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnI0Y05OSXd5eUtIcU1mckhDbllFcjFJN0hUaG5kdlJCeUMyX0xwMGFpX29NV0pZV0VoSmJCLUxoVS1XTWtQRGoxS09IaDgtTlRNa1ZtVkZqQ1pseGFLU1pkM3dZWURXckprWjdVTW10ajhTNlNsU0dVdzUwWUlTdkFZeDJPdzJrU0pXTEtJaVY4MnVERHNkN1g3MXNjVHRyWDhuVjNiN1hiNlhXSElyc1RsZkxuNVdudEdoN3NSUDJFeWpqNGdDb0RRdUxRNTTSAdQBQVVfeXFMT05BU1ZjNW95eXJ4Qk83RkYyODJvRGRlVV9fWWw5WGRQTDU1NXlPMUFKZWNJRkZ5clhxMGJoTktXdlBkN2xRcEFSWGprdjNuUU5tTlFnNEFGSHBRakpkRFZvLU5wYmhsTkpyejBMZEd1SW5HZDZ6WFZYT1BHUUU4WVBaS0xHRzBKbjhmMElUQzlMSkk4d2dDY3k4TDhTbnExTkM3OVhCbmdCMllrTVNjTGJTUEx5ZFdrR2YyZ21DR2w4cXUyNjJqYlhCd2NkWE5rVE5SR2g?oc=5",
+   "sito": "IlSussidiario.net",
+   "data": "29/12",
+   "iso": "2026-12-29T12:54+00:00",
+   "fid": 10272065,
+   "nf": 1,
+   "f": [
+    [
+     "IlSussidiario.net",
+     "Calciomercato Roma News | Idea doppio colpo dalla Premier, Garnacho e Diallo (29 dicembre 2026)",
+     "voce",
+     "2026-12-29T12:54+00:00",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYnI0Y05OSXd5eUtIcU1mckhDbllFcjFJN0hUaG5kdlJCeUMyX0xwMGFpX29NV0pZV0VoSmJCLUxoVS1XTWtQRGoxS09IaDgtTlRNa1ZtVkZqQ1pseGFLU1pkM3dZWURXckprWjdVTW10ajhTNlNsU0dVdzUwWUlTdkFZeDJPdzJrU0pXTEtJaVY4MnVERHNkN1g3MXNjVHRyWDhuVjNiN1hiNlhXSElyc1RsZkxuNVdudEdoN3NSUDJFeWpqNGdDb0RRdUxRNTTSAdQBQVVfeXFMT05BU1ZjNW95eXJ4Qk83RkYyODJvRGRlVV9fWWw5WGRQTDU1NXlPMUFKZWNJRkZ5clhxMGJoTktXdlBkN2xRcEFSWGprdjNuUU5tTlFnNEFGSHBRakpkRFZvLU5wYmhsTkpyejBMZEd1SW5HZDZ6WFZYT1BHUUU4WVBaS0xHRzBKbjhmMElUQzlMSkk4d2dDY3k4TDhTbnExTkM3OVhCbmdCMllrTVNjTGJTUEx5ZFdrR2YyZ21DR2w4cXUyNjJqYlhCd2NkWE5rVE5SR2g?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Mbala N'Zola",
+   "club": "cagliari",
+   "verso": "lecce",
+   "stato": "voce",
+   "testo": "Nzola può andare al Lecce, secondo Sky l'ex viola interessa ai salentini",
+   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdE15Qm9HeHNocnZodkMybVJWNTdIZ0ZKWUZNR3BlUVNZMGJxVHRCdWFXVHRqUHphODZHYmhTWldhZTZubXpqcG5hSGx3V3M2c3RsVHZGejN3UVdldnU2c1poaUp6SFZYb3ZsRmlrYnF1QWRPenBPbzFRVU55dGF3M3BuV2FGUDl6UTE3VlUtdEhwMldr?oc=5",
+   "sito": "Firenze Viola",
+   "data": "29/12",
+   "iso": "2026-12-29T14:15+00:00",
+   "fid": 10003011,
+   "nf": 2,
+   "f": [
+    [
+     "Antenna Sud",
+     "Lecce, urgono rinforzi in attacco: M’Bala Nzola pista calda",
+     "voce",
+     "2026-12-29T13:04+00:00",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0FWMWl4anBQUTlqd0JrRmZfMVhLeVI4R3FzdnFHcFRiSVM4b3RLdldDcHFXdjFRV05aMUl5bEQxbmw1emNad3U4U01MaFhSMW9kMk4yRVpSTnBjZUJMZUpXenF4QWZhelpGT2JEME4zc01zSVlWdTVhb1ZGUWFKRVZ0NTFpQkZjdXotbg?oc=5"
+    ],
+    [
+     "Cagliari News 24",
+     "Intreccio di mercato tra Lecce e Cagliari: Nzola verso l'addio ai rossoblù, il Salento resta alla finestra in caso di ce",
+     "sfumata",
+     "2026-12-29T13:27+00:00",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaC1iTlJjRGlKaEx5TTdvckM4ckdQVmtKSnJoa2xGRDZGYmgwMnVtSHAtS2ppRXdaTFlCNldzQmdDZm5sbjdfR21wakI1QkQ4MTVySkVsdDduaWxYZHpLM0RyLURCYXg0LThkX0JHbkR1SHA0SDVFRTMzcDgweFlVNXhqOA?oc=5"
+    ],
+    [
+     "Firenze Viola",
+     "Nzola può andare al Lecce, secondo Sky l'ex viola interessa ai salentini",
+     "voce",
+     "2026-12-29T14:15+00:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdE15Qm9HeHNocnZodkMybVJWNTdIZ0ZKWUZNR3BlUVNZMGJxVHRCdWFXVHRqUHphODZHYmhTWldhZTZubXpqcG5hSGx3V3M2c3RsVHZGejN3UVdldnU2c1poaUp6SFZYb3ZsRmlrYnF1QWRPenBPbzFRVU55dGF3M3BuV2FGUDl6UTE3VlUtdEhwMldr?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Zeki Çelik",
+   "club": "juventus",
+   "verso": "verona",
+   "stato": "voce",
+   "testo": "Dalla Turchia: offerta del Verona per Celik del Sivasspor",
+   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1g2QzRiNVQxNGkxdk5NR0VrbmhCc0QwNnZLTnFLQ3ZIZGNBeUhVTzMzcWMweGhqaW1odGJhN0lHZGx5Y1RDRUt1WVlQYlo0azRxQUVJUEVNQWZnTGRuY2s3NUdNcXBRTXpiM3NmRTNFdHgxa196bkRLdmp2NVVYamFJeXdpcTJsek9kU0ZoLW1nSHFnQ2czWTBYREk?oc=5",
+   "sito": "Calcio Hellas",
+   "data": "29/12",
+   "iso": "2026-12-29T15:41+00:00",
+   "fid": 10029622,
+   "nf": 1,
+   "f": [
+    [
+     "Calcio Hellas",
+     "Dalla Turchia: offerta del Verona per Celik del Sivasspor",
+     "trattativa",
+     "2026-12-29T15:41+00:00",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1g2QzRiNVQxNGkxdk5NR0VrbmhCc0QwNnZLTnFLQ3ZIZGNBeUhVTzMzcWMweGhqaW1odGJhN0lHZGx5Y1RDRUt1WVlQYlo0azRxQUVJUEVNQWZnTGRuY2s3NUdNcXBRTXpiM3NmRTNFdHgxa196bkRLdmp2NVVYamFJeXdpcTJsek9kU0ZoLW1nSHFnQ2czWTBYREk?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Lorenzo Lucca",
+   "club": "napoli",
+   "verso": "resta",
+   "stato": "voce",
+   "testo": "Lucca al Genoa, c’è l’accordo col Napoli: prestito con riscatto a 30 milioni e controriscatto a 1,5",
+   "fonte": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFlZN1NianhVS2RXeFRKOEVYYzJwRGQ5dXg0MmFUU0Vud1RRb01vOHBncnhEQVliZzdjdmo5dWJ3MDl0MFlYdGdmMHNPRlRDYlJvX3kybk9MR1hDVVA0a1JhWEN6S0R4MlFPNmlLNkRpeUxVN1BySFVCQmpiOWNHODBaSXZqbVNQbmM5QlhUcjViM0xU?oc=5",
+   "sito": "MondoNapoli",
+   "data": "29/12",
+   "iso": "2026-12-29T15:42+00:00",
+   "fid": 10040305,
+   "nf": 1,
+   "f": [
+    [
+     "MondoNapoli",
+     "Lucca al Genoa, c’è l’accordo col Napoli: prestito con riscatto a 30 milioni e controriscatto a 1,5",
+     "trattativa",
+     "2026-12-29T15:42+00:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFlZN1NianhVS2RXeFRKOEVYYzJwRGQ5dXg0MmFUU0Vud1RRb01vOHBncnhEQVliZzdjdmo5dWJ3MDl0MFlYdGdmMHNPRlRDYlJvX3kybk9MR1hDVVA0a1JhWEN6S0R4MlFPNmlLNkRpeUxVN1BySFVCQmpiOWNHODBaSXZqbVNQbmM5QlhUcjViM0xU?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Santiago Castro",
+   "club": "roma",
+   "verso": "Fenerbahce",
+   "stato": "voce",
+   "testo": "Calciomercato Roma, dalla Turchia: il Fenerbahçe vuole Castro in prestito",
+   "fonte": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTBudEh0TEUzOEFUWklFMGU3eHhZbXU4S2tvLTRBQ2FxUjVPbDRTTzZnV1lyem4yR204bm85bkZLVXIweUNpVVFseXhwVkFGSEdkOFR3WExrZENVOGFsdDRBdUhra0F3N2ZQVFRvQ3g1a1NNN1N5azNrMHhCMzh6d2pGSGZnNEJXRXhac1ExajdORjA0SE5RUHJtMW0xTmVEN2xmT2tDRVlvZ0U?oc=5",
+   "sito": "LaRoma24",
+   "data": "29/12",
+   "iso": "2026-12-29T15:45+00:00",
+   "fid": 10170891,
+   "nf": 1,
+   "f": [
+    [
+     "LaRoma24",
+     "Calciomercato Roma, dalla Turchia: il Fenerbahçe vuole Castro in prestito",
+     "voce",
+     "2026-12-29T15:45+00:00",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTBudEh0TEUzOEFUWklFMGU3eHhZbXU4S2tvLTRBQ2FxUjVPbDRTTzZnV1lyem4yR204bm85bkZLVXIweUNpVVFseXhwVkFGSEdkOFR3WExrZENVOGFsdDRBdUhra0F3N2ZQVFRvQ3g1a1NNN1N5azNrMHhCMzh6d2pGSGZnNEJXRXhac1ExajdORjA0SE5RUHJtMW0xTmVEN2xmT2tDRVlvZ0U?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Oumar Solet",
+   "club": "udinese",
+   "verso": "Manchester United",
+   "stato": "voce",
+   "testo": "Udinese, sirene di Premier League per Solet: c'è il Manchester United",
+   "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUl96UWRTY3NlR0thMDhWTHc3UXlmTExHdFFVN0lUODZQd0tkbG1UUjhnRldmeHRxbUVVak5LeWx6QTkzeDU0UHNPaG1OZ2J6VFpzYUxuM3hiQ3hndHMtNy0tUWpTdlFlZVdJbjVsRk81WnZ0aWtUWjZIZ2F0bmE1YmJDSVdrbEdpdldlZ2RzczBMUHYzTE53eFp4cGNJZGlTQ28yUg?oc=5",
+   "sito": "Tutto Udinese",
+   "data": "29/12",
+   "iso": "2026-12-29T16:13+00:00",
+   "fid": 10008462,
+   "nf": 1,
+   "f": [
+    [
+     "Tutto Udinese",
+     "Udinese, sirene di Premier League per Solet: c'è il Manchester United",
+     "voce",
+     "2026-12-29T16:13+00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUl96UWRTY3NlR0thMDhWTHc3UXlmTExHdFFVN0lUODZQd0tkbG1UUjhnRldmeHRxbUVVak5LeWx6QTkzeDU0UHNPaG1OZ2J6VFpzYUxuM3hiQ3hndHMtNy0tUWpTdlFlZVdJbjVsRk81WnZ0aWtUWjZIZ2F0bmE1YmJDSVdrbEdpdldlZ2RzczBMUHYzTE53eFp4cGNJZGlTQ28yUg?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Andrea Colpani",
+   "club": "monza",
+   "verso": "Palermo",
+   "stato": "voce",
+   "testo": "Palermo, interesse per Colpani del Monza",
+   "fonte": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjhvT0NsNmdQanZhNm55d0RNM2IxMFl6TGhONkt3RmFvd0VXcTBZUGoxaENSUms3elJsNTQwbWxvTnM1WnRtelE3aThMcHloSnV2cjNuT1NLRkpoMlJkeEFLOC03X3VITjVYZkJQOW02ODVWUUhpQ3Nmb3dNeTZIQQ?oc=5",
+   "sito": "I love Palermo Calcio",
+   "data": "29/12",
+   "iso": "2026-12-29T17:03+00:00",
+   "fid": 10001852,
+   "nf": 1,
+   "f": [
+    [
+     "I love Palermo Calcio",
+     "Palermo, interesse per Colpani del Monza",
+     "voce",
+     "2026-12-29T17:03+00:00",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjhvT0NsNmdQanZhNm55d0RNM2IxMFl6TGhONkt3RmFvd0VXcTBZUGoxaENSUms3elJsNTQwbWxvTnM1WnRtelE3aThMcHloSnV2cjNuT1NLRkpoMlJkeEFLOC03X3VITjVYZkJQOW02ODVWUUhpQ3Nmb3dNeTZIQQ?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Alberto Dossena",
+   "club": "como",
+   "verso": "cagliari",
+   "stato": "voce",
+   "testo": "Dossena potrebbe tornare ancora una volta in Sardegna: il Cagliari valuta un nuovo prestito",
+   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTl6b3VKNjBOeWJrTGhyc3NaT0RPR2Jkbmpkc1NuSzQwS1NTSkRpTnZGc2xRUU9lUzR0ZWRCN1RiandSNXdneW94aGd4cU5fVVNEU09KTE5XVk1KWVNRejhHUlhVdThSMnlWVGtEekd0d0VQb3dEcWxMNFl2X2pHTFk3NGhsUQ?oc=5",
+   "sito": "Cagliari News 24",
+   "data": "29/12",
+   "iso": "2026-12-29T17:22+00:00",
+   "fid": 10040265,
+   "nf": 1,
+   "f": [
+    [
+     "Cagliari News 24",
+     "Dossena potrebbe tornare ancora una volta in Sardegna: il Cagliari valuta un nuovo prestito",
+     "voce",
+     "2026-12-29T17:22+00:00",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTl6b3VKNjBOeWJrTGhyc3NaT0RPR2Jkbmpkc1NuSzQwS1NTSkRpTnZGc2xRUU9lUzR0ZWRCN1RiandSNXdneW94aGd4cU5fVVNEU09KTE5XVk1KWVNRejhHUlhVdThSMnlWVGtEekd0d0VQb3dEcWxMNFl2X2pHTFk3NGhsUQ?oc=5"
     ]
    ],
    "auto": true
@@ -5468,14 +5668,10 @@
   },
   "carnesecchi|atalanta": {
    "k": "dub",
-   "t": "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte",
-   "s": "Atalanta Oggi",
-   "d": "2026-12-29T11:18+00:00",
+   "t": "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-29T18:01+00:00",
    "f": [
-    [
-     "Pazzi di Fanta",
-     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
-    ],
     [
      "Football Addict",
      "Atalanta, infortunio Carnesecchi: quando torna e cosa fare all'asta di riparazione"
@@ -5495,9 +5691,13 @@
     [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "davis|udinese": {
@@ -5577,31 +5777,31 @@
    "d": "2026-12-29T16:12+00:00",
    "f": [
     [
-     "Goal.com",
-     "Chi gioca sulla fascia sinistra dell'Inter contro il Sassuolo: Dimarco infortunato, come sta Carlos "
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ],
     [
-     "OglioPoNews",
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Spot and Web",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ],
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
     ]
    ],
-   "nf": 6,
+   "nf": 4,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5775,38 +5975,38 @@
    "d": "2026-12-29T16:00+00:00",
    "f": [
     [
-     "Alfredo Pedullà",
-     "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
-    ],
-    [
-     "IlRomanista.eu",
-     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
-    ],
-    [
-     "Forzaroma.info",
-     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
-    ],
-    [
-     "Napoli Magazine",
-     "SPORTITALIA - Roma: Wesley ancora in gruppo, Hermoso si allena a parte"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
      "TuttoASRoma.it",
      "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
+    ],
+    [
+     "Howl.Link",
+     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
+    ],
+    [
+     "Tu Futbolero",
+     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
+    ],
+    [
+     "SoloLaRoma",
+     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
+    ],
+    [
+     "Pagine Romaniste",
+     "Roma, Wesley vede il rientro: parziale in gruppo a Trigoria, Hermoso resta in dubbio"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "hien|atalanta": {
    "k": "dub",
-   "t": "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte",
-   "s": "Atalanta Oggi",
-   "d": "2026-12-29T11:18+00:00",
+   "t": "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien",
+   "s": "Tutto Atalanta",
+   "d": "2026-12-29T18:01+00:00",
    "f": [
     [
      "Pazzi di Fanta",
@@ -5823,9 +6023,13 @@
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "dub"
   },
   "ismajli|torino": {
@@ -6014,18 +6218,29 @@
   },
   "messias|genoa": {
    "k": "dub",
-   "t": "Genoa, lesione al polpaccio per Messias: i tempi di recupero",
-   "s": "DirettaFanta",
-   "d": "2026-12-29T17:44+00:00",
+   "t": "Genoa, infortunio Messias: le sue condizioni, quando torna e quante partite salta",
+   "s": "Calciomercato",
+   "d": "2026-12-29T17:59+00:00",
    "f": [
     [
-     "DirettaFanta",
-     "Genoa, lesione al polpaccio per Messias: i tempi di recupero"
+     "Genoa News 1893",
+     "Genoa, infortunio ad un polpaccio per Messias in allenamento"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Genoa, infortunio per Messias: lesione al polpaccio, i tempi di recupero"
+    ],
+    [
+     "Il Secolo XIX",
+     "Genoa, si ferma Messias: infortunio al polpaccio, lungo stop per il brasiliano"
+    ],
+    [
+     "Calciomercato",
+     "Genoa, infortunio Messias: le sue condizioni, quando torna e quante partite salta"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 4,
+   "k0": "dub"
   },
   "mina|cagliari": {
    "k": "dub",
@@ -6090,18 +6305,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
-    ],
-    [
-     "Eventi e News",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
-     "DirettaFanta",
-     "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
-    ],
-    [
      "SetteCalcio",
      "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
     ],
@@ -6112,9 +6315,21 @@
     [
      "Tutto Juve",
      "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
+    ],
+    [
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
+    ],
+    [
+     "Calcio Bologna",
+     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -6223,10 +6438,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Blasting News",
-     "Atalanta, Raspadori recuperato per la trasferta di Udine"
-    ],
-    [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
     ],
@@ -6245,6 +6456,10 @@
     [
      "Mondo Udinese",
      "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
+    ],
+    [
+     "Adnkronos",
+     "Atalanta, recuperato Raspadori per Udine"
     ]
    ],
    "nf": 6,
@@ -6368,6 +6583,20 @@
     ]
    ],
    "nf": 2,
+   "k0": "dub"
+  },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "Retesport",
+   "d": "2026-12-29T04:16+00:00",
+   "f": [
+    [
+     "Retesport",
+     "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "vergara|napoli": {
@@ -6686,21 +6915,6 @@
    "wd": "Q109184766",
    "t": 1798457768,
    "naz_it": "Italia",
-   "v": 2
-  },
-  "f10170891": {
-   "nasc": "2004-09-18",
-   "pos": "Attaccante",
-   "naz": "Argentina",
-   "lf": 10170891,
-   "alt": 179,
-   "ruoli": [
-    "attaccante"
-   ],
-   "naz_wd": "Argentina",
-   "wd": "Q108114747",
-   "t": 1798457768,
-   "naz_it": "Argentina",
    "v": 2
   },
   "f10278014": {
@@ -7304,6 +7518,21 @@
    "naz_it": "Norvegia",
    "v": 2
   },
+  "f10170891": {
+   "nasc": "2004-09-18",
+   "pos": "Attaccante",
+   "naz": "Argentina",
+   "lf": 10170891,
+   "alt": 179,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Argentina",
+   "wd": "Q108114747",
+   "t": 1798457768,
+   "naz_it": "Argentina",
+   "v": 2
+  },
   "f10180180": {
    "nasc": "2001-04-10",
    "pos": "Attaccante",
@@ -7344,21 +7573,6 @@
    "wd": "Q26251603",
    "t": 1798478462,
    "naz_it": "Danimarca",
-   "v": 2
-  },
-  "f10008462": {
-   "nasc": "2000-02-07",
-   "pos": "Difensore",
-   "naz": "France",
-   "lf": 10008462,
-   "alt": 192,
-   "ruoli": [
-    "difensore centrale"
-   ],
-   "naz_wd": "Francia",
-   "wd": "Q42907495",
-   "t": 1798478462,
-   "naz_it": "Francia",
    "v": 2
   },
   "f10176758": {
@@ -7502,17 +7716,6 @@
    "naz_it": "Serbia",
    "v": 2
   },
-  "f10192114": {
-   "nasc": "2006-06-02",
-   "pos": "Attaccante",
-   "naz": "Italy",
-   "naz_it": "Italia",
-   "lf": 10192114,
-   "naz_wd": "Italia",
-   "wd": "Q123176679",
-   "t": 1798479317,
-   "v": 2
-  },
   "f10252872": {
    "nasc": "2008-03-13",
    "pos": "Difensore",
@@ -7523,18 +7726,6 @@
    "wd": "Q130385243",
    "t": 1798478462,
    "naz_it": "Germania",
-   "v": 2
-  },
-  "f10151933": {
-   "nasc": "2003-11-16",
-   "pos": "Difensore",
-   "naz": "Italy",
-   "lf": 10151933,
-   "alt": 190,
-   "naz_wd": "Italia",
-   "wd": "Q130545519",
-   "t": 1798478462,
-   "naz_it": "Italia",
    "v": 2
   },
   "f10188357": {
@@ -7579,21 +7770,6 @@
    "naz_wd": "Italia",
    "wd": "Q125925137",
    "t": 1798457768,
-   "naz_it": "Italia",
-   "v": 2
-  },
-  "f10002193": {
-   "nasc": "1993-08-03",
-   "pos": "Attaccante",
-   "naz": "Italy",
-   "lf": 10002193,
-   "alt": 170,
-   "ruoli": [
-    "attaccante"
-   ],
-   "naz_wd": "Italia",
-   "wd": "Q6789694",
-   "t": 1798478462,
    "naz_it": "Italia",
    "v": 2
   },
@@ -7792,45 +7968,6 @@
    "t": 1798479317,
    "v": 2
   },
-  "f10011224": {
-   "nasc": "1999-01-07",
-   "pos": "Difensore",
-   "naz": "Brazil",
-   "naz_it": "Brasile",
-   "lf": 10011224,
-   "alt": 184,
-   "ruoli": [
-    "difensore"
-   ],
-   "naz_wd": "Brasile",
-   "wd": "Q56223006",
-   "t": 1798545970,
-   "v": 2
-  },
-  "f10156819": {
-   "nasc": "2000-03-15",
-   "pos": "Attaccante",
-   "naz": "Portugal",
-   "naz_it": "Portogallo",
-   "lf": 10156819,
-   "t": 1798479317,
-   "v": 2
-  },
-  "f10001754": {
-   "nasc": "1994-02-08",
-   "pos": "Centrocampista",
-   "naz": "Turkey",
-   "lf": 10001754,
-   "alt": 176,
-   "ruoli": [
-    "centrocampista"
-   ],
-   "naz_wd": "Turchia",
-   "wd": "Q763465",
-   "t": 1798478462,
-   "naz_it": "Turchia",
-   "v": 2
-  },
   "f10246341": {
    "nasc": "2004-12-26",
    "pos": "Difensore",
@@ -7850,21 +7987,6 @@
    "lf": 10192142,
    "t": 1798478462,
    "naz_it": "Italia",
-   "v": 2
-  },
-  "f10032703": {
-   "nasc": "1995-06-18",
-   "pos": "Difensore",
-   "naz": "Spain",
-   "lf": 10032703,
-   "alt": 184,
-   "ruoli": [
-    "difensore"
-   ],
-   "naz_wd": "Spagna",
-   "wd": "Q20719582",
-   "t": 1798457768,
-   "naz_it": "Spagna",
    "v": 2
   },
   "f10215616": {
@@ -7927,15 +8049,6 @@
    "t": 1798556975,
    "v": 2
   },
-  "f10003011": {
-   "nasc": "1996-08-18",
-   "pos": "Attaccante",
-   "naz": "Angola",
-   "naz_it": "Angola",
-   "lf": 10003011,
-   "t": 1798556975,
-   "v": 2
-  },
   "f10136640": {
    "nasc": "2001-12-19",
    "pos": "Difensore",
@@ -7946,6 +8059,152 @@
    "naz_wd": "Italia",
    "wd": "Q98046171",
    "t": 1798556975,
+   "v": 2
+  },
+  "f10156819": {
+   "nasc": "2000-03-15",
+   "pos": "Attaccante",
+   "naz": "Portugal",
+   "naz_it": "Portogallo",
+   "lf": 10156819,
+   "t": 1798479317,
+   "v": 2
+  },
+  "f10001754": {
+   "nasc": "1994-02-08",
+   "pos": "Centrocampista",
+   "naz": "Turkey",
+   "lf": 10001754,
+   "alt": 176,
+   "ruoli": [
+    "centrocampista"
+   ],
+   "naz_wd": "Turchia",
+   "wd": "Q763465",
+   "t": 1798478462,
+   "naz_it": "Turchia",
+   "v": 2
+  },
+  "f10002193": {
+   "nasc": "1993-08-03",
+   "pos": "Attaccante",
+   "naz": "Italy",
+   "lf": 10002193,
+   "alt": 170,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q6789694",
+   "t": 1798478462,
+   "naz_it": "Italia",
+   "v": 2
+  },
+  "f10008462": {
+   "nasc": "2000-02-07",
+   "pos": "Difensore",
+   "naz": "France",
+   "lf": 10008462,
+   "alt": 192,
+   "ruoli": [
+    "difensore centrale"
+   ],
+   "naz_wd": "Francia",
+   "wd": "Q42907495",
+   "t": 1798478462,
+   "naz_it": "Francia",
+   "v": 2
+  },
+  "f10011224": {
+   "nasc": "1999-01-07",
+   "pos": "Difensore",
+   "naz": "Brazil",
+   "naz_it": "Brasile",
+   "lf": 10011224,
+   "alt": 184,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Brasile",
+   "wd": "Q56223006",
+   "t": 1798545970,
+   "v": 2
+  },
+  "f10192114": {
+   "nasc": "2006-06-02",
+   "pos": "Attaccante",
+   "naz": "Italy",
+   "naz_it": "Italia",
+   "lf": 10192114,
+   "naz_wd": "Italia",
+   "wd": "Q123176679",
+   "t": 1798479317,
+   "v": 2
+  },
+  "f10151933": {
+   "nasc": "2003-11-16",
+   "pos": "Difensore",
+   "naz": "Italy",
+   "lf": 10151933,
+   "alt": 190,
+   "naz_wd": "Italia",
+   "wd": "Q130545519",
+   "t": 1798478462,
+   "naz_it": "Italia",
+   "v": 2
+  },
+  "f10032703": {
+   "nasc": "1995-06-18",
+   "pos": "Difensore",
+   "naz": "Spain",
+   "lf": 10032703,
+   "alt": 184,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Spagna",
+   "wd": "Q20719582",
+   "t": 1798457768,
+   "naz_it": "Spagna",
+   "v": 2
+  },
+  "f10003011": {
+   "nasc": "1996-08-18",
+   "pos": "Attaccante",
+   "naz": "Angola",
+   "naz_it": "Angola",
+   "lf": 10003011,
+   "t": 1798556975,
+   "v": 2
+  },
+  "f10029622": {
+   "nasc": "1997-02-17",
+   "pos": "Difensore",
+   "naz": "Turkey",
+   "naz_it": "Turchia",
+   "lf": 10029622,
+   "alt": 180,
+   "ruoli": [
+    "terzino"
+   ],
+   "naz_wd": "Turchia",
+   "wd": "Q50628268",
+   "t": 1798568004,
+   "v": 2
+  },
+  "f10040265": {
+   "nasc": "1998-10-13",
+   "pos": "Difensore",
+   "naz": "Italy",
+   "naz_it": "Italia",
+   "lf": 10040265,
+   "alt": 188,
+   "ruoli": [
+    "difensore"
+   ],
+   "naz_wd": "Italia",
+   "wd": "Q28973485",
+   "t": 1798568004,
    "v": 2
   }
  }
