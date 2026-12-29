@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T16:23:30+01:00",
+ "aggiornato": "2026-12-29T16:37:38+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5593,38 +5593,38 @@
    "k0": "ok"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Inter, quando torna Dimarco dall’infortunio: i nuovi tempi di recupero",
-   "s": "FantaMaster",
-   "d": "2026-12-29T12:30+00:00",
+   "k": "dub",
+   "t": "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo",
+   "s": "Sisal",
+   "d": "2026-12-29T14:01+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
+     "Assopoker",
+     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
     ],
     [
-     "StadioSport.it",
-     "Inter, Dimarco salta Sassuolo e Lazio"
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
     ],
     [
-     "Tuttosport",
-     "Dimarco ko, le condizioni verso la Juve. Chivu intanto ritrova l'amuleto Inter"
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ],
     [
-     "notizie-inter.it",
-     "Inter, esami Dimarco: salta Sassuolo e Lazio, obiettivo Juventus"
+     "Cremaoggi",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "FC Inter News",
-     "VIDEO - APPIANO NEWS: DIMARCO stop, CHIVU monco a SINISTRA"
+     "Spot and Web",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "FantaMaster",
-     "Inter, quando torna Dimarco dall’infortunio: i nuovi tempi di recupero"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ]
    ],
-   "nf": 5,
-   "k0": "out"
+   "nf": 4,
+   "k0": "dub"
   },
   "doekhi|lazio": {
    "k": "dub",
@@ -5655,10 +5655,6 @@
    "d": "2026-12-29T14:00+00:00",
    "f": [
     [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ],
@@ -5677,6 +5673,10 @@
     [
      "Corriere dello Sport",
      "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "Calcio Bologna",
+     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
     ]
    ],
    "nf": 5,
@@ -5723,10 +5723,6 @@
    "d": "2026-12-29T14:00+00:00",
    "f": [
     [
-     "TUTTOmercatoWEB",
-     "Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter"
-    ],
-    [
      "Napoli Magazine",
      "TMW - Bologna, l'infortunio di Ferguson fa accelerare il mercato: nel mirino Stankovic dell'Inter"
     ],
@@ -5745,9 +5741,13 @@
     [
      "Alfredo Pedullà",
      "Bologna, ripresa degli allenamenti verso la Juventus. Quattro giocatori lavorano a parte, terapie pe"
+    ],
+    [
+     "Tutto Juve",
+     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "gandelman|lecce": {
@@ -5819,18 +5819,6 @@
    "d": "2026-12-29T10:17+00:00",
    "f": [
     [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
-     "TuttoASRoma.it",
-     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
-    ],
-    [
-     "RadioRoma.it",
-     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
-    ],
-    [
      "Romanews.eu",
      "Verso Roma-Frosinone, Pellegrini recuperato e Hermoso in dubbio: le ultime su Wesley e gli altri inf"
     ],
@@ -5841,6 +5829,18 @@
     [
      "SoloLaRoma",
      "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
+    ],
+    [
+     "IlRomanista.eu",
+     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
+    ],
+    [
+     "Forzaroma.info",
+     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
+    ],
+    [
+     "Tu Futbolero",
+     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
     ]
    ],
    "nf": 6,
@@ -6083,21 +6083,6 @@
    "nf": 2,
    "k0": "dub"
   },
-  "moreira|milan": {
-   "k": "dub",
-   "t": "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira",
-   "s": "FantaMaster",
-   "d": "2026-12-22T15:31+00:00",
-   "f": [
-    [
-     "FantaMaster",
-     "Milan, infortunio Chukwueze: i nuovi tempi di recupero e cosa succede con Moreira"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
-  },
   "nzola|cagliari": {
    "k": "dub",
    "t": "Nzola tra gol e stop fisici: Cagliari vigile sul mercato",
@@ -6124,18 +6109,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
-    ],
-    [
-     "Corriere dello Sport",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ],
@@ -6146,6 +6119,18 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "SOS Fanta",
+     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "DirettaFanta",
+     "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
     ]
    ],
    "nf": 6,
@@ -6257,28 +6242,28 @@
    "d": "2026-12-29T15:17+00:00",
    "f": [
     [
-     "Sky Sport",
-     "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+     "Napoli Magazine",
+     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Milan, Rabiot ancora a parte ma c'è speranza per il Monza"
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ],
     [
-     "Milan News",
-     "Da Milanello, Rabiot ancora a parte: non saranno presi rischi inutili"
+     "TUTTOmercatoWEB",
+     "Milan, Rabiot ancora a parte. La gestione del suo rientro in vista del Monza"
     ],
     [
-     "Radio Rossonera",
-     "Milan, Rabiot ancora a parte: nessun rischio inutile per il Monza"
+     "MilanPress.it",
+     "MP – Milan, oggi Rabiot si è allenato a parte. La sua presenza contro il Monza…"
     ],
     [
-     "IlFaroOnline",
-     "Adrien Rabiot lavora a parte: convocazione col Monza ancora da decidere"
+     "Blasting News",
+     "Milan, Rabiot si allena a parte: la decisione per la trasferta di Monza"
     ],
     [
-     "Milanisti Channel",
-     "Monza-Milan, Rabiot ancora in dubbio ma Amorim non vuole rischiare"
+     "Tu Futbolero",
+     "Adrien Rabiot in dubbio per Monza-Milan: problema muscolare"
     ]
    ],
    "nf": 6,
@@ -6290,10 +6275,6 @@
    "s": "Atalanta Oggi",
    "d": "2026-12-29T11:18+00:00",
    "f": [
-    [
-     "Atalanta Oggi",
-     "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
-    ],
     [
      "Tutto Atalanta",
      "Raspadori torna in gruppo: l'Atalanta riparte verso Udine"
@@ -6313,6 +6294,10 @@
     [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
     ]
    ],
    "nf": 5,
@@ -6402,7 +6387,7 @@
    "k": "dub",
    "t": "Probabili formazioni Fiorentina Lazio: Taylor in dubbio, Gattuso riflette",
    "s": "Lazionews.eu",
-   "d": "2026-12-28T19:03+00:00",
+   "d": "2026-12-28T08:00+00:00",
    "f": [
     [
      "Lazionews.eu",
