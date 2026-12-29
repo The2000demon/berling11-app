@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-29T10:15:43+01:00",
+ "aggiornato": "2026-12-29T10:29:34+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5211,28 +5211,28 @@
    "d": "2026-12-29T09:09+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Federico Dimarco, almeno due settimane di stop con l'Inter"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e "
-    ],
-    [
-     "Passione Inter",
-     "DIRETTA - BOOM Donnarumma-Inter: INCONTRO! Luis Henrique addio? Stop Dimarco - INTER NEWS"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
-    ],
-    [
-     "StadioSport.it",
-     "Inter, Dimarco salta Sassuolo e Lazio"
-    ],
-    [
      "Tuttosport",
      "Dimarco ko, le condizioni verso la Juve. Chivu intanto ritrova l'amuleto Inter"
+    ],
+    [
+     "GoldBetlive",
+     "Inter, Dimarco ko: Chivu studia le alternative sulle fasce"
+    ],
+    [
+     "Tribuna.com",
+     "❌Stop Dimarco e altre 3 notizie TOP sull'Inter che potresti esserti perso"
+    ],
+    [
+     "Sassuolo News",
+     "Inter-Sassuolo, Dimarco verso il forfait: Chivu ha due soluzioni, ma c'è un grosso problema"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Inter, l'esito degli esami di Dimarco: i tempi di recupero"
+    ],
+    [
+     "Tutto Juve",
+     "Inter, tegola Dimarco: salta Sassuolo e Lazio, in dubbio per la Juventus"
     ]
    ],
    "nf": 6,
@@ -5437,10 +5437,6 @@
    "d": "2026-12-29T07:47+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
-    ],
-    [
      "Forzaroma.info",
      "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
     ],
@@ -5459,9 +5455,13 @@
     [
      "Howl.Link",
      "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
+    ],
+    [
+     "Siamo la Roma",
+     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hien|atalanta": {
@@ -5660,10 +5660,6 @@
    "d": "2026-12-28T14:13+00:00",
    "f": [
     [
-     "Gianluca Di Marzio",
-     "Roma, Wesley e Pellegrini parzialmente in gruppo. Ancora a parte Mancini e Molina"
-    ],
-    [
      "Corriere dello Sport",
      "La Roma si ritrova a Trigoria: prova del peso, pranzo e allenamento. Wesley ok, Mancini e Molina a p"
     ],
@@ -5676,15 +5672,19 @@
      "Roma, ripresa a Trigoria: Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molin"
     ],
     [
+     "Voce Giallorossa",
+     "La ripresa degli allenamenti: Wesley e Pellegrini parzialmente in gruppo, a parte Mancini e Molina"
+    ],
+    [
      "Il Messaggero",
      "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
     ],
     [
-     "Siamo la Roma",
-     "Roma in campo a Trigoria: Pellegrini in gruppo, Molina e Mancini ancora a parte"
+     "Napoli Magazine",
+     "SKY - Roma, Wesley e Pellegrini parzialmente in gruppo, ancora a parte Mancini e Molina"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "moreira|milan": {
@@ -5860,28 +5860,28 @@
    "d": "2026-12-28T18:05+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Milan: Rabiot e Estupinan ancora a parte"
-    ],
-    [
-     "Napoli Magazine",
-     "SKY - Milan, differenziato per Rabiot, Estupinan ancora a parte"
-    ],
-    [
-     "Bottadiculo",
-     "Milan, Rabiot in dubbio per il Monza: controllo in arrivo e rinnovo in attesa"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
-    ],
-    [
      "Milan News 24",
      "Rabiot svolge differenziato, Estupinan ancora a parte: arrivano aggiornamenti verso Monza Milan"
     ],
     [
      "Sky Sport",
      "Milan, differenziato per Rabiot: le ultime in vista di Monza"
+    ],
+    [
+     "Fantamagazine",
+     "Milan, Rabiot verso il recupero: resta in dubbio per il Monza. Quattro assenti"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot, unico infortunato del Milan con chance per il Monza"
+    ],
+    [
+     "eg news",
+     "Milan, infortunio per Rabiot: si ferma con il Parma, Napoli a rischio. Come sta e quando torna"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Rabiot, novità in allenamento: le ultime verso Monza-Milan"
     ]
    ],
    "nf": 6,
@@ -5985,6 +5985,20 @@
    "nf": 2,
    "k0": "dub"
   },
+  "thuram|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna",
+   "s": "Retesport",
+   "d": "2026-12-29T04:16+00:00",
+   "f": [
+    [
+     "Retesport",
+     "Inter, infortunio per Thuram con il Borussia Dortmund: come sta e quando torna"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "vergara|napoli": {
    "k": "out",
    "t": "Antonio Vergara, rientro a febbraio: stop al bicipite femorale",
@@ -6016,19 +6030,26 @@
    "k0": "out"
   },
   "wesley|roma": {
-   "k": "dub",
-   "t": "Wesley ai box dal 4 dicembre: possibile convocazione col Frosinone",
-   "s": "Tu Futbolero",
-   "d": "2026-12-29T07:49+00:00",
+   "k": "ok",
+   "t": "Wesley torna in gruppo: convocato con il Frosinone, la Roma senza di lui ha perso 3 delle ultime 4",
+   "s": "懂球帝",
+   "d": "2026-12-29T09:05+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Wesley ai box dal 4 dicembre: possibile convocazione col Frosinone"
+     "RomaToday",
+     "As Roma, si svuota l'infermeria. Quando rientrano Wesley, Mancini, Pellegrini e Molina"
+    ],
+    [
+     "Il Messaggero",
+     "Roma, vacanze finite e primi sorrisi per Gasperini: riecco Wesley e Pellegrini. Ancora a parte Manci"
+    ],
+    [
+     "懂球帝",
+     "Wesley torna in gruppo: convocato con il Frosinone, la Roma senza di lui ha perso 3 delle ultime 4"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 3,
+   "k0": "ok"
   },
   "yildiz|juventus": {
    "k": "ok",
