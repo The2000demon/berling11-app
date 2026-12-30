@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-30T01:33:11+01:00",
+ "aggiornato": "2026-12-30T01:46:59+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5794,10 +5794,6 @@
    "d": "2026-12-29T18:23+00:00",
    "f": [
     [
-     "Pazzi di Fanta",
-     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
-    ],
-    [
      "Bottadiculo",
      "Atalanta, Carnesecchi in dubbio per l’Udinese: Hien tra terapie e palestra"
     ],
@@ -5816,9 +5812,13 @@
     [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "davis|udinese": {
@@ -5902,31 +5902,31 @@
    "d": "2026-12-29T16:12+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ],
     [
-     "OglioPoNews",
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Spot and Web",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "MilanoSportiva.com",
+     "Dimarco infortunio: salta Sassuolo e Lazio con l'Inter"
     ],
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ],
     [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -5966,10 +5966,6 @@
    "d": "2026-12-29T14:00+00:00",
    "f": [
     [
-     "Eventi e News",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
      "SetteCalcio",
      "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
     ],
@@ -5988,9 +5984,13 @@
     [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "estupinan|milan": {
@@ -6100,28 +6100,28 @@
    "d": "2026-12-29T16:00+00:00",
    "f": [
     [
-     "IlRomanista.eu",
-     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
+     "Romanews.eu",
+     "Verso Roma-Frosinone, Pellegrini recuperato e Hermoso in dubbio: le ultime su Wesley e gli altri inf"
     ],
     [
-     "Forzaroma.info",
-     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
     ],
     [
-     "Napoli Magazine",
-     "SPORTITALIA - Roma: Wesley ancora in gruppo, Hermoso si allena a parte"
+     "Howl.Link",
+     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
     ],
     [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
+     "Tu Futbolero",
+     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
     ],
     [
-     "SoloLaRoma",
-     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
     ],
     [
-     "Pagine Romaniste",
-     "Roma, Wesley vede il rientro: parziale in gruppo a Trigoria, Hermoso resta in dubbio"
+     "Alfredo Pedullà",
+     "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
     ]
    ],
    "nf": 6,
@@ -6352,14 +6352,6 @@
    "d": "2026-12-29T22:00+00:00",
    "f": [
     [
-     "Genoa Oggi",
-     "Messias, lesione al polpaccio: salta Cagliari-Genoa"
-    ],
-    [
-     "Liguria Notizie",
-     "Genoa, tegola Junior Messias: problema al polpaccio, il brasiliano rischia un lungo stop"
-    ],
-    [
      "Tutto Cagliari",
      "Qui Genoa, Messias salterà Cagliari: problema muscolare"
     ],
@@ -6374,9 +6366,17 @@
     [
      "Pianeta Genoa 1893",
      "Messias out per problema a un polpaccio: salterà Cagliari"
+    ],
+    [
+     "SOS Fanta",
+     "DAI CAMPI - Stop per Messias! Buongiorno, Rovella, Orsolini, K. Thuram, Rabiot, Cancellieri e uffici"
+    ],
+    [
+     "Genoa Oggi",
+     "Junior Messias si ferma per una lesione al polpaccio"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "out"
   },
   "mina|cagliari": {
@@ -6441,18 +6441,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
-    ],
-    [
-     "Corriere dello Sport",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ],
@@ -6463,6 +6451,18 @@
     [
      "Vu Nere Bologna",
      "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+    ],
+    [
+     "SOS Fanta",
+     "Bologna, differenziato per Orsolini! Cosa filtra verso la Juventus, per Dovbyk..."
+    ],
+    [
+     "Eventi e News",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
+    ],
+    [
+     "DirettaFanta",
+     "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
     ]
    ],
    "nf": 6,
@@ -6600,10 +6600,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Tutto Atalanta",
-     "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
-    ],
-    [
      "Mondo Udinese",
      "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
     ],
@@ -6622,6 +6618,10 @@
     [
      "Bottadiculo",
      "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
+    ],
+    [
+     "Atalanta Oggi",
+     "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
     ]
    ],
    "nf": 5,
@@ -6633,10 +6633,6 @@
    "s": "Fantapazz News",
    "d": "2026-12-29T21:49+00:00",
    "f": [
-    [
-     "Tu Futbolero",
-     "Jesús Rodríguez torna ad allenarsi con il Como dopo due mesi"
-    ],
     [
      "Fantapazz News",
      "Jesus Rodriguez recupera per Como-Lecce"
@@ -6656,6 +6652,10 @@
     [
      "Pazzi di Fanta",
      "Como, Jesus Rodriguez torna ad allenarsi: le ultime sul suo recupero"
+    ],
+    [
+     "www.calciocomo.it",
+     "Riecco Rodriguez: il Como aggiunge un’ala"
     ]
    ],
    "nf": 6,
