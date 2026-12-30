@@ -29,6 +29,20 @@ import riepilogo  # noqa: E402  consigliata prima del via e riepilogo di fine gi
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
+
+def hash_sorgenti():
+    """Impronta di ciò che cambia la pagina senza passare dai dati: template, ctx, build e campioncini nostri
+    (src/img/campioncini). Un campioncino nuovo cambia l'impronta, quindi il robot ricostruisce e firma da solo."""
+    h = hashlib.sha1()
+    for f in ('template.html', 'ctx.js', 'build.py'):
+        h.update(open(os.path.join(SRC, f), 'rb').read())
+    cdir = os.path.join(SRC, 'img', 'campioncini')
+    if os.path.isdir(cdir):
+        for fn in sorted(os.listdir(cdir)):
+            h.update(fn.encode())
+            h.update(open(os.path.join(cdir, fn), 'rb').read())
+    return h.hexdigest()[:12]
+
 PROVA = '--prova' in sys.argv
 TZ = dt.timezone(dt.timedelta(hours=1))  # ora italiana (solare); ESPN dà UTC, convertiamo sotto
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
@@ -2093,7 +2107,7 @@ def main():
     ultima = st.get('build', 0)
     # pagina cambiata (template/ctx/build pubblicati da un thread): si ricostruisce e firma subito, senza aspettare i dati
     import hashlib
-    tpl_h = hashlib.sha1(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('template.html', 'ctx.js', 'build.py'))).hexdigest()[:12]
+    tpl_h = hash_sorgenti()
     ricostruisci = nuovo or st.get('tpl') != tpl_h or (dati_cambiati and time.time() - ultima > 55 * 60) or st.get('in_sospeso') and time.time() - ultima > 55 * 60
     log('dati cambiati:', dati_cambiati, '| live cambiato:', live_cambiato, '| ricostruisco pagina:', bool(ricostruisci))
     if PROVA:
@@ -2279,7 +2293,7 @@ def main_stat():
     live_cambiato = json.dumps(live, sort_keys=True) != live_prima
     dati_cambiati = json.dumps(d, sort_keys=True, ensure_ascii=False) != prima or listone_cambiato
     import hashlib
-    tpl_h = hashlib.sha1(b''.join(open(os.path.join(SRC, f), 'rb').read() for f in ('template.html', 'ctx.js', 'build.py'))).hexdigest()[:12]
+    tpl_h = hash_sorgenti()
     ultima = st0.get('build', 0)
     ricostruisci = nuovo or st0.get('tpl') != tpl_h or (dati_cambiati and time.time() - ultima > 55 * 60) or st0.get('in_sospeso') and time.time() - ultima > 55 * 60
     log('dati cambiati:', dati_cambiati, '| live cambiato:', live_cambiato, '| ricostruisco pagina:', bool(ricostruisci))

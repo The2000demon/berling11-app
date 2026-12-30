@@ -18,6 +18,15 @@ data['seriea'] = load(os.path.join(base, 'data', 'seriea_giocatori.json'), {'p':
 ctxjs = open(os.path.join(base, 'ctx.js'), encoding='utf-8').read()
 # niente immagini di Fantacalcio/Leghe (campioncini, loghi, icone bonus/malus): archiviate fuori dalla repo il 23/12/2026
 img, logo, bonus, img2 = {}, {}, {}, {}
+# campioncini NOSTRI (disegni fatti da foto con licenza libera): un file <id football-data>.webp in img/campioncini,
+# autore/licenza della foto in img/campioncini/fonti.json. Basta aggiungere il file: il robot ricostruisce e firma.
+import base64
+cdir = os.path.join(base, 'img', 'campioncini')
+for fn in sorted(glob.glob(os.path.join(cdir, '*.webp'))):
+    with open(fn, 'rb') as f:
+        img['s' + os.path.splitext(os.path.basename(fn))[0]] = 'data:image/webp;base64,' + base64.b64encode(f.read()).decode()
+crediti = load(os.path.join(cdir, 'fonti.json'), {})
+data['crediti_img'] = {'s' + k: v for k, v in crediti.items() if 's' + k in img}
 appicon = load(os.path.join(base, 'img', 'berling_logo.json'), {}).get('logo', '')
 
 def js(o):
