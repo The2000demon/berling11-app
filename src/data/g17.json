@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-30T07:38:38+01:00",
+ "aggiornato": "2026-12-30T07:54:09+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -2028,48 +2028,6 @@
      "voce",
      "2026-12-28T09:01+00:00",
      "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTdTOWZHSmxsUXhydk81RDYyMjktVXVuQzlCWmpCQ3R6RnBMMUhSZndqR0FvYVdHb0pkZFVtX1FpS09MdVpNNHJicmlfZGhQVjl6SXVXSmdCWXE1SFNQNkQtLWZkaWdhRWtzN3FUeTdNdzUzUWZWX2lzLUo0M1h4QXJB?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Manu Koné",
-   "club": "roma",
-   "verso": "Chelsea",
-   "stato": "smentita",
-   "testo": "Calciomercato, per Koné nessuna trattativa con il Chelsea. Roma, fredda la pista Abdelkarim",
-   "fonte": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFhFd2tLYmVuMDYtM21zQXpfVlBFNEowU210Zks3NjFoSURGZ0FQdnp5cFRMUXE3enpRNDR4SnMxbW9HVVk1VGJ0UjhkOGtMVGdtV3FXejBjWkdIUFh2MjRReHMxeDBhSlk3R1JDWGtzY0djc1BoOFd6aExLYjEyalY2eUFlRVBIZE9XcXlkT1htVTBjaE9EVUx5WnZIOERiQUZVR2Z5SXQwNTUwTkEyS3JLaHhWZE05RDBKZVpMS3E5Wkh3VnZJem55WnpfOEtObVh0WtIB2gFBVV95cUxQM3lMUTBpbEI2QUFjVE5FS0RvZjYzTTlfN2VFQ21tSU9ZWHN4cExyTUlGTXpLVnRjQm5jcS1RNXhuazd2djRVUHFocVNPelpoXzgtVHpRYkFLd2ZKUE13UDZGMWNBVlU4YUNmQW1SWC05VzVZY1BONmlEd1NEZHlzOHJ1NS1SSFZ2anFyNHlFbWxuMFZYT2dSTU5vSzNsNTF2R3FWSkllRFM5RWxUMXZDMUZQaHdfekJoNU4wZHlyWnR5R2g3NXF1NWk0R1NXdTc2OTFGNjU5a0xCQQ?oc=5",
-   "sito": "Forzaroma.info",
-   "data": "27/12",
-   "iso": "2026-12-27T10:35+00:00",
-   "fid": 10102395,
-   "nf": 2,
-   "f": [
-    [
-     "Roma Giallorossa",
-     "AS ROMA NEWS h24, tutte le notizie minuto per minuto: torna di moda la pista Gittens, ma il Chelsea vuole Koné in estate",
-     "voce",
-     "2026-12-23T06:00+00:00"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Trattativa col Chelsea: Gittens a gennaio in cambio di una prelazione per Koné",
-     "trattativa",
-     "2026-12-23T07:06+00:00"
-    ],
-    [
-     "Roma Giallorossa",
-     "Calciomercato Roma, il punto prima del via: il Chelsea frena su Koné, torna Robinio Vaz. Fredda la pista Abdelkarim",
-     "sfumata",
-     "2026-12-27T10:31+00:00",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYTBXWDh3UVFDd1ZhTWJSWkhEQVV6RmczZ3l4STRZckpqT19JaVJzNWVHZ2FXWWMzd3RfUXdIZnA5TEQ2TTVpdUhkX05ORkhkTkxGc1BCRnVnRXY0bzhGeVRjZGFOcFd5aEZ3VXBnZHlLeXhZNW5IdnlMNW01UGF3MzI0em44bFVqOWdWR3hxMGt3SzJUTUNZR1dDNzk5RERTNmVZWkl0czhkdVNBWmMyYWt5d0NTQTdfY3JmYXpiWi0yeEJQVVg3YlVEcTZUX2JnNWxzam5rV3lXQmEtMlJiWmgtNFlLdTlnZVdKSmRSYmtKOWdCZkE?oc=5"
-    ],
-    [
-     "Forzaroma.info",
-     "Calciomercato, per Koné nessuna trattativa con il Chelsea. Roma, fredda la pista Abdelkarim",
-     "smentita",
-     "2026-12-27T10:35+00:00",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFhFd2tLYmVuMDYtM21zQXpfVlBFNEowU210Zks3NjFoSURGZ0FQdnp5cFRMUXE3enpRNDR4SnMxbW9HVVk1VGJ0UjhkOGtMVGdtV3FXejBjWkdIUFh2MjRReHMxeDBhSlk3R1JDWGtzY0djc1BoOFd6aExLYjEyalY2eUFlRVBIZE9XcXlkT1htVTBjaE9EVUx5WnZIOERiQUZVR2Z5SXQwNTUwTkEyS3JLaHhWZE05RDBKZVpMS3E5Wkh3VnZJem55WnpfOEtObVh0WtIB2gFBVV95cUxQM3lMUTBpbEI2QUFjVE5FS0RvZjYzTTlfN2VFQ21tSU9ZWHN4cExyTUlGTXpLVnRjQm5jcS1RNXhuazd2djRVUHFocVNPelpoXzgtVHpRYkFLd2ZKUE13UDZGMWNBVlU4YUNmQW1SWC05VzVZY1BONmlEd1NEZHlzOHJ1NS1SSFZ2anFyNHlFbWxuMFZYT2dSTU5vSzNsNTF2R3FWSkllRFM5RWxUMXZDMUZQaHdfekJoNU4wZHlyWnR5R2g3NXF1NWk0R1NXdTc2OTFGNjU5a0xCQQ?oc=5"
     ]
    ],
    "auto": true
@@ -4572,70 +4530,6 @@
    "auto": true
   },
   {
-   "chi": "Vitinha",
-   "club": "genoa",
-   "verso": "cagliari",
-   "stato": "sfumata",
-   "testo": "Cagliari-Vitinha, Genoa respinge prima offerta",
-   "fonte": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVdmMXF1QlBiR2IxUlBHM2VxY0FHbEZlZ3JmY05NVFNVWTdlbVdVbkswWUlISmx0OHpYMDBlVGE5LWZXcjJGVGZoNnBERDBzVTdEWHd4T1loTXduZzFUQ294NU0ydTNLY1dOazl0U2ZacjJBWlJUWUF1UmJ1QWxWeUYyUFJHYU0?oc=5",
-   "sito": "StadioSport.it",
-   "data": "29/12",
-   "iso": "2026-12-29T20:15+00:00",
-   "fid": 10156819,
-   "nf": 2,
-   "f": [
-    [
-     "Genoa Oggi",
-     "Calciomercato Genoa, Vitinha nel mirino del Cagliari: i sardi cercano rinforzi in attacco",
-     "voce",
-     "2026-12-23T16:41+00:00"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Cagliari, Vitinha: la pista che risponde alla richiesta di Pisacane",
-     "voce",
-     "2026-12-27T06:30+00:00",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVoyTUpubC1IOXpkSVJBYmtHYlFuQUhvXzY1MnVnSWwweS1ucktmcGhZNFpURkRwcWZhSzBNbkt2MGVBZnNVUE1jaC12ak0tbVpQQTVZYTBhYk1vMFBCUXpuNERKUWJCZ1NTQkRKaUR5Y0owc0JUOWhoWGZBY0t0ODV3Q0xfT1ZOYjBXNzdYbEktZUJOUjQyVndSNnJJZG5acGVpai00U2hCVGRRb2wxUWxvWTlZRmh5aERJOWJxNDJiTTk0OURXTTd5VQ?oc=5"
-    ],
-    [
-     "RaiNews",
-     "Da oggi trattative ufficiali, il Cagliari segue Vitinha",
-     "trattativa",
-     "2026-12-28T15:02+00:00",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdVE4cXhGaXBVa1FRd09hb2lYb2lhcDZCRTROZWdiOEI4RDd4Sms5TXlJWmFLeVJVVExUQ2w4bmtZXzVMamhRZ21XUklwU0pncGM0X09tTmt4MUJoWDJSeklWRjNLalZvMzY4QXRNdndNdjdvX2JTa1YzUVhDMmRUeXF5aGs4YW92NV9yRzNpbkxUamZkdUVMVjlhcDBCcjV3U0J2MVhXdlJEUVFCWlcySVNyVE9JQmNRdEVObl91NV9jNWpNVm1uR0sxMGJ6OTRiRmtmTkpVVHU0WkRSc2Y1YThHa9IB6AFBVV95cUxNSHc4NnJsVG9fZ3U1WEwwZUVQa2M4VmwxZm5rUWJmN2lxY2o3VlpQVDhwTTVZbHhVWWZ3TnlRZXpHRjQ0dUhkT3Q2eFQ3NU9OeHpiMl8yTklmRjI1NGV5T3d6S0hMQ01sSFlTRVZSZDhKdm1pUy1HVnJuX2pYSHR3cWRsSUdVVkxJSkF0cUJ2UlFqdXhmbmttZFFyd1IzUnpwZTJPUHZidlJZVGRWaTd1VU9OU1ZlTUU1eHU2X2UwOHBEWDFwRGhrdGx5emZHZ3drV25SRkpNaTB4aXAxQWk5RW1DUHVfbEVk?oc=5"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Cagliari in pole per Vitinha del Genoa: offerta a titolo definitivo. La situazione",
-     "trattativa",
-     "2026-12-29T10:16+00:00",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGxIazNHdDBfamFzN0RtcExWZmNDLVh0ZWprcVliZlQwZzJnd04yM0xIRDIxc29Ub0lSVVFpOWo0LVU2T2R1S0R1ZVV3UHlhQVRhdjFwT05GazhzTWZjWVNWZzBSQ3B5YUtER20tWWd4d0hObDQ0QjllVkh4d24xLTZ1eTJLQ3Vxcmp2S0xGMGlFeHdvUzJWbEU2cDZuaWpPa0ljUXNKUjFoZw?oc=5"
-    ],
-    [
-     "Sportitalia",
-     "Calciomercato Cagliari, Pedullà: Vitinha obiettivo concreto, il Genoa respinge la prima offerta. E piace Shpendi",
-     "sfumata",
-     "2026-12-29T10:39+00:00",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEQ2SUxtV3BTbFB1aEZsOFFNalRzc2s1WnB3NUNZUjVJMGJYZjVBMmRrMzFCS0tjV2g1T3JCOTVuSUUybURod0RtWjA2RE8zbWRqNmxLVVp0QXMtOTdrczJpMHVDeGktLTJMRXFid3ZmSGZoZnM0emdad3IwUVlqaDZzZXlPaENKTnBRSVNHeFdRTzh4Z2NfWFhmNnhnT3RfVWJzQ2lOdW5VRzFTbHlYSDVqOGlsOTcwc0YtZ2Zib0hmaEFVSlE5enBzS0FHeDBoZmZxd1RCZHpkVkhmRkxETQ?oc=5"
-    ],
-    [
-     "Pianeta Genoa 1893",
-     "Il Cagliari vuole Vitinha a titolo definitivo",
-     "voce",
-     "2026-12-29T10:56+00:00",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1dsTFR4UWl2c0RlY1VFUXN5cmdTdHR1bmZuQks4XzRIN2lCZDBUbGlVTXBwOGlEX05TTWJERzZLdWxhS1hTTlFhVURDSGE4X29UOFN6cWpOVXRSa3lSYjU3MWlPNGl5NVFRbkRaMl9pSWUtblFaUkp6VVBFNEdRMmpTcG1fOHgtaWdES3hELVViNFh2T2c?oc=5"
-    ],
-    [
-     "StadioSport.it",
-     "Cagliari-Vitinha, Genoa respinge prima offerta",
-     "sfumata",
-     "2026-12-29T20:15+00:00",
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVdmMXF1QlBiR2IxUlBHM2VxY0FHbEZlZ3JmY05NVFNVWTdlbVdVbkswWUlISmx0OHpYMDBlVGE5LWZXcjJGVGZoNnBERDBzVTdEWHd4T1loTXduZzFUQ294NU0ydTNLY1dOazl0U2ZacjJBWlJUWUF1UmJ1QWxWeUYyUFJHYU0?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Kevin De Bruyne",
    "club": "napoli",
    "verso": "PSV",
@@ -5340,32 +5234,77 @@
    "auto": true
   },
   {
+   "chi": "Alessandro Marcandalli",
+   "club": "genoa",
+   "verso": "fiorentina",
+   "stato": "voce",
+   "testo": "Fiorentina-Marcandalli, Vanoli chiede un centrale per la difesa a tre: il Genoa ne vale 15 milioni",
+   "fonte": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wQlcxMzFhbXhKd1NxLWZUdkFQTEZmNzhBaHNkVUdhMGpBdmI0VmNoM2JBTkl2eE5jRXJYMkZYbHZ4RUltLTZFdE1ObE9qODg?oc=5",
+   "sito": "懂球帝",
+   "data": "29/12",
+   "iso": "2026-12-29T13:05+00:00",
+   "fid": 10188644,
+   "nf": 1,
+   "f": [
+    [
+     "懂球帝",
+     "Fiorentina-Marcandalli, Vanoli chiede un centrale per la difesa a tre: il Genoa ne vale 15 milioni",
+     "voce",
+     "2026-12-29T13:05+00:00",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wQlcxMzFhbXhKd1NxLWZUdkFQTEZmNzhBaHNkVUdhMGpBdmI0VmNoM2JBTkl2eE5jRXJYMkZYbHZ4RUltLTZFdE1ObE9qODg?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Manu Koné",
+   "club": "roma",
+   "verso": "Chelsea",
+   "stato": "smentita",
+   "testo": "Calciomercato, per Koné nessuna trattativa con il Chelsea. Roma, fredda la pista Abdelkarim",
+   "fonte": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFhFd2tLYmVuMDYtM21zQXpfVlBFNEowU210Zks3NjFoSURGZ0FQdnp5cFRMUXE3enpRNDR4SnMxbW9HVVk1VGJ0UjhkOGtMVGdtV3FXejBjWkdIUFh2MjRReHMxeDBhSlk3R1JDWGtzY0djc1BoOFd6aExLYjEyalY2eUFlRVBIZE9XcXlkT1htVTBjaE9EVUx5WnZIOERiQUZVR2Z5SXQwNTUwTkEyS3JLaHhWZE05RDBKZVpMS3E5Wkh3VnZJem55WnpfOEtObVh0WtIB2gFBVV95cUxQM3lMUTBpbEI2QUFjVE5FS0RvZjYzTTlfN2VFQ21tSU9ZWHN4cExyTUlGTXpLVnRjQm5jcS1RNXhuazd2djRVUHFocVNPelpoXzgtVHpRYkFLd2ZKUE13UDZGMWNBVlU4YUNmQW1SWC05VzVZY1BONmlEd1NEZHlzOHJ1NS1SSFZ2anFyNHlFbWxuMFZYT2dSTU5vSzNsNTF2R3FWSkllRFM5RWxUMXZDMUZQaHdfekJoNU4wZHlyWnR5R2g3NXF1NWk0R1NXdTc2OTFGNjU5a0xCQQ?oc=5",
+   "sito": "Forzaroma.info",
+   "data": "27/12",
+   "iso": "2026-12-27T10:35+00:00",
+   "fid": 10102395,
+   "nf": 2,
+   "f": [
+    [
+     "Voce Giallorossa",
+     "Calciomercato Roma - Trattativa col Chelsea: Gittens a gennaio in cambio di una prelazione per Koné",
+     "trattativa",
+     "2026-12-23T07:06+00:00"
+    ],
+    [
+     "Roma Giallorossa",
+     "Calciomercato Roma, il punto prima del via: il Chelsea frena su Koné, torna Robinio Vaz. Fredda la pista Abdelkarim",
+     "sfumata",
+     "2026-12-27T10:31+00:00",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYTBXWDh3UVFDd1ZhTWJSWkhEQVV6RmczZ3l4STRZckpqT19JaVJzNWVHZ2FXWWMzd3RfUXdIZnA5TEQ2TTVpdUhkX05ORkhkTkxGc1BCRnVnRXY0bzhGeVRjZGFOcFd5aEZ3VXBnZHlLeXhZNW5IdnlMNW01UGF3MzI0em44bFVqOWdWR3hxMGt3SzJUTUNZR1dDNzk5RERTNmVZWkl0czhkdVNBWmMyYWt5d0NTQTdfY3JmYXpiWi0yeEJQVVg3YlVEcTZUX2JnNWxzam5rV3lXQmEtMlJiWmgtNFlLdTlnZVdKSmRSYmtKOWdCZkE?oc=5"
+    ],
+    [
+     "Forzaroma.info",
+     "Calciomercato, per Koné nessuna trattativa con il Chelsea. Roma, fredda la pista Abdelkarim",
+     "smentita",
+     "2026-12-27T10:35+00:00",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFhFd2tLYmVuMDYtM21zQXpfVlBFNEowU210Zks3NjFoSURGZ0FQdnp5cFRMUXE3enpRNDR4SnMxbW9HVVk1VGJ0UjhkOGtMVGdtV3FXejBjWkdIUFh2MjRReHMxeDBhSlk3R1JDWGtzY0djc1BoOFd6aExLYjEyalY2eUFlRVBIZE9XcXlkT1htVTBjaE9EVUx5WnZIOERiQUZVR2Z5SXQwNTUwTkEyS3JLaHhWZE05RDBKZVpMS3E5Wkh3VnZJem55WnpfOEtObVh0WtIB2gFBVV95cUxQM3lMUTBpbEI2QUFjVE5FS0RvZjYzTTlfN2VFQ21tSU9ZWHN4cExyTUlGTXpLVnRjQm5jcS1RNXhuazd2djRVUHFocVNPelpoXzgtVHpRYkFLd2ZKUE13UDZGMWNBVlU4YUNmQW1SWC05VzVZY1BONmlEd1NEZHlzOHJ1NS1SSFZ2anFyNHlFbWxuMFZYT2dSTU5vSzNsNTF2R3FWSkllRFM5RWxUMXZDMUZQaHdfekJoNU4wZHlyWnR5R2g3NXF1NWk0R1NXdTc2OTFGNjU5a0xCQQ?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
    "chi": "Mario Hermoso",
    "club": "roma",
    "verso": "rinnovo",
    "stato": "rinnovo",
    "testo": "Roma, Hermoso verso il rinnovo: accordo fino al 2029",
-   "fonte": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VYjRneXZBWkJqYjBsb1AzcUJ3VDRRSFh3LTVMa2xSVVlFOFlNUFhrUUI1RkhhWnh3eUJjNndaMXFBZmV6Q1VveDFmeEhzUkpZSXk1MkhXTUFMS2lPQ1ZVZFl3QUtZVldmMzZwWVlpYWFua2tSVkdPdEhwaDhhejg?oc=5",
-   "sito": "AllRoma",
-   "data": "29/12",
-   "iso": "2026-12-29T21:42+00:00",
+   "fonte": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVNDcW80YVJlLWFRUmZMa1IxanROYUNfODVvQzg4YjNRc2h3SzV0bnZZMENYYXg1NzM2TnFiRnVFandfQ3dfYk5OQWJvV2Z3RFo5aEpUbGpjUnotcnVsQTI4Mzk1WWhWQVNnWFJnbTUxVGR6Qjd6U0d5amF0MU8yMlJVRkZoLTQ?oc=5",
+   "sito": "L'Interista",
+   "data": "30/12",
+   "iso": "2026-12-30T05:15+00:00",
    "fid": 10032703,
    "nf": 6,
    "f": [
-    [
-     "LaRoma24",
-     "Roma, accordo raggiunto per il rinnovo di Hermoso fino al 2029: mancano solo dettagli burocratici",
-     "rinnovo",
-     "2026-12-29T07:21+00:00",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUtzb0FfaDBIMU5SNVplMW1KQURnUTBlblZpTy1tVG9BX1p0RnU4NFh0NkxLTzMyeDRKNjdDQUViajhFZmU0UnYxNmFfdjFtb3NXeW9lXzV0QXd6VHRDeVRJTVh6VHJ4UGVHbGhsaE1Mb05OeURCUURMWkoyV08xazhvWWpTZXBYb0kwQVNpdUJac09ndDNmR0lSdE1tV0JkSWhaTXhQVTQ2cnN0U3RJVXM2QW1XY2RaYjlweDNTTmFaUWhUNnk4REtrcFJ5TUE?oc=5"
-    ],
-    [
-     "Voce Giallorossa",
-     "Calciomercato Roma - Accordo economico con Hermoso per il rinnovo fino al 2029",
-     "rinnovo",
-     "2026-12-29T07:22+00:00",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2NDOS03eEt6OTd5cXJvMko0WjI4WExTVlJtSkc2Ykh1UGo3SGJua212QkQySDdUTXhzR1c4OGN2enpmanMxdHJOQzREQkpPWThzZEJTaTFpWXBlLWt5WV9LSHRzOVk2QmowM2JKd2lVSzJqSDJHN1VGa3J0eGlfaHB6SDZ3Y1pyLVp4ajFWNmpDaWJnUktpMzhuczFKN2ZOS1hZWGJfWHVEenRVdE1ZWg?oc=5"
-    ],
     [
      "Pagine Romaniste",
      "Roma, accordo con Hermoso per il rinnovo fino al 2029",
@@ -5407,29 +5346,114 @@
      "rinnovo",
      "2026-12-29T21:42+00:00",
      "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VYjRneXZBWkJqYjBsb1AzcUJ3VDRRSFh3LTVMa2xSVVlFOFlNUFhrUUI1RkhhWnh3eUJjNndaMXFBZmV6Q1VveDFmeEhzUkpZSXk1MkhXTUFMS2lPQ1ZVZFl3QUtZVldmMzZwWVlpYWFua2tSVkdPdEhwaDhhejg?oc=5"
+    ],
+    [
+     "RomaForever",
+     "Roma, Hermoso conquista la fiducia dei Friedkin: rinnovo fino al 2029 a un passo",
+     "rinnovo",
+     "2026-12-29T23:03+00:00",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWklmZ3o4cUlEVkNqU0dSWlRWa0QwOHVyRGd1X0N1OGRuaUxMZ3doUGc2NkdhM01QVWtzRW9RQlZ0XzVtR1BmdGh2YXE2YktrNlpCODhaWUUtUUxBX3I3YklEQ0t1cF9GQWVnWlh2Ni10VFRLZHlpVElwdEpuNnI3Y1FTMFhNZEFBSmpZdzQ2dW1iSVlEMU14SzBWLVhQd3Q1ZEhRUWFwRERRZ3NROF9LTC1lcDVaeXNR?oc=5"
+    ],
+    [
+     "L'Interista",
+     "Roma, Hermoso verso il rinnovo: accordo fino al 2029",
+     "rinnovo",
+     "2026-12-30T05:15+00:00",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVNDcW80YVJlLWFRUmZMa1IxanROYUNfODVvQzg4YjNRc2h3SzV0bnZZMENYYXg1NzM2TnFiRnVFandfQ3dfYk5OQWJvV2Z3RFo5aEpUbGpjUnotcnVsQTI4Mzk1WWhWQVNnWFJnbTUxVGR6Qjd6U0d5amF0MU8yMlJVRkZoLTQ?oc=5"
     ]
    ],
    "auto": true
   },
   {
-   "chi": "Alessandro Marcandalli",
+   "chi": "Vitinha",
    "club": "genoa",
-   "verso": "fiorentina",
-   "stato": "voce",
-   "testo": "Fiorentina-Marcandalli, Vanoli chiede un centrale per la difesa a tre: il Genoa ne vale 15 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wQlcxMzFhbXhKd1NxLWZUdkFQTEZmNzhBaHNkVUdhMGpBdmI0VmNoM2JBTkl2eE5jRXJYMkZYbHZ4RUltLTZFdE1ObE9qODg?oc=5",
-   "sito": "懂球帝",
+   "verso": "cagliari",
+   "stato": "dubbio",
+   "testo": "Cagliari-Vitinha, Genoa respinge prima offerta",
+   "fonte": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVdmMXF1QlBiR2IxUlBHM2VxY0FHbEZlZ3JmY05NVFNVWTdlbVdVbkswWUlISmx0OHpYMDBlVGE5LWZXcjJGVGZoNnBERDBzVTdEWHd4T1loTXduZzFUQ294NU0ydTNLY1dOazl0U2ZacjJBWlJUWUF1UmJ1QWxWeUYyUFJHYU0?oc=5",
+   "sito": "StadioSport.it",
    "data": "29/12",
-   "iso": "2026-12-29T13:05+00:00",
-   "fid": 10188644,
+   "iso": "2026-12-29T20:15+00:00",
+   "fid": 10156819,
+   "nf": 2,
+   "f": [
+    [
+     "Genoa Oggi",
+     "Calciomercato Genoa, Vitinha nel mirino del Cagliari: i sardi cercano rinforzi in attacco",
+     "voce",
+     "2026-12-23T16:41+00:00"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Cagliari, Vitinha: la pista che risponde alla richiesta di Pisacane",
+     "voce",
+     "2026-12-27T06:30+00:00",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVoyTUpubC1IOXpkSVJBYmtHYlFuQUhvXzY1MnVnSWwweS1ucktmcGhZNFpURkRwcWZhSzBNbkt2MGVBZnNVUE1jaC12ak0tbVpQQTVZYTBhYk1vMFBCUXpuNERKUWJCZ1NTQkRKaUR5Y0owc0JUOWhoWGZBY0t0ODV3Q0xfT1ZOYjBXNzdYbEktZUJOUjQyVndSNnJJZG5acGVpai00U2hCVGRRb2wxUWxvWTlZRmh5aERJOWJxNDJiTTk0OURXTTd5VQ?oc=5"
+    ],
+    [
+     "RaiNews",
+     "Da oggi trattative ufficiali, il Cagliari segue Vitinha",
+     "trattativa",
+     "2026-12-28T15:02+00:00",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdVE4cXhGaXBVa1FRd09hb2lYb2lhcDZCRTROZWdiOEI4RDd4Sms5TXlJWmFLeVJVVExUQ2w4bmtZXzVMamhRZ21XUklwU0pncGM0X09tTmt4MUJoWDJSeklWRjNLalZvMzY4QXRNdndNdjdvX2JTa1YzUVhDMmRUeXF5aGs4YW92NV9yRzNpbkxUamZkdUVMVjlhcDBCcjV3U0J2MVhXdlJEUVFCWlcySVNyVE9JQmNRdEVObl91NV9jNWpNVm1uR0sxMGJ6OTRiRmtmTkpVVHU0WkRSc2Y1YThHa9IB6AFBVV95cUxNSHc4NnJsVG9fZ3U1WEwwZUVQa2M4VmwxZm5rUWJmN2lxY2o3VlpQVDhwTTVZbHhVWWZ3TnlRZXpHRjQ0dUhkT3Q2eFQ3NU9OeHpiMl8yTklmRjI1NGV5T3d6S0hMQ01sSFlTRVZSZDhKdm1pUy1HVnJuX2pYSHR3cWRsSUdVVkxJSkF0cUJ2UlFqdXhmbmttZFFyd1IzUnpwZTJPUHZidlJZVGRWaTd1VU9OU1ZlTUU1eHU2X2UwOHBEWDFwRGhrdGx5emZHZ3drV25SRkpNaTB4aXAxQWk5RW1DUHVfbEVk?oc=5"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Cagliari in pole per Vitinha del Genoa: offerta a titolo definitivo. La situazione",
+     "trattativa",
+     "2026-12-29T10:16+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGxIazNHdDBfamFzN0RtcExWZmNDLVh0ZWprcVliZlQwZzJnd04yM0xIRDIxc29Ub0lSVVFpOWo0LVU2T2R1S0R1ZVV3UHlhQVRhdjFwT05GazhzTWZjWVNWZzBSQ3B5YUtER20tWWd4d0hObDQ0QjllVkh4d24xLTZ1eTJLQ3Vxcmp2S0xGMGlFeHdvUzJWbEU2cDZuaWpPa0ljUXNKUjFoZw?oc=5"
+    ],
+    [
+     "Sportitalia",
+     "Calciomercato Cagliari, Pedullà: Vitinha obiettivo concreto, il Genoa respinge la prima offerta. E piace Shpendi",
+     "sfumata",
+     "2026-12-29T10:39+00:00",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEQ2SUxtV3BTbFB1aEZsOFFNalRzc2s1WnB3NUNZUjVJMGJYZjVBMmRrMzFCS0tjV2g1T3JCOTVuSUUybURod0RtWjA2RE8zbWRqNmxLVVp0QXMtOTdrczJpMHVDeGktLTJMRXFid3ZmSGZoZnM0emdad3IwUVlqaDZzZXlPaENKTnBRSVNHeFdRTzh4Z2NfWFhmNnhnT3RfVWJzQ2lOdW5VRzFTbHlYSDVqOGlsOTcwc0YtZ2Zib0hmaEFVSlE5enBzS0FHeDBoZmZxd1RCZHpkVkhmRkxETQ?oc=5"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Il Cagliari vuole Vitinha a titolo definitivo",
+     "voce",
+     "2026-12-29T10:56+00:00",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1dsTFR4UWl2c0RlY1VFUXN5cmdTdHR1bmZuQks4XzRIN2lCZDBUbGlVTXBwOGlEX05TTWJERzZLdWxhS1hTTlFhVURDSGE4X29UOFN6cWpOVXRSa3lSYjU3MWlPNGl5NVFRbkRaMl9pSWUtblFaUkp6VVBFNEdRMmpTcG1fOHgtaWdES3hELVViNFh2T2c?oc=5"
+    ],
+    [
+     "StadioSport.it",
+     "Cagliari-Vitinha, Genoa respinge prima offerta",
+     "sfumata",
+     "2026-12-29T20:15+00:00",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVVdmMXF1QlBiR2IxUlBHM2VxY0FHbEZlZ3JmY05NVFNVWTdlbVdVbkswWUlISmx0OHpYMDBlVGE5LWZXcjJGVGZoNnBERDBzVTdEWHd4T1loTXduZzFUQ294NU0ydTNLY1dOazl0U2ZacjJBWlJUWUF1UmJ1QWxWeUYyUFJHYU0?oc=5"
+    ],
+    [
+     "RaiNews",
+     "Cagliari, per l'attacco resta calda la pista Vitinha",
+     "voce",
+     "2026-12-29T22:18+00:00",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSTVPSzJkREJXb3hmNDN3OUxBR1AwY1ltRERMQUJ2dkdmTkYxTE9ZYkVUN09qZ1haeVJWbFk0dkhhX1d2MXhSbzYxYjRJWXRGdXNSVUZ0eTZHQVZUZnNtWERTTFpuX01rRjRoN0l3X0wzbjhDcFVGaVJRZGliLW5KME1oMUhRUVZiUXBTZjV3WVpiZXV4eFJxaExiWUN2NllqMC1BU2NOSHNQRFo1eHQwN1FEekZuZXktMlFUUnJKTGt3c3ZtTzQzcklNWl8waHAxb1NZSTVrbVZDcEJQT01V0gHkAUFVX3lxTE1jcU9wRHlRSFY0ck41V3dCejQxaDdpN3hoZl8wT01lbjEwem9veE5hdHdIMWUzeVFIQ2xaS1lNQ3pYZFZZUWZITGxJLWpmUk8zVndiSjhJMXI1MlNSV1F2bWI0clpxb1ljYjctQlBWMU1HMWxZRDExLXpqejZIOEk2QnNnX3VHdnBfQzFOVndBWkJQZ0t1MmZJN1pKLU5UV3U5Z0ROVGl0Z0Y4TFVjZGVGVzFtSm5kTDNJOTNsbzFkZGlPYmpyUWhtWjZ0X2NXOVlJdDZHQ1Z4SFhsdTB2N3VxXy1qNw?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Tomáš Bobček",
+   "club": "frosinone",
+   "verso": "udinese",
+   "stato": "voce",
+   "testo": "Calciomercato Udinese, spunta l’idea Bobcek come centravanti",
+   "fonte": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFBrdl9uYmVScFh5Zmg1OFVPUmN6aEFLS3JyU1JpMGt1RDJ6Y3YzT0RTUzZqYzZaZGZLMGJsRU84TjJVWUZMVkE3YlBxN2xrQmd0bW1hV3Q3elg5ZE92eTF5T1NDX1JDLXRWR1NycXhBbmdDZUJRYjBMSlhzVHNEQnF1c2wyMElEVVVROEpKczBoMEZLai1QU0c1WXdBYngzNkdoR1VWOA?oc=5",
+   "sito": "Messaggero Veneto",
+   "data": "30/12",
+   "iso": "2026-12-30T06:00+00:00",
+   "fid": 10120722,
    "nf": 1,
    "f": [
     [
-     "懂球帝",
-     "Fiorentina-Marcandalli, Vanoli chiede un centrale per la difesa a tre: il Genoa ne vale 15 milioni",
+     "Messaggero Veneto",
+     "Calciomercato Udinese, spunta l’idea Bobcek come centravanti",
      "voce",
-     "2026-12-29T13:05+00:00",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wQlcxMzFhbXhKd1NxLWZUdkFQTEZmNzhBaHNkVUdhMGpBdmI0VmNoM2JBTkl2eE5jRXJYMkZYbHZ4RUltLTZFdE1ObE9qODg?oc=5"
+     "2026-12-30T06:00+00:00",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFBrdl9uYmVScFh5Zmg1OFVPUmN6aEFLS3JyU1JpMGt1RDJ6Y3YzT0RTUzZqYzZaZGZLMGJsRU84TjJVWUZMVkE3YlBxN2xrQmd0bW1hV3Q3elg5ZE92eTF5T1NDX1JDLXRWR1NycXhBbmdDZUJRYjBMSlhzVHNEQnF1c2wyMElEVVVROEpKczBoMEZLai1QU0c1WXdBYngzNkdoR1VWOA?oc=5"
     ]
    ],
    "auto": true
@@ -5867,14 +5891,6 @@
    "d": "2026-12-29T20:40+00:00",
    "f": [
     [
-     "Tutto Atalanta",
-     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
-    ],
-    [
-     "Eventi e News",
-     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
-    ],
-    [
      "Pazzi di Fanta",
      "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
     ],
@@ -5889,9 +5905,17 @@
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Atalanta, Carnesecchi ancora a parte: resta in dubbio per Udine. Raspadori è recuperato"
+    ],
+    [
+     "Tu Futbolero",
+     "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "davis|udinese": {
@@ -5975,31 +5999,31 @@
    "d": "2026-12-29T21:26+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ],
     [
-     "OglioPoNews",
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Spot and Web",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ],
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
     ],
     [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+     "MilanoSportiva.com",
+     "Dimarco infortunio: salta Sassuolo e Lazio con l'Inter"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -6158,31 +6182,31 @@
    "d": "2026-12-29T16:00+00:00",
    "f": [
     [
-     "SoloLaRoma",
-     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
-    ],
-    [
-     "IlRomanista.eu",
-     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
-    ],
-    [
-     "Forzaroma.info",
-     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
-     "Tu Futbolero",
-     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
-    ],
-    [
      "Pagine Romaniste",
      "Roma, Wesley vede il rientro: parziale in gruppo a Trigoria, Hermoso resta in dubbio"
+    ],
+    [
+     "Napoli Magazine",
+     "SPORTITALIA - Roma: Wesley ancora in gruppo, Hermoso si allena a parte"
+    ],
+    [
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
+    ],
+    [
+     "Howl.Link",
+     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hien|atalanta": {
@@ -6191,10 +6215,6 @@
    "s": "Eventi e News",
    "d": "2026-12-29T20:40+00:00",
    "f": [
-    [
-     "BergamoNews",
-     "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l’infortunio"
-    ],
     [
      "Football Addict",
      "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l'infortunio"
@@ -6214,6 +6234,10 @@
     [
      "Eventi e News",
      "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
     ]
    ],
    "nf": 4,
@@ -6396,18 +6420,6 @@
    "d": "2026-12-29T22:00+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "DAI CAMPI - Stop per Messias! Buongiorno, Rovella, Orsolini, K. Thuram, Rabiot, Cancellieri e uffici"
-    ],
-    [
-     "Genoa Oggi",
-     "Junior Messias si ferma per una lesione al polpaccio"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Fantacalcio Genoa, Messias ko: rischia un lungo stop"
-    ],
-    [
      "懂球帝",
      "Messias, lesione di media entità al polpaccio: salta Cagliari, Monza e Bologna e rischia con la Juve"
     ],
@@ -6418,6 +6430,18 @@
     [
      "Tutto Cagliari",
      "Qui Genoa, Messias salterà Cagliari: problema muscolare"
+    ],
+    [
+     "DirettaFanta",
+     "Genoa, lesione al polpaccio per Messias: i tempi di recupero"
+    ],
+    [
+     "SOS Fanta",
+     "Genoa, tegola Messias: si teme un lungo stop per il brasiliano! Cosa filtra e i possibili tempi di r"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Messias out per problema a un polpaccio: salterà Cagliari"
     ]
    ],
    "nf": 6,
@@ -6629,10 +6653,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Mondo Udinese",
-     "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
-    ],
-    [
      "Adnkronos",
      "Atalanta, recuperato Raspadori per Udine"
     ],
@@ -6651,6 +6671,10 @@
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
     ]
    ],
    "nf": 5,
@@ -6663,18 +6687,6 @@
    "d": "2026-12-29T21:49+00:00",
    "f": [
     [
-     "TUTTOmercatoWEB",
-     "Como, riecco Jesus Rodriguez: torna a lavorare in gruppo e ora punta il Lecce"
-    ],
-    [
-     "DirettaFanta",
-     "Como, riecco Jesus Rodriguez: lo spagnolo torna in gruppo"
-    ],
-    [
-     "懂球帝",
-     "Como, Jesus Rodriguez rientra in gruppo dopo oltre due mesi e punta il Lecce"
-    ],
-    [
      "www.calciocomo.it",
      "Riecco Rodriguez: il Como aggiunge un’ala"
     ],
@@ -6685,9 +6697,21 @@
     [
      "Fantamagazine",
      "Jesús Rodríguez torna in gruppo col Como: cosa cambia al fantacalcio"
+    ],
+    [
+     "Tu Futbolero",
+     "Jesús Rodríguez torna ad allenarsi con il Como dopo due mesi"
+    ],
+    [
+     "Calcio Lecce",
+     "Il Como recupera Jesus Rodriguez per il Lecce"
+    ],
+    [
+     "Fantapazz News",
+     "Jesus Rodriguez recupera per Como-Lecce"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "rovella|lazio": {
@@ -6911,6 +6935,20 @@
     ]
    ],
    "nf": 4,
+   "k0": "dub"
+  },
+  "zielinski|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Zielinski con il Borussia Dortmund: come sta e quando torna",
+   "s": "Retesport",
+   "d": "2026-12-29T16:08+00:00",
+   "f": [
+    [
+     "Retesport",
+     "Inter, infortunio per Zielinski con il Borussia Dortmund: come sta e quando torna"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   }
  },
@@ -8336,15 +8374,6 @@
    "naz_it": "Italia",
    "v": 2
   },
-  "f10156819": {
-   "nasc": "2000-03-15",
-   "pos": "Attaccante",
-   "naz": "Portugal",
-   "naz_it": "Portogallo",
-   "lf": 10156819,
-   "t": 1798479317,
-   "v": 2
-  },
   "f10008354": {
    "nasc": "1995-11-16",
    "pos": "Centrocampista",
@@ -8392,6 +8421,30 @@
    "wd": "Q20719582",
    "t": 1798457768,
    "naz_it": "Spagna",
+   "v": 2
+  },
+  "f10156819": {
+   "nasc": "2000-03-15",
+   "pos": "Attaccante",
+   "naz": "Portugal",
+   "naz_it": "Portogallo",
+   "lf": 10156819,
+   "t": 1798479317,
+   "v": 2
+  },
+  "f10120722": {
+   "nasc": "2001-09-08",
+   "pos": "Attaccante",
+   "naz": "Slovakia",
+   "naz_it": "Slovacchia",
+   "lf": 10120722,
+   "alt": 185,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Slovacchia",
+   "wd": "Q64929968",
+   "t": 1798613648,
    "v": 2
   }
  }
