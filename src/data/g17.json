@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-30T12:34:38+01:00",
+ "aggiornato": "2026-12-30T12:48:30+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5912,6 +5912,24 @@
    "nf": 1,
    "k0": "dub"
   },
+  "baturina|como": {
+   "k": "dub",
+   "t": "Como, incognita Baturina: cosa trapela tra l'infortunio e l'interesse dall'estero",
+   "s": "Gonfia la Rete",
+   "d": "2026-12-29T11:45+00:00",
+   "f": [
+    [
+     "FantaMaster",
+     "Como, cessione Baturina: allarme fantacalcio, i dettagli"
+    ],
+    [
+     "Gonfia la Rete",
+     "Como, incognita Baturina: cosa trapela tra l'infortunio e l'interesse dall'estero"
+    ]
+   ],
+   "nf": 2,
+   "k0": "dub"
+  },
   "berardi|sassuolo": {
    "k": "dub",
    "t": "Inter-Sassuolo alle 12.30 su DAZN: Berardi squalificato, Dimarco out per Chivu",
@@ -5926,6 +5944,28 @@
    "nf": 1,
    "k0": "out",
    "dc": 1
+  },
+  "berisha|lecce": {
+   "k": "dub",
+   "t": "Allenamento mattutino, Berisha prosegue il lavoro a parte",
+   "s": "Calcio Lecce",
+   "d": "2026-12-29T14:17+00:00",
+   "f": [
+    [
+     "SoloLecce",
+     "LECCE AL LAVORO CON CALABRO: BERISHA prosegue con un programma personalizzato"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ],
+    [
+     "Calcio Lecce",
+     "Allenamento mattutino, Berisha prosegue il lavoro a parte"
+    ]
+   ],
+   "nf": 3,
+   "k0": "dub"
   },
   "britschgi|parma": {
    "k": "dub",
@@ -6041,18 +6081,6 @@
    "d": "2026-12-30T09:49+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Atalanta, Carnesecchi in dubbio per l’Udinese: Hien tra terapie e palestra"
-    ],
-    [
-     "Eventi e News",
-     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
-    ],
-    [
-     "Tutto Udinese",
-     "Atalanta, Carnesecchi ancora a parte: verso il forfait con l'Udinese"
-    ],
-    [
      "TUTTOmercatoWEB",
      "Atalanta, Carnesecchi ancora a parte: resta in dubbio per Udine. Raspadori è recuperato"
     ],
@@ -6063,9 +6091,21 @@
     [
      "Pazzi di Fanta",
      "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
+    ],
+    [
+     "Atalanta Oggi",
+     "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "davis|udinese": {
@@ -6142,54 +6182,58 @@
    "d": "2026-12-29T21:26+00:00",
    "f": [
     [
-     "Il Sole 24 ORE",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
+     "La Gazzetta dello Sport",
+     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
     ],
     [
-     "Cremaoggi",
+     "OglioPoNews",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Spot and Web",
-     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
+     "Notizie Inter",
+     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
     ],
     [
-     "Sisal",
-     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
+     "RadioRoma.it",
+     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
     ],
     [
-     "FC Inter 1908",
-     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
+     "Assopoker",
+     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
     ],
     [
-     "MilanoSportiva.com",
-     "Dimarco infortunio: salta Sassuolo e Lazio con l'Inter"
+     "Quotidiano Nazionale",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "doekhi|lazio": {
-   "k": "out",
-   "t": "Lazio, emergenza difesa: con la Fiorentina solo Leite e Provstgaard, Sutalo e Doekhi out",
-   "s": "懂球帝",
-   "d": "2026-12-30T08:04+00:00",
+   "k": "dub",
+   "t": "Lazio, Taylor recuperato verso la Fiorentina: Doekhi e Šutalo restano in dubbio",
+   "s": "DirettaFanta",
+   "d": "2026-12-29T21:33+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "Lazio, si teme lesione per Doekhi! Cosa risulta su Taylor verso la Fiorentina e come sta Sutalo"
+     "LaViola.it",
+     "Qui Lazio, Taylor ok. Sutalo e Doekhi in dubbio per Firenze"
     ],
     [
-     "Tu Futbolero",
-     "Doekhi, allarme al Lazio: possibile stop lungo per il difensore"
+     "Bottadiculo",
+     "Lazio, Doekhi in ansia per il soleo: si teme uno stop di almeno un mese"
     ],
     [
-     "懂球帝",
-     "Lazio, emergenza difesa: con la Fiorentina solo Leite e Provstgaard, Sutalo e Doekhi out"
+     "FantaMaster",
+     "Lazio, allarme Doekhi: possibile stop lungo"
+    ],
+    [
+     "DirettaFanta",
+     "Lazio, Taylor recuperato verso la Fiorentina: Doekhi e Šutalo restano in dubbio"
     ]
    ],
-   "nf": 3,
-   "k0": "out"
+   "nf": 4,
+   "k0": "dub"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -6197,10 +6241,6 @@
    "s": "Juvenews.eu",
    "d": "2026-12-30T09:47+00:00",
    "f": [
-    [
-     "Corriere dello Sport",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
     [
      "Bottadiculo",
      "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
@@ -6220,6 +6260,10 @@
     [
      "Juvenews.eu",
      "Bologna-Juventus, Orsolini e Dovbyk in dubbio: le ultime"
+    ],
+    [
+     "SetteCalcio",
+     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
     ]
    ],
    "nf": 6,
@@ -6293,6 +6337,20 @@
    "nf": 5,
    "k0": "dub"
   },
+  "gandelman|lecce": {
+   "k": "dub",
+   "t": "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha",
+   "s": "TUTTOmercatoWEB",
+   "d": "2026-12-28T17:30+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Lecce, primo allenamento per Calabro: terapie per Pierotti e Gandelman, a parte Berisha"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "gila|milan": {
    "k": "dub",
    "t": "Milan, allarme Gila: segnalato un grave infortunio",
@@ -6344,31 +6402,31 @@
    "d": "2026-12-30T09:06+00:00",
    "f": [
     [
-     "Howl.Link",
-     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
+     "Voce Giallorossa",
+     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
     ],
     [
-     "RadioRoma.it",
-     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
     ],
     [
-     "Pagine Romaniste",
-     "Roma, Wesley vede il rientro: parziale in gruppo a Trigoria, Hermoso resta in dubbio"
+     "Romanews.eu",
+     "Verso Roma-Frosinone, Pellegrini recuperato e Hermoso in dubbio: le ultime su Wesley e gli altri inf"
     ],
     [
-     "LaRoma24",
-     "Hermoso ancora a parte. Wesley recuperato"
+     "Tu Futbolero",
+     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
     ],
     [
-     "Rivista LA ROMA",
-     "Hermoso ancora a parte. Wesley recuperato"
+     "SoloLaRoma",
+     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
     ],
     [
-     "SNAI sportnews",
-     "Roma, infortunio Hermoso: a rischio per il Frosinone? Cosa filtra"
+     "Alfredo Pedullà",
+     "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "hien|atalanta": {
@@ -6377,10 +6435,6 @@
    "s": "Eventi e News",
    "d": "2026-12-29T20:40+00:00",
    "f": [
-    [
-     "BergamoNews",
-     "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l’infortunio"
-    ],
     [
      "Football Addict",
      "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l'infortunio"
@@ -6400,6 +6454,10 @@
     [
      "Eventi e News",
      "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
     ]
    ],
    "nf": 4,
@@ -6528,20 +6586,6 @@
    "k0": "out",
    "dc": 1
   },
-  "massolin|cagliari": {
-   "k": "ok",
-   "t": "Massolin, addio al Cagliari: rientra all’Inter, il Modena ci pensa",
-   "s": "notizie-inter.it",
-   "d": "2026-12-29T15:39+00:00",
-   "f": [
-    [
-     "notizie-inter.it",
-     "Massolin, addio al Cagliari: rientra all’Inter, il Modena ci pensa"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
-  },
   "mckennie|juventus": {
    "k": "dub",
    "t": "Juventus | Riecco Yildiz, out McKennie e novità Thuram: le ultime dall'allenamento",
@@ -6564,31 +6608,31 @@
    "d": "2026-12-30T11:30+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Genoa, allarme Messias: ecco i possibili tempi di recupero"
+     "懂球帝",
+     "Di Marzio: Junior Messias infortunato, lesione di media entità al polpaccio: due mesi di stop"
     ],
     [
-     "Voce Giallorossa",
-     "Genoa, Messias si ferma per un problema al polpaccio: salta il Cagliari"
+     "Calciomercato",
+     "Genoa, infortunio Messias: le sue condizioni, quando torna e quante partite salta"
     ],
     [
-     "Calciodangolo",
-     "Genoa, infortunio Messias e arriva Lucca: quando rientra e chi schierare al fantacalcio"
+     "Primocanale",
+     "Tegola sul Genoa: si ferma Junior Messias. Rischia un lungo stop"
     ],
     [
-     "La Gazzetta dello Sport",
-     "Genoa, infortunio al polpaccio per Messias: ecco le sue condizioni"
+     "Blasting News",
+     "Genoa in ansia per Messias: nuovo problema al polpaccio e gare del 2027 a rischio"
     ],
     [
-     "Zazoom Social News",
-     "Genoa infortunio al polpaccio per Messias | ecco le sue condizioni"
+     "Pazzi di Fanta",
+     "Genoa, infortunio per Messias: lesione al polpaccio, i tempi di recupero"
     ],
     [
-     "SNAI sportnews",
-     "Genoa, infortunio Messias: si teme un lungo stop"
+     "Bottadiculo",
+     "Genoa, Messias si ferma per un problema al polpaccio: salta Cagliari e Monza"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "dub"
   },
   "mina|cagliari": {
@@ -6653,31 +6697,31 @@
    "d": "2026-12-30T09:47+00:00",
    "f": [
     [
-     "SetteCalcio",
-     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
-    ],
-    [
-     "Corriere dello Sport",
-     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
-    ],
-    [
-     "Calcio Bologna",
-     "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
-    ],
-    [
-     "Vu Nere Bologna",
-     "Bologna, ripresa a Casteldebole: Orsolini e Dovbyk ancora a parte verso la Juventus"
+     "Bottadiculo",
+     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
     ],
     [
      "Tutto Juve",
-     "Qui Bologna - Orsolini ancora in dubbio per la sfida alla Juve"
+     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
     ],
     [
-     "Tu Futbolero",
-     "Riccardo Orsolini in dubbio per Bologna-Juventus di domenica"
+     "DirettaFanta",
+     "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
+    ],
+    [
+     "Il Resto del Carlino",
+     "Il numero sette. Orsolini lavora ancora a parte"
+    ],
+    [
+     "Zazoom Social News",
+     "Il numero sette Orsolini lavora ancora a parte"
+    ],
+    [
+     "Juvenews.eu",
+     "Bologna-Juventus, Orsolini e Dovbyk in dubbio: le ultime"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -6786,14 +6830,6 @@
    "d": "2026-12-30T09:05+00:00",
    "f": [
     [
-     "Tutto Napoli",
-     "Milan, brutte notizie per Amorim: Rabiot ancora ai box, ecco quando torna"
-    ],
-    [
-     "La Gazzetta dello Sport",
-     "Milan, su Rabiot vince la cautela: il francese verso il forfait a Monza"
-    ],
-    [
      "Goal.com",
      "Milan senza Rabiot alla ripresa: francese ancora a parte, salta Monza ma può rientrare con la Fioren"
     ],
@@ -6808,6 +6844,14 @@
     [
      "365Scores",
      "Milan, Rabiot non ce la fa per Monza: punta a Fiorentina o Roma"
+    ],
+    [
+     "懂球帝",
+     "Rabiot salta Monza-Milan e svela: \"Maignan spacca le tv nello spogliatoio\""
+    ],
+    [
+     "MilanPress.it",
+     "Rabiot out contro il Monza: nessun rischio per il Milan"
     ]
    ],
    "nf": 6,
@@ -6819,14 +6863,6 @@
    "s": "Atalanta Oggi",
    "d": "2026-12-29T11:18+00:00",
    "f": [
-    [
-     "Adnkronos",
-     "Atalanta, recuperato Raspadori per Udine"
-    ],
-    [
-     "Tu Futbolero",
-     "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
-    ],
     [
      "Tutto Atalanta",
      "Raspadori torna in gruppo: l'Atalanta riparte verso Udine"
@@ -6842,6 +6878,14 @@
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
+    ],
+    [
+     "Tutto Atalanta",
+     "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
+    ],
+    [
+     "Mondo Udinese",
+     "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
     ]
    ],
    "nf": 5,
@@ -6861,6 +6905,40 @@
    "nf": 1,
    "k0": "out",
    "dc": 1
+  },
+  "rodriguez|como": {
+   "k": "ok",
+   "t": "Jesus Rodriguez recupera per Como-Lecce",
+   "s": "Fantapazz News",
+   "d": "2026-12-29T21:49+00:00",
+   "f": [
+    [
+     "TUTTOmercatoWEB",
+     "Como, riecco Jesus Rodriguez: torna a lavorare in gruppo e ora punta il Lecce"
+    ],
+    [
+     "DirettaFanta",
+     "Como, riecco Jesus Rodriguez: lo spagnolo torna in gruppo"
+    ],
+    [
+     "懂球帝",
+     "Como, Jesus Rodriguez rientra in gruppo dopo oltre due mesi e punta il Lecce"
+    ],
+    [
+     "Fantamagazine",
+     "Jesús Rodríguez torna in gruppo col Como: cosa cambia al fantacalcio"
+    ],
+    [
+     "Calcio Lecce",
+     "Il Como recupera Jesus Rodriguez per il Lecce"
+    ],
+    [
+     "Fantapazz News",
+     "Jesus Rodriguez recupera per Como-Lecce"
+    ]
+   ],
+   "nf": 5,
+   "k0": "ok"
   },
   "rovella|lazio": {
    "k": "dub",
@@ -6896,9 +6974,9 @@
   },
   "sutalo|lazio": {
    "k": "out",
-   "t": "Lazio, emergenza difesa: con la Fiorentina solo Leite e Provstgaard, Sutalo e Doekhi out",
-   "s": "懂球帝",
-   "d": "2026-12-30T08:04+00:00",
+   "t": "Lazio, Taylor torna e Sutalo salta la Fiorentina",
+   "s": "Tu Futbolero",
+   "d": "2026-12-29T21:57+00:00",
    "f": [
     [
      "Tu Futbolero",
