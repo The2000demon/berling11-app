@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-30T06:15:12+01:00",
+ "aggiornato": "2026-12-30T06:29:07+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5864,14 +5864,6 @@
    "d": "2026-12-29T20:40+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
-    ],
-    [
-     "Atalanta Oggi",
-     "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
-    ],
-    [
      "TUTTOmercatoWEB",
      "Atalanta, Carnesecchi ancora a parte: resta in dubbio per Udine. Raspadori è recuperato"
     ],
@@ -5886,6 +5878,14 @@
     [
      "Eventi e News",
      "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Carnesecchi in dubbio per l’Udinese: Hien tra terapie e palestra"
     ]
    ],
    "nf": 5,
@@ -5972,31 +5972,31 @@
    "d": "2026-12-29T21:26+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ],
     [
-     "OglioPoNews",
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Spot and Web",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ],
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
     ],
     [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+     "MilanoSportiva.com",
+     "Dimarco infortunio: salta Sassuolo e Lazio con l'Inter"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -6174,28 +6174,28 @@
    "d": "2026-12-29T16:00+00:00",
    "f": [
     [
-     "SoloLaRoma",
-     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
-    ],
-    [
-     "Forzaroma.info",
-     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
-    ],
-    [
-     "Napoli Magazine",
-     "SPORTITALIA - Roma: Wesley ancora in gruppo, Hermoso si allena a parte"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
-     "RadioRoma.it",
-     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
-    ],
-    [
      "Pagine Romaniste",
      "Roma, Wesley vede il rientro: parziale in gruppo a Trigoria, Hermoso resta in dubbio"
+    ],
+    [
+     "IlRomanista.eu",
+     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
+    ],
+    [
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
+    ],
+    [
+     "Howl.Link",
+     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
+    ],
+    [
+     "Tu Futbolero",
+     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
     ]
    ],
    "nf": 6,
@@ -6207,10 +6207,6 @@
    "s": "Eventi e News",
    "d": "2026-12-29T20:40+00:00",
    "f": [
-    [
-     "Football Addict",
-     "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l'infortunio"
-    ],
     [
      "Atalanta Oggi",
      "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
@@ -6230,6 +6226,10 @@
     [
      "Pazzi di Fanta",
      "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
+    ],
+    [
+     "BergamoNews",
+     "Atalanta, come sta Hien? Le nuove ipotesi sui tempi di rientro dopo l’infortunio"
     ]
    ],
    "nf": 4,
@@ -6426,18 +6426,6 @@
    "d": "2026-12-29T22:00+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "DAI CAMPI - Stop per Messias! Buongiorno, Rovella, Orsolini, K. Thuram, Rabiot, Cancellieri e uffici"
-    ],
-    [
-     "Genoa Oggi",
-     "Junior Messias si ferma per una lesione al polpaccio"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Fantacalcio Genoa, Messias ko: rischia un lungo stop"
-    ],
-    [
      "懂球帝",
      "Messias, lesione di media entità al polpaccio: salta Cagliari, Monza e Bologna e rischia con la Juve"
     ],
@@ -6448,6 +6436,18 @@
     [
      "Tutto Cagliari",
      "Qui Genoa, Messias salterà Cagliari: problema muscolare"
+    ],
+    [
+     "DirettaFanta",
+     "Genoa, lesione al polpaccio per Messias: i tempi di recupero"
+    ],
+    [
+     "SOS Fanta",
+     "Genoa, tegola Messias: si teme un lungo stop per il brasiliano! Cosa filtra e i possibili tempi di r"
+    ],
+    [
+     "Pianeta Genoa 1893",
+     "Messias out per problema a un polpaccio: salterà Cagliari"
     ]
    ],
    "nf": 6,
@@ -6515,14 +6515,6 @@
    "d": "2026-12-29T14:48+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
      "Calcio Bologna",
      "Qui Casteldebole – Dovbyk e Orsolini ancora a parte"
     ],
@@ -6537,6 +6529,14 @@
     [
      "DirettaFanta",
      "Bologna, Orsolini ci sarà per la Juventus? Il numero 7 si allena a parte"
+    ],
+    [
+     "SetteCalcio",
+     "Pobega, il rientro che serve al Bologna: con la Juve Orsolini e Dovbyk restano in dubbio"
+    ],
+    [
+     "Corriere dello Sport",
+     "Il Bologna di Palladino in vista della Juve: Dovbyk e Orsolini a parte"
     ]
    ],
    "nf": 6,
@@ -6674,10 +6674,6 @@
    "d": "2026-12-29T11:18+00:00",
    "f": [
     [
-     "Adnkronos",
-     "Atalanta, recuperato Raspadori per Udine"
-    ],
-    [
      "Tu Futbolero",
      "Giacomo Raspadori recuperato, Marco Carnesecchi in dubbio"
     ],
@@ -6696,9 +6692,13 @@
     [
      "Tutto Atalanta",
      "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
+    ],
+    [
+     "Mondo Udinese",
+     "Raspadori recupera: l'Atalanta prepara la sfida contro l'Udinese"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "ok"
   },
   "rodriguez|como": {
@@ -6707,18 +6707,6 @@
    "s": "Fantapazz News",
    "d": "2026-12-29T21:49+00:00",
    "f": [
-    [
-     "TUTTOmercatoWEB",
-     "Como, riecco Jesus Rodriguez: torna a lavorare in gruppo e ora punta il Lecce"
-    ],
-    [
-     "DirettaFanta",
-     "Como, riecco Jesus Rodriguez: lo spagnolo torna in gruppo"
-    ],
-    [
-     "懂球帝",
-     "Como, Jesus Rodriguez rientra in gruppo dopo oltre due mesi e punta il Lecce"
-    ],
     [
      "www.calciocomo.it",
      "Riecco Rodriguez: il Como aggiunge un’ala"
@@ -6730,9 +6718,21 @@
     [
      "Fantamagazine",
      "Jesús Rodríguez torna in gruppo col Como: cosa cambia al fantacalcio"
+    ],
+    [
+     "Tu Futbolero",
+     "Jesús Rodríguez torna ad allenarsi con il Como dopo due mesi"
+    ],
+    [
+     "Calcio Lecce",
+     "Il Como recupera Jesus Rodriguez per il Lecce"
+    ],
+    [
+     "Fantapazz News",
+     "Jesus Rodriguez recupera per Como-Lecce"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "rovella|lazio": {
@@ -6956,6 +6956,20 @@
     ]
    ],
    "nf": 4,
+   "k0": "dub"
+  },
+  "zielinski|inter": {
+   "k": "dub",
+   "t": "Inter, infortunio per Zielinski con il Borussia Dortmund: come sta e quando torna",
+   "s": "Retesport",
+   "d": "2026-12-29T16:08+00:00",
+   "f": [
+    [
+     "Retesport",
+     "Inter, infortunio per Zielinski con il Borussia Dortmund: come sta e quando torna"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   }
  },
