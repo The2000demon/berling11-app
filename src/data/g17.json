@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2026-12-30T07:10:41+01:00",
+ "aggiornato": "2026-12-30T07:24:34+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -5864,14 +5864,6 @@
    "d": "2026-12-29T20:40+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
-    ],
-    [
-     "Atalanta Oggi",
-     "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
-    ],
-    [
      "TUTTOmercatoWEB",
      "Atalanta, Carnesecchi ancora a parte: resta in dubbio per Udine. Raspadori è recuperato"
     ],
@@ -5886,6 +5878,14 @@
     [
      "Eventi e News",
      "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Carnesecchi in dubbio per l’Udinese: Hien tra terapie e palestra"
     ]
    ],
    "nf": 5,
@@ -5972,31 +5972,31 @@
    "d": "2026-12-29T21:26+00:00",
    "f": [
     [
-     "La Gazzetta dello Sport",
-     "Inter, risentimento all'adduttore per Dimarco: ecco quali partite salta"
+     "Il Sole 24 ORE",
+     "Inter, infortunio Dimarco: risentimento all'adduttore destro"
     ],
     [
-     "OglioPoNews",
+     "Cremaoggi",
      "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "Notizie Inter",
-     "Inter, Dimarco in dubbio per il Sassuolo: Chivu studia le fasce"
+     "Spot and Web",
+     "Inter, infortunio per Dimarco: Lazio a rischio? Come sta e quando torna"
     ],
     [
-     "RadioRoma.it",
-     "Inter, Dimarco si ferma: a rischio la sfida con la Lazio"
+     "Sisal",
+     "Infortunio per Dimarco in Supercoppa: come sta, l'esito degli esami e quando torna in campo"
     ],
     [
-     "Assopoker",
-     "Inter, infortunio alla coscia per Dimarco: quante partite salta e chi lo sostituisce"
+     "FC Inter 1908",
+     "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto. Il brasiliano accelera per il rientro: il punto"
     ],
     [
-     "Quotidiano Nazionale",
-     "Inter, infortunio Dimarco: risentimento all'adduttore destro · Video"
+     "MilanoSportiva.com",
+     "Dimarco infortunio: salta Sassuolo e Lazio con l'Inter"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "doekhi|lazio": {
@@ -6155,31 +6155,31 @@
    "d": "2026-12-29T16:00+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Hermoso in dubbio per Roma-Frosinone, Mancini verso il forfait"
-    ],
-    [
-     "Pagine Romaniste",
-     "Roma, Wesley vede il rientro: parziale in gruppo a Trigoria, Hermoso resta in dubbio"
-    ],
-    [
-     "IlRomanista.eu",
-     "Trigoria, Pellegrini in gruppo. Specifico per Wesley, lavoro personalizzato per Hermoso"
-    ],
-    [
-     "Forzaroma.info",
-     "Hermoso, tutto fatto per il rinnovo. Ma è in dubbio per il Frosinone"
-    ],
-    [
-     "Voce Giallorossa",
-     "Infortunio Hermoso - Lo spagnolo è in dubbio per Roma-Frosinone"
-    ],
-    [
      "Alfredo Pedullà",
      "Roma, Wesley ancora in gruppo. Hermoso si allena a parte"
+    ],
+    [
+     "Napoli Magazine",
+     "SPORTITALIA - Roma: Wesley ancora in gruppo, Hermoso si allena a parte"
+    ],
+    [
+     "TuttoASRoma.it",
+     "Rassegna Stampa | Hermoso lavora ancora a parte. Gasp studia l’utilizzo a gennaio"
+    ],
+    [
+     "Howl.Link",
+     "Verso Roma-Frosinone: ci sarà Pellegrini. In dubbio Hermoso"
+    ],
+    [
+     "RadioRoma.it",
+     "Roma, Pellegrini torna per il Frosinone: Hermoso in dubbio"
+    ],
+    [
+     "SoloLaRoma",
+     "Roma, Pellegrini anticipa Wesley e si riprende il Frosinone. Hermoso in dubbio, ma il rinnovo è a un"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "hien|atalanta": {
@@ -6188,10 +6188,6 @@
    "s": "Eventi e News",
    "d": "2026-12-29T20:40+00:00",
    "f": [
-    [
-     "Eventi e News",
-     "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
-    ],
     [
      "Pazzi di Fanta",
      "Atalanta, Raspadori in gruppo. Carnesecchi e Hien a parte: le ultime"
@@ -6211,9 +6207,13 @@
     [
      "Tutto Atalanta",
      "Atalanta, doppia seduta al Centro Bortolotti: Carnesecchi lavora a parte, terapie per Hien"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Carnesecchi in dubbio per l’Udinese: Hien tra terapie e palestra"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "dub"
   },
   "ismajli|torino": {
@@ -6407,18 +6407,6 @@
    "d": "2026-12-29T22:00+00:00",
    "f": [
     [
-     "懂球帝",
-     "Messias, lesione di media entità al polpaccio: salta Cagliari, Monza e Bologna e rischia con la Juve"
-    ],
-    [
-     "Liguria Notizie",
-     "Genoa, tegola Junior Messias: problema al polpaccio, il brasiliano rischia un lungo stop"
-    ],
-    [
-     "Tutto Cagliari",
-     "Qui Genoa, Messias salterà Cagliari: problema muscolare"
-    ],
-    [
      "DirettaFanta",
      "Genoa, lesione al polpaccio per Messias: i tempi di recupero"
     ],
@@ -6429,9 +6417,21 @@
     [
      "Pianeta Genoa 1893",
      "Messias out per problema a un polpaccio: salterà Cagliari"
+    ],
+    [
+     "SOS Fanta",
+     "DAI CAMPI - Stop per Messias! Buongiorno, Rovella, Orsolini, K. Thuram, Rabiot, Cancellieri e uffici"
+    ],
+    [
+     "Genoa Oggi",
+     "Junior Messias si ferma per una lesione al polpaccio"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Fantacalcio Genoa, Messias ko: rischia un lungo stop"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "out"
   },
   "mina|cagliari": {
@@ -6624,9 +6624,13 @@
     [
      "365Scores",
      "Milan, Rabiot non ce la fa per Monza: punta a Fiorentina o Roma"
+    ],
+    [
+     "懂球帝",
+     "Rabiot salta Monza-Milan e svela: \"Maignan spacca le tv nello spogliatoio\""
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "out"
   },
   "raspadori|atalanta": {
@@ -6635,10 +6639,6 @@
    "s": "Atalanta Oggi",
    "d": "2026-12-29T11:18+00:00",
    "f": [
-    [
-     "Atalanta Oggi",
-     "Raspadori torna in gruppo, Carnesecchi e Hien ancora a parte"
-    ],
     [
      "Tutto Atalanta",
      "Atalanta, Raspadori torna a disposizione: una buona notizia per Sarri"
@@ -6658,6 +6658,10 @@
     [
      "Blasting News",
      "Atalanta, Raspadori recuperato per la trasferta di Udine"
+    ],
+    [
+     "Bottadiculo",
+     "Atalanta, Raspadori recuperato per l’Udinese: Carnesecchi in dubbio, Hien out"
     ]
    ],
    "nf": 5,
@@ -6670,18 +6674,6 @@
    "d": "2026-12-29T21:49+00:00",
    "f": [
     [
-     "www.calciocomo.it",
-     "Riecco Rodriguez: il Como aggiunge un’ala"
-    ],
-    [
-     "Pazzi di Fanta",
-     "Como, Jesus Rodriguez torna ad allenarsi: le ultime sul suo recupero"
-    ],
-    [
-     "Fantamagazine",
-     "Jesús Rodríguez torna in gruppo col Como: cosa cambia al fantacalcio"
-    ],
-    [
      "Tu Futbolero",
      "Jesús Rodríguez torna ad allenarsi con il Como dopo due mesi"
     ],
@@ -6692,6 +6684,18 @@
     [
      "Fantapazz News",
      "Jesus Rodriguez recupera per Como-Lecce"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Como, riecco Jesus Rodriguez: torna a lavorare in gruppo e ora punta il Lecce"
+    ],
+    [
+     "DirettaFanta",
+     "Como, riecco Jesus Rodriguez: lo spagnolo torna in gruppo"
+    ],
+    [
+     "懂球帝",
+     "Como, Jesus Rodriguez rientra in gruppo dopo oltre due mesi e punta il Lecce"
     ]
    ],
    "nf": 5,
@@ -6918,20 +6922,6 @@
     ]
    ],
    "nf": 4,
-   "k0": "dub"
-  },
-  "zielinski|inter": {
-   "k": "dub",
-   "t": "Inter, infortunio per Zielinski con il Borussia Dortmund: come sta e quando torna",
-   "s": "Retesport",
-   "d": "2026-12-29T16:08+00:00",
-   "f": [
-    [
-     "Retesport",
-     "Inter, infortunio per Zielinski con il Borussia Dortmund: come sta e quando torna"
-    ]
-   ],
-   "nf": 1,
    "k0": "dub"
   }
  },
