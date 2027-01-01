@@ -511,7 +511,7 @@ function newsAssegna(ti,gioc,sa){sa=sa||{};if(N_SPORT.test(' '+nrmN(String(ti||'
   {const loan=N_LOAN.test(' '+nrmN(ti)+' ');ti=ti.replace(N_DOMANDA,m=>loan||N_TORNA_MESE.test(' '+nrmN(m)+' ')?' ':m);if(loan)ti=ti.replace(N_LOAN_W,' ')}/* "Baturina già out?", "torna a gennaio?" */
   if(!newsMatch(' '+nrmN(ti)+' ').length)return [];
   const merc=N_MERC.test(' '+nrmN(ti)+' ');if(N_PROVA.test(' '+nrmN(ti)+' ')&&!nrmN(ti).includes('diffid'))ti=ti.replace(/\b(a |in )?rischi\w* (di )?(la |una )?squalific\w*/gi,'in dubbio');const parole=ti.match(/\p{L}{2,}/gu)||[];const urla=parole.length>0&&parole.filter(w=>w[0]!==w[0].toLowerCase()).length*4>=parole.length*3;/* titolo tutto (o quasi) maiuscolo */
-  const solo=nomi.size===1&&!merc,K=new Map(),F=new Set();const add=(cn,k)=>{if(!K.has(cn))K.set(cn,new Set());K.get(cn).add(k)};
+  const solo=nomi.size===1&&!merc,K=new Map(),F=new Set(),PERDE=new Set();const add=(cn,k)=>{if(!K.has(cn))K.set(cn,new Set());K.get(cn).add(k)};
   const esc2=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   const pezzi=(' '+ti+' ').split(N_SEP);
   for(const pz of pezzi){const ps=' '+nrmN(pz)+' ';const km=newsMatch(ps);if(!km.length)continue;
@@ -521,13 +521,14 @@ function newsAssegna(ti,gioc,sa){sa=sa||{};if(N_SPORT.test(' '+nrmN(String(ti||'
     for(const [i,k] of km){{const pw=ps.slice(0,i).split(' ').filter(Boolean).pop();if((k==='out'||k==='dub')&&pw&&ps.slice(0,i).split(' ').filter(Boolean).length===1&&pw.length>=4&&maiusc.has(pw)&&!N_CLUBS.has(pw)&&!N_COMUNI.has(pw)&&!urla&&!pos.some(p=>p[1]===i-1)&&!ps.startsWith('perde ',i))continue}/* "Endrick ko, il Milan valuta Diallo" */
       if(merc&&ps.slice(0,i).endsWith(' un '))continue;/* "un infortunio riapre la pista per Pierini" */const dm=ps.slice(i).match(/^\S+( \S+)? di /);if(dm&&!pos.some(p=>(p[0]<=i+dm[0].length&&i+dm[0].length<p[1])||p[0]===i+dm[0].length-3||p[0]===i+dm[0].length+ps.slice(i+dm[0].length).split(' ')[0].length+1)){const w=ps.slice(i+dm[0].length).split(' ')[0];if(maiusc.has(w)&&!N_CLUBS.has(w))continue}/* "l'infortunio di Kvaratskhelia": è di un altro */
       {const m2=ps.slice(i).match(/^(infortunio|infortunat\w*|lesione|stop) (?!(di|del|della|dello|dell|al|alla|per|in|da|su|e|a) )(\S+)/);if(m2&&maiusc.has(m2[3])&&!N_CLUBS.has(m2[3])&&!pos.some(p=>p[0]===i+m2[1].length+1||p[0]===i+m2[1].length+m2[3].length+2))continue}/* "infortunio Chukwueze: cosa succede con Moreira" */
-      if(ps.startsWith('perde ',i)){/* "Amorim perde Rabiot e Chukwueze": vale solo per chi viene subito dopo */const d0=pos.findIndex(p=>p[0]>i);if(d0>=0&&['','anche'].includes(ps.slice(i+6,pos[d0][0]).trim())){add(pos[d0][2],k);for(let x=d0+1;x<pos.length;x++){if(ps.slice(pos[x-1][1],pos[x][0]).trim()!=='e'&&ps.slice(pos[x-1][1],pos[x][0]).trim()!=='')break;add(pos[x][2],k)}}continue}
+      if(ps.startsWith('perde ',i)){/* "Amorim perde Rabiot e Chukwueze": vale solo per chi viene subito dopo */const d0=pos.findIndex(p=>p[0]>i);if(d0>=0&&['','anche'].includes(ps.slice(i+6,pos[d0][0]).trim())){add(pos[d0][2],k);PERDE.add(pos[d0][2]);for(let x=d0+1;x<pos.length;x++){if(ps.slice(pos[x-1][1],pos[x][0]).trim()!=='e'&&ps.slice(pos[x-1][1],pos[x][0]).trim()!=='')break;add(pos[x][2],k);PERDE.add(pos[x][2])}}continue}
       if(!pos.length){F.add(k);continue}
       let j=0,bd=1e9;pos.forEach((p,x)=>{const d=Math.min(Math.abs(p[0]-i),Math.abs(p[1]-i));if(d<bd){bd=d;j=x}});
       {/* "l'infortunio di Gila": va a Gila */const dx=dm?pos.findIndex(p=>p[0]===i+dm[0].length):-1;if(dx>=0)j=dx}
       const grp=new Set([j]);for(const d of [-1,1]){let x=j;while(x+d>=0&&x+d<pos.length){const [a,b]=d>0?[pos[x],pos[x+d]]:[pos[x+d],pos[x]];const g=ps.slice(a[1],b[0]).trim();if(g!=='e'&&g!=='')break;x+=d;grp.add(x)}}
       for(const x of grp)add(pos[x][2],k)}}
   if(solo&&F.size&&!K.size)K.set([...nomi][0],F);
+  if(F.size&&PERDE.size&&[...K.keys()].every(c=>PERDE.has(c)&&K.get(c).size===1&&K.get(c).has('dub')))for(const c of PERDE)for(const f of F)add(c,f);/* "Conte perde Lobotka: lesione" */
   {const ld=pezzi.length?nrmN(pezzi[0]).trim():'';if(F.size&&!K.size&&nomi.has(ld))K.set(ld,F)}/* "Kolo Muani, multa e due giornate di squalifica" */
   const PR={ok:0,out:1,dub:2};const out=[];
   for(const [cn,keys] of chi){const L=new Set(K.get(cn)||[]);const calm=L.delete('calm');if(L.delete('fine')&&!L.size)L.add('ok');/* "squalifica scontata": rientro, se non c'è anche un infortunio */if(!L.size)continue;let k=L.has('neg')?'out':[...L].sort((a,b)=>PR[a]-PR[b])[0];if(calm&&k==='out')k='dub';/* "lesione, ma c'è ottimismo": resta a rischio */for(const key of keys)out.push([key,k])}

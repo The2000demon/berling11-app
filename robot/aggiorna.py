@@ -621,7 +621,7 @@ def news_assegna(titolo, gioc, sa=None):
     parole = re.findall(r'[^\W\d_]{2,}', titolo)
     urla = sum(1 for w in parole if w[0].isupper()) * 4 >= len(parole) * 3 > 0  # titolo tutto (o quasi) maiuscolo: le maiuscole non dicono chi è un nome
     solo = len(nomi) == 1 and not merc
-    K, F = {}, set()
+    K, F, PERDE = {}, set(), set()
     pezzi = N_SEP.split(' ' + titolo + ' ')
     for pz in pezzi:
         ps = ' ' + nrm(pz) + ' '
@@ -649,6 +649,7 @@ def news_assegna(titolo, gioc, sa=None):
                     for x in range(len(pos)):
                         if pos[x][0] > i and (pos[x] is dopo[0] or ps[pos[x - 1][1]:pos[x][0]].strip() in ('e', '')):
                             K.setdefault(pos[x][2], set()).add(k)
+                            PERDE.add(pos[x][2])
                         elif pos[x][0] > i:
                             break
                 continue
@@ -670,6 +671,9 @@ def news_assegna(titolo, gioc, sa=None):
                 K.setdefault(pos[x][2], set()).add(k)
     if solo and F and not K:
         K[next(iter(nomi))] = F
+    if F and PERDE and set(K) <= PERDE and all(K[c] == {'dub'} for c in K):  # "Conte perde Lobotka: lesione": la lesione è sua
+        for c in PERDE:
+            K[c] |= F
     lead = ' ' + nrm(pezzi[0]) + ' ' if pezzi else ''
     if F and not K and lead.strip() in nomi:  # "Kolo Muani, multa e due giornate di squalifica"
         K[lead.strip()] = F
