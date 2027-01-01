@@ -869,7 +869,7 @@ def sync_listone(d, L):
 
 # Radiomercato: stato della voce, dal più forte al più debole (vince il primo che compare nel titolo)
 M_STATI = [
-    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero|non c e (assolutamente |alcuna |nessuna |nessun |stata )?(trattativa|offerta|contatto)|non (e|e mai stato) (un |mai un )?obiettivo|nessuna pista|nessun interesse)\b')),
+    ('smentita', re.compile(r'\b(smentit\w*|smentisce|smentiscono|nessun contatto|nessuna trattativa|nessuna offerta|fake news|tutto falso|non e vero|non c e (assolutamente |alcuna |nessuna |nessun |stata )?(trattativa|offerta|contatto)|non (e|e mai stato) (un |mai un )?obiettivo|nessuna pista|nessun interesse|non interessa( piu)? (a|al|alla|ai|agli|alle|all)|non (e|sono) interessat\w*)\b')),
     ('rinnovo', re.compile(r'\b(rinnov\w*|prolung\w*)\b')),
     ('sfumata', re.compile(r'\b(?<!non e )(?<!non )(saltat\w*|salta tutto|(?<!mai )(?<!non )interrott\w*|respin\w*|mancat\w*|sfuma\w*|salta(to)? l affare|affare saltato|frenata|frena (la |il |l )?(trattativa|pista|affare|operazione|corsa)|frena (su|per) |frenano (su|per) |si raffredda\w*|raffredd\w*|si complica\w*|in salita|piu lontan\w*|non apre|porta chiusa|chiude (la porta|le porte)|pista fredda|niente da fare|rifiut\w*|resta (al|alla|all|a)|non si muove|incedibile|blindat\w*)\b')),
     ('ufficiale', re.compile(r'(?<!offerta )(?<!proposta )(?<!comunicazione )\b(ufficiale|ufficializzat\w*|ha firmato|e un nuovo giocatore|nuovo acquisto|benvenuto|e (del|della|dell) (' + _CL + r'))\b')),

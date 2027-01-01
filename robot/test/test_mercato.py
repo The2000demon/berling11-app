@@ -70,6 +70,8 @@ CASI = [  # (titolo, atteso: None oppure (cognome nel listone, squadra, stato))
     ('Inter, spunta il retroscena sull\u2019addio di Lukaku: la cessione non era nei piani', None),
     ('Tuttosport - Comuzzo, il Toro vuole il riscatto. Contatti con la Fiorentina', ('Comuzzo', 'resta', 'trattativa')),
     ('Maldini e il riscatto del Cagliari: cifre e condizioni con l\u2019Atalanta', ('Maldini', 'resta', 'trattativa')),
+    ("Calciomercato Roma: l'Inter ha proposto Luis Henrique. Il brasiliano non interessa ai giallorossi", ('Luis Henrique', 'roma', 'smentita')),
+    ("Calciomercato Roma - L'Inter offre nuovamente Luis Henrique, ma il brasiliano non interessa alla Roma", ('Luis Henrique', 'roma', 'smentita')),
     # da non perdere: stesse parole, ma qui la squadra lo vuole davvero
     ("Milan, Nkunku ti fa ricco! Al Lipsia è tornato bomber, i tedeschi pensano al riscatto", None),
     ("Lucca a un passo dal Genoa, svelata la formula dell'operazione col Napoli", ('Lucca', 'genoa', 'trattativa')),
