@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T20:10:12+01:00",
+ "aggiornato": "2027-01-01T20:24:04+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7320,34 +7320,34 @@
    "k0": "dub"
   },
   "augusto|inter": {
-   "k": "ok",
-   "t": "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo",
-   "s": "Calciomercato",
-   "d": "2027-01-01T16:51+00:00",
+   "k": "dub",
+   "t": "Inter | Carlos Augusto in gruppo lavoro a parte solo per Dimarco",
+   "s": "Zazoom Social News",
+   "d": "2027-01-01T19:08+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
-    ],
-    [
-     "FC Inter 1908",
-     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
-    ],
-    [
-     "Calciomercato",
-     "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
-    ],
-    [
-     "懂球帝",
-     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
-    ],
-    [
      "Tribuna.com",
-     "FLASH| Chivu sorride, Carlos Augusto torna in gruppo e punta il Sassuolo"
+     "Carlos Augusto e Dimarco a parte: le ultime verso Inter-Sassuolo e il giorno di riposo ma non per tu"
+    ],
+    [
+     "Football Addict",
+     "Infortunio Carlos Augusto, novità verso Inter-Sassuolo. Per Dimarco…"
+    ],
+    [
+     "FantaMaster",
+     "Infortunio Carlos Augusto, novità verso Inter-Sassuolo. Per Dimarco…"
+    ],
+    [
+     "365Scores",
+     "Inter-Sassuolo, Chivu senza Dimarco: Carlos Augusto in dubbio"
+    ],
+    [
+     "Zazoom Social News",
+     "Inter | Carlos Augusto in gruppo lavoro a parte solo per Dimarco"
     ]
    ],
-   "nf": 5,
-   "k0": "ok"
+   "nf": 4,
+   "k0": "dub"
   },
   "belghali|torino": {
    "k": "dub",
@@ -7459,40 +7459,6 @@
    ],
    "nf": 2,
    "k0": "out"
-  },
-  "cancellieri|lazio": {
-   "k": "dub",
-   "t": "Probabili formazioni Fiorentina Lazio: Taylor c’è, Cancellieri e Rovella in dubbio",
-   "s": "Lazionews.eu",
-   "d": "2027-01-01T09:10+00:00",
-   "f": [
-    [
-     "Tu Futbolero",
-     "Cancellieri in dubbio per la Fiorentina, Rovella gestito"
-    ],
-    [
-     "Pazzi di Fanta",
-     "Lazio, si ferma Cancellieri: cosa filtra per la Fiorentina. Differenziato per Rovella"
-    ],
-    [
-     "Fantapazz News",
-     "Fiorentina-Lazio, Cancellieri in dubbio e Rovella gestito"
-    ],
-    [
-     "Cittaceleste.it",
-     "Lazio | Rovella gestito verso la Fiorentina, Cancellieri in dubbio. E in difesa..."
-    ],
-    [
-     "Radiosei",
-     "Seduta con due imprevisti: pit stop Rovella, Cancellieri a rischio"
-    ],
-    [
-     "Lazionews.eu",
-     "Probabili formazioni Fiorentina Lazio: Taylor c’è, Cancellieri e Rovella in dubbio"
-    ]
-   ],
-   "nf": 5,
-   "k0": "dub"
   },
   "carlos|parma": {
    "k": "dub",
@@ -7841,10 +7807,6 @@
    "d": "2027-01-01T18:13+00:00",
    "f": [
     [
-     "Mediaset Infinity",
-     "SportMediaset: Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\" Video"
-    ],
-    [
      "Fantapazz News",
      "Milan, infortunio di Gila: Amorim lo perde a lungo e rilancia lo scudetto"
     ],
@@ -7863,6 +7825,10 @@
     [
      "Milanisti Channel",
      "Dopo l'infortunio di Gila, il Milan pensa a Matteo Palma: il piano per gennaio"
+    ],
+    [
+     "懂球帝",
+     "Comuzzo nel mirino del Milan dopo l'infortunio di Gila: il Toro ha il riscatto a 19 milioni"
     ]
    ],
    "nf": 5,
@@ -8358,31 +8324,31 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
-    ],
-    [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
-    ],
-    [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
-    ],
-    [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
-    ],
-    [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
-    ],
-    [
      "Eventi e News",
      "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+    ],
+    [
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+    ],
+    [
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8512,14 +8478,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
-    ],
-    [
-     "Howl.Link",
-     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
-    ],
-    [
      "Eurosport.it",
      "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
     ],
@@ -8534,9 +8492,17 @@
     [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
+    ],
+    [
+     "Milan News",
+     "Rabiot non ce la fa per Monza: convocato Estupinan"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8578,9 +8544,9 @@
   },
   "rovella|lazio": {
    "k": "out",
-   "t": "Gattuso sul mercato e gli infortunati: \"Rovella out, ho detto a Lotito che non deve partire nessuno\"",
-   "s": "Lazionews.eu",
-   "d": "2027-01-01T14:21+00:00",
+   "t": "FORMELLO - Lazio, le scelte anti-Fiorentina: out Rovella e tante conferme",
+   "s": "La Lazio Siamo Noi",
+   "d": "2027-01-01T17:00+00:00",
    "f": [
     [
      "FantaMaster",
@@ -8593,6 +8559,10 @@
     [
      "La Lazio Siamo Noi",
      "Lazio, Gattuso conferma il forfait di Rovella: il punto sull'infermeria"
+    ],
+    [
+     "La Lazio Siamo Noi",
+     "FORMELLO - Lazio, le scelte anti-Fiorentina: out Rovella e tante conferme"
     ]
    ],
    "nf": 3,
@@ -8732,19 +8702,22 @@
    "dc": 1
   },
   "torriani|milan": {
-   "k": "dub",
-   "t": "Milan, Terracciano e Torriani out col Monza: convocati i giovani Bouyer e Pittarella",
-   "s": "MilanPress.it",
-   "d": "2027-01-01T14:59+00:00",
+   "k": "out",
+   "t": "Convocati Milan per Monza-Milan: Torriani out, convocato Bouyer",
+   "s": "Fantapazz News",
+   "d": "2027-01-01T19:19+00:00",
    "f": [
     [
      "MilanPress.it",
      "Milan, Terracciano e Torriani out col Monza: convocati i giovani Bouyer e Pittarella"
+    ],
+    [
+     "Fantapazz News",
+     "Convocati Milan per Monza-Milan: Torriani out, convocato Bouyer"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 2,
+   "k0": "out"
   },
   "valle|como": {
    "k": "dub",
