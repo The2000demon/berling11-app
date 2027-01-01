@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T20:37:54+01:00",
+ "aggiornato": "2027-01-01T20:51:53+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7751,6 +7751,20 @@
    "nf": 3,
    "k0": "dub"
   },
+  "estupinan|milan": {
+   "k": "ok",
+   "t": "Milan, Rabiot non convocato per il Monza: Estupinan recupera",
+   "s": "DirettaFanta",
+   "d": "2027-01-01T13:32+00:00",
+   "f": [
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
+  },
   "fagioli|fiorentina": {
    "k": "ok",
    "t": "Fiorentina, Fagioli torna titolare contro la Lazio: Oulai è squalificato",
@@ -8338,31 +8352,31 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
-    ],
-    [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
-    ],
-    [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
-    ],
-    [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
-    ],
-    [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
-    ],
-    [
      "Zazoom Social News",
      "Frosinone Oyono si ferma per infortunio"
+    ],
+    [
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+    ],
+    [
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+    ],
+    [
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8493,30 +8507,30 @@
    "f": [
     [
      "Tu Futbolero",
-     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
-    ],
-    [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
-     "Fantapazz News",
-     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
-    ],
-    [
-     "Tu Futbolero",
      "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
     ],
     [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Pianeta Milan",
+     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
+    ],
+    [
+     "Zazoom Social News",
+     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
+    ],
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8558,9 +8572,9 @@
   },
   "rovella|lazio": {
    "k": "out",
-   "t": "Gattuso sul mercato e gli infortunati: \"Rovella out, ho detto a Lotito che non deve partire nessuno\"",
-   "s": "Lazionews.eu",
-   "d": "2027-01-01T14:22+00:00",
+   "t": "FORMELLO - Lazio, le scelte anti-Fiorentina: out Rovella e tante conferme",
+   "s": "La Lazio Siamo Noi",
+   "d": "2027-01-01T17:00+00:00",
    "f": [
     [
      "FantaMaster",
@@ -8717,9 +8731,9 @@
   },
   "torriani|milan": {
    "k": "out",
-   "t": "Convocati Milan per Monza-Milan: Torriani out, convocato Bouyer",
-   "s": "Fantapazz News",
-   "d": "2027-01-01T19:19+00:00",
+   "t": "Monza-Milan, anche Torriani va ko: ecco Bouyer e Pittarella",
+   "s": "Milan Vibes",
+   "d": "2027-01-01T19:42+00:00",
    "f": [
     [
      "MilanPress.it",
@@ -8728,9 +8742,13 @@
     [
      "Fantapazz News",
      "Convocati Milan per Monza-Milan: Torriani out, convocato Bouyer"
+    ],
+    [
+     "Milan Vibes",
+     "Monza-Milan, anche Torriani va ko: ecco Bouyer e Pittarella"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "valle|como": {
