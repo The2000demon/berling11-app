@@ -11,15 +11,13 @@ a www.wikidata.org vanno in 429). Cache in src/data/ruoli_wd.json {id listone: [
 """
 import json
 import os
-import re
 import sys
 import time
-import unicodedata
 import urllib.parse
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from statistiche import LETTERE  # noqa: E402
+from statistiche import nrm  # noqa: E402  stesse lettere speciali (Højlund, Yıldız) del resto del robot
 
 SPARQL = 'https://query.wikidata.org/sparql'
 UA = 'FantaBussola-robot/1.0 (https://github.com/The2000demon/berling11-app)'
@@ -31,9 +29,7 @@ MED = {'centrocampista', 'centrocampista centrale', 'mezzala', 'trequartista', '
 
 
 def parole(s):
-    s = ''.join(LETTERE.get(c, c) for c in str(s or ''))
-    s = ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c))
-    return re.sub(r'[^a-z0-9 ]', ' ', s.lower()).split()
+    return nrm(str(s or '')).split()
 
 
 def incerto(r, pos):

@@ -20,25 +20,27 @@ ok(ruoli.incerto('D', ['centrocampista']), 'D ma centrocampista (quinto) = incer
 ok(not ruoli.incerto('D', ['terzino', 'centrocampista']), 'D terzino = sicuro')
 ok(not ruoli.incerto('P', ['attaccante']), 'portiere mai incerto')
 
-righe = [[1, 'Mattia Zaccagni', 'A', 'LAZ'], [2, 'Anouar El Azzouzi', 'C', 'X'], [3, 'Kaiki', 'D', 'CRE'], [4, 'Pedro Gonçalves', 'A', 'FIO']]
-nasc = {'1': '1995-06-16', '2': '2001-05-29', '3': '2002-03-08', '4': '1998-06-28'}
+righe = [[1, 'Mattia Zaccagni', 'A', 'LAZ'], [2, 'Anouar El Azzouzi', 'C', 'X'], [3, 'Kaiki', 'D', 'CRE'], [4, 'Pedro Gonçalves', 'A', 'FIO'], [5, 'Kenan Yıldız', 'A', 'JUV']]
+nasc = {'1': '1995-06-16', '2': '2001-05-29', '3': '2002-03-08', '4': '1998-06-28', '5': '2005-05-04'}
 W = [{'dob': '1995-06-16T00:00:00Z', 'pLabel': 'Mattia Zaccagni', 'pos': 'centrocampista'},
      {'dob': '1995-06-16T00:00:00Z', 'pLabel': 'Mario Rossi', 'pos': 'portiere'},
      {'dob': '2001-05-29T00:00:00Z', 'pLabel': 'Anouar El Azzouzi', 'pos': 'centrocampista'},
      {'dob': '2001-05-29T00:00:00Z', 'pLabel': 'Oussama El Azzouzi', 'pos': 'centrocampista'},
-     {'dob': '1998-06-28T00:00:00Z', 'pLabel': 'Pedro Gonçalves', 'alts': 'Pote', 'pos': 'trequartista|ala sinistra'}]
+     {'dob': '1998-06-28T00:00:00Z', 'pLabel': 'Pedro Gonçalves', 'alts': 'Pote', 'pos': 'trequartista|ala sinistra'},
+     {'dob': '2005-05-04T00:00:00Z', 'pLabel': 'Kenan Yildiz', 'pos': 'ala'}, {'dob': '2005-05-04T00:00:00Z', 'pLabel': 'Kenan Rossi', 'pos': 'portiere'}]
 A = ruoli.abbina(righe, nasc, W)
 ok(A.get('1') == ['centrocampista'], 'Zaccagni abbinato per data e nome: %s' % A.get('1'))
 ok(A.get('2') == ['centrocampista'], 'gemelli El Azzouzi: il nome intero decide')
 ok('3' not in A, 'nessuno su Wikidata = niente')
 ok(A.get('4') == ['trequartista', 'ala sinistra'], 'Pedro: lettere speciali')
+ok(A.get('5') == ['ala'], 'Yıldız: ı come i, vince il cognome')
 
 L = {'cols': ['fid', 'nome', 'r', 'sq'], 'p': [list(r) for r in righe]}
 ruoli.segna(L, A)
-ok(L['cols'][-1] == 'ri' and [r[-1] for r in L['p']] == [1, 0, 0, 1], 'colonna ri in fondo: %s' % [r[-1] for r in L['p']])
+ok(L['cols'][-1] == 'ri' and [r[-1] for r in L['p']] == [1, 0, 0, 1, 1], 'colonna ri in fondo: %s' % [r[-1] for r in L['p']])
 ruoli.segna(L, A)
 ok(len(L['cols']) == 5 and all(len(r) == 5 for r in L['p']), 'segna due volte non aggiunge colonne')
-ok([r[2] for r in L['p']] == ['A', 'C', 'D', 'A'], 'il ruolo di football-data non cambia')
+ok([r[2] for r in L['p']] == ['A', 'C', 'D', 'A', 'A'], 'il ruolo di football-data non cambia')
 
 # cache: Wikidata giù = resta quella di prima
 with tempfile.TemporaryDirectory() as d:
