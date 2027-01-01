@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T15:42:37+01:00",
+ "aggiornato": "2027-01-01T15:56:23+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7143,10 +7143,6 @@
    "d": "2026-12-31T20:31+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "INTER - Seduta mattutina, a parte per Carlos Augusto e Dimarco, il brasiliano vede il Sassuolo"
-    ],
-    [
      "FC Inter 1908",
      "FCIN1908 - Inter, a parte Dimarco e Carlos Augusto, ma il brasiliano vede il Sassuolo. Domani..."
     ],
@@ -7165,9 +7161,13 @@
     [
      "365Scores",
      "Inter-Sassuolo, Chivu senza Dimarco: Carlos Augusto in dubbio"
+    ],
+    [
+     "Tribuna.com",
+     "Carlos Augusto e Dimarco a parte: le ultime verso Inter-Sassuolo e il giorno di riposo ma non per tu"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "berardi|sassuolo": {
@@ -8102,31 +8102,31 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
-    ],
-    [
      "Zazoom Social News",
      "Frosinone Oyono si ferma per infortunio"
+    ],
+    [
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8197,31 +8197,31 @@
    "d": "2026-12-31T16:59+00:00",
    "f": [
     [
-     "Lazio News 24",
-     "Conferenza stampa Vanoli: «Lazio? Una grandissima sorpresa, il merito va a Gattuso! Nel calcio tutto"
+     "LaViola.it",
+     "Vanoli: «Pongracic recuperato, Pedro e Joao Mario in forse. Lazio forte, merito di Gattuso»"
     ],
     [
-     "Calciomercato",
-     "Fiorentina-Lazio, Vanoli: \"Pongracic recuperato, Goncalves e Joao Mario in dubbio\""
+     "Firenze Post",
+     "Fiorentina, Vanoli: \"Pongracic recuperato per la Lazio. Spero anche in Joao Mario\". Nemmeno una paro"
     ],
     [
-     "Bottadiculo",
-     "Fiorentina, Pongracic recuperato per la Lazio: dubbi su Joao Mario e Pedro"
+     "Pazzi di Fanta",
+     "Fiorentina, Vanoli: \"Pongracic è recuperato. Su Gonçalves e Joao Mario...\""
     ],
     [
-     "Firenze Viola",
-     "Guess who's back: Pongracic di nuovo disponibile. Dalla Lazio Vanoli ha un'altra carta da giocarsi"
+     "Alfredo Pedullà",
+     "Vanoli: \"Abbiamo recuperato Pongracic. La Lazio? È una squadra forte ma possiamo fare una grande par"
     ],
     [
-     "ControCalcio.com",
-     "Fiorentina-Lazio, Viola senza Oulai: Fagioli verso la maglia, Pongracic torna"
+     "Napoli Magazine",
+     "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
     ],
     [
-     "Zazoom Social News",
-     "Fiorentina Pongracic recuperato per la Lazio | i dubbi su Gonçalves e João Mário"
+     "SOS Fanta",
+     "Vanoli: \"Problemi per Pedro Goncalves e Joao Mario, come stanno! Pongracic recuperato e cosa chiedo "
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "ok"
   },
   "provstgaard|lazio": {
@@ -8249,10 +8249,6 @@
    "d": "2027-01-01T14:02+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ],
@@ -8271,6 +8267,10 @@
     [
      "Tu Futbolero",
      "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Pianeta Milan",
+     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
     ]
    ],
    "nf": 5,
