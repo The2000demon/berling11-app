@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T22:30:25+01:00",
+ "aggiornato": "2027-01-01T22:44:22+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7862,9 +7862,9 @@
   },
   "diallo|parma": {
    "k": "out",
-   "t": "TMW - Endrick ko, cambia il mercato del Milan: prende quota Diallo",
-   "s": "Napoli Magazine",
-   "d": "2027-01-01T07:00+00:00",
+   "t": "Endrick out 3-5 mesi, il Milan valuta Amad Diallo (45 milioni) e Massire Sylla",
+   "s": "懂球帝",
+   "d": "2027-01-01T20:17+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -7881,9 +7881,13 @@
     [
      "Napoli Magazine",
      "TMW - Endrick ko, cambia il mercato del Milan: prende quota Diallo"
+    ],
+    [
+     "懂球帝",
+     "Endrick out 3-5 mesi, il Milan valuta Amad Diallo (45 milioni) e Massire Sylla"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "out"
   },
   "dimarco|inter": {
@@ -8718,18 +8722,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "DirettaFanta",
-     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ],
@@ -8740,6 +8732,18 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
    "nf": 5,
