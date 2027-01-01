@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T23:26:16+01:00",
+ "aggiornato": "2027-01-01T23:40:15+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7914,32 +7914,21 @@
   },
   "dovbyk|bologna": {
    "k": "dub",
-   "t": "Bologna-Juventus, primo allenamento del 2027: Dovbyk torna in campo ma lavora a parte",
+   "t": "Bologna Juventus Dovbyk differenziato: primo allenamento 2027",
    "s": "Vu Nere Bologna",
    "d": "2027-01-01T17:09+00:00",
    "f": [
     [
-     "Vu Nere Bologna",
-     "Bologna-Juventus, primo allenamento del 2027: Dovbyk torna in campo ma lavora a parte"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok",
-   "dc": 1
-  },
-  "estupinan|milan": {
-   "k": "ok",
-   "t": "Milan, Rabiot non convocato per il Monza: Estupinan recupera",
-   "s": "DirettaFanta",
-   "d": "2027-01-01T13:32+00:00",
-   "f": [
+     "Bottadiculo",
+     "Bologna, Ferguson e Dovbyk in dubbio per la Juventus: differenziato per Alhassane"
+    ],
     [
-     "DirettaFanta",
-     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+     "Vu Nere Bologna",
+     "Bologna Juventus Dovbyk differenziato: primo allenamento 2027"
     ]
    ],
-   "nf": 1,
-   "k0": "ok"
+   "nf": 2,
+   "k0": "dub"
   },
   "fagioli|fiorentina": {
    "k": "ok",
@@ -8491,7 +8480,7 @@
    "dc": 1
   },
   "monterisi|frosinone": {
-   "k": "dub",
+   "k": "out",
    "t": "Roma-Frosinone | Hermoso, Mancini, Wesley, stop Monterisi e Oyono: titolari e novità",
    "s": "FantaMaster",
    "d": "2027-01-01T20:21+00:00",
@@ -8499,11 +8488,14 @@
     [
      "FantaMaster",
      "Roma-Frosinone | Hermoso, Mancini, Wesley, stop Monterisi e Oyono: titolari e novità"
+    ],
+    [
+     "Fantapazz News",
+     "Frosinone, Monterisi indisponibile: cambiano le Probabili Fantapazz"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 2,
+   "k0": "out"
   },
   "n zola|cagliari": {
    "k": "dub",
@@ -8577,31 +8569,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8709,14 +8701,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
      "Pianeta Milan",
      "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
     ],
@@ -8731,6 +8715,14 @@
     [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ]
    ],
    "nf": 4,
