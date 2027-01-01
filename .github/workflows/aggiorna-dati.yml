@@ -40,6 +40,8 @@ jobs:
           FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
         run: python robot/aggiorna.py
       - name: Pubblica se qualcosa è cambiato
+        env:
+          MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
         run: |
           git config user.name "FantaAI robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -47,7 +49,17 @@ jobs:
           if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
           G=$(python -c "import json;print(json.load(open('app.json'))['giornata'])")
           git commit -qm "Robot: dati giornata $G"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          # Se nel frattempo è arrivata una pubblicazione, unisco tenendo i miei dati (-X theirs) e poi firma_subito.py
+          # ricostruisce la pagina con i sorgenti nuovi e rifirma: così non si perde né il giro né la pubblicazione.
+          for i in 1 2 3; do
+            if git pull -q --rebase -X theirs origin main; then
+              python robot/firma_subito.py || exit 1   # pagina o firma non rifatte: meglio non pubblicare un manifest sbagliato
+              git add -A
+              git diff --cached --quiet || git commit -qm "Robot: firma dopo l'unione"
+              git push -q origin HEAD:main && exit 0
+            else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
           exit 1
       - name: Prossimo giro tra 15 minuti
         if: always() && github.event_name == 'workflow_dispatch'

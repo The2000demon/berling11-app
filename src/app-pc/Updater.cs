@@ -15,11 +15,15 @@ namespace FantaAI
     {
         public class Info { public long code; public string exe, note; }
 
-        public static Info Check()
+        static string doneHead;
+        /// <summary>null se non c'è un exe più nuovo. Senza pubblicazioni nuove dall'ultimo controllo non scarica niente (salvo manual).</summary>
+        public static Info Check(bool manual = false)
         {
             try
             {
+                string h = Store.Head(); if (!manual && h != null && h == doneHead) return null;
                 var j = Json.Parse(Encoding.UTF8.GetString(Store.FetchVerified("exe.json", 65536)));
+                doneHead = h;
                 long code = Json.L(j, "code"); if (code <= Program.CODE) return null;
                 string exe = Regex.Replace(Json.S(j, "exe", "FantaAI.exe"), "[^A-Za-z0-9_.-]", "");
                 return new Info { code = code, exe = exe, note = Json.S(j, "note", "Nuova versione di FantaBussola per PC") };

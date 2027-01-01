@@ -16,7 +16,7 @@ namespace FantaAI
         readonly CancellationTokenSource cts = new CancellationTokenSource();
         readonly SynchronizationContext ui;
         readonly Control invoker = new Control();
-        Web win; bool quitting, toasts; DateTime lastCheck = DateTime.MinValue;
+        Web win; bool quitting, toasts; DateTime lastCheck = DateTime.MinValue; long askedCode; readonly object checkLk = new object();
         ToolStripMenuItem miNotif, miAuto;
 
         static Icon LoadIcon() { var b = Program.Res("app.ico"); return b == null ? SystemIcons.Application : new Icon(new MemoryStream(b)); }
@@ -52,7 +52,9 @@ namespace FantaAI
                 }),
                 Status = s => Ui(() => tray.Text = Trim63(s == "" ? "FantaBussola" : "FantaBussola · " + s)),
             };
-            new Thread(() => live.Run(cts.Token, () => Ui(() => { if (win != null) win.Reload(); }))) { IsBackground = true, Name = "live" }.Start();
+            new Thread(() => live.Run(cts.Token)) { IsBackground = true, Name = "live" }.Start();
+            // Ogni 30": è uscito qualcosa? (1,5 KB se no). Pagina nuova = tasto "Nuova versione" o ricarica, exe nuovo = domanda.
+            new Thread(() => { Thread.Sleep(30000); while (!cts.IsCancellationRequested) { try { CheckAll(false); } catch { } cts.Token.WaitHandle.WaitOne(30000); } }) { IsBackground = true, Name = "aggiornamenti" }.Start();
 
             if (!background) ShowWin();
             if (first) tray.ShowBalloonTip(8000, "FantaBussola è installata", "La trovi sul Desktop e nel menu Start. Quando chiudi la finestra resta qui vicino all'orologio per le notifiche live.", ToolTipIcon.Info);
@@ -78,7 +80,7 @@ namespace FantaAI
                         tray.ShowBalloonTip(8000, "FantaBussola resta attiva", "È qui vicino all'orologio per le notifiche live. Per chiuderla del tutto: tasto destro sull'icona → Esci.", ToolTipIcon.Info);
                     }
                 };
-                win.Activated += (s, e) => { if ((DateTime.Now - lastCheck).TotalMinutes > 20) Task.Run(() => CheckAll(false)); };
+                win.Activated += (s, e) => { if ((DateTime.Now - lastCheck).TotalSeconds > 10) Task.Run(() => CheckAll(false)); };
             }
             win.Show(); if (win.WindowState == FormWindowState.Minimized) win.WindowState = FormWindowState.Normal;
             win.Activate(); win.BringToFront();
@@ -100,12 +102,15 @@ namespace FantaAI
         /// <summary>Dati e pagina nuovi + nuova versione dell'app per PC.</summary>
         void CheckAll(bool manual)
         {
+            lock (checkLk)
+            {
             lastCheck = DateTime.Now;
             bool data = Store.Update();
-            if (data) Ui(() => { if (win != null) win.Reload(); });
-            var u = Updater.Check();
-            if (u != null) Ui(() => Updater.Ask(u, Quit));
+            if (data) Ui(() => { if (win != null) win.Nuova(); });
+            var u = Updater.Check(manual);
+            if (u != null && (manual || u.code != askedCode)) { askedCode = u.code; Ui(() => Updater.Ask(u, Quit)); } // "No" = non richiedo per la stessa versione fino al prossimo avvio
             else if (manual) Ui(() => tray.ShowBalloonTip(4000, "FantaBussola", data ? "Dati aggiornati." : "Hai già l'ultima versione.", ToolTipIcon.Info));
+            }
         }
 
         public void Quit()
