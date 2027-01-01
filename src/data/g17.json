@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T19:00:15+01:00",
+ "aggiornato": "2027-01-01T19:14:07+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7821,14 +7821,10 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "SportMediaset: Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\" Video",
-   "s": "Mediaset Infinity",
-   "d": "2027-01-01T14:44+00:00",
+   "t": "Milan, infortunio di Gila: Amorim lo perde a lungo e rilancia lo scudetto",
+   "s": "Fantapazz News",
+   "d": "2027-01-01T18:13+00:00",
    "f": [
-    [
-     "懂球帝",
-     "Milan, dopo l'infortunio di Gila spunta Palma: 9 presenze da titolare con l'Udinese"
-    ],
     [
      "RTN Web Radio-TV",
      "Maignan dopo Milan-Como: “Infortunio Gila? Se l’arbitro avesse fatto il suo lavoro…”"
@@ -7848,9 +7844,13 @@
     [
      "Mediaset Infinity",
      "SportMediaset: Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\" Video"
+    ],
+    [
+     "Fantapazz News",
+     "Milan, infortunio di Gila: Amorim lo perde a lungo e rilancia lo scudetto"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -8343,28 +8343,28 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
      "FantaMaster",
      "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ]
    ],
    "nf": 5,
@@ -8492,22 +8492,10 @@
   },
   "rabiot|milan": {
    "k": "out",
-   "t": "Serie A, le probabili formazioni Monza-Milan: out Rabiot",
-   "s": "Howl.Link",
-   "d": "2027-01-01T16:30+00:00",
+   "t": "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan",
+   "s": "Tu Futbolero",
+   "d": "2027-01-01T14:02+00:00",
    "f": [
-    [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
     [
      "Pazzi di Fanta",
      "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
@@ -8519,6 +8507,18 @@
     [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Zazoom Social News",
+     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ]
    ],
    "nf": 5,
