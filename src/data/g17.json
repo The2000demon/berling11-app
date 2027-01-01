@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T20:24:04+01:00",
+ "aggiornato": "2027-01-01T20:37:54+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7460,6 +7460,20 @@
    "nf": 2,
    "k0": "out"
   },
+  "cancellieri|lazio": {
+   "k": "dub",
+   "t": "Probabili formazioni Fiorentina Lazio: Taylor c’è, Cancellieri e Rovella in dubbio",
+   "s": "Lazionews.eu",
+   "d": "2027-01-01T09:10+00:00",
+   "f": [
+    [
+     "Lazionews.eu",
+     "Probabili formazioni Fiorentina Lazio: Taylor c’è, Cancellieri e Rovella in dubbio"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "carlos|parma": {
    "k": "dub",
    "t": "Diego Carlos a parte e solo 7 presenze: il Parma pensa di interrompere il prestito",
@@ -8324,28 +8338,28 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
      "FantaMaster",
      "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ]
    ],
    "nf": 5,
@@ -8478,18 +8492,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
-    ],
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ],
@@ -8500,6 +8502,18 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Fantapazz News",
+     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
    "nf": 5,
@@ -8544,9 +8558,9 @@
   },
   "rovella|lazio": {
    "k": "out",
-   "t": "FORMELLO - Lazio, le scelte anti-Fiorentina: out Rovella e tante conferme",
-   "s": "La Lazio Siamo Noi",
-   "d": "2027-01-01T17:00+00:00",
+   "t": "Gattuso sul mercato e gli infortunati: \"Rovella out, ho detto a Lotito che non deve partire nessuno\"",
+   "s": "Lazionews.eu",
+   "d": "2027-01-01T14:22+00:00",
    "f": [
     [
      "FantaMaster",
