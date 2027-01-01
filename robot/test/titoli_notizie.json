@@ -850,5 +850,30 @@
   "giocatore": "zaccagni|lazio",
   "titolo": "Giudice sportivo: Zaccagni squalificato per un turno",
   "atteso": "out"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni non evita la squalifica",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni a un passo dalla squalifica",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni, squalifica evitata: ci sarà contro l'Inter",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Lazio, niente squalifica per Zaccagni: era diffidato ma non è stato ammonito",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni si infortuna in allenamento",
+  "atteso": "dub"
  }
 ]
