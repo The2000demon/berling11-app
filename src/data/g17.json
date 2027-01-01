@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T17:34:25+01:00",
+ "aggiornato": "2027-01-01T17:48:13+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -8084,28 +8084,28 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Eventi e News",
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+    ],
+    [
+     "ANSA",
      "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
-    ],
-    [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
-    ],
-    [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
-    ],
-    [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ]
    ],
    "nf": 5,
@@ -8163,18 +8163,17 @@
   },
   "pierotti|lecce": {
    "k": "dub",
-   "t": "Lecce, Pierotti ancora ai box: possibile rientro tra febbraio e marzo",
-   "s": "Giornale di Puglia",
-   "d": "2027-01-01T08:27+00:00",
+   "t": "Lecce, Berisha in gruppo a metà: Pierotti a parte",
+   "s": "Fantapazz News",
+   "d": "2027-01-01T16:37+00:00",
    "f": [
     [
-     "Giornale di Puglia",
-     "Lecce, Pierotti ancora ai box: possibile rientro tra febbraio e marzo"
+     "Fantapazz News",
+     "Lecce, Berisha in gruppo a metà: Pierotti a parte"
     ]
    ],
    "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "k0": "dub"
   },
   "pongracic|fiorentina": {
    "k": "ok",
@@ -8182,14 +8181,6 @@
    "s": "Zazoom Social News",
    "d": "2026-12-31T16:59+00:00",
    "f": [
-    [
-     "SOS Fanta",
-     "Vanoli: \"Problemi per Pedro Goncalves e Joao Mario, come stanno! Pongracic recuperato e cosa chiedo "
-    ],
-    [
-     "Napoli Magazine",
-     "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
-    ],
     [
      "Calciomercato",
      "Fiorentina-Lazio, Vanoli: \"Pongracic recuperato, Goncalves e Joao Mario in dubbio\""
@@ -8205,9 +8196,17 @@
     [
      "ControCalcio.com",
      "Fiorentina-Lazio, Viola senza Oulai: Fagioli verso la maglia, Pongracic torna"
+    ],
+    [
+     "Zazoom Social News",
+     "Fiorentina Vanoli non molla | Pongracic recuperato ne usciremo"
+    ],
+    [
+     "Zazoom Social News",
+     "Fiorentina Pongracic recuperato per la Lazio | i dubbi su Gonçalves e João Mário"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "provstgaard|lazio": {
@@ -8239,14 +8238,6 @@
    "d": "2027-01-01T14:02+00:00",
    "f": [
     [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
      "Pazzi di Fanta",
      "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
     ],
@@ -8261,9 +8252,17 @@
     [
      "Fantapazz News",
      "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
+    ],
+    [
+     "Zazoom Social News",
+     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
