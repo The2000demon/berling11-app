@@ -15,6 +15,11 @@ namespace FantaAI
     public static class Store
     {
         public const string BASE = "https://raw.githubusercontent.com/The2000demon/berling11-app/main/";
+        /// <summary>Stessa repo letta per commit (raw/&lt;commit&gt;/...): indirizzo sempre nuovo, niente cache di 5 minuti di raw.</summary>
+        public const string RAW = "https://raw.githubusercontent.com/The2000demon/berling11-app/";
+        /// <summary>Elenco dei rami (protocollo git, 1,5 KB, senza i limiti dell'API): l'ultimo commit di main appena pubblicato.</summary>
+        public const string REFS = "https://github.com/The2000demon/berling11-app.git/info/refs?service=git-upload-pack";
+        static readonly Regex MAIN = new Regex("([0-9a-f]{40}) refs/heads/main\n");
         public const string ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/";
         public const string NEWS = "https://news.google.com/rss/search?";
         const string PUB = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXmNb98lD73J4grY6S9x6GZQhj75rP+cchfuuvDtvXgCYqo9FsR6l91YQOcA+NDQtKXCXOoSBSrHCsOLrmEpxFw==";
@@ -29,7 +34,19 @@ namespace FantaAI
             try { ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12; } catch { }
         }
 
-        public static bool Allowed(string url) { return url.StartsWith(ESPN) || url.StartsWith(BASE) || url.StartsWith(NEWS); }
+        public static bool Allowed(string url) { return url.StartsWith(ESPN) || url.StartsWith(RAW) || url.StartsWith(NEWS) || url == REFS; }
+
+        static string head; static DateTime headAt; static readonly object hk = new object();
+        /// <summary>Ultimo commit di main (al massimo 10" vecchio); null se GitHub non risponde: allora si legge main come prima.</summary>
+        public static string Head()
+        {
+            lock (hk)
+            {
+                if (head != null && (DateTime.UtcNow - headAt).TotalSeconds < 10) return head;
+                try { var m = MAIN.Match(Http(REFS)); if (m.Success) { head = m.Groups[1].Value; headAt = DateTime.UtcNow; return head; } } catch { }
+                return null;
+            }
+        }
 
         public static byte[] HttpBytes(string url, int max, string method = "GET", byte[] body = null, bool check = true)
         {
@@ -88,23 +105,24 @@ namespace FantaAI
             using (var k = ECDsa.Create(p)) return k.VerifyData(data, DerToP1363(derSig), HashAlgorithmName.SHA256);
         }
 
-        static object man; static DateTime manAt;
+        static object man; static DateTime manAt; static string manBase = BASE;
 
         /// <summary>Manifest firmato e verificato; rifiuta firme errate e versioni più vecchie di quella già accettata.</summary>
         public static object Manifest(bool force)
         {
             lock (lk)
             {
-                if (!force && man != null && (DateTime.UtcNow - manAt).TotalSeconds < 60) return man;
+                string h = Head(), b = h == null ? BASE : RAW + h + "/";
+                if (!force && man != null && b == manBase && (h != null || (DateTime.UtcNow - manAt).TotalSeconds < 30)) return man; // stesso commit = stesso manifest
                 string t = "?t=" + DateTime.UtcNow.Ticks;
-                byte[] m = HttpBytes(BASE + "manifest.json" + t, 65536);
-                byte[] sig = Convert.FromBase64String(Encoding.ASCII.GetString(HttpBytes(BASE + "manifest.sig" + t, 4096)).Trim());
+                byte[] m = HttpBytes(b + "manifest.json" + t, 65536);
+                byte[] sig = Convert.FromBase64String(Encoding.ASCII.GetString(HttpBytes(b + "manifest.sig" + t, 4096)).Trim());
                 if (!Verify(m, sig)) throw new CryptographicException("firma non valida");
                 var j = Json.Parse(Encoding.UTF8.GetString(m));
                 long last = 0; long.TryParse(Read("mv.txt") ?? "0", out last);
                 if (Json.L(j, "v") < last) throw new CryptographicException("manifest più vecchio");
                 Write("mv.txt", Encoding.ASCII.GetBytes(Json.L(j, "v").ToString()));
-                man = j; manAt = DateTime.UtcNow; return j;
+                man = j; manAt = DateTime.UtcNow; manBase = b; return j;
             }
         }
 
@@ -115,7 +133,7 @@ namespace FantaAI
             {
                 var m = Manifest(i > 0); string want = Json.S(Json.O(m, "files"), path);
                 if (want == "") throw new CryptographicException("file non firmato: " + path);
-                byte[] b = HttpBytes(BASE + path + "?t=" + DateTime.UtcNow.Ticks, max);
+                byte[] b = HttpBytes(manBase + path + "?t=" + DateTime.UtcNow.Ticks, max); // stesso commit del manifest
                 if (Sha256(b) == want) return b;
             }
             throw new CryptographicException("hash non valido: " + path);
@@ -146,16 +164,18 @@ namespace FantaAI
         }
 
         /// <summary>Scarica pagina e dati nuovi (verificati) se la versione online è più recente. true = aggiornato.</summary>
+        static string doneHead;
         public static bool Update()
         {
             try
             {
+                string h = Head(); if (h != null && h == doneHead) return false; // nessuna pubblicazione nuova: 1,5 KB e basta
                 lock (lk)
                 {
                     byte[] aj = FetchVerified("app.json", 1 << 20); var nu = Json.Parse(Encoding.UTF8.GetString(aj));
-                    if (Json.L(nu, "v") <= Json.L(AppData(), "v")) return false;
+                    if (Json.L(nu, "v") <= Json.L(AppData(), "v")) { doneHead = h; return false; }
                     byte[] html = FetchVerified("index.html", MAX);
-                    Write("index.html", html); Write("app.json", aj); return true;
+                    Write("index.html", html); Write("app.json", aj); doneHead = h; return true;
                 }
             }
             catch { return false; }

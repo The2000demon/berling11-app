@@ -297,6 +297,9 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .noimg{display:inline-flex;align-items:flex-end;justify-content:center;overflow:hidden}
 .rosabar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin:0 0 .6rem}.rosabar .btn{border-color:var(--acc);color:var(--acc);min-height:44px}
 </style>
+<script>/* Versione nuova trovata (web: controllo di app.json ogni 30"; APK ed exe: la chiama l'app quando ha scaricato la pagina nuova).
+   Se la pagina non si vede, o si torna dopo tanto tempo, ricarico subito; altrimenti un tasto, per non interrompere chi sta usando l'app. */
+window.__b11nuova=function(subito){if(subito||document.hidden){location.reload();return}if(document.getElementById('newver'))return;var b=document.createElement('button');b.id='newver';b.textContent='Nuova versione: tocca per aggiornare';b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:99;padding:10px 16px;border-radius:999px;border:0;background:#ffd23f;color:#111;font-weight:700';b.onclick=function(){location.reload()};document.body.appendChild(b)};</script>
 <script>/*ANDROID*/(function(){if(!window.B11Native)return;var cbs={},n=0;window.__b11cb=function(id,ok,txt){var c=cbs[id];delete cbs[id];if(c)c(ok,txt)};
 function get(u){return new Promise(function(res,rej){var id='c'+(++n);cbs[id]=function(ok,t){ok?res(t):rej(new Error(t))};B11Native.get(u,id)})}
 
@@ -313,8 +316,8 @@ pull();setInterval(pull,120000);document.addEventListener('visibilitychange',pul
 window.claude={use:async function(k){return k==='db'?DB:null}};
 /* Su iPhone i timer si fermano quando l'app è in background: se torni dopo più di 10 minuti e c'è una versione nuova, ricarico subito. */
 var v0=null,hidAt=0;document.addEventListener('visibilitychange',function(){if(document.hidden)hidAt=Date.now()});
-async function chk(){try{var r=await fetch('app.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;var v=(await r.json()).v;if(v0==null){v0=v;return}if(v!==v0){if(document.hidden||(hidAt&&Date.now()-hidAt>6e5))location.reload();else if(!document.getElementById('newver')){var b=document.createElement('button');b.id='newver';b.textContent='Nuova versione: tocca per aggiornare';b.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:99;padding:10px 16px;border-radius:999px;border:0;background:#ffd23f;color:#111;font-weight:700';b.onclick=function(){location.reload()};document.body.appendChild(b)}}}catch(e){}}
-chk();setInterval(chk,300000);document.addEventListener('visibilitychange',chk);
+async function chk(){try{var r=await fetch('app.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;var v=(await r.json()).v;if(v0==null){v0=v;return}if(v!==v0)window.__b11nuova(hidAt&&Date.now()-hidAt>6e5)}catch(e){}}
+chk();setInterval(chk,30000);document.addEventListener('visibilitychange',chk);
 /* Web app installabile (iPhone "Aggiungi a Home", Chrome, Edge): sw.js per l'avvio senza rete e per le notifiche.
    Le notifiche arrivano dal mittente su Cloudflare (cartella push/ della repo), con gli stessi testi dell'APK e dell'app PC.
    Gli manda la rosa scelta con lo stesso formato di B11Native.setCtx (window.__b11ctx, da ctx.js).

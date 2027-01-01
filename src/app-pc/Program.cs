@@ -12,8 +12,8 @@ namespace FantaAI
     static class Program
     {
         /// <summary>Numero di versione dell'app per PC: alzarlo a ogni nuovo FantaAI.exe (vedi exe.json nella repo).</summary>
-        public const int CODE = 9;
-        public const string VERSION = "1.8";
+        public const int CODE = 10;
+        public const string VERSION = "1.9";
         public const string NAME = "FantaAI";      // nome tecnico: cartelle, registro, processo, file di aggiornamento (NON cambiarlo)
         public const string TITLE = "FantaBussola"; // nome che vede l'utente
         public static readonly string InstallDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", NAME);

@@ -96,14 +96,11 @@ namespace FantaAI
             return true;
         }
 
-        /// <summary>Ciclo continuo: ogni minuto durante le partite, altrimenti ogni 2 minuti; ogni 2 minuti controlla pagina e dati nuovi e ricarica da sola.</summary>
-        public void Run(CancellationToken ct, Action onData)
+        /// <summary>Ciclo continuo: ogni minuto durante le partite, altrimenti ogni 2 minuti. Pagina e dati nuovi li controlla App ogni 30".</summary>
+        public void Run(CancellationToken ct)
         {
-            long lastUpd = 0;
             while (!ct.IsCancellationRequested)
             {
-                long now = Now();
-                if (now - lastUpd > 2 * 60000L - 5000) { lastUpd = now; if (Store.Update()) onData(); }
                 bool live = false; try { live = Tick(); } catch { }
                 ct.WaitHandle.WaitOne(live ? 60000 : 2 * 60000);
             }

@@ -1,0 +1,40 @@
+# Firma subito: a ogni pubblicazione su main (pagina, campioncini, APK, exe...) ricostruisce la pagina se serve e
+# rifirma il manifest in pochi secondi, così le app vedono la versione nuova entro un minuto invece di aspettare
+# il giro del robot (ogni ~15'). Non legge fonti esterne. I commit del robot e di questo passo (GITHUB_TOKEN)
+# non fanno ripartire il workflow, quindi niente giri a vuoto.
+name: Firma subito
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: firma-subito
+  cancel-in-progress: false
+jobs:
+  firma:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q cryptography
+      - name: Ricostruisci e firma se serve
+        env:
+          MANIFEST_KEY: ${{ secrets.MANIFEST_KEY }}
+        run: |
+          git config user.name "FantaAI robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            python robot/firma_subito.py
+            git add -A
+            if git diff --cached --quiet; then echo "Niente da firmare"; exit 0; fi
+            git commit -qm "Firma subito dopo la pubblicazione"
+            git push -q origin HEAD:main && exit 0
+            # nel frattempo è arrivato altro (di solito il robot): riparto dall'ultima versione
+            sleep 3; git fetch -q origin main && git reset -q --hard origin/main
+          done
+          exit 1

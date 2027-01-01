@@ -150,5 +150,13 @@ window.B11Desktop=true;})();";
 
         /// <summary>Ricarica la pagina (dopo che sono arrivati dati nuovi).</summary>
         public void Reload() { if (ready) try { wv.CoreWebView2.Navigate(HOME); } catch { } }
+
+        /// <summary>Pagina nuova scaricata: finestra nascosta = ricarica; aperta = tasto "Nuova versione" della pagina (se la pagina è vecchia e non lo ha, ricarica).</summary>
+        public async void Nuova()
+        {
+            if (!ready || wv.CoreWebView2 == null) return;
+            if (!Visible || WindowState == FormWindowState.Minimized) { Reload(); return; }
+            try { string r = await wv.CoreWebView2.ExecuteScriptAsync("typeof window.__b11nuova=='function'?(window.__b11nuova(),1):0"); if (r != "1") Reload(); } catch { Reload(); }
+        }
     }
 }
