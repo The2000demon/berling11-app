@@ -6,6 +6,10 @@ const nrm=s=>LAT(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replac
 const IC={};for(const k in CODE)IC[CODE[k]]=k;
 const S=DATA.seriea||{},C={};(S.cols||[]).forEach((c,i)=>C[c]=i);
 const X=S.x||{};
+/* ruolo come nella lega dell'utente (b11ruoli = {id: 'P'|'D'|'C'|'A'}, scelto nella schermata della rosa): vale in tutta l'app.
+   football-data dà solo reparti (le ali finiscono in A); 'ri' = ruolo da controllare (fonti non d'accordo, robot/ruoli.py). */
+const RU=LS('b11ruoli',{}),RU0={},RI={};
+(S.p||[]).forEach(r=>{RU0[r[0]]=r[2];if(C.ri!=null&&r[C.ri])RI[r[0]]=1;const v=RU[r[0]];if(v&&'PDCA'.includes(v)&&v.length===1)r[2]=v});
 const clubOf=sq=>IC[sq]||String(sq||'').toLowerCase();
 /* motivi degli indisponibili (API in inglese) in parole semplici */
 const INJ=[[/suspend|red card|yellow card/i,'squalificato'],[/knee/i,'infortunio al ginocchio'],[/ankle/i,'infortunio alla caviglia'],[/hamstring|thigh|muscle|calf|groin/i,'problema muscolare'],[/illness|virus|flu/i,'malato'],[/knock|bruise/i,'botta'],[/injur/i,'infortunato'],[/inactive|coach|lack of fitness/i,'non convocato']];
@@ -42,7 +46,7 @@ DATA.svincolati=ALL.filter(p=>!R||!R.ids.includes(p.fid));
 DATA.lega={nome:'',mia:(R&&R.nome)||'La mia squadra',squadre:[],abbinamenti:[],formazioni:{},classifica:[],schede:{},probabili:{},calendario:null};
 DATA.salvata={modulo:'3-4-3',titolari:[],panchina:[],auto:true};
 DATA.live=DATA.live||{};
-return{rosa:R,all:ALL,byFid,persi,nrm,injIt,clubOf};
+return{rosa:R,all:ALL,byFid,persi,nrm,injIt,clubOf,RU,RU0,RI};
 })();
 /* Per le notifiche: all'APK/exe con B11Native.setCtx, alla web app in window.__b11ctx (stesso formato di prima: p = [nome, club, 'mine']). */
 try{const cx=CTX.rosa?JSON.stringify({team:DATA.lega.mia,opp:'',p:DATA.giocatori.map(p=>[p.nome,p.club,'mine'])}):'';
@@ -53,28 +57,32 @@ function rosaPicker(){
   const R0=CTX.rosa||{nome:'',ids:[]};const sel=new Set(R0.ids.filter(f=>CTX.byFid[f]));let nome=R0.nome||'',q='',ru='',club='';
   const w=document.createElement('div');w.id='welcome';w.setAttribute('role','dialog');w.setAttribute('aria-label','La tua rosa');document.body.appendChild(w);document.documentElement.classList.add('wlon');
   const RN={P:'Portieri',D:'Difensori',C:'Centrocampisti',A:'Attaccanti'};const NEED={P:3,D:8,C:8,A:6};
-  const cnt=r=>[...sel].filter(f=>CTX.byFid[f].r===r).length;
+  const ov=Object.assign({},CTX.RU);const rr=f=>ov[f]||CTX.RU0[f]||CTX.byFid[f].r;const unc=f=>CTX.RI[f]&&!ov[f];
+  const badge=f=>`<span class="rl r${rr(f)}">${rr(f)}${unc(f)?'<i class="rq">?</i>':''}</span>`;
+  const cnt=r=>[...sel].filter(f=>rr(f)===r).length;
+  const counts=()=>['P','D','C','A'].map(r=>cnt(r)>NEED[r]?`<b class="rpover">${r} ${cnt(r)}/${NEED[r]}</b>`:r+' '+cnt(r)+'/'+NEED[r]).join(' · ');
   const ok=()=>cnt('P')>=1&&sel.size>=11;
-  const list=()=>{const n=CTX.nrm(q);let L=CTX.all.filter(p=>(!ru||p.r===ru)&&(!club||p.club===club)&&(!n||(p.cerca||CTX.nrm(p.nome)).includes(n)));
-    L.sort((a,b)=>'PDCA'.indexOf(a.r)-'PDCA'.indexOf(b.r)||(b.pres-a.pres)||a.nome.localeCompare(b.nome));const tot=L.length;L=L.slice(0,40);
-    return (L.length?`<div class="rpl">${L.map(p=>`<button type="button" class="rpi" data-rp="${p.fid}" aria-pressed="${sel.has(p.fid)}"><span class="rl r${p.r}">${p.r}</span><span class="rpn">${esc(p.nome)}</span><span class="rpc">${crest(p.club)}</span></button>`).join('')}</div>`:'<p class="note">Nessun giocatore trovato.</p>')+(tot>L.length?`<p class="note">Altri ${tot-L.length}: scrivi il nome o scegli il club.</p>`:'')};
-  const mineH=()=>sel.size?`<div class="rpm">${['P','D','C','A'].map(r=>[...sel].map(f=>CTX.byFid[f]).filter(p=>p.r===r).map(p=>`<button type="button" class="chip on" data-rp="${p.fid}" aria-label="Togli ${esc(p.nome)}"><span class="rl r${p.r}">${p.r}</span> ${esc(p.nome)} ✕</button>`).join('')).join('')}</div>`:'<p class="note">Tocca i giocatori qui sotto per aggiungerli.</p>';
+  const list=()=>{const n=CTX.nrm(q);let L=CTX.all.filter(p=>(!ru||rr(p.fid)===ru)&&(!club||p.club===club)&&(!n||(p.cerca||CTX.nrm(p.nome)).includes(n)));
+    L.sort((a,b)=>'PDCA'.indexOf(rr(a.fid))-'PDCA'.indexOf(rr(b.fid))||(b.pres-a.pres)||a.nome.localeCompare(b.nome));const tot=L.length;L=L.slice(0,40);
+    return (L.length?`<div class="rpl">${L.map(p=>`<button type="button" class="rpi" data-rp="${p.fid}" aria-pressed="${sel.has(p.fid)}">${badge(p.fid)}<span class="rpn">${esc(p.nome)}</span><span class="rpc">${crest(p.club)}</span></button>`).join('')}</div>`:'<p class="note">Nessun giocatore trovato.</p>')+(tot>L.length?`<p class="note">Altri ${tot-L.length}: scrivi il nome o scegli il club.</p>`:'')};
+  const mineH=()=>sel.size?`<div class="rpm">${['P','D','C','A'].map(r=>[...sel].filter(f=>rr(f)===r).map(f=>{const p=CTX.byFid[f];return `<span class="rpmi"><button type="button" class="rl r${r} rlb" data-rrole="${f}" aria-label="${esc(p.nome)}: ${RN[r]}${unc(f)?', da controllare':''}. Tocca per cambiare ruolo">${r}${unc(f)?'<i class="rq">?</i>':''}</button><button type="button" class="chip on" data-rp="${f}" aria-label="Togli ${esc(p.nome)}">${esc(p.nome)} ✕</button></span>`}).join('')).join('')}</div><p class="note">${[...sel].some(unc)?'<b>?</b> = ruolo da controllare. ':''}Tocca la lettera per mettere il ruolo della tua lega.</p>`:'<p class="note">Tocca i giocatori qui sotto per aggiungerli.</p>';
   const draw=()=>{w.innerHTML=`<div class="wlin"><p class="wlb"><img class="blogo" src="${window.APPICON||''}" alt=""> FantaBussola</p><h1>${CTX.rosa?'La tua rosa':'Benvenuto'}</h1>
     <p class="wls">Scegli i giocatori della tua squadra di fantacalcio: ti consigliamo formazione, scambi e asta in base alle statistiche vere delle partite.</p>
     <label class="rpname"><span>Nome della squadra</span><input type="text" data-rname maxlength="30" placeholder="La mia squadra" value="${esc(nome)}"></label>
-    <h2><span>${sel.size}</span> I tuoi giocatori <small class="note">${['P','D','C','A'].map(r=>r+' '+cnt(r)+'/'+NEED[r]).join(' · ')}</small></h2><div id="rpmine">${mineH()}</div>
+    <h2><span>${sel.size}</span> I tuoi giocatori <small class="note">${counts()}</small></h2><div id="rpmine">${mineH()}</div>
     <div class="lstf rpf"><input type="search" data-rq placeholder="Cerca giocatore" aria-label="Cerca giocatore" value="${esc(q)}">
     <select data-rc aria-label="Club"><option value="">Tutti i club</option>${Object.keys(CODE).sort().map(c=>`<option value="${c}"${club===c?' selected':''}>${esc(c[0].toUpperCase()+c.slice(1))}</option>`).join('')}</select></div>
     <div class="chips" role="group" aria-label="Ruolo">${[['','Tutti'],['P','P'],['D','D'],['C','C'],['A','A']].map(([v,l])=>`<button type="button" data-rr="${v}" aria-pressed="${ru===v}"${v?` aria-label="${RN[v]}"`:''}>${l}</button>`).join('')}</div>
     <div id="rplist">${list()}</div>
     <button type="button" class="wlgo" data-rgo ${ok()?'':'disabled'}>${ok()?'Fatto':cnt('P')<1?'Aggiungi almeno un portiere':'Aggiungi almeno 11 giocatori'}</button>
     ${CTX.rosa?'<button type="button" class="btn" data-rno>Annulla</button>':''}<p class="note">La rosa resta solo su questo dispositivo. Si cambia dalla scheda Rosa.</p></div>`};
-  const part=()=>{w.querySelector('#rplist').innerHTML=list();w.querySelector('#rpmine').innerHTML=mineH();const h=w.querySelector('h2');h.innerHTML=`<span>${sel.size}</span> I tuoi giocatori <small class="note">${['P','D','C','A'].map(r=>r+' '+cnt(r)+'/'+NEED[r]).join(' · ')}</small>`;
+  const part=()=>{w.querySelector('#rplist').innerHTML=list();w.querySelector('#rpmine').innerHTML=mineH();const h=w.querySelector('h2');h.innerHTML=`<span>${sel.size}</span> I tuoi giocatori <small class="note">${counts()}</small>`;
     const g=w.querySelector('[data-rgo]');g.disabled=!ok();g.textContent=ok()?'Fatto':cnt('P')<1?'Aggiungi almeno un portiere':'Aggiungi almeno 11 giocatori'};
-  w.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){const f=+b.dataset.rp;if(sel.has(f))sel.delete(f);else{const r=CTX.byFid[f].r;if(cnt(r)>=NEED[r]){b.classList.add('rpfull');setTimeout(()=>b.classList.remove('rpfull'),900);return}sel.add(f)}part();return}
+  w.addEventListener('click',e=>{const b=e.target.closest('[data-rp]');if(b){const f=+b.dataset.rp;if(sel.has(f))sel.delete(f);else sel.add(f);part();return}
+    const ro=e.target.closest('[data-rrole]');if(ro){const f=+ro.dataset.rrole;const n='PDCA'['PDCA'.indexOf(rr(f))+1]||'P';if(n===CTX.RU0[f])delete ov[f];else ov[f]=n;part();const b2=w.querySelector(`[data-rrole="${f}"]`);if(b2)b2.focus();return}
     const r=e.target.closest('[data-rr]');if(r){ru=r.dataset.rr;w.querySelectorAll('[data-rr]').forEach(x=>x.setAttribute('aria-pressed',x===r));part();return}
     if(e.target.closest('[data-rno]')){w.remove();document.documentElement.classList.remove('wlon');return}
-    if(e.target.closest('[data-rgo]')&&ok()){try{localStorage.setItem('b11rosa',JSON.stringify({nome:nome.trim(),ids:[...sel],nomi:Object.fromEntries([...sel].map(f=>[f,CTX.byFid[f].nome+'|'+CTX.byFid[f].club]))}))}catch(x){}location.hash='';location.reload()}});
+    if(e.target.closest('[data-rgo]')&&ok()){try{const o={};for(const k in ov)if(ov[k]!==CTX.RU0[k])o[k]=ov[k];if(Object.keys(o).length)localStorage.setItem('b11ruoli',JSON.stringify(o));else localStorage.removeItem('b11ruoli');localStorage.setItem('b11rosa',JSON.stringify({nome:nome.trim(),ids:[...sel],nomi:Object.fromEntries([...sel].map(f=>[f,CTX.byFid[f].nome+'|'+CTX.byFid[f].club]))}))}catch(x){}location.hash='';location.reload()}});
   w.addEventListener('input',e=>{if(e.target.matches('[data-rq]')){q=e.target.value;part()}else if(e.target.matches('[data-rname]'))nome=e.target.value});
   w.addEventListener('change',e=>{if(e.target.matches('[data-rc]')){club=e.target.value;part()}});
   draw()}

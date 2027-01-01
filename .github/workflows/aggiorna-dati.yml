@@ -30,7 +30,7 @@ jobs:
         run: |
           # tutte le prove partono anche se una fallisce; il passo è rosso se almeno una sbaglia
           r=0
-          for t in test_notizie test_squalifiche test_mercato test_statistiche test_fonti test_cognomi test_profili; do python robot/test/$t.py || { echo "::warning::$t sbaglia"; r=1; }; done
+          for t in test_notizie test_squalifiche test_mercato test_statistiche test_fonti test_cognomi test_profili test_ruoli; do python robot/test/$t.py || { echo "::warning::$t sbaglia"; r=1; }; done
           python src/build.py >/dev/null && node robot/test/test_pagina_base.js || { echo "::warning::test_pagina_base sbaglia"; r=1; }
           exit $r
       - name: Aggiorna

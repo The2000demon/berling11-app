@@ -2238,6 +2238,15 @@ def main_stat():
         vecchio = json.load(open(lp_, encoding='utf-8')) if os.path.exists(lp_) else {}
         nuovo_l = statistiche.per_pagina(S, form)
         nuovo_l['nx'], nuovo_l['ni'], nuovo_l['pa'] = sorted(nc_escl()), sorted(INIZIO), sorted(statistiche.PARTICELLE)  # la pagina controlla i nomi propri come il robot
+        # ruoli da controllare (colonna 'ri'): football-data e Wikidata non d'accordo; l'utente li cambia nella rosa
+        try:
+            import ruoli
+            rc_ = os.path.join(SRC, 'data', 'ruoli_wd.json')
+            cache_r = ruoli.aggiorna(rc_, nuovo_l['p'], S.get('prof'), st0, log) if not PROVA else (
+                json.load(open(rc_, encoding='utf-8')) if os.path.exists(rc_) else {})
+            ruoli.segna(nuovo_l, cache_r)
+        except Exception as e:
+            log('ruoli non controllati:', type(e).__name__, str(e)[:120])
         listone_cambiato = {k: nuovo_l.get(k) for k in ('p', 'x')} != {k: vecchio.get(k) for k in ('p', 'x')}
         if listone_cambiato and not PROVA:
             json.dump(nuovo_l, open(lp_, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
