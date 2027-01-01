@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T16:10:14+01:00",
+ "aggiornato": "2027-01-01T16:24:13+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7368,20 +7368,6 @@
    "nf": 5,
    "k0": "dub"
   },
-  "colombo|genoa": {
-   "k": "dub",
-   "t": "Squalificati e indisponibili Genoa 2026/2027 per la prossima partita, infortunati Colombo e Messias",
-   "s": "DAZN",
-   "d": "2026-12-30T15:20+00:00",
-   "f": [
-    [
-     "DAZN",
-     "Squalificati e indisponibili Genoa 2026/2027 per la prossima partita, infortunati Colombo e Messias"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
-  },
   "comuzzo|torino": {
    "k": "ok",
    "t": "Torino-Venezia, Comuzzo torna titolare e Bragança dal 1'",
@@ -8102,28 +8088,28 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
      "FantaMaster",
      "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+    ],
+    [
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ]
    ],
    "nf": 5,
@@ -8197,18 +8183,6 @@
    "d": "2026-12-31T16:59+00:00",
    "f": [
     [
-     "Lazio News 24",
-     "Conferenza stampa Vanoli: «Lazio? Una grandissima sorpresa, il merito va a Gattuso! Nel calcio tutto"
-    ],
-    [
-     "Calciomercato",
-     "Fiorentina-Lazio, Vanoli: \"Pongracic recuperato, Goncalves e Joao Mario in dubbio\""
-    ],
-    [
-     "Bottadiculo",
-     "Fiorentina, Pongracic recuperato per la Lazio: dubbi su Joao Mario e Pedro"
-    ],
-    [
      "Firenze Viola",
      "Guess who's back: Pongracic di nuovo disponibile. Dalla Lazio Vanoli ha un'altra carta da giocarsi"
     ],
@@ -8219,6 +8193,18 @@
     [
      "Zazoom Social News",
      "Fiorentina Pongracic recuperato per la Lazio | i dubbi su Gonçalves e João Mário"
+    ],
+    [
+     "Zazoom Social News",
+     "Fiorentina Vanoli non molla | Pongracic recuperato ne usciremo"
+    ],
+    [
+     "SOS Fanta",
+     "Vanoli: \"Problemi per Pedro Goncalves e Joao Mario, come stanno! Pongracic recuperato e cosa chiedo "
+    ],
+    [
+     "Napoli Magazine",
+     "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
     ]
    ],
    "nf": 5,
@@ -8249,10 +8235,6 @@
    "d": "2027-01-01T14:02+00:00",
    "f": [
     [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ],
@@ -8271,6 +8253,10 @@
     [
      "Zazoom Social News",
      "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ]
    ],
    "nf": 4,
