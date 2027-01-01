@@ -815,5 +815,40 @@
   "giocatore": "berardi|sassuolo",
   "titolo": "Sassuolo, contusione per Berardi alla Virtus Arena",
   "atteso": "dub"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Lazio, Provstgaard e Zaccagni a rischio squalifica: la gestione tra Fiorentina e Inter • Lazio, Ultime Notizie",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Lazio, Zaccagni e Provstgaard a rischio squalifica: l’Inter è nel mirino",
+  "atteso": null
+ },
+ {
+  "giocatore": "provstgaard|lazio",
+  "titolo": "Serie A: Lazio, Oliver Provstgaard a rischio squalifica per il match con l'Inter",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Lazio, i diffidati per la Fiorentina: Zaccagni e Provstgaard a un giallo dalla squalifica",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni diffidato: la Lazio lo gestisce per evitare la squalifica con l'Inter",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni ammonito, era diffidato: salterà l'Inter",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Giudice sportivo: Zaccagni squalificato per un turno",
+  "atteso": "out"
  }
 ]
