@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T21:21:56+01:00",
+ "aggiornato": "2027-01-01T21:35:48+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7366,9 +7366,9 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Sassuolo, D’Aversa cambia un solo uomo contro l’Inter: Volpato al posto dello squalificato Berardi",
-   "s": "懂球帝",
-   "d": "2027-01-01T12:20+00:00",
+   "t": "Inter-Sassuolo, Thuram favorito su Pio Esposito: Berardi squalificato",
+   "s": "Bottadiculo",
+   "d": "2027-01-01T20:23+00:00",
    "f": [
     [
      "懂球帝",
@@ -7385,9 +7385,13 @@
     [
      "懂球帝",
      "Sassuolo, D’Aversa cambia un solo uomo contro l’Inter: Volpato al posto dello squalificato Berardi"
+    ],
+    [
+     "Bottadiculo",
+     "Inter-Sassuolo, Thuram favorito su Pio Esposito: Berardi squalificato"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "britschgi|parma": {
@@ -7672,9 +7676,9 @@
   },
   "diallo|parma": {
    "k": "out",
-   "t": "Endrick ko, come cambia il mercato del Milan. Prende quota Diallo, e in difesa...",
-   "s": "TUTTOmercatoWEB",
-   "d": "2027-01-01T09:07+00:00",
+   "t": "TMW - Endrick ko, cambia il mercato del Milan: prende quota Diallo",
+   "s": "Napoli Magazine",
+   "d": "2027-01-01T07:00+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -7697,38 +7701,26 @@
    "k0": "out"
   },
   "dimarco|inter": {
-   "k": "out",
-   "t": "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo",
-   "s": "Calciomercato",
-   "d": "2027-01-01T16:51+00:00",
+   "k": "dub",
+   "t": "Inter: Carlos Augusto in gruppo, lavoro a parte solo per Dimarco",
+   "s": "Sportmediaset",
+   "d": "2027-01-01T18:55+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Assenti in Serie A: Kean, Dimarco e De Bruyne out nella 17ª giornata"
+     "AllFootball",
+     "Serie A, 17a giornata: Dimarco in dubbio, Berardi squalificato"
     ],
     [
-     "Fantamagazine",
-     "Inter-Sassuolo, Dimarco verso il forfait: le ultime sulla formazione nerazzurra"
+     "Napoli Magazine",
+     "INTER - Carlos Augusto in gruppo, lavoro a parte per Dimarco"
     ],
     [
-     "懂球帝",
-     "Inter, Calhanoglu torna titolare contro il Sassuolo: out Dimarco, ballottaggio Bisseck-Pavard"
-    ],
-    [
-     "Calciomercato",
-     "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
-    ],
-    [
-     "懂球帝",
-     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
-    ],
-    [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+     "Sportmediaset",
+     "Inter: Carlos Augusto in gruppo, lavoro a parte solo per Dimarco"
     ]
    ],
-   "nf": 5,
-   "k0": "out"
+   "nf": 2,
+   "k0": "dub"
   },
   "dovbyk|bologna": {
    "k": "dub",
@@ -7851,10 +7843,6 @@
    "d": "2027-01-01T18:13+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Milan, infortunio di Gila: Amorim lo perde a lungo e rilancia lo scudetto"
-    ],
-    [
      "Sportmediaset",
      "Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\""
     ],
@@ -7873,9 +7861,13 @@
     [
      "懂球帝",
      "Comuzzo nel mirino del Milan dopo l'infortunio di Gila: il Toro ha il riscatto a 19 milioni"
+    ],
+    [
+     "Mediaset Infinity",
+     "SportMediaset: Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\" Video"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -8301,6 +8293,21 @@
    "k0": "out",
    "dc": 1
   },
+  "monterisi|frosinone": {
+   "k": "dub",
+   "t": "Roma-Frosinone | Hermoso, Mancini, Wesley, stop Monterisi e Oyono: titolari e novità",
+   "s": "FantaMaster",
+   "d": "2027-01-01T20:21+00:00",
+   "f": [
+    [
+     "FantaMaster",
+     "Roma-Frosinone | Hermoso, Mancini, Wesley, stop Monterisi e Oyono: titolari e novità"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "n zola|cagliari": {
    "k": "dub",
    "t": "Cagliari, i convocati di Pisacane per il Genoa: torna Mendy, out Mina e Nzola",
@@ -8367,38 +8374,22 @@
    "k0": "ok"
   },
   "oyono|frosinone": {
-   "k": "dub",
-   "t": "Frosinone Oyono si ferma per infortunio",
-   "s": "Zazoom Social News",
-   "d": "2027-01-01T12:28+00:00",
+   "k": "out",
+   "t": "Roma-Frosinone | Hermoso, Mancini, Wesley, stop Monterisi e Oyono: titolari e novità",
+   "s": "FantaMaster",
+   "d": "2027-01-01T20:21+00:00",
    "f": [
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
-    ],
-    [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
-    ],
-    [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
-    ],
-    [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Voce Giallorossa",
+     "Frosinone, Oyono salta la Roma per un infortunio alla caviglia destra"
     ],
     [
      "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Roma-Frosinone | Hermoso, Mancini, Wesley, stop Monterisi e Oyono: titolari e novità"
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 2,
+   "k0": "out"
   },
   "parisi|fiorentina": {
    "k": "out",
@@ -8502,7 +8493,7 @@
    "k": "out",
    "t": "Lazio, Provstgaard e Zaccagni a rischio squalifica: la gestione tra Fiorentina e Inter • Lazio, Ultime Notizie",
    "s": "FantaMaster",
-   "d": "2027-01-01T14:00+00:00",
+   "d": "2027-01-01T19:59+00:00",
    "f": [
     [
      "懂球帝",
@@ -8527,18 +8518,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "DirettaFanta",
-     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ],
@@ -8549,6 +8528,18 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
    "nf": 5,
@@ -8861,7 +8852,7 @@
    "k": "out",
    "t": "Lazio, Provstgaard e Zaccagni a rischio squalifica: la gestione tra Fiorentina e Inter • Lazio, Ultime Notizie",
    "s": "FantaMaster",
-   "d": "2027-01-01T14:00+00:00",
+   "d": "2027-01-01T19:59+00:00",
    "f": [
     [
      "Solo la Lazio",
