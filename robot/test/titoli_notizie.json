@@ -985,5 +985,75 @@
   "giocatore": "messias|genoa",
   "titolo": "Messias rischia un lungo stop",
   "atteso": "out"
+ },
+ {
+  "giocatore": "bremer|juventus",
+  "titolo": "Bremer, rottura del crociato: la Juve cerca un difensore sul mercato",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "bremer|juventus",
+  "titolo": "Bremer, obiettivo rientro: ancora out",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "gabbia|milan",
+  "titolo": "Milan, Gabbia: l'agente conferma lo stop",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "lobotka|napoli",
+  "titolo": "Napoli, Conte recupera Lobotka per la Juve",
+  "atteso": "ok"
+ },
+ {
+  "giocatore": "lobotka|napoli",
+  "titolo": "Napoli, Conte perde Lobotka per la Juve",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "pulisic|milan",
+  "titolo": "Milan, Pulisic Resta In Dubbio",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "barella|inter",
+  "titolo": "Inter, in Supercoppa out Barella",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "dybala|roma",
+  "titolo": "Dybala, ricaduta dopo l'infortunio",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "bremer|juventus",
+  "titolo": "Juve, il lungo stop di Bremer: ecco quando torna",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Giudice sportivo, i diffidati: Zaccagni rischia la squalifica",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni, gesto di stizza e giallo: diffidato, rischia la squalifica",
+  "atteso": null
+ },
+ {
+  "giocatore": "pulisic|milan",
+  "titolo": "Milan perde contro la Lazio, Pulisic delude",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Lazio perde in casa, Zaccagni non basta",
+  "atteso": null
+ },
+ {
+  "giocatore": "diallo|parma",
+  "titolo": "Endrick out 3-5 mesi, il Milan valuta Amad Diallo (45 milioni) e Massire Sylla",
+  "atteso": null
  }
 ]
