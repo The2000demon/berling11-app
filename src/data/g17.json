@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T16:24:13+01:00",
+ "aggiornato": "2027-01-01T16:38:29+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -8083,14 +8083,10 @@
   },
   "oyono|frosinone": {
    "k": "dub",
-   "t": "Frosinone Oyono si ferma per infortunio",
-   "s": "Zazoom Social News",
-   "d": "2027-01-01T12:28+00:00",
+   "t": "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali",
+   "s": "Napoli Magazine",
+   "d": "2026-12-31T18:00+00:00",
    "f": [
-    [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
-    ],
     [
      "Ciociaria Oggi",
      "Infortunio Oyono: problemi alla caviglia per l'esterno"
@@ -8110,6 +8106,10 @@
     [
      "Zazoom Social News",
      "Frosinone Oyono si ferma per infortunio"
+    ],
+    [
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ]
    ],
    "nf": 5,
@@ -8183,18 +8183,6 @@
    "d": "2026-12-31T16:59+00:00",
    "f": [
     [
-     "Firenze Viola",
-     "Guess who's back: Pongracic di nuovo disponibile. Dalla Lazio Vanoli ha un'altra carta da giocarsi"
-    ],
-    [
-     "ControCalcio.com",
-     "Fiorentina-Lazio, Viola senza Oulai: Fagioli verso la maglia, Pongracic torna"
-    ],
-    [
-     "Zazoom Social News",
-     "Fiorentina Pongracic recuperato per la Lazio | i dubbi su Gonçalves e João Mário"
-    ],
-    [
      "Zazoom Social News",
      "Fiorentina Vanoli non molla | Pongracic recuperato ne usciremo"
     ],
@@ -8205,9 +8193,21 @@
     [
      "Napoli Magazine",
      "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
+    ],
+    [
+     "Lazio News 24",
+     "Conferenza stampa Vanoli: «Lazio? Una grandissima sorpresa, il merito va a Gattuso! Nel calcio tutto"
+    ],
+    [
+     "Calciomercato",
+     "Fiorentina-Lazio, Vanoli: \"Pongracic recuperato, Goncalves e Joao Mario in dubbio\""
+    ],
+    [
+     "Bottadiculo",
+     "Fiorentina, Pongracic recuperato per la Lazio: dubbi su Joao Mario e Pedro"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "ok"
   },
   "provstgaard|lazio": {
@@ -8235,10 +8235,6 @@
    "d": "2027-01-01T14:02+00:00",
    "f": [
     [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
      "Pazzi di Fanta",
      "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
     ],
@@ -8257,9 +8253,13 @@
     [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
+    ],
+    [
+     "Milan News",
+     "Rabiot non ce la fa per Monza: convocato Estupinan"
     ]
    ],
-   "nf": 4,
+   "nf": 3,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
