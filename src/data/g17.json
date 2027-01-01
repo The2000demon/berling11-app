@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T16:52:49+01:00",
+ "aggiornato": "2027-01-01T17:06:44+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7493,9 +7493,9 @@
   },
   "diallo|parma": {
    "k": "out",
-   "t": "Endrick ko, il Milan valuta Diallo e Tresoldi per l'attacco",
-   "s": "Notizie.it",
-   "d": "2027-01-01T09:48+00:00",
+   "t": "TMW - Endrick ko, cambia il mercato del Milan: prende quota Diallo",
+   "s": "Napoli Magazine",
+   "d": "2027-01-01T10:42+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -7508,9 +7508,13 @@
     [
      "Notizie.it",
      "Endrick ko, il Milan valuta Diallo e Tresoldi per l'attacco"
+    ],
+    [
+     "Napoli Magazine",
+     "TMW - Endrick ko, cambia il mercato del Milan: prende quota Diallo"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "dimarco|inter": {
@@ -7970,17 +7974,17 @@
   },
   "mendy|cagliari": {
    "k": "dub",
-   "t": "Cagliari-Genoa, Sportmediaset: 4-4-2 con Maldini-Mendy, Mendy torna dopo due giornate di squalifica",
-   "s": "懂球帝",
-   "d": "2027-01-01T07:03+00:00",
+   "t": "Cagliari, emergenza in attacco e in difesa contro il Genoa: Pisacane senza Mina e due punte, torna a disposizione Mendy",
+   "s": "Sardiniapost.it",
+   "d": "2026-12-31T22:57+00:00",
    "f": [
     [
-     "懂球帝",
-     "Cagliari-Genoa, Sportmediaset: 4-4-2 con Maldini-Mendy, Mendy torna dopo due giornate di squalifica"
+     "Sardiniapost.it",
+     "Cagliari, emergenza in attacco e in difesa contro il Genoa: Pisacane senza Mina e due punte, torna a"
     ]
    ],
    "nf": 1,
-   "k0": "out",
+   "k0": "ok",
    "dc": 1
   },
   "messias|genoa": {
@@ -8093,28 +8097,28 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
      "FantaMaster",
      "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+    ],
+    [
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ]
    ],
    "nf": 5,
@@ -8147,9 +8151,13 @@
     [
      "Bottadiculo",
      "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati"
+    ],
+    [
+     "Cuore Toro",
+     "Torino-Venezia probabili formazioni: Yeboah e Kike Perez recuperati, Zapata in dubbio"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "ok"
   },
   "pierini|sassuolo": {
@@ -8188,18 +8196,6 @@
    "d": "2026-12-31T16:59+00:00",
    "f": [
     [
-     "Lazio News 24",
-     "Conferenza stampa Vanoli: «Lazio? Una grandissima sorpresa, il merito va a Gattuso! Nel calcio tutto"
-    ],
-    [
-     "Calciomercato",
-     "Fiorentina-Lazio, Vanoli: \"Pongracic recuperato, Goncalves e Joao Mario in dubbio\""
-    ],
-    [
-     "Bottadiculo",
-     "Fiorentina, Pongracic recuperato per la Lazio: dubbi su Joao Mario e Pedro"
-    ],
-    [
      "Firenze Viola",
      "Guess who's back: Pongracic di nuovo disponibile. Dalla Lazio Vanoli ha un'altra carta da giocarsi"
     ],
@@ -8210,6 +8206,18 @@
     [
      "Zazoom Social News",
      "Fiorentina Pongracic recuperato per la Lazio | i dubbi su Gonçalves e João Mário"
+    ],
+    [
+     "Zazoom Social News",
+     "Fiorentina Vanoli non molla | Pongracic recuperato ne usciremo"
+    ],
+    [
+     "SOS Fanta",
+     "Vanoli: \"Problemi per Pedro Goncalves e Joao Mario, come stanno! Pongracic recuperato e cosa chiedo "
+    ],
+    [
+     "Napoli Magazine",
+     "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
     ]
    ],
    "nf": 5,
@@ -8244,10 +8252,6 @@
    "d": "2027-01-01T14:02+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
-    ],
-    [
      "Pianeta Milan",
      "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
     ],
@@ -8266,9 +8270,13 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
     ]
    ],
-   "nf": 3,
+   "nf": 5,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8536,9 +8544,13 @@
     [
      "Bottadiculo",
      "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati"
+    ],
+    [
+     "Cuore Toro",
+     "Torino-Venezia probabili formazioni: Yeboah e Kike Perez recuperati, Zapata in dubbio"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "ok"
   },
   "zaccagni|lazio": {
@@ -8566,10 +8578,6 @@
    "d": "2027-01-01T08:34+00:00",
    "f": [
     [
-     "Lottomatica.Sport",
-     "Fantacalcio Torino, Zapata ancora a parte: le scelte di Abate in vista del Venezia"
-    ],
-    [
      "Torino Top News",
      "Torino, Zapata ancora a parte e in dubbio per il Venezia: le alternative offensive di Abate"
     ],
@@ -8588,9 +8596,13 @@
     [
      "365Scores",
      "Torino-Venezia, Abate senza tre titolari: Zapata in dubbio"
+    ],
+    [
+     "Cuore Toro",
+     "Torino-Venezia probabili formazioni: Yeboah e Kike Perez recuperati, Zapata in dubbio"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   }
  },
