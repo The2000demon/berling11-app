@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T18:02:00+01:00",
+ "aggiornato": "2027-01-01T18:15:49+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7153,9 +7153,13 @@
     [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
+    ],
+    [
+     "懂球帝",
+     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "ok"
   },
   "berardi|sassuolo": {
@@ -7356,6 +7360,24 @@
    "nf": 5,
    "k0": "dub"
   },
+  "comuzzo|torino": {
+   "k": "ok",
+   "t": "Torino-Venezia, Comuzzo torna titolare e Bragança dal 1'",
+   "s": "Fantamagazine",
+   "d": "2027-01-01T12:05+00:00",
+   "f": [
+    [
+     "懂球帝",
+     "Torino-Venezia, Comuzzo rientra e Bella-Kotchap sostituisce lo squalificato Juan Jesus"
+    ],
+    [
+     "Fantamagazine",
+     "Torino-Venezia, Comuzzo torna titolare e Bragança dal 1'"
+    ]
+   ],
+   "nf": 2,
+   "k0": "ok"
+  },
   "cristante|roma": {
    "k": "dub",
    "t": "Cristante out, obiettivo rientro col Napoli. Tre giorni di riposo, martedì la ripresa",
@@ -7516,6 +7538,10 @@
     [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
+    ],
+    [
+     "懂球帝",
+     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
     ]
    ],
    "nf": 5,
@@ -7523,18 +7549,25 @@
   },
   "dovbyk|bologna": {
    "k": "dub",
-   "t": "Bologna, Dovbyk indisponibile e Alhassane in dubbio verso la Juventus",
-   "s": "Fantapazz News",
-   "d": "2027-01-01T11:56+00:00",
+   "t": "Bologna Juventus Dovbyk differenziato: primo allenamento 2027",
+   "s": "Vu Nere Bologna",
+   "d": "2027-01-01T17:09+00:00",
    "f": [
     [
-     "Fantapazz News",
-     "Bologna, Dovbyk indisponibile e Alhassane in dubbio verso la Juventus"
+     "Bottadiculo",
+     "Bologna, Ferguson e Dovbyk in dubbio per la Juventus: differenziato per Alhassane"
+    ],
+    [
+     "Tutto Juve",
+     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
+    ],
+    [
+     "Vu Nere Bologna",
+     "Bologna Juventus Dovbyk differenziato: primo allenamento 2027"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 3,
+   "k0": "dub"
   },
   "fagioli|fiorentina": {
    "k": "ok",
@@ -7654,9 +7687,9 @@
   },
   "hermoso|roma": {
    "k": "out",
-   "t": "Hermoso, nuovo stop per l’ileopsoas: il 2027 della Roma inizia senza di lui",
-   "s": "Siamo la Roma",
-   "d": "2026-12-31T06:33+00:00",
+   "t": "Probabile Roma: Mancini fuori, Hermoso ko, Wesley rientra",
+   "s": "Fantapazz News",
+   "d": "2027-01-01T12:28+00:00",
    "f": [
     [
      "Fantamagazine",
@@ -7740,9 +7773,9 @@
   },
   "jesus|venezia": {
    "k": "out",
-   "t": "Venezia in emergenza difensiva a Torino: squalificato Juan Jesus",
-   "s": "Blasting News",
-   "d": "2026-12-31T15:06+00:00",
+   "t": "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati",
+   "s": "Bottadiculo",
+   "d": "2026-12-31T16:28+00:00",
    "f": [
     [
      "Bottadiculo",
@@ -7897,9 +7930,9 @@
   },
   "mandragora|torino": {
    "k": "out",
-   "t": "Torino-Venezia, Mandragora e Ismajli out: Abate cerca continuità dopo il 1-0 al Cagliari",
+   "t": "Torino-Venezia, Mandragora salta la sfida per la lesione ai flessori: Bragança in regia",
    "s": "懂球帝",
-   "d": "2026-12-31T13:06+00:00",
+   "d": "2027-01-01T13:20+00:00",
    "f": [
     [
      "Fantapazz News",
@@ -8053,35 +8086,49 @@
    "nf": 2,
    "k0": "dub"
   },
-  "oyono|frosinone": {
-   "k": "dub",
-   "t": "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali",
-   "s": "Napoli Magazine",
-   "d": "2026-12-31T15:11+00:00",
+  "ostigard|genoa": {
+   "k": "ok",
+   "t": "Østigård torna titolare nel Genoa contro il Cagliari",
+   "s": "Genoa Oggi",
+   "d": "2026-12-31T10:03+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
-    ],
-    [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
-    ],
+     "Genoa Oggi",
+     "Østigård torna titolare nel Genoa contro il Cagliari"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
+  },
+  "oyono|frosinone": {
+   "k": "dub",
+   "t": "Frosinone Oyono si ferma per infortunio",
+   "s": "Zazoom Social News",
+   "d": "2027-01-01T12:28+00:00",
+   "f": [
     [
      "Napoli Magazine",
      "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ]
    ],
    "nf": 5,
@@ -8104,6 +8151,24 @@
    ],
    "nf": 2,
    "k0": "out"
+  },
+  "perez|venezia": {
+   "k": "ok",
+   "t": "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati",
+   "s": "Bottadiculo",
+   "d": "2026-12-31T16:28+00:00",
+   "f": [
+    [
+     "Cuore Toro",
+     "Torino-Venezia probabili formazioni: Yeboah e Kike Perez recuperati, Zapata in dubbio"
+    ],
+    [
+     "Bottadiculo",
+     "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati"
+    ]
+   ],
+   "nf": 2,
+   "k0": "ok"
   },
   "pierini|sassuolo": {
    "k": "dub",
@@ -8140,10 +8205,6 @@
    "d": "2026-12-31T16:59+00:00",
    "f": [
     [
-     "Firenze Viola",
-     "Guess who's back: Pongracic di nuovo disponibile. Dalla Lazio Vanoli ha un'altra carta da giocarsi"
-    ],
-    [
      "ControCalcio.com",
      "Fiorentina-Lazio, Viola senza Oulai: Fagioli verso la maglia, Pongracic torna"
     ],
@@ -8162,6 +8223,10 @@
     [
      "Napoli Magazine",
      "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
+    ],
+    [
+     "Bottadiculo",
+     "Fiorentina, Pongracic recuperato per la Lazio: dubbi su Joao Mario e Pedro"
     ]
    ],
    "nf": 5,
@@ -8191,22 +8256,10 @@
   },
   "rabiot|milan": {
    "k": "out",
-   "t": "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan",
-   "s": "Tu Futbolero",
-   "d": "2027-01-01T14:02+00:00",
+   "t": "Serie A, le probabili formazioni Monza-Milan: out Rabiot",
+   "s": "Howl.Link",
+   "d": "2027-01-01T16:30+00:00",
    "f": [
-    [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
-     "Fantapazz News",
-     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
-    ],
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
     [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
@@ -8218,6 +8271,18 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
    "nf": 5,
@@ -8460,6 +8525,42 @@
    ],
    "nf": 5,
    "k0": "out"
+  },
+  "wesley|roma": {
+   "k": "ok",
+   "t": "Probabile Roma: Mancini fuori, Hermoso ko, Wesley rientra",
+   "s": "Fantapazz News",
+   "d": "2027-01-01T12:28+00:00",
+   "f": [
+    [
+     "Romanews 24",
+     "Roma, buone notizie: Wesley recupera per il Frosinone"
+    ],
+    [
+     "Fantapazz News",
+     "Probabile Roma: Mancini fuori, Hermoso ko, Wesley rientra"
+    ]
+   ],
+   "nf": 2,
+   "k0": "ok"
+  },
+  "yeboah|venezia": {
+   "k": "ok",
+   "t": "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati",
+   "s": "Bottadiculo",
+   "d": "2026-12-31T16:28+00:00",
+   "f": [
+    [
+     "Cuore Toro",
+     "Torino-Venezia probabili formazioni: Yeboah e Kike Perez recuperati, Zapata in dubbio"
+    ],
+    [
+     "Bottadiculo",
+     "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati"
+    ]
+   ],
+   "nf": 2,
+   "k0": "ok"
   },
   "zaccagni|lazio": {
    "k": "out",
