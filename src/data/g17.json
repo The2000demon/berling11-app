@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T17:06:44+01:00",
+ "aggiornato": "2027-01-01T17:20:38+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7137,38 +7137,18 @@
    "k0": "dub"
   },
   "augusto|inter": {
-   "k": "dub",
-   "t": "Inter-Sassuolo, Chivu senza Dimarco: Carlos Augusto in dubbio",
-   "s": "365Scores",
-   "d": "2026-12-31T20:31+00:00",
+   "k": "ok",
+   "t": "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco...",
+   "s": "SOS Fanta",
+   "d": "2027-01-01T16:15+00:00",
    "f": [
     [
-     "agenzia giornalistica opinione",
-     "TRIBUNA.COM * SERIE A: «CARLOS AUGUSTO E DIMARCO A PARTE: LE ULTIME VERSO INTER-SASSUOLO E IL GIORNO"
-    ],
-    [
-     "Football Addict",
-     "Infortunio Carlos Augusto, novità verso Inter-Sassuolo. Per Dimarco…"
-    ],
-    [
-     "FantaMaster",
-     "Infortunio Carlos Augusto, novità verso Inter-Sassuolo. Per Dimarco…"
-    ],
-    [
-     "365Scores",
-     "Inter-Sassuolo, Chivu senza Dimarco: Carlos Augusto in dubbio"
-    ],
-    [
-     "Tribuna.com",
-     "Carlos Augusto e Dimarco a parte: le ultime verso Inter-Sassuolo e il giorno di riposo ma non per tu"
-    ],
-    [
-     "Napoli Magazine",
-     "INTER - Seduta mattutina, a parte per Carlos Augusto e Dimarco, il brasiliano vede il Sassuolo"
+     "SOS Fanta",
+     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
     ]
    ],
-   "nf": 5,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "ok"
   },
   "berardi|sassuolo": {
    "k": "out",
@@ -7437,9 +7417,9 @@
   },
   "de bruyne|napoli": {
    "k": "out",
-   "t": "Assenti in Serie A: Kean, Dimarco e De Bruyne out nella 17ª giornata",
-   "s": "Tu Futbolero",
-   "d": "2026-12-31T15:55+00:00",
+   "t": "Napoli, primo allenamento del 2027: Rrahmani e De Bruyne ancora out, Lucca al Genoa",
+   "s": "懂球帝",
+   "d": "2027-01-01T15:34+00:00",
    "f": [
     [
      "MondoNapoli",
@@ -7452,9 +7432,13 @@
     [
      "Tu Futbolero",
      "Assenti in Serie A: Kean, Dimarco e De Bruyne out nella 17ª giornata"
+    ],
+    [
+     "懂球帝",
+     "Napoli, primo allenamento del 2027: Rrahmani e De Bruyne ancora out, Lucca al Genoa"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "out"
   },
   "di lorenzo|napoli": {
@@ -7973,10 +7957,10 @@
    "dc": 1
   },
   "mendy|cagliari": {
-   "k": "dub",
+   "k": "ok",
    "t": "Cagliari, emergenza in attacco e in difesa contro il Genoa: Pisacane senza Mina e due punte, torna a disposizione Mendy",
    "s": "Sardiniapost.it",
-   "d": "2026-12-31T22:57+00:00",
+   "d": "2026-12-31T15:09+00:00",
    "f": [
     [
      "Sardiniapost.it",
@@ -7984,8 +7968,7 @@
     ]
    ],
    "nf": 1,
-   "k0": "ok",
-   "dc": 1
+   "k0": "ok"
   },
   "messias|genoa": {
    "k": "out",
@@ -8097,31 +8080,31 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
-    ],
-    [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
-    ],
-    [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
-    ],
-    [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
-    ],
-    [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
-    ],
-    [
      "Zazoom Social News",
      "Frosinone Oyono si ferma per infortunio"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+    ],
+    [
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+    ],
+    [
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8196,14 +8179,6 @@
    "d": "2026-12-31T16:59+00:00",
    "f": [
     [
-     "Firenze Viola",
-     "Guess who's back: Pongracic di nuovo disponibile. Dalla Lazio Vanoli ha un'altra carta da giocarsi"
-    ],
-    [
-     "ControCalcio.com",
-     "Fiorentina-Lazio, Viola senza Oulai: Fagioli verso la maglia, Pongracic torna"
-    ],
-    [
      "Zazoom Social News",
      "Fiorentina Pongracic recuperato per la Lazio | i dubbi su Gonçalves e João Mário"
     ],
@@ -8218,9 +8193,17 @@
     [
      "Napoli Magazine",
      "FIORENTINA - Vanoli: \"Partita importante e difficile contro la Lazio, Pongracic? Recuperato\""
+    ],
+    [
+     "Calciomercato",
+     "Fiorentina-Lazio, Vanoli: \"Pongracic recuperato, Goncalves e Joao Mario in dubbio\""
+    ],
+    [
+     "Bottadiculo",
+     "Fiorentina, Pongracic recuperato per la Lazio: dubbi su Joao Mario e Pedro"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "ok"
   },
   "provstgaard|lazio": {
@@ -8252,10 +8235,6 @@
    "d": "2027-01-01T14:02+00:00",
    "f": [
     [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
      "Zazoom Social News",
      "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
     ],
@@ -8274,6 +8253,10 @@
     [
      "Pazzi di Fanta",
      "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
     ]
    ],
    "nf": 5,
@@ -8337,6 +8320,36 @@
    ],
    "nf": 3,
    "k0": "dub"
+  },
+  "rrahmani|napoli": {
+   "k": "dub",
+   "t": "Napoli, primo allenamento del 2027: Rrahmani e De Bruyne ancora out, Lucca al Genoa",
+   "s": "懂球帝",
+   "d": "2027-01-01T15:34+00:00",
+   "f": [
+    [
+     "懂球帝",
+     "Napoli, primo allenamento del 2027: Rrahmani e De Bruyne ancora out, Lucca al Genoa"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
+  "scamacca|atalanta": {
+   "k": "dub",
+   "t": "Endrick out 4 mesi, gli agenti di Gianluca Scamacca riaprono il canale con il Milan: i dettagli",
+   "s": "Pianeta Milan",
+   "d": "2027-01-01T13:56+00:00",
+   "f": [
+    [
+     "Pianeta Milan",
+     "Endrick out 4 mesi, gli agenti di Gianluca Scamacca riaprono il canale con il Milan: i dettagli"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "stones|inter": {
    "k": "dub",
