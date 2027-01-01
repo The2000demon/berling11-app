@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T23:40:15+01:00",
+ "aggiornato": "2027-01-01T23:54:02+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7914,21 +7914,32 @@
   },
   "dovbyk|bologna": {
    "k": "dub",
-   "t": "Bologna Juventus Dovbyk differenziato: primo allenamento 2027",
+   "t": "Bologna-Juventus, primo allenamento del 2027: Dovbyk torna in campo ma lavora a parte",
    "s": "Vu Nere Bologna",
    "d": "2027-01-01T17:09+00:00",
    "f": [
     [
-     "Bottadiculo",
-     "Bologna, Ferguson e Dovbyk in dubbio per la Juventus: differenziato per Alhassane"
-    ],
-    [
      "Vu Nere Bologna",
-     "Bologna Juventus Dovbyk differenziato: primo allenamento 2027"
+     "Bologna-Juventus, primo allenamento del 2027: Dovbyk torna in campo ma lavora a parte"
     ]
    ],
-   "nf": 2,
-   "k0": "dub"
+   "nf": 1,
+   "k0": "ok",
+   "dc": 1
+  },
+  "estupinan|milan": {
+   "k": "ok",
+   "t": "Milan, Rabiot non convocato per il Monza: Estupinan recupera",
+   "s": "DirettaFanta",
+   "d": "2027-01-01T13:32+00:00",
+   "f": [
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
   },
   "fagioli|fiorentina": {
    "k": "ok",
@@ -8569,31 +8580,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8701,18 +8712,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
-    ],
-    [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ],
@@ -8723,9 +8722,21 @@
     [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
+    ],
+    [
+     "Milan News",
+     "Rabiot non ce la fa per Monza: convocato Estupinan"
+    ],
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ]
    ],
-   "nf": 4,
+   "nf": 6,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
