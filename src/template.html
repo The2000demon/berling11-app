@@ -107,7 +107,7 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .swapbar.on{background:var(--acc);color:#13261c;border-color:var(--acc)}.swapbar.warn{border-color:var(--bad)}
 .swapbar button,.act{font:700 16px "Barlow Condensed","Arial Narrow",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--head);color:var(--chalk);cursor:pointer;flex:none}
 .act{margin-top:6px;background:var(--acc);color:#13261c;font-size:18px}
-.card.sel,.li.sel{outline:3px solid var(--acc);outline-offset:2px}
+.card.sel,.li.sel{outline:3px solid var(--acc);outline-offset:2px}.card:disabled,.li:disabled{opacity:.3;cursor:default;pointer-events:none}#swapbar{scroll-margin-top:70px}.swapbar.on{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:19;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .tag.gol{background:#7ad7ff}
 .mv{margin-left:3px;font-size:11px}.mv.up{color:var(--ok)}.mv.dn{color:var(--bad)}
 .noimg{display:inline-grid;place-items:center;background:var(--line);color:var(--mut);font:700 16px "Barlow Condensed","Arial Narrow",system-ui,sans-serif}
@@ -586,7 +586,12 @@ const face=(p,cls)=>IMG[p.id]?`<img class="${cls}" src="${IMG[p.id]}" alt="">`:`
 const pcol=x=>x>=80?'var(--ok)':x>=55?'var(--acc)':x>=35?'var(--warn)':'var(--bad)';
 function tags(p){let t='';if(p.rig===1)t+='<span class="tag rig">RIG</span>';if(!STBASE&&p.pg>=.3)t+=`<span class="tag gol">GOL ${pc(p.pg)}</span>`;if(!STBASE&&(p.r==='P'?p.pb>=.35:p.pb>=.4))t+=`<span class="tag bon">${p.r==='P'?'IMBATT.':'BONUS'} ${pc(p.pb)}</span>`;if(p.stato==='dub')t+='<span class="tag dub">DUBBIO</span>';else if(risk(p))t+='<span class="tag dub">A RISCHIO</span>';if(!STBASE&&p.stato==='bal')t+='<span class="tag">BALLOTT.</span>';if(!STBASE&&p.stato==='pan')t+='<span class="tag">PANCH.</span>';if(unav(p))t+=`<span class="tag out">${unavWhy(p)==='squalificato'?'SQUALIF.':unavWhy(p)==='infortunato'?'INFORT.':'OUT'}</span>`;return t}
 function card(p){const L=live[p.id];const top=L&&L.fv!=null?`<div class="xv">${fmt(L.fv)}</div>`:`<div class="xv">${fmt(p.v)}</div>`;
-  return `<button class="card${sel===p.id?' sel':''}" data-id="${esc(p.id)}" aria-label="${esc(p.nome)}"><div class="ph"><span class="pct" style="background:${pcol(unav(p)?0:p.p)}">${unav(p)?'—':pp(p)}</span>${face(p,'c')}</div><div class="nm" title="${esc(p.nome)}">${esc(surnameOf(p.nome))}</div><div class="mt">vs ${crest(p.opp)} ${esc(CODE[p.opp])}</div><div class="mt">${esc(day(p.m.ko))}</div>${top}<div class="tags">${tags(p)}</div></button>`}
+  return `<button class="card${sel===p.id?' sel':''}" data-id="${esc(p.id)}" aria-label="${esc(p.nome)}"${swOk(p)?'':' disabled'}><div class="ph"><span class="pct" style="background:${pcol(unav(p)?0:p.p)}">${unav(p)?'—':pp(p)}</span>${face(p,'c')}</div><div class="nm" title="${esc(p.nome)}">${esc(surnameOf(p.nome))}</div><div class="mt">vs ${crest(p.opp)} ${esc(CODE[p.opp])}</div><div class="mt">${esc(day(p.m.ko))}</div>${top}<div class="tags">${tags(p)}</div></button>`}
+/* Scambia: un titolare si scambia solo con la panchina dello stesso ruolo; un panchinaro con i titolari (o gli altri panchinari) dello stesso ruolo */
+const swSel=()=>sel&&byId[sel]&&(cur.st.includes(byId[sel])?'st':cur.bn.includes(byId[sel])?'bn':null);
+const swOk=p=>{const k=swSel();if(!k||p.id===sel)return true;const a=byId[sel];return p.r===a.r&&(k==='bn'||cur.bn.includes(p))};
+/* su telefono Campo e Panchina sono due sotto-schede: Scambia porta direttamente dove si sceglie l'altro giocatore, Annulla riporta indietro */
+let swFrom=null;function segGo(n){if(!n)return;try{localStorage.setItem('b11seg_formazione',n)}catch(e){}}
 const roleKey=st=>{const c={P:0,D:0,C:0,A:0};st.forEach(p=>c[p.r]++);return c.P===1?`${c.D}-${c.C}-${c.A}`:null};
 function swap(a,b){if(a===b){sel=null;msg='';draw();return}
   const st=cur.st.slice(),bn=cur.bn.slice();const ia=st.indexOf(byId[a]),ib=st.indexOf(byId[b]),ja=bn.indexOf(byId[a]),jb=bn.indexOf(byId[b]);
@@ -594,7 +599,7 @@ function swap(a,b){if(a===b){sel=null;msg='';draw();return}
   if(ja>=0&&jb>=0){bn[ja]=byId[b];bn[jb]=byId[a]}
   else{const i=ia>=0?ia:ib,j=ia>=0?jb:ja;if(i<0||j<0){msg='Questo giocatore non è convocabile.';sel=null;draw();return}const out=st[i];st[i]=bn[j];bn[j]=out;
     const k=roleKey(st);if(!k||!MODS[k]){msg=`Il modulo ${k||'con 2 portieri'} non è ammesso nel Classic.`;sel=null;draw();return}}
-  const f={mod:roleKey(st),st,bn,custom:true};f.r=sim(f);cur=f;sel=null;msg='';draw()}
+  const f={mod:roleKey(st),st,bn,custom:true};f.r=sim(f);cur=f;sel=null;msg='';swFrom=null;if(!(ja>=0&&jb>=0))segGo('Campo');draw();if(!(ja>=0&&jb>=0))window.scrollTo({top:0,behavior:'smooth'})}
 const fLocked=()=>started();
 function draw(){
   if(fLocked()){cur=sv;sel=null}
@@ -613,9 +618,12 @@ function draw(){
   const sb=document.getElementById('swapbar');
   sb.innerHTML=sel?`<span>Scambia <b>${esc(byId[sel].nome)}</b> con…</span><button data-cancel="1">Annulla</button>`:msg?`<span>${esc(msg)}</span><button data-cancel="1">Ok</button>`:'';sb.hidden=!sel&&!msg;
   sb.className='swapbar'+(sel?' on':msg?' warn':'');
+  {const K=swSel(),bb=document.getElementById('bench').parentNode,pt=document.getElementById('pitch');if(K==='st'){if(sb.parentNode!==bb)bb.prepend(sb)}else if(sb.nextElementSibling!==pt)pt.before(sb);
+   document.getElementById('out').parentNode.hidden=!!K}
   document.getElementById('pitch').innerHTML=['A','C','D','P'].map(r=>`<div class="row">${cur.st.filter(p=>p.r===r).map(card).join('')}</div>`).join('');
-  const li=p=>`<button class="li${sel===p.id?' sel':''}" data-id="${esc(p.id)}"><span class="rl r${p.r}">${p.r}</span>${face(p,'f')}<span class="g">${esc(p.nome)}<small>${p.home?HOMEI:'✈'} ${esc(CODE[p.opp])} · ${esc(day(p.m.ko))} · ${unav(p)?statoTag(p):pp(p)}</small></span><span class="v">${fmt(p.ev)}</span></button>`;
-  document.getElementById('bench').innerHTML=cur.bn.map(li).join('');
+  const li=p=>`<button class="li${sel===p.id?' sel':''}" data-id="${esc(p.id)}"${swOk(p)?'':' disabled'}><span class="rl r${p.r}">${p.r}</span>${face(p,'f')}<span class="g">${esc(p.nome)}<small>${p.home?HOMEI:'✈'} ${esc(CODE[p.opp])} · ${esc(day(p.m.ko))} · ${unav(p)?statoTag(p):pp(p)}</small></span><span class="v">${fmt(p.ev)}</span></button>`;
+  {const K=swSel(),R=K&&byId[sel].r,L=K==='st'?cur.bn.filter(p=>p.r===R):cur.bn;
+   document.getElementById('bench').innerHTML=L.map(li).join('')||`<p class="note">Nessun ${({P:'portiere',D:'difensore',C:'centrocampista',A:'attaccante'})[R]} in panchina.</p>`}
   document.getElementById('out').innerHTML=P.filter(unav).map(li).join('')||'<p class="note">Nessuno.</p>';
   drawLive();drawMyLive();drawCronaca();drawHL();drawAlert();
 }
@@ -912,14 +920,14 @@ function sheet(id,isSv){const p=isSv?SV.find(s=>s.id===id):byId[id];if(!p)return
   ${isSv||fLocked()?'':`<button class="act" data-swap="${esc(p.id)}">Scambia</button>`}</div>`;
   d.showModal();d.querySelector('.x').onclick=()=>d.close()}
 document.addEventListener('click',e=>{const t=e.target;
-  const sw=t.closest('[data-swap]');if(sw){sel=sw.dataset.swap;msg='';document.getElementById('dlg').close();draw();document.getElementById('swapbar').scrollIntoView({block:'nearest'});return}
-  if(t.closest('[data-cancel]')){sel=null;msg='';draw();return}
+  const sw=t.closest('[data-swap]');if(sw){sel=sw.dataset.swap;msg='';document.getElementById('dlg').close();{const K=swSel();swFrom=K==='st'?'Campo':'Panchina e fuori';segGo(K==='st'?'Panchina e fuori':'Campo')}draw();{const T=swSel()==='bn'&&document.querySelector('#pitch .card:not(:disabled):not(.sel)');(T||document.getElementById('swapbar')).scrollIntoView({block:T?'center':'start',behavior:'smooth'})}return}
+  if(t.closest('[data-cancel]')){if(sel)segGo(swFrom);sel=null;msg='';swFrom=null;draw();return}
   if(t.closest('[data-reset]')){cur=best;sel=null;msg='';draw();return}
   const m=t.closest('[data-m]');if(m){cur=all.find(f=>f.mod===m.dataset.m);sel=null;draw();return}
   const s=t.closest('[data-sv]');if(s){sheet(s.dataset.sv,true);return}
   const pi=t.closest('[data-pid]');if(pi){sheet(pi.dataset.pid);return}
   const fx=t.closest('[data-fx]');if(fx){sheetX(fx.dataset.fx);return}
-  const c=t.closest('[data-id]');if(c){if(sel&&!fLocked()&&!c.closest('dialog'))swap(sel,c.dataset.id);else sheet(c.dataset.id)}});
+  const c=t.closest('[data-id]');if(c){if(c.disabled)return;if(sel&&!fLocked()&&!c.closest('dialog'))swap(sel,c.dataset.id);else sheet(c.dataset.id)}});
 document.getElementById('dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
 
 const BNAME={golFatto:'gol',rigoreSegnato:'rigore segnato',assist:'assist',assistSoft:'assist soft',assistGold:'assist gold',golVittoria:'gol vittoria',golPareggio:'gol pareggio',mom:'migliore in campo',portiereImbattuto:'porta imbattuta',rigoreParato:'rigore parato',golSubito:'gol subito',rigoreSbagliato:'rigore sbagliato',autogol:'autogol',espulso:'espulsione',ammonito:'ammonizione',entrato:'entrato',uscito:'uscito',infortunio:'infortunio',rigoreAssegnato:'rigore assegnato'};
