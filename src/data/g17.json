@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T21:35:48+01:00",
+ "aggiornato": "2027-01-01T22:00:38+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -2623,7 +2623,7 @@
    "chi": "Luis Henrique",
    "club": "inter",
    "verso": "roma",
-   "stato": "trattativa",
+   "stato": "dubbio",
    "testo": "Calciomercato Roma: l'Inter ha proposto Luis Henrique. Il brasiliano non interessa ai giallorossi",
    "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkZHWFhpM20wUk85RlZXYmJCanVNV3NXZDQ4WG9VS18tdmEwS3dTRGxVeHU5YTZSdTBaWFl1TVpNSG1zOGhUUUg0VGRBR2l2cHczdm5nN2dnZzhYXzcxVnM1TzRlSjMzUGR1czI5Zjk4eUU5WWxKSy1hbWNEN0NUaGZLdF9jTVhNN1haRmh2RW42d1hFOU9QUmdsVmJxTTlKXzFNU080dmVqdnVhQlViWjJkeUtoOEY4WWUtMGJHcw?oc=5",
    "sito": "LaRoma24",
@@ -2642,7 +2642,7 @@
     [
      "Voce Giallorossa",
      "Calciomercato Roma - L'Inter offre nuovamente Luis Henrique, ma il brasiliano non interessa ai giallorossi",
-     "voce",
+     "smentita",
      "2026-12-29T07:31+00:00",
      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZUNUNTZmdUJwZDljbE1fLUxINXVzX2VIMWRjQVViNnVTeThEM0F2Y3QtZ3JBZUp5ZjFaUHNNTW10REhmaVBFcUNKeEZ6Q09mSVhXSE45SkRPQkNUQVpTQ0Eydy1qOHo4aTNPRHRlODNZVExFVDZGTkNNWFMxbThJQThleTgtOUZtYnJNUHZtZjF5QnprSnVrSmtpTnBEZVNBVlJ1U1l5NUw5RUdyNzYxTkh0SjVyS0lXN2pZU1IwdzE5c2lJZ3h3U3dheXR0ZWVucFF2VmptSQ?oc=5"
     ],
@@ -2656,7 +2656,7 @@
     [
      "LaRoma24",
      "Calciomercato Roma: l'Inter ha proposto Luis Henrique. Il brasiliano non interessa ai giallorossi",
-     "trattativa",
+     "smentita",
      "2026-12-29T09:28+00:00",
      "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkZHWFhpM20wUk85RlZXYmJCanVNV3NXZDQ4WG9VS18tdmEwS3dTRGxVeHU5YTZSdTBaWFl1TVpNSG1zOGhUUUg0VGRBR2l2cHczdm5nN2dnZzhYXzcxVnM1TzRlSjMzUGR1czI5Zjk4eUU5WWxKSy1hbWNEN0NUaGZLdF9jTVhNN1haRmh2RW42d1hFOU9QUmdsVmJxTTlKXzFNU080dmVqdnVhQlViWjJkeUtoOEY4WWUtMGJHcw?oc=5"
     ]
