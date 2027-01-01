@@ -17,7 +17,9 @@ const injIt=r=>{for(const [re,t] of INJ)if(re.test(r||''))return t;return r?'ind
 /* gol/assist sconosciuti (football-data dà solo la classifica marcatori): per i calcoli una stima prudente dal ruolo e dalle
    giornate giocate, mai sopra i gol dell'ultimo dell'elenco (S.mm); a schermo "—" (p.gk/p.ak false) */
 const GM=Math.max(0,(DATA.giornata||1)-1),EG={P:0,D:.04,C:.08,A:.2},EA={P:0,D:.05,C:.07,A:.07};
-const stima=(x,r,mm)=>{let v=Math.round(x[r]*GM*.6);if(mm!=null)v=Math.min(v,Math.max(0,mm-1));return v};
+/* gol: se l'elenco marcatori non è pieno (mm assente) chi non c'è non ha segnato (salvo nomi non abbinati): 0, non una stima.
+   Prima gli si davano 2 gol da attaccante e passava davanti a chi ne aveva segnati davvero 3 con 4 assist (Sulemana su Kvernadze). */
+const stima=(x,r,mm,gol)=>{if(gol&&S.base&&mm==null)return 0;let v=Math.round(x[r]*GM*.6);if(mm!=null)v=Math.min(v,Math.max(0,mm-1));return v};
 const row2p=r=>{const g=k=>C[k]!=null?r[C[k]]:null;const id='s'+r[0];const x=X[String(r[0])]||{};const inj=x.inj;const why=inj?injIt(inj[1]):'';
   const pres=g('pv')||0;
   /* modo base (senza minuti né titolarità): nessun 50% inventato, il giocatore conta come disponibile salvo notizie */
@@ -27,8 +29,8 @@ const row2p=r=>{const g=k=>C[k]!=null?r[C[k]]:null;const id='s'+r[0];const x=X[S
   const news=inj?(inj[0]==='out'?(why==='squalificato'?'Squalificato':'Fuori: '+why)+' (indisponibili annunciati).':'In dubbio: '+why+'.'):
     S.base?'':stato==='tit'?`Titolare di recente (${p}%).`:stato==='bal'?`A volte titolare di recente (${p}%).`:`Gioca poco di recente (${p}%).`;
   return{id,fid:r[0],nome:r[1],r:r[2],club:clubOf(r[3]),p,stato:inj&&inj[0]==='out'?(why==='squalificato'?'squal':'out'):stato,
-    mv:g('mv')||6,fm:g('fm')||6,xfm:g('fm')||6,rig:g('rig')||0,gk:g('gol')!=null,ak:g('ass')!=null,g:g('gol')!=null?g('gol'):stima(EG,r[2],S.mm),a:g('ass')!=null?g('ass'):stima(EA,r[2],S.mm),amm:g('amm')||0,esp:g('esp')||0,gs:g('gs')||0,rp:g('rp')||0,cs:g('cs')||0,
-    pg:pres,pres,min,xg:g('gol')!=null?g('gol'):stima(EG,r[2],S.mm),xa:g('ass')!=null?g('ass'):stima(EA,r[2],S.mm),tit:g('tit')||0,ult5:x.ult5||'',voti5:x.voti5||'',news,cerca:nrm(r[1]+' '+String(g('cg')||'').replace(/\|/g,' '))}};
+    mv:g('mv')||6,fm:g('fm')||6,xfm:g('fm')||6,rig:g('rig')||0,gk:g('gol')!=null,ak:g('ass')!=null,g:g('gol')!=null?g('gol'):stima(EG,r[2],S.mm,1),a:g('ass')!=null?g('ass'):stima(EA,r[2],S.mm),amm:g('amm')||0,esp:g('esp')||0,gs:g('gs')||0,rp:g('rp')||0,cs:g('cs')||0,
+    pg:pres,pres,min,xg:g('gol')!=null?g('gol'):stima(EG,r[2],S.mm,1),xa:g('ass')!=null?g('ass'):stima(EA,r[2],S.mm),tit:g('tit')||0,ult5:x.ult5||'',voti5:x.voti5||'',news,cerca:nrm(r[1]+' '+String(g('cg')||'').replace(/\|/g,' '))}};
 const ALL=(S.p||[]).map(row2p);const byFid={};ALL.forEach(p=>byFid[p.fid]=p);
 /* prezzo stimato (crediti, base 500 per rosa): nostro, dal rendimento in stagione. Percentile nel ruolo al cubo, così pochi big costano tanto e i più vanno a 1-5. */
 {const MAXQ={P:26,D:32,C:45,A:60};const sc=p=>p.g+.5*p.a+Math.max(0,p.fm-6)*2*Math.min(1,p.pres/8)+p.tit/25+(p.rig?1:0);

@@ -431,13 +431,16 @@ const form=p=>{const v=vv(p).filter(Boolean);return v.length?{n:v.length,mv:v.re
 const ult=p=>{const V=vv(p);return (p.ult5||'').split(' ').map((x,i)=>{const v=V[i];const mi=x[0]==='T'?x.slice(1)+"'":x[0]==='E'?'+'+x.slice(1)+"'":x==='S2'?'inf':'—';
   return `<i class="u u${x[0]}" title="${x[0]==='T'?'titolare':x[0]==='E'?'entrato':x==='S2'?'infortunato':'non entrato'}${v?' · rating '+fmt(v[0])+', punti '+fmt(v[1]):(x[0]==='T'||x[0]==='E')?' · senza rating':''}"><b>${v?fmt(v[0]):(x[0]==='T'||x[0]==='E')?'s.v.':'&nbsp;'}</b><small>${mi}</small></i>`}).join('')};
 const fcol=x=>x>=7?'var(--ok)':x>=6?'var(--acc)':x>=5.5?'var(--warn)':'var(--bad)';
+/* modo base: nessuna media punti (fm = 6 per tutti), quindi il valore è voto base + bonus attesi interi (3 a gol, 1 ad assist).
+   Prima i bonus contavano a metà e un attaccante da 3 gol e 4 assist valeva quasi come uno senza dati. */
+const BASE0=!!(DATA.seriea&&DATA.seriea.base);
 function model(p,oi,home){const why=[];const n90=(p.min||0)/90;const pr=PRIOR[p.r];const r=rec(p);const tr=rank(p.club);const tf=1+(9.5-tr)/9.5*.1;
   const xg90=((p.xg||0)+pr[0]*3)/(n90+3),xa90=((p.xa||0)+pr[1]*3)/(n90+3);
   let mins=p.r==='P'?90:p.stato==='pan'?25:p.stato==='dub'?70:82;if(r&&p.r!=='P'){mins=.5*mins+.5*r.avg;if(r.tit<.5)why.push(r.st?'titolare '+r.st+' volte su '+r.n+' di recente':'mai titolare nelle ultime '+r.n);else if(r.tit===1)why.push('sempre titolare nelle ultime '+r.n)}
   const of=(1+(oi-9.5)/9.5*.3)*(home==null?1:home?1.08:.95);
   let lg=xg90*mins/90*of*tf,la=xa90*mins/90*of*tf;if(tr<=3)why.push('gioca nella '+(tr+1)+'ª in classifica');if(p.rig===1&&p.r!=='P'){lg+=.08;why.push('primo rigorista')}
   let v;if(p.r==='P'){v=.5*(p.xfm||p.fm)+.5*p.fm+(oi-9.5)/9.5*.4+(home==null?0:home?.15:-.05)}
-  else{const F=form(p);const fb=F&&F.n>=3?Math.max(-.3,Math.min(.3,.3*(F.mv-(p.mv||6)))):0;if(fb>=.15)why.push('in forma (rating '+fmt(F.mv)+' nelle ultime '+F.n+')');if(fb<=-.15)why.push('in calo (rating '+fmt(F.mv)+' nelle ultime '+F.n+')');v=fb+.5*((p.mv||6)+3*lg+la-.15)+.25*(p.xfm||p.fm)+.25*p.fm+(p.r==='D'?(oi-9.5)/9.5*.25:0)+(p.stato==='pan'?-.25:0)}
+  else{const F=form(p);const fb=F&&F.n>=3?Math.max(-.3,Math.min(.3,.3*(F.mv-(p.mv||6)))):0;if(fb>=.15)why.push('in forma (rating '+fmt(F.mv)+' nelle ultime '+F.n+')');if(fb<=-.15)why.push('in calo (rating '+fmt(F.mv)+' nelle ultime '+F.n+')');v=fb+(BASE0?(p.mv||6)+3*lg+la-.15:.5*((p.mv||6)+3*lg+la-.15)+.25*(p.xfm||p.fm)+.25*p.fm)+(p.r==='D'?(oi-9.5)/9.5*.25:0)+(p.stato==='pan'?-.25:0)}
   if(oi>=13)why.push('avversario debole ('+(oi+1)+'°)');if(oi<=3&&oi>=0)why.push('avversario forte ('+(oi+1)+'°)');if(p.stato==='pan')why.push('parte dalla panchina');
   const pg=1-Math.exp(-lg);if(pg>=.3)why.push(pc(pg)+' di segnare');
   const pcs=Math.max(.08,Math.min(.6,.3+(oi-9.5)/9.5*.12+(9.5-tr)/9.5*.1+(home==null?0:home?.04:-.03)));
@@ -565,7 +568,10 @@ function sim(f,N=4000,opp=OPP){seed=15;let tot=0,low=0,w=0,dr=0;
     if(subs<5){const b=bench.find(x=>x.ok&&!used.has(x.p.id)&&x.p.r===p.r);if(b){used.add(b.p.id);subs++;s+=b.p.v+rnd()*sd[b.p.r];c++}}}
   tot+=s;if(c<11)low++;if(opp!=null){const a=golsOf(s);w+=opp.lt[Math.min(a,opp.lt.length-1)];dr+=opp.pk[a]||0}}
   return opp!=null?{fp:tot/N,risk:low/N,w:w/N,d:dr/N}:{fp:tot/N,risk:low/N}}
-const confl=st=>{const L=[];for(const a of st)if(a.r==='P'||a.r==='D')for(const b of st)if((b.r==='C'||b.r==='A')&&b.club===a.opp)L.push([a,b,a.r==='P'?10:1.5*b.pb*b.pr]);return L};
+/* portiere o difensore contro un mio centrocampista/attaccante: i punti attesi si sommano lo stesso (il gol vale +3 a lui e -1 al portiere),
+   quindi la penalità decide solo tra scelte quasi pari. Prima il portiere valeva 10 punti: bastava un portiere della squadra avversaria
+   per lasciare in panchina un attaccante da 14 gol (Malen, Kvernadze) e far giocare chi non ha dati. */
+const confl=st=>{const L=[];for(const a of st)if(a.r==='P'||a.r==='D')for(const b of st)if((b.r==='C'||b.r==='A')&&b.club===a.opp)L.push([a,b,(a.r==='P'?.5:.25)*b.pb*b.pr]);return L};
 const cpen=st=>confl(st).reduce((s,x)=>s+x[2],0);
 const obj=st=>st.reduce((s,p)=>s+p.ev,0)-cpen(st);
 function coherent(f){let st=f.st.slice(),pool=P.filter(p=>!unav(p)&&!st.includes(p));let imp=true;
@@ -994,7 +1000,8 @@ const FVC={};function fvD(r,club,fid,pcv,nome){const key=fid+'|'+nome+'|'+pcv;if
   K=K||{};const G=Math.max(1,(DATA.giornata||15)-1),pv=K.pv||0,base=gVal0(r,club,100);
   let bon=0,gsr=0;if(pv){if(r==='P'){const tr=rank(club);gsr=K.gs!=null?K.gs/pv:.8+(tr<0?9.5:tr)/19*.9;bon=-gsr+Math.exp(-gsr)+3*(K.rp||0)/pv-.5*(K.amm||0)/pv-(K.esp||0)/pv}else bon=(3*(K.gol||0)+(K.ass||0)-.5*(K.amm||0)-(K.esp||0)-3*(K.rs||0))/pv}
   const ops=nextOpps(club).slice(0,5).map(o=>rank(o.opp)).filter(x=>x>=0);const oR=ops.length?ops.reduce((a,b)=>a+b,0)/ops.length:9.5;const fb=1+(oR-9.5)/9.5*.25;
-  const raw=pv?(K.mv||6)+bon*(bon>0?fb:1):base;const x=(pv*raw+3*base)/(pv+3);
+  /* modo base, giocatore fuori dall'elenco marcatori (presenze sconosciute): nessun gol, quindi voto base senza bonus, non la media di un titolare */
+  const nod=!pv&&STBASE&&r!=='P'&&!K.gol;const raw=pv?(K.mv||6)+bon*(bon>0?fb:1):base;const x=nod?6-.15+(K.ass||0)/G:(pv*raw+3*base)/(pv+3);
   const sea=Math.min(1,pv/G);/* modo base: le partite saltate pesano poco (non sappiamo perché), conta la disponibilità di adesso */
   const ws=STBASE?.2:.5;const pres=pcv!=null?(1-ws)*pcv/100+ws*sea:sea||.3;
   return FVC[key]={r,g:pres*x,x,pv,mv:K.mv,gol:K.gol||0,ass:K.ass||0,amm:K.amm||0,esp:K.esp||0,gs:K.gs||0,rp:K.rp||0,pres,fb}}
