@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T00:07:52+01:00",
+ "aggiornato": "2027-01-02T00:21:45+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -8580,31 +8580,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8726,31 +8726,31 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
-     "DirettaFanta",
-     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
      "Zazoom Social News",
      "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
     ],
     [
      "Tu Futbolero",
      "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
+    ],
+    [
+     "Fantapazz News",
+     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8859,9 +8859,13 @@
     [
      "懂球帝",
      "Serie A: Venezia, i convocati per il Torino: torna Franjić, Sohm ancora out"
+    ],
+    [
+     "Tutto Venezia Sport",
+     "Venezia, i convocati di Nicola per il Torino: si rivede Franjic, out Sohm"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "stones|inter": {
