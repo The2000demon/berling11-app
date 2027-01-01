@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # anche se lanciata a mano da un altro ramo, firma solo main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -29,7 +31,7 @@ jobs:
           git config user.name "FantaAI robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3 4 5; do
-            python robot/firma_subito.py
+            python robot/firma_subito.py || exit 1
             git add -A
             if git diff --cached --quiet; then echo "Niente da firmare"; exit 0; fi
             git commit -qm "Firma subito dopo la pubblicazione"

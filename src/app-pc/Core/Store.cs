@@ -36,15 +36,16 @@ namespace FantaAI
 
         public static bool Allowed(string url) { return url.StartsWith(ESPN) || url.StartsWith(RAW) || url.StartsWith(NEWS) || url == REFS; }
 
-        static string head; static DateTime headAt; static readonly object hk = new object();
+        static string head; static DateTime headAt, failAt; static readonly object hk = new object();
         /// <summary>Ultimo commit di main (al massimo 10" vecchio); null se GitHub non risponde: allora si legge main come prima.</summary>
         public static string Head()
         {
             lock (hk)
             {
                 if (head != null && (DateTime.UtcNow - headAt).TotalSeconds < 10) return head;
+                if ((DateTime.UtcNow - failAt).TotalSeconds < 30) return null; // GitHub non risponde: non riprovo a ogni file
                 try { var m = MAIN.Match(Http(REFS)); if (m.Success) { head = m.Groups[1].Value; headAt = DateTime.UtcNow; return head; } } catch { }
-                return null;
+                failAt = DateTime.UtcNow; return null;
             }
         }
 

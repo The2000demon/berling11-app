@@ -53,9 +53,11 @@ jobs:
           # ricostruisce la pagina con i sorgenti nuovi e rifirma: così non si perde né il giro né la pubblicazione.
           for i in 1 2 3; do
             if git pull -q --rebase -X theirs origin main; then
-              python robot/firma_subito.py && git add -A && { git diff --cached --quiet || git commit -qm "Robot: firma dopo l'unione"; }
+              python robot/firma_subito.py || exit 1   # pagina o firma non rifatte: meglio non pubblicare un manifest sbagliato
+              git add -A
+              git diff --cached --quiet || git commit -qm "Robot: firma dopo l'unione"
               git push -q origin HEAD:main && exit 0
-            else git rebase --abort 2>/dev/null; fi
+            else git rebase --abort 2>/dev/null || true; fi
             sleep 5
           done
           exit 1

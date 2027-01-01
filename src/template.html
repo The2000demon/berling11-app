@@ -307,12 +307,12 @@ var FS={};var D={permissions:{state:async function(){return 'granted'},request:a
 fs:{exists:async function(){return false},readFile:async function(f){return FS[f]||''}},childProcess:{exec:async function(c){var m=c.match(/-o "([^"]+)" "(https:[^"]+)"/);FS[m[1]]=await get(m[2]);return {stdout:'',code:0}}}};
 var BASE='https://raw.githubusercontent.com/The2000demon/berling11-app/main/';
 var DB={doc:function(path){return {update:async function(){},onSnapshot:function(cb){var lastT='';async function pull(){if(document.hidden)return;try{var t=await get(BASE+path+'.json?t='+Date.now());if(t===lastT)return;lastT=t;var o=JSON.parse(t);cb({exists:true,data:function(){return o}})}catch(e){}}
-pull();setInterval(pull,120000);document.addEventListener('visibilitychange',pull)}}}};
+pull();setInterval(pull,45000);document.addEventListener('visibilitychange',pull)}}}};
 window.claude={use:async function(k){return k==='desktop'?D:k==='db'?DB:null}};document.documentElement.classList.add('android')})();</script>
 <script>/*WEB*/(function(){if(window.B11Native||window.claude||!/^https?:$/.test(location.protocol))return;
 /* Versione web (GitHub Pages): legge i dati live dalla stessa cartella della pagina e si aggiorna da sola quando esce una versione nuova. */
 var DB={doc:function(path){return {update:async function(){},onSnapshot:function(cb){var lastT='';async function pull(){if(document.hidden)return;try{var r=await fetch(path+'.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;var t=await r.text();if(t===lastT)return;lastT=t;var o=JSON.parse(t);cb({exists:true,data:function(){return o}})}catch(e){}}
-pull();setInterval(pull,120000);document.addEventListener('visibilitychange',pull)}}}};
+pull();setInterval(pull,30000);document.addEventListener('visibilitychange',pull)}}}};
 window.claude={use:async function(k){return k==='db'?DB:null}};
 /* Su iPhone i timer si fermano quando l'app è in background: se torni dopo più di 10 minuti e c'è una versione nuova, ricarico subito. */
 var v0=null,hidAt=0;document.addEventListener('visibilitychange',function(){if(document.hidden)hidAt=Date.now()});
