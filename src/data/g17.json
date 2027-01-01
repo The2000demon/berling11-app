@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T18:46:17+01:00",
+ "aggiornato": "2027-01-01T19:00:15+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7349,6 +7349,21 @@
    "nf": 5,
    "k0": "ok"
   },
+  "belghali|torino": {
+   "k": "dub",
+   "t": "Belghali ancora fermo ai box: cosa filtra sui tempi di recupero e come gestirlo al fantacalcio",
+   "s": "SOS Fanta",
+   "d": "2026-12-31T20:00+00:00",
+   "f": [
+    [
+     "SOS Fanta",
+     "Belghali ancora fermo ai box: cosa filtra sui tempi di recupero e come gestirlo al fantacalcio"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "berardi|sassuolo": {
    "k": "out",
    "t": "Sassuolo, D’Aversa cambia un solo uomo contro l’Inter: Volpato al posto dello squalificato Berardi",
@@ -7806,9 +7821,9 @@
   },
   "gila|milan": {
    "k": "dub",
-   "t": "Comuzzo nel mirino del Milan dopo l'infortunio di Gila: il Toro ha il riscatto a 19 milioni",
-   "s": "懂球帝",
-   "d": "2027-01-01T08:33+00:00",
+   "t": "SportMediaset: Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\" Video",
+   "s": "Mediaset Infinity",
+   "d": "2027-01-01T14:44+00:00",
    "f": [
     [
      "懂球帝",
@@ -7960,9 +7975,9 @@
   },
   "jesus|venezia": {
    "k": "out",
-   "t": "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati",
-   "s": "Bottadiculo",
-   "d": "2026-12-31T16:28+00:00",
+   "t": "Venezia, i convocati per il Torino: si rivede Franjic, ancora fuori Sohm. Squalificato Juan Jesus",
+   "s": "TUTTOmercatoWEB",
+   "d": "2027-01-01T17:38+00:00",
    "f": [
     [
      "Bottadiculo",
@@ -7983,9 +7998,13 @@
     [
      "Bottadiculo",
      "Venezia, Juan Jesus squalificato per Torino: Perez e Yeboah recuperati"
+    ],
+    [
+     "TUTTOmercatoWEB",
+     "Venezia, i convocati per il Torino: si rivede Franjic, ancora fuori Sohm. Squalificato Juan Jesus"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "out"
   },
   "kean|como": {
@@ -8222,6 +8241,21 @@
    "nf": 6,
    "k0": "out"
   },
+  "mina|cagliari": {
+   "k": "dub",
+   "t": "Cagliari, i convocati di Pisacane per il Genoa: torna Mendy, out Mina e Nzola",
+   "s": "Centotrentuno",
+   "d": "2027-01-01T17:31+00:00",
+   "f": [
+    [
+     "Centotrentuno",
+     "Cagliari, i convocati di Pisacane per il Genoa: torna Mendy, out Mina e Nzola"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "molina|roma": {
    "k": "dub",
    "t": "Roma-Frosinone, Gasperini squalificato e Mancini-Molina out: la Roma cerca riscatto dopo tre sconfitte",
@@ -8231,6 +8265,21 @@
     [
      "懂球帝",
      "Roma-Frosinone, Gasperini squalificato e Mancini-Molina out: la Roma cerca riscatto dopo tre sconfit"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
+  "n zola|cagliari": {
+   "k": "dub",
+   "t": "Cagliari, i convocati di Pisacane per il Genoa: torna Mendy, out Mina e Nzola",
+   "s": "Centotrentuno",
+   "d": "2027-01-01T17:31+00:00",
+   "f": [
+    [
+     "Centotrentuno",
+     "Cagliari, i convocati di Pisacane per il Genoa: torna Mendy, out Mina e Nzola"
     ]
    ],
    "nf": 1,
@@ -8294,31 +8343,31 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
-    ],
-    [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
-    ],
-    [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
-    ],
-    [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
-    ],
-    [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
-    ],
-    [
      "Eventi e News",
      "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+    ],
+    [
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+    ],
+    [
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8443,26 +8492,10 @@
   },
   "rabiot|milan": {
    "k": "out",
-   "t": "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan",
-   "s": "Tu Futbolero",
-   "d": "2027-01-01T14:02+00:00",
+   "t": "Serie A, le probabili formazioni Monza-Milan: out Rabiot",
+   "s": "Howl.Link",
+   "d": "2027-01-01T16:30+00:00",
    "f": [
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "Fantapazz News",
-     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
-    ],
-    [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
-    ],
     [
      "Milan News",
      "Rabiot non ce la fa per Monza: convocato Estupinan"
@@ -8470,9 +8503,25 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Pianeta Milan",
+     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
+    ],
+    [
+     "Pazzi di Fanta",
+     "Milan, Rabiot non recupera per il Monza: emergenza anche in porta"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8554,6 +8603,21 @@
     [
      "Pianeta Milan",
      "Endrick out 4 mesi, gli agenti di Gianluca Scamacca riaprono il canale con il Milan: i dettagli"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
+  "sohm|venezia": {
+   "k": "dub",
+   "t": "Venezia, Nicola convoca 26: torna Franjic, out Sohm",
+   "s": "Tu Futbolero",
+   "d": "2027-01-01T17:47+00:00",
+   "f": [
+    [
+     "Tu Futbolero",
+     "Venezia, Nicola convoca 26: torna Franjic, out Sohm"
     ]
    ],
    "nf": 1,
