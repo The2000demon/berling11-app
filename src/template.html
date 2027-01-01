@@ -97,7 +97,7 @@ dialog{border:0;border-radius:16px;padding:0;max-width:560px;width:calc(100% - 2
 dialog::backdrop{background:rgba(0,0,0,.55)}
 .dh{background:var(--head);color:var(--chalk);display:flex;gap:14px;align-items:flex-end;padding:16px 16px 0}
 .dh .c{flex:none;width:120px;height:160px;border-radius:10px 10px 0 0;overflow:hidden}.dh img.c{object-fit:cover;object-position:center top}
-.dh h3{font-size:34px;margin:0;line-height:1}
+.dh h3{font-size:34px;margin:0;line-height:1}.imgcr{margin:18px 0 0;font-size:11px;line-height:1.3;color:var(--mut);opacity:.65}.imgcr a{color:inherit}
 @media(max-width:360px){.dh .c{width:96px;height:128px}.dh h3{font-size:28px}}
 .db{padding:16px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}
@@ -912,10 +912,9 @@ function sheet(id,isSv){const p=isSv?SV.find(s=>s.id===id):byId[id];if(!p)return
   const sub=isSv?`${esc(p.club[0].toUpperCase()+p.club.slice(1))} · prezzo stimato ${p.qa}`:`${p.home?'In casa contro':'In trasferta a'} ${esc(CODE[p.opp])} (${oi+1}ª in classifica) · ${esc(day(p.m.ko))}`;
   d.innerHTML=`<div class="dh">${face(p,'c')}<div style="padding-bottom:14px"><span class="rl r${p.r}">${p.r}</span> ${crest(p.club)}<h3>${esc(p.nome)}</h3><div>${sub}</div></div><button class="x" aria-label="Chiudi">×</button></div>
   <div class="db"><div class="stats"><div class="nbx"><b>${pp(p)}</b><span>prob.</span></div><div><b>${fmt(isSv?p.ev:myVal(p))}</b><span>punti a giornata</span></div><div><b>${fmt(p.v)}</b><span>punti attesi se gioca</span></div><div><b>${p.r==='P'?'—':pc(p.pg)}</b><span>segna</span></div><div><b>${pc(p.pb)}</b><span>${p.r==='P'?'porta imbattuta':'gol o assist'}</span></div><div><b>${p.gk===false?'—':p.g}</b><span>gol</span></div><div><b>${p.ak===false?'—':p.a}</b><span>assist</span></div><div class="nbx"><b>${STBASE?'—':fmt(p.fm)}</b><span>media punti</span></div></div>
-  ${(c=>c?`<p class="note">Disegno nostro da una foto di ${esc(c[0])}, <a href="${esc(c[2])}" target="_blank" rel="noopener noreferrer">${esc(c[1])}</a></p>`:'')((DATA.crediti_img||{})[p.id])}
   ${p.ult5?`<p class="uu"><b>Ultime 5 giornate:</b> ${ult(p)}${(F=>F?` <span class="note">rating ${fmt(F.mv)}, punti ${fmt(F.fv)}</span>`:'')(form(p))}</p>`:''}
   ${profilo(p.fid,p.nome,p.club,p.r,false)}<p class="uu"><b>Prossime partite:</b> ${oppChips(p.club)}</p><p>${esc(String(p.news||'').replace(/\s*\(\d+%\)/,''))}</p>${p.rig?'<p class="note">Tira i rigori. Prezzo stimato '+p.qa+'.</p>':`<p class="note">Prezzo stimato ${p.qa}.</p>`}
-  ${isSv||fLocked()?'':`<button class="act" data-swap="${esc(p.id)}">Scambia</button>`}</div>`;
+  ${isSv||fLocked()?'':`<button class="act" data-swap="${esc(p.id)}">Scambia</button>`}${(c=>c?`<p class="imgcr">Disegno nostro da una foto di ${esc(c[0])}, <a href="${esc(c[2])}" target="_blank" rel="noopener noreferrer">${esc(c[1])}</a></p>`:'')((DATA.crediti_img||{})[p.id])}</div>`;
   d.showModal();d.querySelector('.x').onclick=()=>d.close()}
 document.addEventListener('click',e=>{const t=e.target;
   const sw=t.closest('[data-swap]');if(sw){sel=sw.dataset.swap;msg='';document.getElementById('dlg').close();draw();document.getElementById('swapbar').scrollIntoView({block:'nearest'});return}
