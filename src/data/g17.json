@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T00:21:45+01:00",
+ "aggiornato": "2027-01-02T00:35:35+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7862,9 +7862,9 @@
   },
   "diallo|parma": {
    "k": "out",
-   "t": "Endrick out 3-5 mesi, il Milan valuta Amad Diallo (45 milioni) e Massire Sylla",
+   "t": "Endrick ko al dito del piede: resta al Real, il Milan vira su Diallo e Tresoldi",
    "s": "懂球帝",
-   "d": "2027-01-01T20:17+00:00",
+   "d": "2027-01-01T23:17+00:00",
    "f": [
     [
      "TUTTOmercatoWEB",
@@ -7885,6 +7885,10 @@
     [
      "懂球帝",
      "Endrick out 3-5 mesi, il Milan valuta Amad Diallo (45 milioni) e Massire Sylla"
+    ],
+    [
+     "懂球帝",
+     "Endrick ko al dito del piede: resta al Real, il Milan vira su Diallo e Tresoldi"
     ]
    ],
    "nf": 4,
@@ -8336,9 +8340,9 @@
   },
   "mandragora|torino": {
    "k": "out",
-   "t": "Torino-Venezia, Mandragora salta la sfida per la lesione ai flessori: Bragança in regia",
+   "t": "Torino-Venezia, Abate sceglie tra Comert e Patterson: Mandragora out per infortunio",
    "s": "懂球帝",
-   "d": "2027-01-01T13:20+00:00",
+   "d": "2027-01-01T22:46+00:00",
    "f": [
     [
      "Fantapazz News",
@@ -8351,6 +8355,10 @@
     [
      "懂球帝",
      "Torino-Venezia, Mandragora salta la sfida per la lesione ai flessori: Bragança in regia"
+    ],
+    [
+     "懂球帝",
+     "Torino-Venezia, Abate sceglie tra Comert e Patterson: Mandragora out per infortunio"
     ]
    ],
    "nf": 2,
@@ -8580,31 +8588,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8726,18 +8734,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
-    ],
-    [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ],
@@ -8748,9 +8744,21 @@
     [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "Pianeta Milan",
+     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
+    ],
+    [
+     "Milan News",
+     "Rabiot non ce la fa per Monza: convocato Estupinan"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
