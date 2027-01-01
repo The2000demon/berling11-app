@@ -875,5 +875,115 @@
   "giocatore": "zaccagni|lazio",
   "titolo": "Zaccagni si infortuna in allenamento",
   "atteso": "dub"
+ },
+ {
+  "giocatore": "kolo muani|juventus",
+  "titolo": "Kolo Muani, multa e due giornate di squalifica dopo il pugno a Valle in Como-Juve: quali partite salterà",
+  "atteso": "out"
+ },
+ {
+  "giocatore": "valle|como",
+  "titolo": "Kolo Muani, multa e due giornate di squalifica dopo il pugno a Valle in Como-Juve: quali partite salterà",
+  "atteso": null
+ },
+ {
+  "giocatore": "chukwueze|milan",
+  "titolo": "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "rabiot|milan",
+  "titolo": "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "amorim|genoa",
+  "titolo": "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia",
+  "atteso": null
+ },
+ {
+  "giocatore": "leao|milan",
+  "titolo": "Amorim perde la pazienza con Leao",
+  "atteso": null
+ },
+ {
+  "giocatore": "romero|parma",
+  "titolo": "Parma, Romero ha già segnato due gol: l'argentino deve trascinare i crociati",
+  "atteso": null
+ },
+ {
+  "giocatore": "diallo|parma",
+  "titolo": "Endrick ko, il Milan valuta Diallo e Tresoldi per l'attacco",
+  "atteso": null
+ },
+ {
+  "giocatore": "diallo|parma",
+  "titolo": "Endrick, sfuma il Milan: frattura al piede e operazione. Rischia cinque mesi di stop, sale Diallo",
+  "atteso": null
+ },
+ {
+  "giocatore": "scamacca|atalanta",
+  "titolo": "Endrick out 4 mesi, gli agenti di Gianluca Scamacca riaprono il canale con il Milan: i dettagli",
+  "atteso": null
+ },
+ {
+  "giocatore": "pierini|sassuolo",
+  "titolo": "Calciomercato Sassuolo, un infortunio riapre la pista Palermo per Pierini. Avellino avvisato",
+  "atteso": null
+ },
+ {
+  "giocatore": "lucca|napoli",
+  "titolo": "Lucca, per andare al Genoa ha rinunciato a parte dello stipendio: il retroscena",
+  "atteso": null
+ },
+ {
+  "giocatore": "lucca|napoli",
+  "titolo": "Calciomercato Napoli, De Rossi: \"Ho voluto fortemente Lucca al Genoa. Sue qualità messe in dubbio sono state un errore\"",
+  "atteso": null
+ },
+ {
+  "giocatore": "buongiorno|napoli",
+  "titolo": "Allegri e la buona notizia in casa Napoli: stop finito per Buongiorno. L'operazione al menisco è solo un ricordo",
+  "atteso": "ok"
+ },
+ {
+  "giocatore": "parisi|fiorentina",
+  "titolo": "Fabiano Parisi lancia un messaggio sui social dopo il lungo stop",
+  "atteso": null
+ },
+ {
+  "giocatore": "parisi|fiorentina",
+  "titolo": "Fiorentina, Parisi riapre il percorso dopo il lungo stop",
+  "atteso": null
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni, rischio squalifica per il gesto: oggi la decisione del giudice sportivo",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni rischia la squalifica: la procura federale apre un'indagine, attesa la prova tv",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "stones|inter",
+  "titolo": "La parabola deludente di Stones: tra stop fisici e numeri al ribasso, ecco perché non è riuscito a fare il salto",
+  "atteso": null
+ },
+ {
+  "giocatore": "ferguson|bologna",
+  "titolo": "Cataldi, il Bologna accelera dopo l'infortunio di Ferguson: Palladino lo vuole subito",
+  "atteso": "dub"
+ },
+ {
+  "giocatore": "zaccagni|lazio",
+  "titolo": "Zaccagni torna dopo l'infortunio: ci sarà con l'Inter",
+  "atteso": "ok"
+ },
+ {
+  "giocatore": "messias|genoa",
+  "titolo": "Messias rischia un lungo stop",
+  "atteso": "out"
  }
 ]

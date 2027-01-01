@@ -473,10 +473,10 @@ def highlights(partite, gia):
 # ---------------------------------------------------------------- notizie: infortuni e squalifiche
 # Stesse regole della pagina (src/template.html, newsKind): se cambiate qui, cambiate anche lì.
 _CL0 = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|empoli|pisa|cremonese'
-N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo)\b')
+N_OK = re.compile(r'\b(recuperat[oaie]|recupera|rientra|rientrano|rientrato|guarit[oaie]|smaltit[oaie]|torn\w* (in gruppo|a disposizione|ad allenarsi|tra i convocati|in campo|disponibile|titolare|a correre|a giocare|dall infortunio|dalla squalifica|dopo (la squalifica|l infortunio|lo stop|il turno di stop))|torna(no)?(?=\s*$)|riecco|ce la fa|disponibil\w*|di nuovo in gruppo|regolarmente in gruppo|tutto ok|nessun problema|sta bene|sto bene|ok per|sollievo|stop finito|finito lo stop|fine dello stop)\b')
 N_NEG = re.compile(r'\b(non (e|sara) (disponibile|convocato|recuperato|al meglio|in grado|a disposizione|tra i convocati|in campo)|non (ce la fa|recupera|convocat\w*|disponibil\w*|a disposizione|ci sara|gioca|giochera)|(rientr|torn)\w* (tra|a (fine |meta )?(\d+ )?(gennaio|febbraio|marzo|aprile|maggio)|dopo (la sosta|natale|le feste)|solo a|non prima)\b|tempi di recupero|stagione finita|fino a (\d+ )?(gennaio|febbraio|marzo|aprile|fine))')
-N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociat\w*|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|salta (il |l |la )?(' + _CL0 + r')|saltera|fuori (per (infortunio|squalifica|un mese|qualche|alcune|diverse|\d+)|fino|almeno)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
-N_DUB = re.compile(r'\b(infortunio|infortunat[oaie]|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|si infortun\w*|non al meglio|precauzion\w*)\b')
+N_OUT = re.compile(r'\b(lesion\w*|frattur\w*|crociato|menisc\w*|operat[oa]|intervento chirurgico|out|stop|salta (la|il|lo|l) (partita|gara|sfida|trasferta|derby|match|prossim\w*)|salta (il |l |la )?(' + _CL0 + r')|saltera|fuori (per (infortunio|squalifica|un mese|qualche|alcune|diverse|\d+)|fino|almeno)|squalificat[oi]|squalifica|espuls[oi]|ai box|indisponibil\w*|forfait|ko|k o|ricoverat[oa])\b')
+N_DUB = re.compile(r'\b(infortunio|infortunat[oaie]|acciacc\w*|affaticament\w*|fastidi\w*|contusion\w*|distorsion\w*|risentiment\w*|problema (muscolare|fisico)|guai\w*|botta|in dubbio|a rischio|stirament\w*|elongazion\w*|influenza|febbre|virus|trauma\w*|dolore|in barella|si ferma|si e fermato|allarme|ansia|apprension\w*|terapie|differenziato|lavoro a parte|a parte|personalizzato|si infortun\w*|perde (anche )?(?!(il|la|lo|l|i|gli|le|un|uno|una|punti|terreno|quota|colpi|tempo|\d+) )|non al meglio|precauzion\w*)\b')
 N_CALM = re.compile(r'\b(non preoccup\w*|nulla di grave|niente di grave|ottimismo|vuole esserci|stringe i denti)\b')  # notizia rassicurante: non conta
 
 
@@ -485,7 +485,7 @@ N_CLUB = re.compile(r'\b(atalanta|bologna|cagliari|como|fiorentina|frosinone|gen
 N_ALIAS = {'juve': 'juventus', 'hellas': 'verona'}
 _CL = 'atalanta|bologna|cagliari|como|fiorentina|frosinone|genoa|inter|juve|juventus|lazio|lecce|milan|monza|napoli|parma|roma|sassuolo|torino|udinese|venezia|verona|hellas|empoli|pisa|cremonese'
 # frasi che contengono parole chiave ma non dicono che il giocatore nominato è fuori
-N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|(mett|mand|sped)\w* (ko|k o) (l|la|il|lo|i|gli|le|un|una)\b|(mett|mand|sped)\w* in dubbio|futuro (in dubbio|a rischio)|stop per motivi (di )?regolament\w*|e stop a|degli stop|colpo d infortunio|(io|sono) (squalificat\w*|infortunat\w*)|fabrizio romano|non e in dubbio|(a |in )?rischi\w* (di )?(la |una )?squalific\w*|diffid\w*|(a )?un (solo )?(giallo|cartellino|ammonizione) dall[ao] squalific\w*|(?<!non )(evit|schiv)\w* (la )?squalific\w*|a un passo dall[ao] squalific\w*|squalific\w* evitat\w*|(niente|nessuna) squalific\w*)\b')
+N_MASK = re.compile(r'\b((ko|k o) (col|con|contro|in casa|interno|esterno|casalingo)|(ko|k o) (di|a|ad|al|in) (' + _CL + r')|(come sta e )?quando torna|torna al \d|dall[oa]? (stop|infortunio|ko)|no stop|non si (e )?ferma\w*|stop (al|alla|allo|ai|agli|alle)|stop (per|di) (natale|le feste|la sosta|capodanno)|stop natalizi\w*|stop anticipat\w*|(mett|mand|sped)\w* (ko|k o) (l|la|il|lo|i|gli|le|un|una)\b|(mett|mand|sped)\w* in dubbio|futuro (in dubbio|a rischio)|stop per motivi (di )?regolament\w*|e stop a|degli stop|colpo d infortunio|(io|sono) (squalificat\w*|infortunat\w*)|fabrizio romano|non e in dubbio|(a |in )?rischi\w* (di )?(la |una )?squalific\w*|diffid\w*|(a )?un (solo )?(giallo|cartellino|ammonizione) dall[ao] squalific\w*|(?<!non )(evit|schiv)\w* (la )?squalific\w*|a un passo dall[ao] squalific\w*|squalific\w* evitat\w*|(niente|nessuna) squalific\w*|a parte (del|dell|dello|della|dei|degli|delle)|mess[oaie] in dubbio|(dopo )?(il|lo) lungo stop|(?<!torna )(?<!torno )(?<!tornato )(?<!tornata )(?<!rientra )(?<!rientrato )dopo (l|lo|il) (stop|infortunio)(?! (di|del|della|dello|dell|per) )|stop fisici)\b')
 # notizie di mercato/prestito: "può tornare a gennaio: possibile stop anticipato al prestito" non è un infortunio
 N_LOAN = re.compile(r'\b(prestito|riscatt\w*|calciomercato|mercato|rientro alla base|ritorno alla base|ritorno anticipato)\b')
 N_LOAN_W = re.compile(r'\b(torn\w*|rientr\w*)\b(?!\s+(in gruppo|in campo|dall\W?infortunio|a disposizione|ad allenarsi|tra i convocati|disponibile))', re.I)
@@ -494,6 +494,15 @@ N_FINE = re.compile(r'\b(squalifica scontata|dopo la squalifica)\b')  # rientro,
 N_DOMANDA = re.compile(r'[^,:;!?|.]*\?')
 N_SPORT = re.compile(r'\b(fortitudo|virtus bologna|virtus segafredo|segafredo|basket|pallavolo|volley|eurolega|olimpia milano|serie a2|pallacanestro|rugby|hockey)\b')  # altri sport ("Fortitudo Bologna: Galassi out")
 N_SQUAL = re.compile(r'\b(squalific\w*|espuls\w*|giudice sportivo|turno di stop)\b')
+# "rischio squalifica per la prova tv/il gesto": decide il giudice, quindi in dubbio (una diffida invece non conta)
+N_RSQ = re.compile(r'\b(a |in )?rischi\w* (di )?(la |una )?squalific\w*')
+N_PROVA = re.compile(r'\b(prova tv|gesto|gesti|deferit\w*|procura federale|ricorso|giudice sportivo)\b')
+# titoli di mercato: un infortunio senza nome ("un infortunio riapre la pista per X") o di un altro non è del giocatore citato
+N_MERC = re.compile(r'\b(calciomercato|mercato|sfuma\w*|prende quota|agent[ei]|pista|obiettivo|nel mirino|trattativ\w*|riscatt\w*|prestito|riapr\w* (il canale|la pista|i contatti))\b')
+# "pugno a Valle": Valle è la vittima, non lo squalificato
+N_VITT = re.compile(r'\b(pugno|pugni|gomitat\w*|testat\w*|schiaff\w*|fallo|manat\w*|spint\w*|aggression\w*|insult\w*|sputo) (a|su|contro|ai danni di) $')
+# parole comuni che a inizio pezzo hanno la maiuscola ma non sono nomi ("Lungo stop per Gila")
+N_COMUNI = set('lungo lunga nuovo nuova altro altra primo prima brutto brutta grave ancora ennesimo ennesima doppio doppia triplo tripla piccolo leggero lieve possibile probabile tegola allarme emergenza nessuno niente ultimo ultima serio problema subito anche'.split())
 N_SEP = re.compile(r'[,:;!?|]|\.\s|\s[-–]\s')
 N_QUOTE = re.compile(r'"[^"]*"|“[^”]*”|«[^»]*»')
 
@@ -502,6 +511,8 @@ def news_match(t):
     """Testo normalizzato -> [(inizio, tipo)] delle parole chiave. tipo: 'out' indisponibile, 'dub' a rischio,
     'ok' recuperato, 'calm' rassicurante. Le parole dentro una negazione ("non convocato") contano solo come negazione."""
     t = N_SQ.sub(lambda m: m.group(1) + ' ' + 'x' * len(m.group(2)), t)
+    if N_PROVA.search(t):
+        t = N_RSQ.sub(lambda m: ('in dubbio ' + 'x' * len(m.group(0)))[:len(m.group(0))], t)
     t = N_MASK.sub(lambda m: 'x' * len(m.group(0)), t)
     fine = [m.start() for m in N_FINE.finditer(t)]
     t2 = N_FINE.sub(lambda m: 'x' * len(m.group(0)), t)
@@ -604,15 +615,27 @@ def news_assegna(titolo, gioc, sa=None):
         titolo = N_LOAN_W.sub(' ', titolo)  # "stop al prestito", "torna alla base a gennaio": parlano del prestito
     if not news_match(' ' + nrm(titolo) + ' '):
         return []
-    solo = len(nomi) == 1
+    merc = bool(N_MERC.search(' ' + nrm(titolo) + ' '))
+    if N_PROVA.search(' ' + nrm(titolo) + ' '):  # "rischia la squalifica: attesa la prova tv" = in dubbio in tutto il titolo
+        titolo = re.sub(r'\b(a |in )?rischi\w* (di )?(la |una )?squalific\w*', 'in dubbio', titolo, flags=re.I)
+    parole = re.findall(r'[^\W\d_]{2,}', titolo)
+    urla = sum(1 for w in parole if w.isupper()) * 2 > len(parole)  # titolo tutto maiuscolo: le maiuscole non dicono chi è un nome
+    solo = len(nomi) == 1 and not merc
     K, F = {}, set()
-    for pz in N_SEP.split(' ' + titolo + ' '):
+    pezzi = N_SEP.split(' ' + titolo + ' ')
+    for pz in pezzi:
         ps = ' ' + nrm(pz) + ' '
         km = news_match(ps)
         if not km:
             continue
         pos = sorted((m.start(), m.end(), cn) for cn in nomi for m in re.finditer(r'(?<= )' + re.escape(cn) + r'(?= )', ps))
+        pos = [p for p in pos if not N_VITT.search(ps[:p[0]])]  # "pugno a Valle"
         for i, k in km:
+            prima_w = ps[:i].split()[-1:]  # "Endrick ko, il Milan valuta Diallo": il ko è di Endrick
+            if prima_w and len(prima_w[0]) >= 4 and prima_w[0] in maiusc - N_CLUB_SET - N_COMUNI and not urla and not any(p[1] == i - 1 for p in pos):
+                continue
+            if merc and ps[:i].endswith(' un '):  # "un infortunio riapre la pista per Pierini"
+                continue
             dj = re.match(r'\S+( \S+)? di ', ps[i:])  # "l'infortunio di Gila": va a Gila
             w1 = ps[i + dj.end():].split(' ', 1)[0] if dj else ''
             if dj and not any(p[0] <= i + dj.end() < p[1] or p[0] in (i + dj.end() - 3, i + dj.end() + len(w1) + 1) for p in pos) and w1 in maiusc - N_CLUB_SET:
@@ -622,6 +645,15 @@ def news_assegna(titolo, gioc, sa=None):
                 continue  # "infortunio Chukwueze: cosa succede con Moreira"
             if not pos:
                 F.add(k)
+                continue
+            if ps[i:].startswith('perde '):  # "Amorim perde Rabiot e Chukwueze": vale per chi viene dopo
+                dopo = [p for p in pos if p[0] > i]
+                if dopo:
+                    for x in range(len(pos)):
+                        if pos[x][0] > i and (pos[x] is dopo[0] or ps[pos[x - 1][1]:pos[x][0]].strip() in ('e', '')):
+                            K.setdefault(pos[x][2], set()).add(k)
+                        elif pos[x][0] > i:
+                            break
                 continue
             dj = dj and [x for x in range(len(pos)) if pos[x][0] == i + dj.end()]
             j = dj[0] if dj else min(range(len(pos)), key=lambda j: min(abs(pos[j][0] - i), abs(pos[j][1] - i)))
@@ -638,6 +670,9 @@ def news_assegna(titolo, gioc, sa=None):
                 K.setdefault(pos[x][2], set()).add(k)
     if solo and F and not K:
         K[next(iter(nomi))] = F
+    lead = ' ' + nrm(pezzi[0]) + ' ' if pezzi else ''
+    if F and not K and not merc and lead.strip() in nomi:  # "Kolo Muani, multa e due giornate di squalifica"
+        K[lead.strip()] = F
     out = []
     for cn, keys in chi.items():
         L = set(K.get(cn) or ())
