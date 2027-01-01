@@ -900,8 +900,29 @@ ESTERE = ['Real Madrid', 'Barcellona', 'Atletico Madrid', 'Siviglia', 'Valencia'
           'Feyenoord', 'Galatasaray', 'Fenerbahce', 'Besiktas', 'Trabzonspor', 'Al Nassr', 'Al Hilal', 'Al Ittihad', 'Al Ahli', 'Al Qadsiah',
           'Celtic', 'Rangers', 'Club Brugge', 'Salisburgo', 'Zenit', 'Flamengo', 'Palmeiras', 'Corinthians', 'Boca Juniors', 'River Plate',
           'Inter Miami', 'Espanyol', 'Girona', 'Celta Vigo', 'Olympiacos', 'Stella Rossa', 'Dinamo Zagabria', 'Copenaghen', 'Bodo Glimt']
+# stessa squadra scritta in modi diversi (Jordi 1/1: "PSG" e "Paris Saint-Germain" erano due notizie): nome unico
+ESTERE_ALIAS = {'Paris Saint-Germain': 'PSG', 'Paris Saint Germain': 'PSG', 'Dortmund': 'Borussia Dortmund', 'Sevilla': 'Siviglia',
+                'Man United': 'Manchester United', 'Man Utd': 'Manchester United', 'Man City': 'Manchester City',
+                'Bayern Monaco': 'Bayern', 'Bayern Munich': 'Bayern', 'RB Lipsia': 'Lipsia', 'Lipsia RB': 'Lipsia', 'Bayer Leverkusen': 'Leverkusen',
+                'Spurs': 'Tottenham', 'Barcelona': 'Barcellona', 'Atletico': 'Atletico Madrid', 'Atlético Madrid': 'Atletico Madrid',
+                'Marseille': 'Marsiglia', 'Olympique Marsiglia': 'Marsiglia', 'Lyon': 'Lione', 'Olympique Lione': 'Lione', 'Nice': 'Nizza',
+                'Al-Hilal': 'Al Hilal', 'Al-Nassr': 'Al Nassr', 'Al-Ittihad': 'Al Ittihad', 'Al-Ahli': 'Al Ahli', 'Al-Qadsiah': 'Al Qadsiah',
+                'Salisburgo': 'Salisburgo', 'Salzburg': 'Salisburgo', 'Stuttgart': 'Stoccarda', 'Frankfurt': 'Francoforte', 'Eintracht Francoforte': 'Francoforte'}
+ESTERE += [k for k in ESTERE_ALIAS if k not in ESTERE and k not in ('Atletico', 'Nice', 'Spurs')]
 M_ESTERE = re.compile(r'\b(' + '|'.join(re.escape(nrm(c)) for c in sorted(ESTERE, key=len, reverse=True)) + r')\b')
-ESTERE_N = {nrm(c): c for c in ESTERE}
+ESTERE_N = {nrm(c): ESTERE_ALIAS.get(c, c) for c in ESTERE}
+
+
+def club_canon(v):
+    """Nome unico della squadra interessata: chiave per i club di Serie A ("Napoli" -> napoli), un nome solo per le estere."""
+    if not isinstance(v, str) or not v:
+        return v
+    n = nrm(v)
+    if n in N_CLUB_SET or n in N_ALIAS:
+        return N_ALIAS.get(n, n)
+    if n in ESTERE_N:
+        return ESTERE_N[n]
+    return {nrm(k): w for k, w in ESTERE_ALIAS.items()}.get(n, v)
 
 
 M_PARTITA2 = re.compile(r'\b(rientr\w*|rimonta|rosso per|zona retrocessione|si allena\w*|allenament\w*|classifica|salvezza|espulso|doppietta|tripletta)\b')
@@ -1362,6 +1383,10 @@ def mercato(d, L, items=None):
                 time.sleep(1)
     inv = club_da_sigla()
     RM = mercato_scadute(list(d.get('radiomercato') or []))
+    # squadra scritta in modi diversi ("PSG" / "Paris Saint-Germain"): un nome solo, così più sotto le due voci diventano una, con le fonti unite
+    for x in RM:
+        if x.get('verso') and club_canon(x['verso']) != x['verso'] and ',' not in str(x['verso']):
+            x['verso'] = club_canon(x['verso'])
     # voci scritte a mano: id del listone (cognome + club), così la pagina le unisce a quelle del robot sullo stesso giocatore
     byn = {}
     for r in rows:

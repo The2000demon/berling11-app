@@ -305,6 +305,20 @@ A.mercato(d, L, items=[])
 vv = {x['chi']: x for x in d['radiomercato']}
 if 'Anastasios Douvikas' in vv or 'Noa Lang' not in vv or len(vv['Noa Lang']['f']) != 1:
     err += 1; print('SBAGLIATO: ripasso delle voci salvate', [(x['chi'], len(x.get('f') or [])) for x in d['radiomercato']])
+# stessa squadra scritta in modi diversi: una voce sola con le fonti unite (Jordi 1/1, PSG / Paris Saint-Germain)
+for a_, b_ in (('Paris Saint-Germain', 'PSG'), ('Paris Saint Germain', 'PSG'), ('Napoli', 'napoli'), ('Juve', 'juventus'), ('Bayern Monaco', 'Bayern'),
+               ('Man Utd', 'Manchester United'), ('Al-Hilal', 'Al Hilal'), ('PSG', 'PSG'), ('estero', 'estero'), ('rinnovo', 'rinnovo')):
+    if A.club_canon(a_) != b_:
+        err += 1; print('SBAGLIATO club_canon', a_, A.club_canon(a_))
+d = {'radiomercato': [
+    {'chi': 'Kenan Yıldız', 'club': 'juventus', 'verso': 'PSG', 'stato': 'voce', 'auto': True, 'iso': iso, 'testo': 'x',
+     'f': [['s1', 'Yildiz-Psg, contatto: ecco la richiesta', 'voce', iso, '']]},
+    {'chi': 'Kenan Yıldız', 'club': 'juventus', 'verso': 'Paris Saint-Germain', 'stato': 'voce', 'auto': True, 'iso': iso, 'testo': 'y',
+     'f': [['s2', "Yildiz, in arrivo l'offerta del Paris Saint Germain", 'voce', iso, '']]}]}
+A.mercato(d, L, items=[])
+if len(d['radiomercato']) != 1 or d['radiomercato'][0]['verso'] != 'PSG' or len(d['radiomercato'][0]['f']) != 2:
+    err += 1; print('SBAGLIATO: PSG e Paris Saint-Germain non unite', [(x['verso'], len(x['f'])) for x in d['radiomercato']])
+n_extra += 2
 n_extra += 1
 print('mercato: errori %d su %d' % (err, len(CASI) + 3 + n_extra))
 sys.exit(1 if err else 0)
