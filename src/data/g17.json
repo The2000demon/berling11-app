@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-01T19:28:07+01:00",
+ "aggiornato": "2027-01-01T19:42:19+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7787,9 +7787,9 @@
   },
   "ferguson|bologna": {
    "k": "dub",
-   "t": "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 giocatori a parte",
-   "s": "Tutto Juve",
-   "d": "2026-12-31T22:55+00:00",
+   "t": "Bologna, Ferguson e Dovbyk in dubbio per la Juventus: differenziato per Alhassane",
+   "s": "Bottadiculo",
+   "d": "2026-12-31T14:28+00:00",
    "f": [
     [
      "Bottadiculo",
@@ -7826,10 +7826,6 @@
    "d": "2027-01-01T18:13+00:00",
    "f": [
     [
-     "懂球帝",
-     "Serie A: Milan su due fronti dopo l'infortunio di Gila: Endrick resta l'obiettivo numero uno"
-    ],
-    [
      "Milanisti Channel",
      "Dopo l'infortunio di Gila, il Milan pensa a Matteo Palma: il piano per gennaio"
     ],
@@ -7848,9 +7844,13 @@
     [
      "Sportmediaset",
      "Amorim: \"L'infortunio di Gila? Vi racconto un retroscena\""
+    ],
+    [
+     "RTN Web Radio-TV",
+     "Maignan dopo Milan-Como: “Infortunio Gila? Se l’arbitro avesse fatto il suo lavoro…”"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "goncalves|fiorentina": {
@@ -8306,9 +8306,9 @@
   },
   "orsolini|bologna": {
    "k": "dub",
-   "t": "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 giocatori a parte",
-   "s": "Tutto Juve",
-   "d": "2026-12-31T22:55+00:00",
+   "t": "Orsolini lavora a parte e resta in dubbio per la Juventus",
+   "s": "懂球帝",
+   "d": "2026-12-31T17:19+00:00",
    "f": [
     [
      "懂球帝",
@@ -8343,31 +8343,31 @@
    "d": "2027-01-01T12:28+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
-    ],
-    [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
-    ],
-    [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
-    ],
-    [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
      "Eventi e News",
      "Calcio: Frosinone, Oyono si ferma per infortunio"
+    ],
+    [
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+    ],
+    [
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "parisi|fiorentina": {
@@ -8497,14 +8497,6 @@
    "d": "2027-01-01T16:30+00:00",
    "f": [
     [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
-    ],
-    [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
     ],
@@ -8519,6 +8511,14 @@
     [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ]
    ],
    "nf": 5,
