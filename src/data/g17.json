@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T11:21:43+01:00",
+ "aggiornato": "2027-01-02T11:35:37+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7560,14 +7560,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "SOS Fanta",
-     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
-    ],
-    [
-     "FC Inter 1908",
-     "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
-    ],
-    [
      "L'Interista",
      "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
     ],
@@ -7582,9 +7574,17 @@
     [
      "Spazio Inter",
      "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
+    ],
+    [
+     "懂球帝",
+     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
+    ],
+    [
+     "Calciomercato",
+     "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "ok"
   },
   "belghali|torino": {
@@ -7971,6 +7971,20 @@
     ]
    ],
    "nf": 2,
+   "k0": "dub"
+  },
+  "dybala|roma": {
+   "k": "dub",
+   "t": "Soulé punto fermo da ex. Mora-Dybala in dubbio",
+   "s": "LaRoma24",
+   "d": "2027-01-02T10:13+00:00",
+   "f": [
+    [
+     "LaRoma24",
+     "Soulé punto fermo da ex. Mora-Dybala in dubbio"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "fagioli|fiorentina": {
@@ -8497,6 +8511,20 @@
    "nf": 2,
    "k0": "out"
   },
+  "mora|roma": {
+   "k": "dub",
+   "t": "Soulé punto fermo da ex. Mora-Dybala in dubbio",
+   "s": "LaRoma24",
+   "d": "2027-01-02T10:13+00:00",
+   "f": [
+    [
+     "LaRoma24",
+     "Soulé punto fermo da ex. Mora-Dybala in dubbio"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
+  },
   "moreira|milan": {
    "k": "dub",
    "t": "Monza-Milan, le ultime sulle probabili formazioni: in dubbio Pulisic e Moreira! Da Robinson e Varela a Cisse",
@@ -8547,28 +8575,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "IlRomanista.eu",
+     "Frosinone, si fa male Oyono: distorsione alla caviglia, le ultime verso la Roma"
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Football Addict",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
    "nf": 4,
@@ -8661,28 +8689,28 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Howl.Link",
-     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
-    ],
-    [
-     "懂球帝",
-     "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
-    ],
-    [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
-    ],
-    [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
-    ],
-    [
      "Zazoom Social News",
      "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
     ],
     [
      "Fantapazz News",
      "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
+    ],
+    [
+     "Milan News",
+     "Rabiot non ce la fa per Monza: convocato Estupinan"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
     ]
    ],
    "nf": 5,
