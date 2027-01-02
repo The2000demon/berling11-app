@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T14:37:25+01:00",
+ "aggiornato": "2027-01-02T14:51:11+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7612,14 +7612,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "Spazio Inter",
-     "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
-    ],
-    [
-     "懂球帝",
-     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
-    ],
-    [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
     ],
@@ -7634,9 +7626,17 @@
     [
      "Passione Inter",
      "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo"
+    ],
+    [
+     "FC Inter 1908",
+     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
+    ],
+    [
+     "L'Interista",
+     "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "belghali|torino": {
@@ -8038,20 +8038,6 @@
    ],
    "nf": 1,
    "k0": "dub"
-  },
-  "estupinan|milan": {
-   "k": "ok",
-   "t": "Milan, Rabiot non convocato per il Monza: Estupinan recupera",
-   "s": "DirettaFanta",
-   "d": "2027-01-01T13:32+00:00",
-   "f": [
-    [
-     "DirettaFanta",
-     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
-    ]
-   ],
-   "nf": 1,
-   "k0": "ok"
   },
   "fagioli|fiorentina": {
    "k": "ok",
@@ -8649,28 +8635,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Football Addict",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
    "nf": 4,
@@ -8767,10 +8753,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
      "DirettaFanta",
      "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
     ],
@@ -8789,9 +8771,13 @@
     [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "懂球帝",
+     "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8822,9 +8808,9 @@
   },
   "rovella|lazio": {
    "k": "out",
-   "t": "Gattuso sul mercato e gli infortunati: \"Rovella out, ho detto a Lotito che non deve partire nessuno\"",
-   "s": "Lazionews.eu",
-   "d": "2027-01-01T14:22+00:00",
+   "t": "Fantacalcio Lazio, Rovella out per la Fiorentina: le condizioni e quando rientra",
+   "s": "Lottomatica.Sport",
+   "d": "2027-01-01T16:19+00:00",
    "f": [
     [
      "FantaMaster",
@@ -8841,9 +8827,13 @@
     [
      "La Lazio Siamo Noi",
      "FORMELLO - Lazio, le scelte anti-Fiorentina: out Rovella e tante conferme"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Fantacalcio Lazio, Rovella out per la Fiorentina: le condizioni e quando rientra"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "out"
   },
   "rrahmani|napoli": {
