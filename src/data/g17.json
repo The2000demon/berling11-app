@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T12:45:11+01:00",
+ "aggiornato": "2027-01-02T12:59:00+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7560,14 +7560,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "Spazio Inter",
-     "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
-    ],
-    [
-     "懂球帝",
-     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
-    ],
-    [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
     ],
@@ -7582,9 +7574,17 @@
     [
      "Passione Inter",
      "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo"
+    ],
+    [
+     "FC Inter 1908",
+     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
+    ],
+    [
+     "L'Interista",
+     "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "belghali|torino": {
@@ -7607,14 +7607,10 @@
   },
   "berardi|sassuolo": {
    "k": "out",
-   "t": "Sassuolo, Berardi out per squalifica: D'Aversa sceglie Volpato nel tridente",
-   "s": "L'Interista",
-   "d": "2027-01-02T10:53+00:00",
+   "t": "Sassuolo, Volpato favorito per sostituire lo squalificato Berardi",
+   "s": "notizie-inter.it",
+   "d": "2027-01-02T11:57+00:00",
    "f": [
-    [
-     "Eventi e News",
-     "Berardi squalificato, Volpato titolare: il Sassuolo di D'Aversa prepara la sfida con l'Inter"
-    ],
     [
      "懂球帝",
      "Sassuolo, D’Aversa cambia un solo uomo contro l’Inter: Volpato al posto dello squalificato Berardi"
@@ -7634,6 +7630,10 @@
     [
      "L'Interista",
      "Sassuolo, Berardi out per squalifica: D'Aversa sceglie Volpato nel tridente"
+    ],
+    [
+     "notizie-inter.it",
+     "Sassuolo, Volpato favorito per sostituire lo squalificato Berardi"
     ]
    ],
    "nf": 4,
@@ -8579,28 +8579,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Football Addict",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
    "nf": 4,
@@ -8697,10 +8697,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
      "Tu Futbolero",
      "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
     ],
@@ -8719,9 +8715,13 @@
     [
      "Milan News",
      "Rabiot non ce la fa per Monza: convocato Estupinan"
+    ],
+    [
+     "Fantapazz News",
+     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
     ]
    ],
-   "nf": 3,
+   "nf": 4,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
