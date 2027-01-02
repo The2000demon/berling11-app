@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T04:05:55+01:00",
+ "aggiornato": "2027-01-02T04:21:19+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -3609,36 +3609,6 @@
    "auto": true
   },
   {
-   "chi": "Nicolò Cambiaghi",
-   "club": "bologna",
-   "verso": "napoli",
-   "stato": "dubbio",
-   "testo": "Calciomercato Napoli, muro del Bologna per Cambiaghi: è considerato incedibile",
-   "fonte": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmlvanBRcFk2Z0g1YnZRZ0hJSGloS1I5Slh6aUJfLWUzRi1GNDg0c25jNjhSR1FBS0pudGp5VlVqS05QUFNqMnd3b2Y4QmktMnYyT3dLWFFLTzRnTmNHamFvWG9aaW9FRDR3amM0VUlQTlYzRHRxTW5kc0M4QmNHVzY1bDA0aHJnTWkxSGl3ZFMtRzFkcWVMUVhhNTU4M2V0eGVCemI3cFduU1d3M0lyMW9TbGE5ZFVabzNRdDlnQQ?oc=5",
-   "sito": "Tutto Napoli",
-   "data": "29/12",
-   "iso": "2026-12-29T18:40+00:00",
-   "fid": 10117606,
-   "nf": 1,
-   "f": [
-    [
-     "Fantapazz News",
-     "Napoli, Cambiaghi resta nel mirino: il Bologna fissa il prezzo",
-     "voce",
-     "2026-12-25T20:45+00:00",
-     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVBWb2hodWlIZFFjc2NLUkswMjVHVlFqQUt6VmdpWEZsLXdzVkRaLVBQdkNwYWkzbE1ydllYMVU2eDlNXzBQVFBZSUotRGJEWlFDZVFjZ01ZWUZGMlhnbjVsbS1GaGtNTDF0UWQ5YXFOSFBuQmxRcXRzSms0Sy0ya05TS3kyeTcweUE?oc=5"
-    ],
-    [
-     "Tutto Napoli",
-     "Calciomercato Napoli, muro del Bologna per Cambiaghi: è considerato incedibile",
-     "sfumata",
-     "2026-12-29T18:40+00:00",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmlvanBRcFk2Z0g1YnZRZ0hJSGloS1I5Slh6aUJfLWUzRi1GNDg0c25jNjhSR1FBS0pudGp5VlVqS05QUFNqMnd3b2Y4QmktMnYyT3dLWFFLTzRnTmNHamFvWG9aaW9FRDR3amM0VUlQTlYzRHRxTW5kc0M4QmNHVzY1bDA0aHJnTWkxSGl3ZFMtRzFkcWVMUVhhNTU4M2V0eGVCemI3cFduU1d3M0lyMW9TbGE5ZFVabzNRdDlnQQ?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Antonio Raimondo",
    "club": "frosinone",
    "verso": "bologna",
@@ -3750,78 +3720,6 @@
      "rinnovo",
      "2026-12-30T18:08+00:00",
      "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUno1cTdIdnRNSjdPSkk5TWRDM09yVTZqWjNJX1ZsTDZYNW8zTU5NZ2x3TVlGT1VGRkdVOGV0RFYtLW9WX3gxNHJvYkJjY1hMbUpqa3liNG5RVGpGcTJ3U2lGOXlJZXJqSmlLb3VKeW1IeVlhMksydHV3VTNUUU1YT0Z1QV95THJUeXBCWjdYUXRVV0t6aklocS1iTQ?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "David Neres",
-   "club": "napoli",
-   "verso": "Palmeiras",
-   "stato": "trattativa",
-   "testo": "Napoli, il Palmeiras accelera per Neres: dal Brasile svelano l’offerta",
-   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaF9oWldfWmUwMkpMdDBrbkhCT19JRzVPTFY5MXFnNVdpcmhDLWlRVFRrcE5uazJvbXJHQ1hNbDJwaXFrSVhpaEZuWWEzWlFhb2NjT1NhS2VqLS1iSTRLLXo5WE43Tk5abDJmSVlwamtFVEhxRkxmemZoc2F2NVVRa3Z0X3dueWFCSVBjak95UW5iRG5tSU9kb1VjN2s0VFNLaFpoR0toV0FuWWFL?oc=5",
-   "sito": "Siamo il Napoli",
-   "data": "31/12",
-   "iso": "2026-12-31T11:30+00:00",
-   "fid": 10007571,
-   "nf": 7,
-   "f": [
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Napoli, Neres e il Palmeiras: perché l’offerta conta più dell’interesse",
-     "trattativa",
-     "2026-12-29T23:08+00:00",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWZMb3Y5WWlRbFJ6MkppSHVjNW1LaWw4TVBpSU9HWlZRZ0xHeTl4WjllTkxpalktekUxSHh4NlVfVlRXWmt0MVdGVzNGZ0t3SXJ0b3Jnd3ZnMU80TGwxS0I2SWFxN1FRbnE2MVEzaVNYd0lYOVNuWUdqRnI2Q2dBRkRad3RtZzBIT18yTnZycXBIS3pma2d5ZzNCT1lIX25NVWlQdi16dXU1UElHeEZLVXpGYXUzaDh0ZHhBdzZDUmFtckkzeGVOVk1QU1d4Zw?oc=5"
-    ],
-    [
-     "Tutto Napoli",
-     "Neres-Palmeiras, dal Brasile: \"Presentata offerta ufficiale, la risposta del Napoli si fa attendere\"",
-     "trattativa",
-     "2026-12-30T19:50+00:00",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUG9yRmRMRTdhOG5JSDgzQ2ZMd3RyUWdGSzdKOHVRaWFGMnA4Y0NxeU1kbkYyNjEzTEs4eWRlUF8yd3htU1BiWFo4OFEtci1xWlVSLTVNQUxoYWl3bk1qeFZfRG9hME5MVGw2c3QxVmJ5UG5MYXIwRklCWHdISXFtQUlSc0dvdGdFaTdhaUhuWTVBbHdWX2FFNUhHTWhISFA4ZW9WOEpxUGRhOWxTQUtxeDBfZVNmcWxHa1lyRXN3?oc=5"
-    ],
-    [
-     "CalcioNapoli24",
-     "Napoli, dal Brasile: \"Offerta ufficiale del Palmeiras per Neres\"",
-     "trattativa",
-     "2026-12-30T20:45+00:00",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEwxQWNvRGpMT3ZSZ25HUDFWUTNibGY3c2JYNE9mcF8wSkdfeld0NHJRZEhNTHYtelRtenhZdmxaci02TW5URFlzRDdqN25BQ0o5X29SNTNZOHEtWVlDYm8zYVZjWHVTcUV2dzQ4LXo3MlhCemhQaTY1NjhBN0tBamVUZ3NpRWtwTF9UZkJ4VjZueFV4MkMyRnJNeEVWTUtRMXJJUEVCZFZkU1RWeUMwajV2QTJKZ1otdkE?oc=5"
-    ],
-    [
-     "Zazoom Social News",
-     "Neres offerta ufficiale del Palmeiras | il Napoli non ha ancora risposto dal Brasile",
-     "trattativa",
-     "2026-12-30T20:59+00:00",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUMyZl93UDhQZGlkYjhHZko0bEN6ZjMzWEdmT0syR1FMVXNWYV9GaG9nY3Y3eTJnVndycUhEZUlqc0oxQVJJOWtidGp5RENoN3o0MEZGVmloMzVRZko4WUtrRGxRRFRMU25xY3c5Ynczb0lCN2VRN2RZLXRSdVZ6bl9lSnU1eTBKLWR1U2ZWMXZWOVRPSU90SnpXeHd1R1NiTkpJWUdxZ3lWQ2ItTWxPZWhYTmp3bkFYQ1RsbmNrVlB6NHM?oc=5"
-    ],
-    [
-     "AreaNapoli",
-     "Dal Brasile: \"Offerta ufficiale del Palmeiras al Napoli per Neres\"",
-     "trattativa",
-     "2026-12-30T21:07+00:00",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWld5eHdSTENzTjVJNHFmTWFaWU5xN1BlandrX1Rsc1Y3QlZJSnRNTDVUNkF1c2RieWIxZ3pLU2NIbzN6alczYWpDSXVJR1NrQjk5LWhoRDJ0V0gtWWtkUkx1Y1pBcDBYX0U1UUVsQXhJX2pkUnNVOXkxdG4zRGcxSmdaTnZZNExYNUl3cWRsM083S29mM28xaUE4bmR3MHAzZGZlMTFjelZrVnJtZ0RDVXlwcXdkZw?oc=5"
-    ],
-    [
-     "MondoNapoli",
-     "Indiscrezione – Calciomercato Napoli, Palmeiras formalizza l’offerta per David Neres: si parla di circa 12 milioni",
-     "trattativa",
-     "2026-12-30T21:31+00:00",
-     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDJzMVhjNGlxRmJKVFlKd21Iam9LTnFkbVVpSUZKaURveXRLNW5nU3o0LTBzSUZRZWFNb0VyT2JQOXd2RDE4cm5hQWpEMzBiY1pvQlZMelpHWENvMFFBNlJmN21BVHNISlRILU9qN2lBQ19ya2U1eS1PM3VyZm5PY3ZYcmZxV3FXN2pj?oc=5"
-    ],
-    [
-     "https://tuttonapolicalcio.it/",
-     "Napoli, il Palmeiras punta Neres: offerta dal Brasile",
-     "trattativa",
-     "2026-12-31T11:30+00:00",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlI1MWxCMldOVkdaWXE3WS1ZaUh0T0hVeTNTMnJzRFluZC12WlJCbmQ4WWhwc2dDYlhpY0MzS3h1X1p5d0IyY0xNZGZFeTJjd1J4ZWpyVXBmWVl5emtXbUVyT1h0ZUF6WVY5bEFDdmtYcmxnSFNzWjVhRW1QS19JdWh1MGNGbHhMVlJPVG1KTTV3UDdQa3VN?oc=5"
-    ],
-    [
-     "Siamo il Napoli",
-     "Napoli, il Palmeiras accelera per Neres: dal Brasile svelano l’offerta",
-     "trattativa",
-     "2026-12-31T11:30+00:00",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaF9oWldfWmUwMkpMdDBrbkhCT19JRzVPTFY5MXFnNVdpcmhDLWlRVFRrcE5uazJvbXJHQ1hNbDJwaXFrSVhpaEZuWWEzWlFhb2NjT1NhS2VqLS1iSTRLLXo5WE43Tk5abDJmSVlwamtFVEhxRkxmemZoc2F2NVVRa3Z0X3dueWFCSVBjak95UW5iRG5tSU9kb1VjN2s0VFNLaFpoR0toV0FuWWFL?oc=5"
     ]
    ],
    "auto": true
@@ -4683,36 +4581,6 @@
      "smentita",
      "2026-12-31T07:00+00:00",
      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWpHN0dleWNxQW8tSm5mc0o5dE02MUtLUmZuZTVmdm8zSlplcm9CVzJzUXVLU1RnQmNGRTlMYkxLU0t1Tlp4M0hfeUNwMldnRnMyVHBOUVVjQWw4NlE1TzMyWmh6U045SlNqQTdGLUJQQk0ybzR2ak9ZUXNyOEZ3N1F0aHRkODJGOWhTUDhYLS1FR1BF?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Kenan Yıldız",
-   "club": "juventus",
-   "verso": "Arsenal",
-   "stato": "voce",
-   "testo": "Juventus, sirene inglesi per Yildiz. L’Arsenal alla finestra del numero 10",
-   "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV212b0VMbGU4ZFVUYWdpWDY5dG9WZmhsQTdfRGh2aXhfQzduSTQ0cF9iWENQRHRVRjhWcER6NXBBdC1QQUQ3VzNtekUyS1h1TmZ4T1FCRUFqQnNOUktnUE5sbElZZTJLNXN5clUtcGIwX1hhWUczX3haeFVaYkFfeXdrWVNxejVPSzJxSGo0M2RsQ0JlTFhPMnR1dURlZzY2SElacVVRSGkxWTRySkdENg?oc=5",
-   "sito": "Tifo Juventus",
-   "data": "31/12",
-   "iso": "2026-12-31T11:00+00:00",
-   "fid": 10191712,
-   "nf": 2,
-   "f": [
-    [
-     "mondobianconero.com",
-     "Calciomercato: Arsenal su Yildiz e rivali per Ait-Nouri",
-     "voce",
-     "2026-12-31T07:05+00:00",
-     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDVCNnFHZFVMS2lNcWFGb3NwQUlJSlM4T2xpQzg2WUlGVzVtaHIyUXJqZXBJbjJBbGw5dkxINWpJSDJlRjg5SWYwLUZTYUxBSHFxTGZ3T2hRcGZ5aGVadUkteXRvUDRvd09tOUlMaHAzT1pNOHMxZF9GcEUyLTdzZTNEOUtWV2NQNkFB?oc=5"
-    ],
-    [
-     "Tifo Juventus",
-     "Juventus, sirene inglesi per Yildiz. L’Arsenal alla finestra del numero 10",
-     "voce",
-     "2026-12-31T11:00+00:00",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV212b0VMbGU4ZFVUYWdpWDY5dG9WZmhsQTdfRGh2aXhfQzduSTQ0cF9iWENQRHRVRjhWcER6NXBBdC1QQUQ3VzNtekUyS1h1TmZ4T1FCRUFqQnNOUktnUE5sbElZZTJLNXN5clUtcGIwX1hhWUczX3haeFVaYkFfeXdrWVNxejVPSzJxSGo0M2RsQ0JlTFhPMnR1dURlZzY2SElacVVRSGkxWTRySkdENg?oc=5"
     ]
    ],
    "auto": true
@@ -6708,78 +6576,6 @@
    "auto": true
   },
   {
-   "chi": "Amir Rrahmani",
-   "club": "napoli",
-   "verso": "Besiktas",
-   "stato": "trattativa",
-   "testo": "Calciomercato Napoli, Rrahmani e il Beşiktaş: perché la prima offerta non chiude il dossier",
-   "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnF5ejZ5bnJvWTZKOVpTa1J0ZGN6Y1JQMDY4VkVHeTVPVjFqc19oZHFuLU5nOGY0enZseGh3S2pOTDcwZGtYMnBlb28zLXhNLWRtNWdCV0c3MFVvUnRvT2taM3h3dHFhU05UNnNWVHJIQjRENTEwWHdsUW9nSVJzNGVVTXExc2Y1Z3R1N1V1Mzd4SU1RQlhBcV9NS0tSenBKS1MwU3NyaFZ3QVljOG5GQjZNX1lBMHJZcWtqODJ3cUk5Nm1mVFZMbGxoc2o1TGpGOUFHWmE5WEg?oc=5",
-   "sito": "DiariodelWeb.it",
-   "data": "01/01",
-   "iso": "2027-01-01T21:11+00:00",
-   "fid": 10023127,
-   "nf": 5,
-   "f": [
-    [
-     "CalcioNapoli24",
-     "Calciomercato Napoli, Rrahmani verso il Besiktas: aggiornamenti in tempo reale sulla trattativa",
-     "trattativa",
-     "2026-12-30T08:45+00:00",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2NSSDgzZG9zMW82UTR5TThyQUhxV0ZCc3hFN1hwRXh1T2VVYUlydTV6MmVsZWQyTncxUVpzNFpIRS1hQnVIWDIwU0ZhNVgyejVmNWRWUGJsMmVZcElRWnEyY1lOcFF2UUR1bHZyUWNHdEVJR3E5bTNGSkZ0cW5JYlMyNV91MS02dEcyYnpiQUM2TlN5Q1NzQWVvaTVyaU5iNlNGdlpXSXh5dU9jUGVwOGEwOA?oc=5"
-    ],
-    [
-     "Sportitalia",
-     "Calciomercato Napoli, Rrahmani-Besiktas: solo discussioni, nessuna offerta ufficiale. I turchi seguono anche Milenkovic",
-     "smentita",
-     "2026-12-30T18:10+00:00",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMDlBVHBTenl5SmtIX3ptTzROWFJqTFNEQXlORTVPQWFBWldabmRoMmtJTDZlR0ZvbGt1cW9wTTdhUXJXRWNvN1hqNUhEbThGcVZIZEtUVW5McG4tZXpSazVrV1B6dWF6SnFRMmtQR1VyRmJ6cEJHeERiSDJfam05WnVJMEhVVjIzODlDVktPWXBHSHI1QzB2WEExOUZBQVFBWU5OcmNvb3ZhbmhIY2tqY2NENjZEaVZYNWhXdFkxZFlqQWh6MGRZa0xnY3BmS0JlWF92TUxSTmNxZTdLNzNtNXM1SWVLQjFaNnc?oc=5"
-    ],
-    [
-     "Tutto Napoli",
-     "Rrahmani-Besiktas, nessuna offerta ufficiale al Napoli: i turchi seguono anche un ex di Italiano",
-     "smentita",
-     "2026-12-30T20:00+00:00",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZXgwN1lLTXpCNnluR3MwdlJaQ2tVazJ0RWI1eE9DTkpzMVdmaXNmRHJwaEhIVVNfWFhaejdmWmdLSnZaWVByVGdZMmZ3c004OUd0bkZidFNVSjdiTXhKQjhwNXk0VjFLNlJQUmRlcHhkRXl2STdWV01xUm9hM085TGRXRE5xSUlTbk83ZnB0QWVSZGRGMmFaZkd2cmdJaG45VG5kazR5RHVvWFc5ZFFDMGJqVUlTbU5XWDFn?oc=5"
-    ],
-    [
-     "Sportitalia",
-     "Calciomercato Napoli, Rrahmani-Besiktas: prima offerta da 2,8 milioni, non basta. Serve un milione in più più bonus",
-     "trattativa",
-     "2026-12-31T14:07+00:00",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWUhjcnJ3aWZOZFBFZnZleDNOY3hFMnpTbHh0TnFZSGFCbURyaHB4WUYyU1pHNlVQNlVHWDV2RGdGdk11QU1lVEFWYmprRnQ4UjJwc01QaDRacFVCcFdxOGpKLWROVkNUVUhjTWRXa21nWkU2eTVYRXNyeF92YzVoRTRrSTE2eWlUazBqTXYzRXRVSjN1RDZkdHJLb0VKZ1NBUDZXYWdlS2syeC16dTNKZE50YUFnQ2R4T3ZKbXBuVmNWTnZTLW85SUxZejE4RlNyUGU2TkxPUzFwNy1EOWlyLWVkSQ?oc=5"
-    ],
-    [
-     "AreaNapoli",
-     "Rrahmani, prima offerta ufficiale del Besiktas al Napoli: \"balla\" 1 milione",
-     "trattativa",
-     "2026-12-31T15:32+00:00",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXZXeEhVWXlZb0lqTVlLYmEzMEZNYmdCNkUxclNvOGdxamhUU01scFhsX2c4ZGpiak5vcmxfNUxjTmw3MU9QX3BsYUpscGJpbVE2VTNJQzdmZlhHNEt1TVZiZ2lkS0VTcHNCRWlwdkszNk9QRVBJcE5WeVR3bzJCeXRUNjQ1dVdaYnRaT2ZtRkdfa0hRLXQ3R1NOZFlRZ2cxc2RoSzFGQzIyaVJaVzNPWVJldE8zT0hITUFEVU5SS0U?oc=5"
-    ],
-    [
-     "Notizie Napoli Calcio",
-     "Rrahmani, prima offerta del Besiktas: il Napoli chiede di più",
-     "trattativa",
-     "2026-12-31T16:23+00:00",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVERYdDBHVUdKS1dOeDFpOHcyVFFPWkFNNjhYb29Oc2hEbml1RUdxeklXWFI4Rm5nTHJuQzRHMFR6MUlac1VkRnV5Vy14QTlvZzhKb084UU8yRXdJd0FZM0xHVWx0T2t2azBPNmZJT19TeG1WbzNpTGN6bENBWVA0NktFMjFtRVA3RTRHVkZYTWUtMTdUWnpvTDJuWEFpYVk?oc=5"
-    ],
-    [
-     "L'Interista",
-     "Besiktas, prima offerta ufficiale per Rrahmani: il Napoli la respinge",
-     "sfumata",
-     "2026-12-31T21:00+00:00",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmtReC01SkwyRTRSR0had2NPM3Z6V2V0Ynh2WmVnWnBLQ3puUHhBR0Z3ME4weWFBSVZZSXdxc3pZVzl4N0h5cDU4dEpHR24zMk56ZDNvNEFlV1A0NnRxZUZUWGJzMFAtamFJcHhFS3dpZG5SLUdVZlFPMlBtV2d0d08zOE9JbGRINDg1ZWJXUE1sdlo2MWRnVms5S1hZbDQ?oc=5"
-    ],
-    [
-     "DiariodelWeb.it",
-     "Calciomercato Napoli, Rrahmani e il Beşiktaş: perché la prima offerta non chiude il dossier",
-     "trattativa",
-     "2027-01-01T21:11+00:00",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnF5ejZ5bnJvWTZKOVpTa1J0ZGN6Y1JQMDY4VkVHeTVPVjFqc19oZHFuLU5nOGY0enZseGh3S2pOTDcwZGtYMnBlb28zLXhNLWRtNWdCV0c3MFVvUnRvT2taM3h3dHFhU05UNnNWVHJIQjRENTEwWHdsUW9nSVJzNGVVTXExc2Y1Z3R1N1V1Mzd4SU1RQlhBcV9NS0tSenBKS1MwU3NyaFZ3QVljOG5GQjZNX1lBMHJZcWtqODJ3cUk5Nm1mVFZMbGxoc2o1TGpGOUFHWmE5WEg?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Artem Dovbyk",
    "club": "bologna",
    "verso": "roma",
@@ -6819,78 +6615,6 @@
      "trattativa",
      "2026-12-30T23:15+00:00",
      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHB2anoyZ19ZWTNURHlNLS1MM09XOHBvdWVzTTk5bEdwUy0yRndaS3BpNXRRUzlXNEpHUG5FYXgzM3dWUmExcS1MS0N4RE41MVd3dnk3YldCYkJUNGhBa2FzYW82MllTUmpBcnNZV1JDS1BqcUhQdzE2N1I2eTZTUQ?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Kevin De Bruyne",
-   "club": "napoli",
-   "verso": "PSV",
-   "stato": "trattativa",
-   "testo": "De Bruyne-PSV, Romano e Moretto: trattativa alle battute finali. Il nodo è sui 5 milioni",
-   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2o4UG1xRlAxUVcxU2FWRGZjMGNJUnljUXdQZFZFRGV6aE9qa21TeUdrYkc4YW8wb3hFWnlBN1hGMFZlOFVsVkVvSEJHaE9CdEROYkRNbnBfZTcwUWFfd1RCM1VCbWR3Mm5hZXQ2RURjeWhORS02ejd4RnhBTFUwR2tabHlCd2x4TnlGbU1FV3dpdHJ3dXBMbldid2k?oc=5",
-   "sito": "MondoNapoli",
-   "data": "01/01",
-   "iso": "2027-01-01T20:21+00:00",
-   "fid": 10003654,
-   "nf": 7,
-   "f": [
-    [
-     "Goalnews24",
-     "PSV vicino a De Bruyne: nuova offerta per il belga",
-     "trattativa",
-     "2026-12-31T19:07+00:00",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVjRIakxzc1N2aVRya0hicV9QRXJlTzV3eXREQXNQQUZOWWVxM25zM09sRXRvZHBFWEdORVFMWEphVVJ3SWpiQW8tbkZiX3YtcHJpeGpTQ21TZjNTZVhPSjBBaVBsZjdyYWFZc0swX2dJYmUxUzJnLUZhTVBQYWFTMFczaUQ5NzhVemFmZWhZZ1FJakF3?oc=5"
-    ],
-    [
-     "CalcioNapoli24",
-     "Ultim'ora: rilancio del PSV per De Bruyne, nuova offerta da 4 milioni di euro più bonus",
-     "trattativa",
-     "2027-01-01T11:47+00:00",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbjZRTlh0bU55ZWJlcDREOWhONlpmVmYxTFZQNzgwOVFjUi1lNk82eU9EdkJRSWpIelpVOXEtSTZ6X1JGU01QNU5TNWVIb2xCME1ZdURNSlR6R3FtcmFJQTBXRURZRXQ5MlJ2MV9TMkVfTDdhVjFVM28wTzktWUo5MngzNDdvRkhXOFBUeHdiWHJfVzM4WS04eFBRZGJGOGNaU2ZBREVVVmRORzJBVXlMNENZTExJTmJ5bE5ZT1dsUnVxZmM?oc=5"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Il PSV rilancia per De Bruyne: nuova offerta più alta al Napoli",
-     "trattativa",
-     "2027-01-01T12:02+00:00",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxOdC1ick1uMC1nMmhKSVA1YjlmenZvT3RKMnp3enQxdzNhV0EtOTkwUURMbWRJNE9iVnljVFF1dUthNTZEcEdCMUFndmJMUHRzSmZ6Uk5DRV9VU3phR1RiVzBGQnRjczNWdi1GQnlNbDJoemN6MjdSM2dSSHRaVkpXMnY5VWp4dHRDRHZYaTJnQTdZZ3V3aWNIOGwxTU9oZ9IBowFBVV95cUxQV3BBS01GNVFWdngxa2ItTFA5WG5pUnY5WkZscE5KX3A1SXNXU24yVzZBYWVSUlczQk50UFVRME5PR0FxV3I4REcxUktraGRMM2o1NVBjaV9FNW5hdEFoeTVIaXFCZXN2QmoxdklIY1ZPbXJ4cnB5VWU2UnN6Q3Q0VnBrS1B0QnU4a045b3c5S1JBM18ycGNuel9OclVfakNpckFN?oc=5"
-    ],
-    [
-     "AreaNapoli",
-     "De Bruyne, rilancio PSV per chiudere: l'ultima offerta per il sì del Napoli",
-     "trattativa",
-     "2027-01-01T12:04+00:00",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBFZ0hvYUNDampfTHBPdVYyd2o2V0cxVTNlMDZhQmE2Y0RWaV9iSlUtaDdaUFBvSVFHQjlzdVh5czVLbzVmdnEzd2JOSzNNZWdMOWhYT1NJZklsREJPVENHZm9VVkFWNG9DT3Zic2JSVm9Yc1AzNEZyVDQtRzNLeHB1WWRuTmVNVFlDdFZKc1JnNDU5NDZ6N0Jrc1RCWHZIZVhCanZKUktRenc5Z0VzeHRPQkFCdVJrNzRiNGc4bVVYVjA?oc=5"
-    ],
-    [
-     "AreaNapoli",
-     "De Bruyne, rilancio PSV per chiudere: l'ultima offerta per il \"sì\" del Napoli",
-     "trattativa",
-     "2027-01-01T12:04+00:00",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBFZ0hvYUNDampfTHBPdVYyd2o2V0cxVTNlMDZhQmE2Y0RWaV9iSlUtaDdaUFBvSVFHQjlzdVh5czVLbzVmdnEzd2JOSzNNZWdMOWhYT1NJZklsREJPVENHZm9VVkFWNG9DT3Zic2JSVm9Yc1AzNEZyVDQtRzNLeHB1WWRuTmVNVFlDdFZKc1JnNDU5NDZ6N0Jrc1RCWHZIZVhCanZKUktRenc5Z0VzeHRPQkFCdVJrNzRiNGc4bVVYVjA?oc=5"
-    ],
-    [
-     "Tutto Napoli",
-     "De Bruyne, il PSV aumenta la pressione sul Napoli: nuova offerta e piano per il ritiro",
-     "trattativa",
-     "2027-01-01T14:45+00:00",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW5TOWF4TjMtc0NPUm0yTkdnUzBSQ3VDRnJBbXUyMHA2WFg5a2NKSjdMWlM3Yk9aZDhuamxqMHZNcUJSUFU1c2lidElyNXpGaXUtNTNGVmJvUUhkcHptRFBSTExBczhyQ1J0aEhHNllERmt3OENPUnBWYnhEWlI5TjZaOUtZOU05ZzdCQ1JCeTRHSUNhZnlHcjZFU2FzeWxfSG9JSWlKTTd5aGxwNGhrTnhtbHdMbVdvWGxaSTJB?oc=5"
-    ],
-    [
-     "365Scores",
-     "De Bruyne-PSV, nuova offerta al Napoli: 4 milioni più bonus",
-     "trattativa",
-     "2027-01-01T18:35+00:00",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUdBMFh6RDlJSW5fSlF2bTduZTVmVzYyMk5ZRHlpbzJzVGNNcHdYYzZGMkROLTZqNlBCdkFVWXdIU1VJY2JRd1RCRFJ3TTduX0ZseXFxQmpDT2w4OEJhWDdDd1BlTVpKUHJ0Z2RoRkhyMzZFakJ5Z3hvWHY0dGROWHdhVXFWcl9saHJCbTYtZlg0V29xRlA3MXJDX0hJSDhlODd4ODByMDRfQQ?oc=5"
-    ],
-    [
-     "MondoNapoli",
-     "De Bruyne-PSV, Romano e Moretto: trattativa alle battute finali. Il nodo è sui 5 milioni",
-     "trattativa",
-     "2027-01-01T20:21+00:00",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2o4UG1xRlAxUVcxU2FWRGZjMGNJUnljUXdQZFZFRGV6aE9qa21TeUdrYkc4YW8wb3hFWnlBN1hGMFZlOFVsVkVvSEJHaE9CdEROYkRNbnBfZTcwUWFfd1RCM1VCbWR3Mm5hZXQ2RURjeWhORS02ejd4RnhBTFUwR2tabHlCd2x4TnlGbU1FV3dpdHJ3dXBMbldid2k?oc=5"
     ]
    ],
    "auto": true
@@ -7252,6 +6976,289 @@
      "voce",
      "2027-01-01T10:03+00:00",
      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUlVTeDEtWDJ1T0RRTWlfOW5RRnFSN2FjNWl1eE1JWEJraVRBVUZPY2RLX2dmYmpSZ2h6RTJWOGdadEhucXpKTS11aHRRc0Ztb1pPQVJsRzFPVUdGV1VwV3Z5SFpENkhxYV9LSTVncmg4OHV6dmR1anc0REpfVjl5NDFfaE5uLXZiSmF2UnRtVGhweGhLeVhWeFB1RmZyOU5INFQ3M2xLeFZmRXBkMk12WXllTzA2NXVXY0E?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Amir Rrahmani",
+   "club": "napoli",
+   "verso": "Besiktas",
+   "stato": "trattativa",
+   "testo": "Calciomercato Napoli, Rrahmani e il Beşiktaş: perché la prima offerta non chiude il dossier",
+   "fonte": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnF5ejZ5bnJvWTZKOVpTa1J0ZGN6Y1JQMDY4VkVHeTVPVjFqc19oZHFuLU5nOGY0enZseGh3S2pOTDcwZGtYMnBlb28zLXhNLWRtNWdCV0c3MFVvUnRvT2taM3h3dHFhU05UNnNWVHJIQjRENTEwWHdsUW9nSVJzNGVVTXExc2Y1Z3R1N1V1Mzd4SU1RQlhBcV9NS0tSenBKS1MwU3NyaFZ3QVljOG5GQjZNX1lBMHJZcWtqODJ3cUk5Nm1mVFZMbGxoc2o1TGpGOUFHWmE5WEg?oc=5",
+   "sito": "DiariodelWeb.it",
+   "data": "01/01",
+   "iso": "2027-01-01T21:18+00:00",
+   "fid": 10023127,
+   "nf": 5,
+   "f": [
+    [
+     "CalcioNapoli24",
+     "Calciomercato Napoli, Rrahmani verso il Besiktas: aggiornamenti in tempo reale sulla trattativa",
+     "trattativa",
+     "2026-12-30T08:45+00:00",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2NSSDgzZG9zMW82UTR5TThyQUhxV0ZCc3hFN1hwRXh1T2VVYUlydTV6MmVsZWQyTncxUVpzNFpIRS1hQnVIWDIwU0ZhNVgyejVmNWRWUGJsMmVZcElRWnEyY1lOcFF2UUR1bHZyUWNHdEVJR3E5bTNGSkZ0cW5JYlMyNV91MS02dEcyYnpiQUM2TlN5Q1NzQWVvaTVyaU5iNlNGdlpXSXh5dU9jUGVwOGEwOA?oc=5"
+    ],
+    [
+     "Sportitalia",
+     "Calciomercato Napoli, Rrahmani-Besiktas: solo discussioni, nessuna offerta ufficiale. I turchi seguono anche Milenkovic",
+     "smentita",
+     "2026-12-30T18:10+00:00",
+     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMDlBVHBTenl5SmtIX3ptTzROWFJqTFNEQXlORTVPQWFBWldabmRoMmtJTDZlR0ZvbGt1cW9wTTdhUXJXRWNvN1hqNUhEbThGcVZIZEtUVW5McG4tZXpSazVrV1B6dWF6SnFRMmtQR1VyRmJ6cEJHeERiSDJfam05WnVJMEhVVjIzODlDVktPWXBHSHI1QzB2WEExOUZBQVFBWU5OcmNvb3ZhbmhIY2tqY2NENjZEaVZYNWhXdFkxZFlqQWh6MGRZa0xnY3BmS0JlWF92TUxSTmNxZTdLNzNtNXM1SWVLQjFaNnc?oc=5"
+    ],
+    [
+     "Tutto Napoli",
+     "Rrahmani-Besiktas, nessuna offerta ufficiale al Napoli: i turchi seguono anche un ex di Italiano",
+     "smentita",
+     "2026-12-30T20:00+00:00",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZXgwN1lLTXpCNnluR3MwdlJaQ2tVazJ0RWI1eE9DTkpzMVdmaXNmRHJwaEhIVVNfWFhaejdmWmdLSnZaWVByVGdZMmZ3c004OUd0bkZidFNVSjdiTXhKQjhwNXk0VjFLNlJQUmRlcHhkRXl2STdWV01xUm9hM085TGRXRE5xSUlTbk83ZnB0QWVSZGRGMmFaZkd2cmdJaG45VG5kazR5RHVvWFc5ZFFDMGJqVUlTbU5XWDFn?oc=5"
+    ],
+    [
+     "Sportitalia",
+     "Calciomercato Napoli, Rrahmani-Besiktas: prima offerta da 2,8 milioni, non basta. Serve un milione in più più bonus",
+     "trattativa",
+     "2026-12-31T14:07+00:00",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWUhjcnJ3aWZOZFBFZnZleDNOY3hFMnpTbHh0TnFZSGFCbURyaHB4WUYyU1pHNlVQNlVHWDV2RGdGdk11QU1lVEFWYmprRnQ4UjJwc01QaDRacFVCcFdxOGpKLWROVkNUVUhjTWRXa21nWkU2eTVYRXNyeF92YzVoRTRrSTE2eWlUazBqTXYzRXRVSjN1RDZkdHJLb0VKZ1NBUDZXYWdlS2syeC16dTNKZE50YUFnQ2R4T3ZKbXBuVmNWTnZTLW85SUxZejE4RlNyUGU2TkxPUzFwNy1EOWlyLWVkSQ?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "Rrahmani, prima offerta ufficiale del Besiktas al Napoli: \"balla\" 1 milione",
+     "trattativa",
+     "2026-12-31T15:32+00:00",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXZXeEhVWXlZb0lqTVlLYmEzMEZNYmdCNkUxclNvOGdxamhUU01scFhsX2c4ZGpiak5vcmxfNUxjTmw3MU9QX3BsYUpscGJpbVE2VTNJQzdmZlhHNEt1TVZiZ2lkS0VTcHNCRWlwdkszNk9QRVBJcE5WeVR3bzJCeXRUNjQ1dVdaYnRaT2ZtRkdfa0hRLXQ3R1NOZFlRZ2cxc2RoSzFGQzIyaVJaVzNPWVJldE8zT0hITUFEVU5SS0U?oc=5"
+    ],
+    [
+     "Notizie Napoli Calcio",
+     "Rrahmani, prima offerta del Besiktas: il Napoli chiede di più",
+     "trattativa",
+     "2026-12-31T16:23+00:00",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVERYdDBHVUdKS1dOeDFpOHcyVFFPWkFNNjhYb29Oc2hEbml1RUdxeklXWFI4Rm5nTHJuQzRHMFR6MUlac1VkRnV5Vy14QTlvZzhKb084UU8yRXdJd0FZM0xHVWx0T2t2azBPNmZJT19TeG1WbzNpTGN6bENBWVA0NktFMjFtRVA3RTRHVkZYTWUtMTdUWnpvTDJuWEFpYVk?oc=5"
+    ],
+    [
+     "L'Interista",
+     "Besiktas, prima offerta ufficiale per Rrahmani: il Napoli la respinge",
+     "sfumata",
+     "2026-12-31T21:00+00:00",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmtReC01SkwyRTRSR0had2NPM3Z6V2V0Ynh2WmVnWnBLQ3puUHhBR0Z3ME4weWFBSVZZSXdxc3pZVzl4N0h5cDU4dEpHR24zMk56ZDNvNEFlV1A0NnRxZUZUWGJzMFAtamFJcHhFS3dpZG5SLUdVZlFPMlBtV2d0d08zOE9JbGRINDg1ZWJXUE1sdlo2MWRnVms5S1hZbDQ?oc=5"
+    ],
+    [
+     "DiariodelWeb.it",
+     "Calciomercato Napoli, Rrahmani e il Beşiktaş: perché la prima offerta non chiude il dossier",
+     "trattativa",
+     "2027-01-01T21:18+00:00",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnF5ejZ5bnJvWTZKOVpTa1J0ZGN6Y1JQMDY4VkVHeTVPVjFqc19oZHFuLU5nOGY0enZseGh3S2pOTDcwZGtYMnBlb28zLXhNLWRtNWdCV0c3MFVvUnRvT2taM3h3dHFhU05UNnNWVHJIQjRENTEwWHdsUW9nSVJzNGVVTXExc2Y1Z3R1N1V1Mzd4SU1RQlhBcV9NS0tSenBKS1MwU3NyaFZ3QVljOG5GQjZNX1lBMHJZcWtqODJ3cUk5Nm1mVFZMbGxoc2o1TGpGOUFHWmE5WEg?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kevin De Bruyne",
+   "club": "napoli",
+   "verso": "PSV",
+   "stato": "trattativa",
+   "testo": "De Bruyne-PSV, Romano e Moretto: trattativa alle battute finali. Poi i numeri dell’offerta olandese",
+   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2o4UG1xRlAxUVcxU2FWRGZjMGNJUnljUXdQZFZFRGV6aE9qa21TeUdrYkc4YW8wb3hFWnlBN1hGMFZlOFVsVkVvSEJHaE9CdEROYkRNbnBfZTcwUWFfd1RCM1VCbWR3Mm5hZXQ2RURjeWhORS02ejd4RnhBTFUwR2tabHlCd2x4TnlGbU1FV3dpdHJ3dXBMbldid2k?oc=5",
+   "sito": "MondoNapoli",
+   "data": "01/01",
+   "iso": "2027-01-01T20:21+00:00",
+   "fid": 10003654,
+   "nf": 6,
+   "f": [
+    [
+     "CalcioNapoli24",
+     "Ultim'ora: rilancio del PSV per De Bruyne, nuova offerta da 4 milioni di euro più bonus",
+     "trattativa",
+     "2027-01-01T11:47+00:00",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbjZRTlh0bU55ZWJlcDREOWhONlpmVmYxTFZQNzgwOVFjUi1lNk82eU9EdkJRSWpIelpVOXEtSTZ6X1JGU01QNU5TNWVIb2xCME1ZdURNSlR6R3FtcmFJQTBXRURZRXQ5MlJ2MV9TMkVfTDdhVjFVM28wTzktWUo5MngzNDdvRkhXOFBUeHdiWHJfVzM4WS04eFBRZGJGOGNaU2ZBREVVVmRORzJBVXlMNENZTExJTmJ5bE5ZT1dsUnVxZmM?oc=5"
+    ],
+    [
+     "Calcio Napoli 1926",
+     "Il PSV rilancia per De Bruyne: nuova offerta più alta al Napoli",
+     "trattativa",
+     "2027-01-01T12:02+00:00",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxOdC1ick1uMC1nMmhKSVA1YjlmenZvT3RKMnp3enQxdzNhV0EtOTkwUURMbWRJNE9iVnljVFF1dUthNTZEcEdCMUFndmJMUHRzSmZ6Uk5DRV9VU3phR1RiVzBGQnRjczNWdi1GQnlNbDJoemN6MjdSM2dSSHRaVkpXMnY5VWp4dHRDRHZYaTJnQTdZZ3V3aWNIOGwxTU9oZ9IBowFBVV95cUxQV3BBS01GNVFWdngxa2ItTFA5WG5pUnY5WkZscE5KX3A1SXNXU24yVzZBYWVSUlczQk50UFVRME5PR0FxV3I4REcxUktraGRMM2o1NVBjaV9FNW5hdEFoeTVIaXFCZXN2QmoxdklIY1ZPbXJ4cnB5VWU2UnN6Q3Q0VnBrS1B0QnU4a045b3c5S1JBM18ycGNuel9OclVfakNpckFN?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne, rilancio PSV per chiudere: l'ultima offerta per il sì del Napoli",
+     "trattativa",
+     "2027-01-01T12:04+00:00",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBFZ0hvYUNDampfTHBPdVYyd2o2V0cxVTNlMDZhQmE2Y0RWaV9iSlUtaDdaUFBvSVFHQjlzdVh5czVLbzVmdnEzd2JOSzNNZWdMOWhYT1NJZklsREJPVENHZm9VVkFWNG9DT3Zic2JSVm9Yc1AzNEZyVDQtRzNLeHB1WWRuTmVNVFlDdFZKc1JnNDU5NDZ6N0Jrc1RCWHZIZVhCanZKUktRenc5Z0VzeHRPQkFCdVJrNzRiNGc4bVVYVjA?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "De Bruyne, rilancio PSV per chiudere: l'ultima offerta per il \"sì\" del Napoli",
+     "trattativa",
+     "2027-01-01T12:04+00:00",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBFZ0hvYUNDampfTHBPdVYyd2o2V0cxVTNlMDZhQmE2Y0RWaV9iSlUtaDdaUFBvSVFHQjlzdVh5czVLbzVmdnEzd2JOSzNNZWdMOWhYT1NJZklsREJPVENHZm9VVkFWNG9DT3Zic2JSVm9Yc1AzNEZyVDQtRzNLeHB1WWRuTmVNVFlDdFZKc1JnNDU5NDZ6N0Jrc1RCWHZIZVhCanZKUktRenc5Z0VzeHRPQkFCdVJrNzRiNGc4bVVYVjA?oc=5"
+    ],
+    [
+     "Tutto Napoli",
+     "De Bruyne, il PSV aumenta la pressione sul Napoli: nuova offerta e piano per il ritiro",
+     "trattativa",
+     "2027-01-01T14:45+00:00",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW5TOWF4TjMtc0NPUm0yTkdnUzBSQ3VDRnJBbXUyMHA2WFg5a2NKSjdMWlM3Yk9aZDhuamxqMHZNcUJSUFU1c2lidElyNXpGaXUtNTNGVmJvUUhkcHptRFBSTExBczhyQ1J0aEhHNllERmt3OENPUnBWYnhEWlI5TjZaOUtZOU05ZzdCQ1JCeTRHSUNhZnlHcjZFU2FzeWxfSG9JSWlKTTd5aGxwNGhrTnhtbHdMbVdvWGxaSTJB?oc=5"
+    ],
+    [
+     "365Scores",
+     "De Bruyne-PSV, nuova offerta al Napoli: 4 milioni più bonus",
+     "trattativa",
+     "2027-01-01T18:35+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUdBMFh6RDlJSW5fSlF2bTduZTVmVzYyMk5ZRHlpbzJzVGNNcHdYYzZGMkROLTZqNlBCdkFVWXdIU1VJY2JRd1RCRFJ3TTduX0ZseXFxQmpDT2w4OEJhWDdDd1BlTVpKUHJ0Z2RoRkhyMzZFakJ5Z3hvWHY0dGROWHdhVXFWcl9saHJCbTYtZlg0V29xRlA3MXJDX0hJSDhlODd4ODByMDRfQQ?oc=5"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne-PSV, Romano e Moretto: trattativa alle battute finali. Il nodo è sui 5 milioni",
+     "trattativa",
+     "2027-01-01T20:21+00:00",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2o4UG1xRlAxUVcxU2FWRGZjMGNJUnljUXdQZFZFRGV6aE9qa21TeUdrYkc4YW8wb3hFWnlBN1hGMFZlOFVsVkVvSEJHaE9CdEROYkRNbnBfZTcwUWFfd1RCM1VCbWR3Mm5hZXQ2RURjeWhORS02ejd4RnhBTFUwR2tabHlCd2x4TnlGbU1FV3dpdHJ3dXBMbldid2k?oc=5"
+    ],
+    [
+     "MondoNapoli",
+     "De Bruyne-PSV, Romano e Moretto: trattativa alle battute finali. Poi i numeri dell’offerta olandese",
+     "trattativa",
+     "2027-01-01T20:21+00:00",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa2o4UG1xRlAxUVcxU2FWRGZjMGNJUnljUXdQZFZFRGV6aE9qa21TeUdrYkc4YW8wb3hFWnlBN1hGMFZlOFVsVkVvSEJHaE9CdEROYkRNbnBfZTcwUWFfd1RCM1VCbWR3Mm5hZXQ2RURjeWhORS02ejd4RnhBTFUwR2tabHlCd2x4TnlGbU1FV3dpdHJ3dXBMbldid2k?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "David Neres",
+   "club": "napoli",
+   "verso": "Palmeiras",
+   "stato": "trattativa",
+   "testo": "Napoli, il Palmeiras accelera per Neres: dal Brasile svelano l’offerta",
+   "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaF9oWldfWmUwMkpMdDBrbkhCT19JRzVPTFY5MXFnNVdpcmhDLWlRVFRrcE5uazJvbXJHQ1hNbDJwaXFrSVhpaEZuWWEzWlFhb2NjT1NhS2VqLS1iSTRLLXo5WE43Tk5abDJmSVlwamtFVEhxRkxmemZoc2F2NVVRa3Z0X3dueWFCSVBjak95UW5iRG5tSU9kb1VjN2s0VFNLaFpoR0toV0FuWWFL?oc=5",
+   "sito": "Siamo il Napoli",
+   "data": "31/12",
+   "iso": "2026-12-31T11:30+00:00",
+   "fid": 10007571,
+   "nf": 7,
+   "f": [
+    [
+     "Tutto Napoli",
+     "Neres-Palmeiras, dal Brasile: \"Presentata offerta ufficiale, la risposta del Napoli si fa attendere\"",
+     "trattativa",
+     "2026-12-30T19:50+00:00",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUG9yRmRMRTdhOG5JSDgzQ2ZMd3RyUWdGSzdKOHVRaWFGMnA4Y0NxeU1kbkYyNjEzTEs4eWRlUF8yd3htU1BiWFo4OFEtci1xWlVSLTVNQUxoYWl3bk1qeFZfRG9hME5MVGw2c3QxVmJ5UG5MYXIwRklCWHdISXFtQUlSc0dvdGdFaTdhaUhuWTVBbHdWX2FFNUhHTWhISFA4ZW9WOEpxUGRhOWxTQUtxeDBfZVNmcWxHa1lyRXN3?oc=5"
+    ],
+    [
+     "CalcioNapoli24",
+     "Napoli, dal Brasile: \"Offerta ufficiale del Palmeiras per Neres\"",
+     "trattativa",
+     "2026-12-30T20:45+00:00",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEwxQWNvRGpMT3ZSZ25HUDFWUTNibGY3c2JYNE9mcF8wSkdfeld0NHJRZEhNTHYtelRtenhZdmxaci02TW5URFlzRDdqN25BQ0o5X29SNTNZOHEtWVlDYm8zYVZjWHVTcUV2dzQ4LXo3MlhCemhQaTY1NjhBN0tBamVUZ3NpRWtwTF9UZkJ4VjZueFV4MkMyRnJNeEVWTUtRMXJJUEVCZFZkU1RWeUMwajV2QTJKZ1otdkE?oc=5"
+    ],
+    [
+     "Zazoom Social News",
+     "Neres offerta ufficiale del Palmeiras | il Napoli non ha ancora risposto dal Brasile",
+     "trattativa",
+     "2026-12-30T20:59+00:00",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLUMyZl93UDhQZGlkYjhHZko0bEN6ZjMzWEdmT0syR1FMVXNWYV9GaG9nY3Y3eTJnVndycUhEZUlqc0oxQVJJOWtidGp5RENoN3o0MEZGVmloMzVRZko4WUtrRGxRRFRMU25xY3c5Ynczb0lCN2VRN2RZLXRSdVZ6bl9lSnU1eTBKLWR1U2ZWMXZWOVRPSU90SnpXeHd1R1NiTkpJWUdxZ3lWQ2ItTWxPZWhYTmp3bkFYQ1RsbmNrVlB6NHM?oc=5"
+    ],
+    [
+     "AreaNapoli",
+     "Dal Brasile: \"Offerta ufficiale del Palmeiras al Napoli per Neres\"",
+     "trattativa",
+     "2026-12-30T21:07+00:00",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWld5eHdSTENzTjVJNHFmTWFaWU5xN1BlandrX1Rsc1Y3QlZJSnRNTDVUNkF1c2RieWIxZ3pLU2NIbzN6alczYWpDSXVJR1NrQjk5LWhoRDJ0V0gtWWtkUkx1Y1pBcDBYX0U1UUVsQXhJX2pkUnNVOXkxdG4zRGcxSmdaTnZZNExYNUl3cWRsM083S29mM28xaUE4bmR3MHAzZGZlMTFjelZrVnJtZ0RDVXlwcXdkZw?oc=5"
+    ],
+    [
+     "MondoNapoli",
+     "Indiscrezione – Calciomercato Napoli, Palmeiras formalizza l’offerta per David Neres: si parla di circa 12 milioni",
+     "trattativa",
+     "2026-12-30T21:31+00:00",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDJzMVhjNGlxRmJKVFlKd21Iam9LTnFkbVVpSUZKaURveXRLNW5nU3o0LTBzSUZRZWFNb0VyT2JQOXd2RDE4cm5hQWpEMzBiY1pvQlZMelpHWENvMFFBNlJmN21BVHNISlRILU9qN2lBQ19ya2U1eS1PM3VyZm5PY3ZYcmZxV3FXN2pj?oc=5"
+    ],
+    [
+     "Spazio Napoli",
+     "David Neres, il Palmeiras avrebbe presentato un’offerta ufficiale al Napoli: si attende la risposta",
+     "trattativa",
+     "2026-12-30T23:35+00:00",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXFYeGdsWEFvam5YZktYdmxNOWVITFA2RmxfRFRDaG9zTnFWZFRSUWFJQWcwM3dCQnpFMnBUNFpfMkZVTmJzVU5qb1ljRzFUMHNyT1NIa19pbTN0WXV3eFRPejhicEMwOFpSVEhGYVZhY1lrZURqZFAtSU9tVDRWUVpPSDZQVkhkNmVYbkF3dw?oc=5"
+    ],
+    [
+     "https://tuttonapolicalcio.it/",
+     "Napoli, il Palmeiras punta Neres: offerta dal Brasile",
+     "trattativa",
+     "2026-12-31T11:30+00:00",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlI1MWxCMldOVkdaWXE3WS1ZaUh0T0hVeTNTMnJzRFluZC12WlJCbmQ4WWhwc2dDYlhpY0MzS3h1X1p5d0IyY0xNZGZFeTJjd1J4ZWpyVXBmWVl5emtXbUVyT1h0ZUF6WVY5bEFDdmtYcmxnSFNzWjVhRW1QS19JdWh1MGNGbHhMVlJPVG1KTTV3UDdQa3VN?oc=5"
+    ],
+    [
+     "Siamo il Napoli",
+     "Napoli, il Palmeiras accelera per Neres: dal Brasile svelano l’offerta",
+     "trattativa",
+     "2026-12-31T11:30+00:00",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaF9oWldfWmUwMkpMdDBrbkhCT19JRzVPTFY5MXFnNVdpcmhDLWlRVFRrcE5uazJvbXJHQ1hNbDJwaXFrSVhpaEZuWWEzWlFhb2NjT1NhS2VqLS1iSTRLLXo5WE43Tk5abDJmSVlwamtFVEhxRkxmemZoc2F2NVVRa3Z0X3dueWFCSVBjak95UW5iRG5tSU9kb1VjN2s0VFNLaFpoR0toV0FuWWFL?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kenan Yıldız",
+   "club": "juventus",
+   "verso": "Arsenal",
+   "stato": "voce",
+   "testo": "Juventus, sirene inglesi per Yildiz. L’Arsenal alla finestra del numero 10",
+   "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV212b0VMbGU4ZFVUYWdpWDY5dG9WZmhsQTdfRGh2aXhfQzduSTQ0cF9iWENQRHRVRjhWcER6NXBBdC1QQUQ3VzNtekUyS1h1TmZ4T1FCRUFqQnNOUktnUE5sbElZZTJLNXN5clUtcGIwX1hhWUczX3haeFVaYkFfeXdrWVNxejVPSzJxSGo0M2RsQ0JlTFhPMnR1dURlZzY2SElacVVRSGkxWTRySkdENg?oc=5",
+   "sito": "Tifo Juventus",
+   "data": "31/12",
+   "iso": "2026-12-31T11:00+00:00",
+   "fid": 10191712,
+   "nf": 2,
+   "f": [
+    [
+     "mondobianconero.com",
+     "Calciomercato: Arsenal su Yildiz e rivali per Ait-Nouri",
+     "voce",
+     "2026-12-31T07:05+00:00",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDVCNnFHZFVMS2lNcWFGb3NwQUlJSlM4T2xpQzg2WUlGVzVtaHIyUXJqZXBJbjJBbGw5dkxINWpJSDJlRjg5SWYwLUZTYUxBSHFxTGZ3T2hRcGZ5aGVadUkteXRvUDRvd09tOUlMaHAzT1pNOHMxZF9GcEUyLTdzZTNEOUtWV2NQNkFB?oc=5"
+    ],
+    [
+     "MondoBiancoNero.com",
+     "Calciomercato: Arsenal su Yildiz e rivali per Ait-Nouri",
+     "voce",
+     "2026-12-31T07:05+00:00",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDVCNnFHZFVMS2lNcWFGb3NwQUlJSlM4T2xpQzg2WUlGVzVtaHIyUXJqZXBJbjJBbGw5dkxINWpJSDJlRjg5SWYwLUZTYUxBSHFxTGZ3T2hRcGZ5aGVadUkteXRvUDRvd09tOUlMaHAzT1pNOHMxZF9GcEUyLTdzZTNEOUtWV2NQNkFB?oc=5"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, sirene inglesi per Yildiz. L’Arsenal alla finestra del numero 10",
+     "voce",
+     "2026-12-31T11:00+00:00",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV212b0VMbGU4ZFVUYWdpWDY5dG9WZmhsQTdfRGh2aXhfQzduSTQ0cF9iWENQRHRVRjhWcER6NXBBdC1QQUQ3VzNtekUyS1h1TmZ4T1FCRUFqQnNOUktnUE5sbElZZTJLNXN5clUtcGIwX1hhWUczX3haeFVaYkFfeXdrWVNxejVPSzJxSGo0M2RsQ0JlTFhPMnR1dURlZzY2SElacVVRSGkxWTRySkdENg?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Nicolò Cambiaghi",
+   "club": "bologna",
+   "verso": "napoli",
+   "stato": "sfumata",
+   "testo": "Cambiaghi accostato al Napoli, il Bologna rifiuta un'offerta dalla Turchia e fissa il prezzo",
+   "fonte": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTl8tMzFfeWtqd285anZuem1Yb2ZfZGtISWJMRHNaeUVpdjVDM1MxOWNPcHNxLXBYcU93RkpWZVBQamkzR2t3VldJQ0dOcHg3ZzFXUC1IbUpYTGE4TUpIa29RR0lvT2NWbUtyT0J0S1p1eGI3MjRJdHZEOTY4UjF3UkpiQ3BtQ1F1YjJSUk9rbTY3aFNHb2hPYktQWG1SazNVQkttRjFQVTNEbFRIa3c2REpQZEczeGZEVHdfcHZUWFZyODZvN2RXWm9lWWU5WUZubmNORnR3?oc=5",
+   "sito": "CalcioNapoli24",
+   "data": "02/01",
+   "iso": "2027-01-02T02:00+00:00",
+   "fid": 10117606,
+   "nf": 2,
+   "f": [
+    [
+     "Tutto Napoli",
+     "Calciomercato Napoli, muro del Bologna per Cambiaghi: è considerato incedibile",
+     "sfumata",
+     "2026-12-29T18:40+00:00",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmlvanBRcFk2Z0g1YnZRZ0hJSGloS1I5Slh6aUJfLWUzRi1GNDg0c25jNjhSR1FBS0pudGp5VlVqS05QUFNqMnd3b2Y4QmktMnYyT3dLWFFLTzRnTmNHamFvWG9aaW9FRDR3amM0VUlQTlYzRHRxTW5kc0M4QmNHVzY1bDA0aHJnTWkxSGl3ZFMtRzFkcWVMUVhhNTU4M2V0eGVCemI3cFduU1d3M0lyMW9TbGE5ZFVabzNRdDlnQQ?oc=5"
+    ],
+    [
+     "CalcioNapoli24",
+     "Cambiaghi accostato al Napoli, il Bologna rifiuta un'offerta dalla Turchia e fissa il prezzo",
+     "sfumata",
+     "2027-01-02T02:00+00:00",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTl8tMzFfeWtqd285anZuem1Yb2ZfZGtISWJMRHNaeUVpdjVDM1MxOWNPcHNxLXBYcU93RkpWZVBQamkzR2t3VldJQ0dOcHg3ZzFXUC1IbUpYTGE4TUpIa29RR0lvT2NWbUtyT0J0S1p1eGI3MjRJdHZEOTY4UjF3UkpiQ3BtQ1F1YjJSUk9rbTY3aFNHb2hPYktQWG1SazNVQkttRjFQVTNEbFRIa3c2REpQZEczeGZEVHdfcHZUWFZyODZvN2RXWm9lWWU5WUZubmNORnR3?oc=5"
     ]
    ],
    "auto": true
@@ -8409,7 +8416,7 @@
    "dc": 1
   },
   "mendy|cagliari": {
-   "k": "dub",
+   "k": "ok",
    "t": "Cagliari, emergenza in attacco e in difesa contro il Genoa: Pisacane senza Mina e due punte, torna a disposizione Mendy",
    "s": "Sardiniapost.it",
    "d": "2026-12-31T15:09+00:00",
@@ -8420,8 +8427,7 @@
     ]
    ],
    "nf": 1,
-   "k0": "ok",
-   "dc": 1
+   "k0": "ok"
   },
   "messias|genoa": {
    "k": "out",
@@ -8587,31 +8593,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "perez|venezia": {
@@ -8701,31 +8707,31 @@
    "d": "2027-01-01T20:44+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Infortunio Rabiot novità in casa Milan | c’è la data del rientro"
-    ],
-    [
-     "365Scores",
-     "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot in dubbio per il Monza: Cisse pronto sulla trequarti nel 3-4-2-1 di Amorim"
-    ],
-    [
-     "AllFootball",
-     "Sky Italia: Rabiot ancora in gruppo a parte, salterà il Monza"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
     ],
     [
      "Milan News 24",
      "Rabiot lavora ancora a parte! Notizie negative da Milanello in vista della trasferta di Monza"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
+    ],
+    [
+     "Radio Rossonera",
+     "Monza-Milan, Rabiot si allena ancora a parte: la decisione"
+    ],
+    [
+     "Milan News",
+     "Anche oggi Rabiot si allena a parte: sempre più probabile il forfait col Monza"
+    ],
+    [
+     "Calciomercato.it",
+     "Infortunio Rabiot, novità in casa Milan: c’è la data del rientro"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "ravynel inao oulai|fiorentina": {
