@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T15:49:38+01:00",
+ "aggiornato": "2027-01-02T16:03:29+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7612,14 +7612,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "Spazio Inter",
-     "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
-    ],
-    [
-     "懂球帝",
-     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
-    ],
-    [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
     ],
@@ -7634,9 +7626,17 @@
     [
      "Passione Inter",
      "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo"
+    ],
+    [
+     "FC Inter 1908",
+     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
+    ],
+    [
+     "L'Interista",
+     "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "belghali|torino": {
@@ -7690,6 +7690,20 @@
    ],
    "nf": 4,
    "k0": "out"
+  },
+  "brescianini|fiorentina": {
+   "k": "dub",
+   "t": "Fiorentina, infortunio per Brescianini: le sue condizioni",
+   "s": "Pazzi di Fanta",
+   "d": "2027-01-02T14:43+00:00",
+   "f": [
+    [
+     "Pazzi di Fanta",
+     "Fiorentina, infortunio per Brescianini: le sue condizioni"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "britschgi|parma": {
    "k": "ok",
@@ -8453,9 +8467,9 @@
   },
   "mastantuono|fiorentina": {
    "k": "out",
-   "t": "Mastantuono out, Romano: \"La posizione del Real Madrid dopo il ko di Endrick\"",
-   "s": "Viola News",
-   "d": "2027-01-02T13:09+00:00",
+   "t": "Fiorentina-Lazio, le probabili formazioni: Mastantuono ancora out. Gattuso con l'emergenza difesa",
+   "s": "Firenze Viola",
+   "d": "2027-01-01T15:30+00:00",
    "f": [
     [
      "Eurosport.it",
@@ -8660,28 +8674,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
-    ],
-    [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
-    ],
-    [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
-    ],
-    [
      "Zazoom Social News",
      "Frosinone Oyono si ferma per infortunio"
     ],
     [
      "Zazoom Social News",
      "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+    ],
+    [
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+    ],
+    [
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "Football Addict",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+    ],
+    [
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
    "nf": 4,
@@ -8778,14 +8792,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
-     "Eurosport.it",
-     "Probabili 17ª: riecco Calha, Rabiot out, Conceição titolare, Mastantuono dalla panca"
-    ],
-    [
      "Fantapazz News",
      "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
     ],
@@ -8800,9 +8806,17 @@
     [
      "Tu Futbolero",
      "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "懂球帝",
+     "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8833,9 +8847,9 @@
   },
   "rovella|lazio": {
    "k": "out",
-   "t": "Fantacalcio Lazio, Rovella out per la Fiorentina: le condizioni e quando rientra",
-   "s": "Lottomatica.Sport",
-   "d": "2027-01-01T16:19+00:00",
+   "t": "Gattuso sul mercato e gli infortunati: \"Rovella out, ho detto a Lotito che non deve partire nessuno\"",
+   "s": "Lazionews.eu",
+   "d": "2027-01-01T14:22+00:00",
    "f": [
     [
      "FantaMaster",
