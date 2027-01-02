@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T11:35:37+01:00",
+ "aggiornato": "2027-01-02T11:49:47+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7560,14 +7560,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "L'Interista",
-     "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
-    ],
-    [
-     "Passione Inter",
-     "Carlos Augusto recuperato: torna ad allenarsi con l'Inter"
-    ],
-    [
      "FC Inter 1908",
      "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
     ],
@@ -7582,9 +7574,17 @@
     [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
+    ],
+    [
+     "SOS Fanta",
+     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
+    ],
+    [
+     "FC Inter 1908",
+     "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "ok"
   },
   "belghali|torino": {
@@ -8575,28 +8575,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "IlRomanista.eu",
-     "Frosinone, si fa male Oyono: distorsione alla caviglia, le ultime verso la Roma"
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Football Addict",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
    "nf": 4,
@@ -8689,28 +8689,28 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "Fantapazz News",
-     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
-    ],
-    [
-     "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
-    ],
-    [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ],
     [
      "Tu Futbolero",
      "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+    ],
+    [
+     "Eurosport.it",
+     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+    ],
+    [
+     "Pianeta Milan",
+     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
+    ],
+    [
+     "Howl.Link",
+     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
+    ],
+    [
+     "懂球帝",
+     "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
     ]
    ],
    "nf": 5,
@@ -8930,9 +8930,9 @@
   },
   "wesley|roma": {
    "k": "ok",
-   "t": "Probabile Roma: Mancini fuori, Hermoso ko, Wesley rientra",
-   "s": "Fantapazz News",
-   "d": "2027-01-01T12:28+00:00",
+   "t": "Roma-Frosinone, i convocati di Gasperini: rientrano Wesley, Pellegrini e Gollini. Quattro assenze pesanti",
+   "s": "Roma Giallorossa",
+   "d": "2027-01-02T10:04+00:00",
    "f": [
     [
      "Romanews 24",
@@ -8941,9 +8941,13 @@
     [
      "Fantapazz News",
      "Probabile Roma: Mancini fuori, Hermoso ko, Wesley rientra"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma-Frosinone, i convocati di Gasperini: rientrano Wesley, Pellegrini e Gollini. Quattro assenze pe"
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "ok"
   },
   "yeboah|venezia": {
