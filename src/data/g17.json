@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T09:42:52+01:00",
+ "aggiornato": "2027-01-02T09:56:40+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7540,34 +7540,38 @@
    "k0": "dub"
   },
   "augusto|inter": {
-   "k": "dub",
-   "t": "Inter | Carlos Augusto in gruppo lavoro a parte solo per Dimarco",
-   "s": "Zazoom Social News",
-   "d": "2027-01-01T19:08+00:00",
+   "k": "ok",
+   "t": "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro",
+   "s": "FC Inter 1908",
+   "d": "2027-01-02T08:45+00:00",
    "f": [
     [
-     "Tribuna.com",
-     "Carlos Augusto e Dimarco a parte: le ultime verso Inter-Sassuolo e il giorno di riposo ma non per tu"
+     "FC Inter 1908",
+     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
     ],
     [
-     "Football Addict",
-     "Infortunio Carlos Augusto, novità verso Inter-Sassuolo. Per Dimarco…"
+     "Spazio Inter",
+     "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
     ],
     [
-     "FantaMaster",
-     "Infortunio Carlos Augusto, novità verso Inter-Sassuolo. Per Dimarco…"
+     "懂球帝",
+     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
     ],
     [
-     "365Scores",
-     "Inter-Sassuolo, Chivu senza Dimarco: Carlos Augusto in dubbio"
+     "Calciomercato",
+     "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
     ],
     [
-     "Zazoom Social News",
-     "Inter | Carlos Augusto in gruppo lavoro a parte solo per Dimarco"
+     "SOS Fanta",
+     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
+    ],
+    [
+     "FC Inter 1908",
+     "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
     ]
    ],
-   "nf": 4,
-   "k0": "dub"
+   "nf": 5,
+   "k0": "ok"
   },
   "belghali|torino": {
    "k": "out",
@@ -8588,28 +8592,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "IlRomanista.eu",
-     "Frosinone, si fa male Oyono: distorsione alla caviglia, le ultime verso la Roma"
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Football Addict",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
    "nf": 4,
@@ -8702,31 +8706,31 @@
    "d": "2027-01-01T20:44+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Infortunio Rabiot novità in casa Milan | c’è la data del rientro"
-    ],
-    [
-     "365Scores",
-     "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot in dubbio per il Monza: Cisse pronto sulla trequarti nel 3-4-2-1 di Amorim"
-    ],
-    [
-     "AllFootball",
-     "Sky Italia: Rabiot ancora in gruppo a parte, salterà il Monza"
-    ],
-    [
      "Napoli Magazine",
      "SKY - Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
     ],
     [
      "Milan News 24",
      "Rabiot lavora ancora a parte! Notizie negative da Milanello in vista della trasferta di Monza"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
+    ],
+    [
+     "Radio Rossonera",
+     "Monza-Milan, Rabiot si allena ancora a parte: la decisione"
+    ],
+    [
+     "Milan News",
+     "Anche oggi Rabiot si allena a parte: sempre più probabile il forfait col Monza"
+    ],
+    [
+     "Calciomercato.it",
+     "Infortunio Rabiot, novità in casa Milan: c’è la data del rientro"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "ravynel inao oulai|fiorentina": {
