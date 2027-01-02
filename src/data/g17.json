@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T06:26:36+01:00",
+ "aggiornato": "2027-01-02T06:40:32+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -8614,31 +8614,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
   },
   "perez|venezia": {
@@ -8728,31 +8728,31 @@
    "d": "2027-01-01T20:44+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
-    ],
-    [
-     "Milan News 24",
-     "Rabiot lavora ancora a parte! Notizie negative da Milanello in vista della trasferta di Monza"
-    ],
-    [
-     "懂球帝",
-     "Milan, Rabiot in dubbio per il Monza: Cisse pronto sulla trequarti nel 3-4-2-1 di Amorim"
-    ],
-    [
-     "AllFootball",
-     "Sky Italia: Rabiot ancora in gruppo a parte, salterà il Monza"
-    ],
-    [
      "Milan News",
      "Anche oggi Rabiot si allena a parte: sempre più probabile il forfait col Monza"
     ],
     [
      "Calciomercato.it",
      "Infortunio Rabiot, novità in casa Milan: c’è la data del rientro"
+    ],
+    [
+     "Gianluca Di Marzio",
+     "Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
+    ],
+    [
+     "Radio Rossonera",
+     "Monza-Milan, Rabiot si allena ancora a parte: la decisione"
+    ],
+    [
+     "Zazoom Social News",
+     "Infortunio Rabiot novità in casa Milan | c’è la data del rientro"
+    ],
+    [
+     "365Scores",
+     "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "dub"
   },
   "ravynel inao oulai|fiorentina": {
