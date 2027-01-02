@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T00:49:30+01:00",
+ "aggiornato": "2027-01-02T01:03:27+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7615,22 +7615,18 @@
    "k0": "ok"
   },
   "buongiorno|napoli": {
-   "k": "out",
-   "t": "Allegri e la buona notizia in casa Napoli: stop finito per Buongiorno. L'operazione al menisco è solo un ricordo",
-   "s": "Corriere dello Sport",
+   "k": "dub",
+   "t": "Infortunio Buongiorno: cautela col Cagliari, verso il rientro",
+   "s": "Fantapazz News",
    "d": "2027-01-01T10:32+00:00",
    "f": [
     [
-     "Goal.com",
-     "Quando torna Buongiorno: l'annuncio del Napoli sui tempi di recupero dopo l'infortunio e il lungo st"
-    ],
-    [
-     "Corriere dello Sport",
-     "Allegri e la buona notizia in casa Napoli: stop finito per Buongiorno. L'operazione al menisco è sol"
+     "Fantapazz News",
+     "Infortunio Buongiorno: cautela col Cagliari, verso il rientro"
     ]
    ],
-   "nf": 2,
-   "k0": "out"
+   "nf": 1,
+   "k0": "dub"
   },
   "calhanoglu|inter": {
    "k": "out",
@@ -7716,6 +7712,20 @@
     ]
    ],
    "nf": 4,
+   "k0": "dub"
+  },
+  "chukwueze|milan": {
+   "k": "dub",
+   "t": "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia",
+   "s": "365Scores",
+   "d": "2027-01-01T20:44+00:00",
+   "f": [
+    [
+     "365Scores",
+     "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia"
+    ]
+   ],
+   "nf": 1,
    "k0": "dub"
   },
   "ciurria|monza": {
@@ -7828,14 +7838,10 @@
   },
   "di lorenzo|napoli": {
    "k": "ok",
-   "t": "Napoli, Di Lorenzo torna in gruppo e sarà a disposizione di Allegri contro il Parma",
-   "s": "懂球帝",
-   "d": "2026-12-31T17:33+00:00",
+   "t": "Parma-Napoli, si riparte dal Tardini: Di Lorenzo recupera, le probabili formazioni",
+   "s": "il Gazzettino vesuviano",
+   "d": "2027-01-01T23:56+00:00",
    "f": [
-    [
-     "Videoinformazioni",
-     "Napoli, sorride Allegri: Di Lorenzo recuperato, novità sul rientro di Buongiorno"
-    ],
     [
      "Tu Futbolero",
      "Di Lorenzo recuperato per Parma-Napoli, Buongiorno è vicino"
@@ -7855,44 +7861,14 @@
     [
      "懂球帝",
      "Napoli, Di Lorenzo torna in gruppo e sarà a disposizione di Allegri contro il Parma"
+    ],
+    [
+     "il Gazzettino vesuviano",
+     "Parma-Napoli, si riparte dal Tardini: Di Lorenzo recupera, le probabili formazioni"
     ]
    ],
    "nf": 6,
    "k0": "ok"
-  },
-  "diallo|parma": {
-   "k": "out",
-   "t": "Endrick ko al dito del piede: resta al Real, il Milan vira su Diallo e Tresoldi",
-   "s": "懂球帝",
-   "d": "2027-01-01T23:17+00:00",
-   "f": [
-    [
-     "TUTTOmercatoWEB",
-     "Endrick, sfuma il Milan: frattura al piede e operazione. Rischia cinque mesi di stop, sale Diallo"
-    ],
-    [
-     "TUTTOmercatoWEB",
-     "Endrick ko, come cambia il mercato del Milan. Prende quota Diallo, e in difesa..."
-    ],
-    [
-     "Notizie.it",
-     "Endrick ko, il Milan valuta Diallo e Tresoldi per l'attacco"
-    ],
-    [
-     "Napoli Magazine",
-     "TMW - Endrick ko, cambia il mercato del Milan: prende quota Diallo"
-    ],
-    [
-     "懂球帝",
-     "Endrick out 3-5 mesi, il Milan valuta Amad Diallo (45 milioni) e Massire Sylla"
-    ],
-    [
-     "懂球帝",
-     "Endrick ko al dito del piede: resta al Real, il Milan vira su Diallo e Tresoldi"
-    ]
-   ],
-   "nf": 4,
-   "k0": "out"
   },
   "dimarco|inter": {
    "k": "dub",
@@ -8112,9 +8088,13 @@
     [
      "Fantapazz News",
      "Probabile Roma: Mancini fuori, Hermoso ko, Wesley rientra"
+    ],
+    [
+     "Roma Giallorossa",
+     "Roma-Frosinone, Gasperini perde anche Hermoso: stop all’ileopsoas, rientro mirato col Milan. Ghilard"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "out"
   },
   "hien|atalanta": {
@@ -8245,6 +8225,21 @@
    "k0": "out",
    "dc": 1
   },
+  "kolo muani|juventus": {
+   "k": "dub",
+   "t": "Kolo Muani, multa e due giornate di squalifica dopo il pugno a Valle in Como-Juve: quali partite salterà",
+   "s": "www.egnews.it",
+   "d": "2026-12-31T09:22+00:00",
+   "f": [
+    [
+     "www.egnews.it",
+     "Kolo Muani, multa e due giornate di squalifica dopo il pugno a Valle in Como-Juve: quali partite sal"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "kone|sassuolo": {
    "k": "dub",
    "t": "Koné, grave infortunio ai Mondiali: il centrocampista del Sassuolo",
@@ -8273,36 +8268,6 @@
    "nf": 1,
    "k0": "out",
    "dc": 1
-  },
-  "lucca|napoli": {
-   "k": "dub",
-   "t": "Lucca al Genoa, il retroscena: ha rinunciato a parte dell’ingaggio azzurro",
-   "s": "Siamo il Napoli",
-   "d": "2026-12-31T10:30+00:00",
-   "f": [
-    [
-     "NapoliToday",
-     "Calciomercato Napoli, De Rossi: \"Ho voluto fortemente Lucca al Genoa. Sue qualità messe in dubbio so"
-    ],
-    [
-     "懂球帝",
-     "Di Marzio: Lorenzo Lucca ha rinunciato a parte dell'ingaggio del Napoli per il Genoa"
-    ],
-    [
-     "Calcio Napoli 1926",
-     "Lucca, per andare al Genoa ha rinunciato a parte dello stipendio: il retroscena"
-    ],
-    [
-     "Tutto Cagliari",
-     "Lucca-Genoa, il retroscena: ha rinunciato a parte dell'ingaggio per sposare la causa ligure"
-    ],
-    [
-     "Siamo il Napoli",
-     "Lucca al Genoa, il retroscena: ha rinunciato a parte dell’ingaggio azzurro"
-    ]
-   ],
-   "nf": 5,
-   "k0": "dub"
   },
   "mancini|roma": {
    "k": "out",
@@ -8366,28 +8331,20 @@
   },
   "mastantuono|fiorentina": {
    "k": "out",
-   "t": "Endrick ko cambia i piani del Milan, il Real chiama Mastantuono",
-   "s": "ANSA",
-   "d": "2027-01-01T20:15+00:00",
+   "t": "Fiorentina-Lazio, le probabili formazioni: Mastantuono ancora out. Gattuso con l'emergenza difesa",
+   "s": "Firenze Viola",
+   "d": "2027-01-01T15:30+00:00",
    "f": [
     [
      "Eurosport.it",
      "Probabili 17ª: stop Dimarco, Mastantuono out, Conceicao titolare"
     ],
     [
-     "Calciomercato",
-     "Endrick ko, il Real Madrid ora può richiamare Mastantuono dalla Fiorentina e risolvere direttamente "
-    ],
-    [
      "Firenze Viola",
      "Fiorentina-Lazio, le probabili formazioni: Mastantuono ancora out. Gattuso con l'emergenza difesa"
-    ],
-    [
-     "ANSA",
-     "Endrick ko cambia i piani del Milan, il Real chiama Mastantuono"
     ]
    ],
-   "nf": 4,
+   "nf": 2,
    "k0": "out"
   },
   "mckennie|juventus": {
@@ -8558,13 +8515,9 @@
     [
      "懂球帝",
      "Orsolini lavora a parte e resta in dubbio per la Juventus"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
     ]
    ],
-   "nf": 2,
+   "nf": 1,
    "k0": "dub"
   },
   "ostigard|genoa": {
@@ -8588,50 +8541,32 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "Ciociaria Oggi",
-     "Infortunio Oyono: problemi alla caviglia per l'esterno"
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
-   "nf": 5,
+   "nf": 4,
    "k0": "dub"
-  },
-  "parisi|fiorentina": {
-   "k": "out",
-   "t": "Fiorentina, Parisi riapre il percorso dopo il lungo stop",
-   "s": "Fantapazz News",
-   "d": "2026-12-29T21:59+00:00",
-   "f": [
-    [
-     "Viola News",
-     "Fabiano Parisi lancia un messaggio sui social dopo il lungo stop"
-    ],
-    [
-     "Fantapazz News",
-     "Fiorentina, Parisi riapre il percorso dopo il lungo stop"
-    ]
-   ],
-   "nf": 2,
-   "k0": "out"
   },
   "perez|venezia": {
    "k": "ok",
@@ -8650,20 +8585,6 @@
    ],
    "nf": 2,
    "k0": "ok"
-  },
-  "pierini|sassuolo": {
-   "k": "dub",
-   "t": "Calciomercato Sassuolo, un infortunio riapre la pista Palermo per Pierini. Avellino avvisato",
-   "s": "Sassuolo News",
-   "d": "2026-12-31T16:04+00:00",
-   "f": [
-    [
-     "Sassuolo News",
-     "Calciomercato Sassuolo, un infortunio riapre la pista Palermo per Pierini. Avellino avvisato"
-    ]
-   ],
-   "nf": 1,
-   "k0": "dub"
   },
   "pierotti|lecce": {
    "k": "dub",
@@ -8728,38 +8649,38 @@
    "k0": "dub"
   },
   "rabiot|milan": {
-   "k": "out",
-   "t": "Serie A, le probabili formazioni Monza-Milan: out Rabiot",
-   "s": "Howl.Link",
-   "d": "2027-01-01T16:30+00:00",
+   "k": "dub",
+   "t": "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia",
+   "s": "365Scores",
+   "d": "2027-01-01T20:44+00:00",
    "f": [
     [
-     "Pianeta Milan",
-     "Monza-Milan, Rabiot verso il forfait: ecco le ultime novità da Milanello"
+     "Napoli Magazine",
+     "SKY - Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
+    ],
+    [
+     "Milan News 24",
+     "Rabiot lavora ancora a parte! Notizie negative da Milanello in vista della trasferta di Monza"
     ],
     [
      "Milan News",
-     "Rabiot non ce la fa per Monza: convocato Estupinan"
+     "Anche oggi Rabiot si allena a parte: sempre più probabile il forfait col Monza"
     ],
     [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
-     "Eurosport.it",
-     "Probabili 17ª: forfait Dimarco, Rabiot non convocato, Conceição titolare"
+     "Calciomercato.it",
+     "Infortunio Rabiot, novità in casa Milan: c’è la data del rientro"
     ],
     [
      "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
+     "Infortunio Rabiot novità in casa Milan | c’è la data del rientro"
     ],
     [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
+     "365Scores",
+     "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia"
     ]
    ],
-   "nf": 4,
-   "k0": "out"
+   "nf": 5,
+   "k0": "dub"
   },
   "ravynel inao oulai|fiorentina": {
    "k": "out",
@@ -8782,21 +8703,6 @@
    ],
    "nf": 3,
    "k0": "out"
-  },
-  "romero|parma": {
-   "k": "dub",
-   "t": "Parma, Romero ha già segnato due gol: l'argentino deve trascinare i crociati",
-   "s": "懂球帝",
-   "d": "2026-12-31T07:34+00:00",
-   "f": [
-    [
-     "懂球帝",
-     "Parma, Romero ha già segnato due gol: l'argentino deve trascinare i crociati"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "rovella|lazio": {
    "k": "out",
@@ -8839,21 +8745,6 @@
    "k0": "out",
    "dc": 1
   },
-  "scamacca|atalanta": {
-   "k": "dub",
-   "t": "Endrick out 4 mesi, gli agenti di Gianluca Scamacca riaprono il canale con il Milan: i dettagli",
-   "s": "Pianeta Milan",
-   "d": "2027-01-01T13:56+00:00",
-   "f": [
-    [
-     "Pianeta Milan",
-     "Endrick out 4 mesi, gli agenti di Gianluca Scamacca riaprono il canale con il Milan: i dettagli"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
-  },
   "sohm|venezia": {
    "k": "out",
    "t": "Serie A: Venezia, i convocati per il Torino: torna Franjić, Sohm ancora out",
@@ -8878,18 +8769,17 @@
   },
   "stones|inter": {
    "k": "dub",
-   "t": "La parabola deludente di Stones: tra stop fisici e numeri al ribasso, ecco perché non è riuscito a fare la differenza",
-   "s": "Inter News 24",
-   "d": "2027-01-01T12:30+00:00",
+   "t": "Verso Roma-Inter: Calhanoglu out, Stones a rischio",
+   "s": "IlRomanista.eu",
+   "d": "2026-12-31T00:06+00:00",
    "f": [
     [
-     "Inter News 24",
-     "La parabola deludente di Stones: tra stop fisici e numeri al ribasso, ecco perché non è riuscito a f"
+     "IlRomanista.eu",
+     "Verso Roma-Inter: Calhanoglu out, Stones a rischio"
     ]
    ],
    "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "k0": "dub"
   },
   "sutalo|lazio": {
    "k": "out",
@@ -8982,21 +8872,6 @@
    ],
    "nf": 3,
    "k0": "out"
-  },
-  "valle|como": {
-   "k": "dub",
-   "t": "Kolo Muani, multa e due giornate di squalifica dopo il pugno a Valle in Como-Juve: quali partite salterà",
-   "s": "www.egnews.it",
-   "d": "2026-12-31T09:22+00:00",
-   "f": [
-    [
-     "www.egnews.it",
-     "Kolo Muani, multa e due giornate di squalifica dopo il pugno a Valle in Como-Juve: quali partite sal"
-    ]
-   ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
   },
   "vergara|napoli": {
    "k": "out",
@@ -9128,7 +9003,7 @@
  "letture": {
   "notizie": "2027-01-02",
   "mercato": "2027-01-01",
-  "statistiche": "2027-01-01"
+  "statistiche": "2027-01-02"
  },
  "profili": {
   "f10003040": {
