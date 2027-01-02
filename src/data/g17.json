@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T12:59:00+01:00",
+ "aggiornato": "2027-01-02T13:12:48+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7560,14 +7560,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "Calciomercato",
-     "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
-    ],
-    [
-     "SOS Fanta",
-     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
-    ],
-    [
      "FC Inter 1908",
      "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
     ],
@@ -7582,6 +7574,14 @@
     [
      "L'Interista",
      "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
+    ],
+    [
+     "Spazio Inter",
+     "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
+    ],
+    [
+     "懂球帝",
+     "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
     ]
    ],
    "nf": 5,
@@ -7986,6 +7986,20 @@
    ],
    "nf": 1,
    "k0": "dub"
+  },
+  "estupinan|milan": {
+   "k": "ok",
+   "t": "Milan, Rabiot non convocato per il Monza: Estupinan recupera",
+   "s": "DirettaFanta",
+   "d": "2027-01-01T13:32+00:00",
+   "f": [
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
   },
   "fagioli|fiorentina": {
    "k": "ok",
@@ -8579,28 +8593,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Football Addict",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
    "nf": 4,
@@ -8697,14 +8711,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
-    ],
-    [
-     "Howl.Link",
-     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
-    ],
-    [
      "懂球帝",
      "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
     ],
@@ -8719,9 +8725,17 @@
     [
      "Fantapazz News",
      "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
+    ],
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
