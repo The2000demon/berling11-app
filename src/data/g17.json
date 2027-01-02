@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T12:31:16+01:00",
+ "aggiornato": "2027-01-02T12:45:11+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7555,22 +7555,10 @@
   },
   "augusto|inter": {
    "k": "ok",
-   "t": "Carlos Augusto recuperato: torna ad allenarsi con l'Inter",
+   "t": "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo",
    "s": "Passione Inter",
    "d": "2027-01-02T09:02+00:00",
    "f": [
-    [
-     "L'Interista",
-     "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
-    ],
-    [
-     "Passione Inter",
-     "Carlos Augusto recuperato: torna ad allenarsi con l'Inter"
-    ],
-    [
-     "FC Inter 1908",
-     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
-    ],
     [
      "Spazio Inter",
      "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
@@ -7582,6 +7570,18 @@
     [
      "Calciomercato",
      "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
+    ],
+    [
+     "SOS Fanta",
+     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
+    ],
+    [
+     "FC Inter 1908",
+     "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
+    ],
+    [
+     "Passione Inter",
+     "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo"
     ]
    ],
    "nf": 6,
@@ -8110,14 +8110,10 @@
   },
   "hermoso|roma": {
    "k": "out",
-   "t": "Roma-Frosinone, Hermoso ko per un problema all’ileopsoas: tocca a Koulierakis la gara del riscatto",
-   "s": "Roma Giallorossa",
-   "d": "2027-01-02T07:21+00:00",
+   "t": "Roma, nuovo stop per Hermoso: Gasperini perde ancora il difensore spagnolo",
+   "s": "RomaForever",
+   "d": "2027-01-02T11:18+00:00",
    "f": [
-    [
-     "Fantamagazine",
-     "Roma, Wesley torna in gruppo: forfait per Hermoso e Mancini"
-    ],
     [
      "Corriere Giallorosso",
      "Roma-Frosinone: out Mancini e Hermoso, Wesley verso una maglia da titolare -"
@@ -8137,6 +8133,10 @@
     [
      "Roma Giallorossa",
      "Roma-Frosinone, Hermoso ko per un problema all’ileopsoas: tocca a Koulierakis la gara del riscatto"
+    ],
+    [
+     "RomaForever",
+     "Roma, nuovo stop per Hermoso: Gasperini perde ancora il difensore spagnolo"
     ]
    ],
    "nf": 5,
@@ -8579,28 +8579,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Football Addict",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
    "nf": 4,
@@ -8697,14 +8697,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Zazoom Social News",
-     "Monza-Milan Rabiot verso il forfait | ecco le ultime novità da Milanello"
-    ],
-    [
-     "Fantapazz News",
-     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
-    ],
-    [
      "懂球帝",
      "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
     ],
@@ -8719,9 +8711,17 @@
     [
      "懂球帝",
      "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot ancora ko: salta il Monza, Amorim spera nella Fiorentina"
+    ],
+    [
+     "Milan News",
+     "Rabiot non ce la fa per Monza: convocato Estupinan"
     ]
    ],
-   "nf": 5,
+   "nf": 3,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8943,6 +8943,20 @@
    "k0": "out",
    "dc": 1
   },
+  "vlasic|torino": {
+   "k": "ok",
+   "t": "La probabile formazione del Torino: Vlasic può tornare titolare, Pellegri insidia Simeone",
+   "s": "Toro.it",
+   "d": "2027-01-02T05:00+00:00",
+   "f": [
+    [
+     "Toro.it",
+     "La probabile formazione del Torino: Vlasic può tornare titolare, Pellegri insidia Simeone"
+    ]
+   ],
+   "nf": 1,
+   "k0": "ok"
+  },
   "wesley|roma": {
    "k": "ok",
    "t": "Roma-Frosinone, i convocati di Gasperini: rientrano Wesley, Pellegrini e Gollini. Quattro assenze pesanti",
@@ -8998,7 +9012,7 @@
    "k0": "ok"
   },
   "zapata|torino": {
-   "k": "dub",
+   "k": "out",
    "t": "Torino, Zapata out contro il Venezia: Abate esclude anche Comert",
    "s": "Blasting News",
    "d": "2027-01-02T11:05+00:00",
@@ -9006,11 +9020,14 @@
     [
      "Blasting News",
      "Torino, Zapata out contro il Venezia: Abate esclude anche Comert"
+    ],
+    [
+     "懂球帝",
+     "Serie A: Duván Zapata out per Torino-Venezia: non ha recuperato in tempo"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 2,
+   "k0": "out"
   }
  },
  "ko_prec": {
