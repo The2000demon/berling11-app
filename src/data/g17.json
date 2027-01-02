@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T15:05:04+01:00",
+ "aggiornato": "2027-01-02T15:19:00+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7613,14 +7613,6 @@
    "f": [
     [
      "FC Inter 1908",
-     "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
-    ],
-    [
-     "Passione Inter",
-     "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo"
-    ],
-    [
-     "FC Inter 1908",
      "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
     ],
     [
@@ -7634,9 +7626,17 @@
     [
      "懂球帝",
      "Inter, Carlos Augusto torna in gruppo dopo quasi un mese: Dimarco out contro il Sassuolo"
+    ],
+    [
+     "Calciomercato",
+     "Inter, recuperato Carlos Augusto: Dimarco resta out, le ultime verso il Sassuolo"
+    ],
+    [
+     "SOS Fanta",
+     "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
     ]
    ],
-   "nf": 5,
+   "nf": 6,
    "k0": "ok"
   },
   "belghali|torino": {
@@ -8448,6 +8448,21 @@
    "nf": 2,
    "k0": "out"
   },
+  "martinez|inter": {
+   "k": "dub",
+   "t": "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nerazzurri",
+   "s": "Goal.com",
+   "d": "2027-01-02T14:10+00:00",
+   "f": [
+    [
+     "Goal.com",
+     "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nera"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
+  },
   "mastantuono|fiorentina": {
    "k": "out",
    "t": "Fiorentina-Lazio, le probabili formazioni: Mastantuono ancora out. Gattuso con l'emergenza difesa",
@@ -8653,28 +8668,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Football Addict",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
    "nf": 4,
@@ -8771,14 +8786,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "懂球帝",
-     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
-    ],
-    [
-     "Tu Futbolero",
-     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
-    ],
-    [
      "Howl.Link",
      "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
     ],
@@ -8793,9 +8800,17 @@
     [
      "Eurosport.it",
      "Probabili 17ª: riecco Calha, Rabiot out, Conceição titolare, Mastantuono dalla panca"
+    ],
+    [
+     "Fantapazz News",
+     "Milan, Rabiot salta il Monza: svolta per la probabile di Fantapazz"
+    ],
+    [
+     "DirettaFanta",
+     "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
     ]
    ],
-   "nf": 4,
+   "nf": 6,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8890,6 +8905,20 @@
    ],
    "nf": 3,
    "k0": "out"
+  },
+  "stones|inter": {
+   "k": "dub",
+   "t": "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nerazzurri",
+   "s": "Goal.com",
+   "d": "2027-01-02T14:10+00:00",
+   "f": [
+    [
+     "Goal.com",
+     "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nera"
+    ]
+   ],
+   "nf": 1,
+   "k0": "dub"
   },
   "sutalo|lazio": {
    "k": "out",
