@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T07:08:14+01:00",
+ "aggiornato": "2027-01-02T07:23:34+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -3551,64 +3551,6 @@
    "auto": true
   },
   {
-   "chi": "Gustavo Varela",
-   "club": "monza",
-   "verso": "juventus",
-   "stato": "dubbio",
-   "testo": "Juventus, Monza rifiuta 25 milioni per Varela",
-   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT1dGMEszYXlDMXRCdk40UlVrU0tPLW9yYXdBSjNDcEJqOVk2RDlGRm5veDR5d1hUa0NGMTVLd1NjZk9MV2w0SzJBRGNzck5pbVFxZkdXVWdwendaRnFrc1hpc3E3M1BrbUFYek9DVUFzS1IwN2JZTGYyZWloSGxaeDRFUXU5QQ?oc=5",
-   "sito": "StadioSport.it",
-   "data": "30/12",
-   "iso": "2026-12-30T07:00+00:00",
-   "fid": 10252836,
-   "nf": 3,
-   "f": [
-    [
-     "FantaMaster",
-     "La Juventus fa sul serio per Varela: pronta l’offerta al Monza",
-     "trattativa",
-     "2026-12-28T09:33+00:00",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamU0Z04xVEJSX2R3b204ek1QNm1sR0dDbmtoQjY0QzUzdFJzRE1JUXVKMXFxWXpZLV9DSWFmNGZ2b3N3YlltaDVOTkZTYjNqM0NkNzdlU0hHNGJxVnZET3dEeXlFNldfYktJaW5FSUUxdl9uVF9Eb1YwNUNJU29CQWxxTFNLYzJnTndsR1pUQWw?oc=5"
-    ],
-    [
-     "Tifo Juventus",
-     "Juventus, Varela è l'obiettivo. Contatti con il Monza",
-     "trattativa",
-     "2026-12-29T13:30+00:00",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
-    ],
-    [
-     "Tifo Juventus",
-     "Juventus, Varela è il grande obiettivo. Contatti con il Monza",
-     "trattativa",
-     "2026-12-29T13:30+00:00",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
-    ],
-    [
-     "Juvenews.eu",
-     "Varela-Juventus, il Monza chiede 35 milioni: la proposta bianconera",
-     "trattativa",
-     "2026-12-29T18:08+00:00",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYk5sRXRjUHVxUGEzeExScFdsbXY3VE1rNmk0eHJ3X1ZFdmw0ZWNKZVVmR255NUVaVHktRm5oZ05Zc21GMGdiU3JVVGx2ZW9DVmJoT2phbkZwVDVqOV8wb09oRnBLeU1iODhXRXVGTFNGX1ZZWHJFakRkUmxIYTZXSGo3cjNWVk5PY2lBak5QWWp4Q0FLaEhXRnhmZFRKTEVTMVBXU2lxa9IBrAFBVV95cUxPbm5oWFdRUkVNZFBnQXRIajRZc3ByTjFIQkcybDJzQXZ2QjlUOGtnWnJnWnFSZUFRT3RKakQxcnUyaEQ0QzhKRjVBemJjRnBRYzVvTTBRWXNwTXExUGY3R0VhemlWWTFYNy1aZkdOeG9iLUNTR0dzLUdjdEQ4dndlVnJhWHhOVUFjekZUaVllb1FabWN5RjVVNUxNRVlibEdLMDJESWZXNklLaVZB?oc=5"
-    ],
-    [
-     "StadioSport.it",
-     "Juventus, Monza rifiuta 25 milioni per Varela",
-     "sfumata",
-     "2026-12-30T07:00+00:00",
-     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT1dGMEszYXlDMXRCdk40UlVrU0tPLW9yYXdBSjNDcEJqOVk2RDlGRm5veDR5d1hUa0NGMTVLd1NjZk9MV2w0SzJBRGNzck5pbVFxZkdXVWdwendaRnFrc1hpc3E3M1BrbUFYek9DVUFzS1IwN2JZTGYyZWloSGxaeDRFUXU5QQ?oc=5"
-    ],
-    [
-     "懂球帝",
-     "Juventus su Gustavo Varela: il Monza chiede 35-40 milioni e vuole tenerlo fino a fine stagione",
-     "voce",
-     "2026-12-30T14:50+00:00",
-     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sTV9Jb0tsTklaRWtrSkNHMEFTZ2k4U2lGZUowOHYzV1IxR1ZUZkZNdDhPUUE1V2RUOFpzUmd2NlF5SEVuenJ1TFhWeXRUd3M?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Antonio Raimondo",
    "club": "frosinone",
    "verso": "bologna",
@@ -3743,50 +3685,6 @@
      "voce",
      "2026-12-30T08:30+00:00",
      "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZG5XcjRTOWVuQ282SWN2ejlhWmw4dHRiSDJQQ01RaXU4ZnluNWVGOXlpODI1NjhIalJDZTF6WURBcGwxS0dhal9lMGZlZExUUmlYS2M4YU1zcEFUVFlZVlQ2SDEyLVhHTUZZcHJPRjQzUl9iNHVqSGR3QTQtRXZidTJ1MlBxNUt0SFFUZ2U4b1pWZEVERjNqUjRzRVNMQm1MNjE0TWlQWGYxQ0JiajVCdQ?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
-   "chi": "Gustav Isaksen",
-   "club": "lazio",
-   "verso": "resta",
-   "stato": "sfumata",
-   "testo": "Mercato Lazio, Isaksen non si tocca: rifiutata una maxi offerta dalla Premier, i dettagli",
-   "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcE9NeWZ6ck1telN2dklUTUlaZzZ0Qm5TS2p6N1RGdUo1bU00a19WY284ZHRJZEN3bkFOVENHaTdKV1g2Zm1NdGFqaFZUbWY2WDd1ZUJnOVJqeU5KSnY3UWhYUi1NckZVS1VIOEdDdjVVb0tfbzVkR09FVnZLb2RJSkJPdHYxUG4xN2dvWklMYl9DRkdYMmV4N0xfdjVmdUhyUnRfeE8ydEktNk0ybUxpcXZqRWVFa1c3eFc3UTBQbXVEYzlQT0x2U3VwN2d3QmRm0gHWAUFVX3lxTE4wMHVwNXJuRlc4bjNzUmtUQWE2MmRrZWVqSEhNZ0ZEMGpsbzJ6eV8wUER1UWV5QlF5VDE5cUM4Y1lPQ1hCUjZoOWd5Ry13V0l1aXo3SGZ3Mms4WjRoM2NlS0w2LWx1MDM4ZEpKdkVLb1Zyck51WEpweGhOd0UtR2hSa3h6NVJLWGI1LVcxeGN1aUV1cUZlUHU0N3A3STNENVN0V0hKMTRIeURXY3BOaXROdXJwZzZWV3Rqay1vTzVpTU5jenlPejJtZzFNUXJZT2s0b2wzNEE?oc=5",
-   "sito": "Cittaceleste.it",
-   "data": "01/01",
-   "iso": "2027-01-01T08:55+00:00",
-   "fid": 10128007,
-   "nf": 4,
-   "f": [
-    [
-     "La Lazio Siamo Noi",
-     "Calciomercato Lazio | Isaksen è incedibile: rifiutata una super offerta",
-     "sfumata",
-     "2026-12-30T08:30+00:00",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQktPX2JFWE9JVVA5R2k1WFpiWjFxdHBuOUFtT0lhdDltZnQ4d0NZZUdaZFRpdU92SEFoX3Vxa3RMak03X05oNlZsZ0gyZTd4MHJiMEpIN1l0QS1DemM4MjRkTi1UVEpNb3lWVDQzVjZYY1YxeFJNb01KRlllQVgwRjlWYmExZ0xHajdhN0hRUDJZQkNoVkFQU01QcERYdWVDeU9VNHFyeTlHYl9vbUo1RThB?oc=5"
-    ],
-    [
-     "Since1900",
-     "Calciomercato Lazio, patto Fabiani-Gattuso: Isaksen incedibile, rifiutati 40 milioni dalla Premier League",
-     "sfumata",
-     "2026-12-30T10:30+00:00",
-     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXdrUldLYmNqSVZVMGpmQVQ0cEVBRVpCUXNRN2xKSWNvaEJqaDZLU2ozUGVYQTZoVnN1Y21MTFl2NjBYVVJYUVhpekcyTTcyZkE5dFR1R19jMkhzUDQtQVBpcU5GNHJ1WGVsWmlJbGZYY0V6dUhzWnFtT1FRRTdsVg?oc=5"
-    ],
-    [
-     "SpazioCalcio.it",
-     "Lazio, Lotito blinda Isaksen: respinta un’offerta importante dall’Inghilterra",
-     "sfumata",
-     "2026-12-31T12:07+00:00",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE5FOU1nSWJVOXRWSVFFdlVmb1RqVVFKYlNBTDFvd2NXd2FTaFJCRU5zYnloOXpLX1FlNHBWd1NjOVVuVjVWejhWNUJJMDZGYmVOcHB0d1FHZ2lCM2diU1o2dFN4T25jMlRDYk16b1pidEtnUHRTempZUFV6c3NoaF9WSjJMelh0cWRBYUthX2ZJbkNTaXlNZVhvY081QS0zUXFEeFhNUlZ3S1pqcEZoS0FzdmpRdndWOUttZjlxQUJxUGpW?oc=5"
-    ],
-    [
-     "Cittaceleste.it",
-     "Mercato Lazio, Isaksen non si tocca: rifiutata una maxi offerta dalla Premier, i dettagli",
-     "sfumata",
-     "2027-01-01T08:55+00:00",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcE9NeWZ6ck1telN2dklUTUlaZzZ0Qm5TS2p6N1RGdUo1bU00a19WY284ZHRJZEN3bkFOVENHaTdKV1g2Zm1NdGFqaFZUbWY2WDd1ZUJnOVJqeU5KSnY3UWhYUi1NckZVS1VIOEdDdjVVb0tfbzVkR09FVnZLb2RJSkJPdHYxUG4xN2dvWklMYl9DRkdYMmV4N0xfdjVmdUhyUnRfeE8ydEktNk0ybUxpcXZqRWVFa1c3eFc3UTBQbXVEYzlQT0x2U3VwN2d3QmRm0gHWAUFVX3lxTE4wMHVwNXJuRlc4bjNzUmtUQWE2MmRrZWVqSEhNZ0ZEMGpsbzJ6eV8wUER1UWV5QlF5VDE5cUM4Y1lPQ1hCUjZoOWd5Ry13V0l1aXo3SGZ3Mms4WjRoM2NlS0w2LWx1MDM4ZEpKdkVLb1Zyck51WEpweGhOd0UtR2hSa3h6NVJLWGI1LVcxeGN1aUV1cUZlUHU0N3A3STNENVN0V0hKMTRIeURXY3BOaXROdXJwZzZWV3Rqay1vTzVpTU5jenlPejJtZzFNUXJZT2s0b2wzNEE?oc=5"
     ]
    ],
    "auto": true
@@ -6504,78 +6402,6 @@
    "auto": true
   },
   {
-   "chi": "Kenan Yıldız",
-   "club": "juventus",
-   "verso": "PSG",
-   "stato": "trattativa",
-   "testo": "Assalto PSG a Yildiz, ora si fa sul serio: offerta in arrivo alla Juve, ecco cosa serve per strapparlo",
-   "fonte": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1owYXlTR1F6M3A0S2p4YnQtRGthMTRuZ3J3Y1hULWVyX0hkaXREWW80cTlwb1ppak9aR2dfb0ZQdUNYTmVKS1U5RDNaUHFJQWtNWTlWV29BWWFmWDVabjNpZk1ORTk3dFlvaUtEQ2pUNVVpX3dUYm9MSE1ONFlwSzl6MFU1RHhNTTVERnVFejZkRHlxaE9QVnJZVks?oc=5",
-   "sito": "Calcio News 24",
-   "data": "01/01",
-   "iso": "2027-01-01T20:15+00:00",
-   "fid": 10191712,
-   "nf": 4,
-   "f": [
-    [
-     "MondoBiancoNero.com",
-     "Calciomercato: il Psg prepara un’offerta per Yildiz",
-     "trattativa",
-     "2027-01-01T09:05+00:00",
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTktrNjlhbGpqVDF0bE9WdWFoNG5PMl9uSnF3QkRpQWxKYjdHeUd0aDc1LWtQaUl3dG9CbU5iOVFFMlN0eWc2WUJuZ0N4cXVLSkRNU3pFTjNMQjN4akZoM1R6RzVRU3RFY3hfV0Vnd0ZOQ1hoX0RPc1BDZFVwUnVmOUl2RXc?oc=5"
-    ],
-    [
-     "Tutto Juve",
-     "Yildiz, il PSG verso il sì ad un'offerta da 100 milioni di euro alla Juve",
-     "trattativa",
-     "2027-01-01T09:14+00:00",
-     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUNadnViT2VrVmNPUnZSZTNiMU8tb0x6RkxqQTBwbDhOdGdrejBLbDJybjEzM0paQTZ0c1A5VXhyOFNNVk9fMDUxamJkVmtMVGtDOFFCV2Vfa21pUUJsemlVLTlTRlhSV0UwWHRibkU1MFprVTQ0bEZUQzF2X014N3FSMi1wWXJzaEE?oc=5"
-    ],
-    [
-     "MondoBiancoNero.com",
-     "Calciomercato: PSG e Yildiz, offerte e nuovi scenari in casa Juve",
-     "trattativa",
-     "2027-01-01T10:05+00:00",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0oyR1AzSXFIV21lREJlX2VNZDM5eVN6REtaVnBwMXZWcnpIdnJkMFl0TUw2V1dQRThzUE83ZnlwbUFNSEpMczhNMkVYempZT2FudVBWTkJCUUR1WV9SVS1xaHFBVVpxeU9TY1J4MWZ6NFhHMjBKT3RUVDduUnpMX2dkM3BwWDhCX2s3YW1tRHM1TmUxZ1lr?oc=5"
-    ],
-    [
-     "Tutto Juve",
-     "Yildiz, il PSG prepara l'offerta alla Juve: qualcosa meno di 100 milioni?",
-     "trattativa",
-     "2027-01-01T10:14+00:00",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3VwY2NaUnIyZG9SaUxER2xzRGE4YkpkZ005dy1hYVJOVm1abGdYdDF0dVZWaFpXem8yT2hyV2dHTVctS1FBeU9jckJVRzRhT01hZl9kNVNyc09IaUhrZmZueUdFdzFJaWdRVVprOHdVN2JOQXFDejFsMXBXYnIxVTZsb3FjcWpZS1NmQmtuNVhndGow?oc=5"
-    ],
-    [
-     "MondoBiancoNero.com",
-     "Calciomercato: PSG avvia trattativa Yildiz, Juventus chiede oltre cento milioni",
-     "trattativa",
-     "2027-01-01T11:05+00:00",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWlJYXNkdlN4N1RtQ2tGVjZ3RjEtLU1CRnVna0U0cGhTX0x0c1drNFctUG8yVVI0dTczcmNudWZmcm5BTVFGUS12TlpFS0NCNWpkOHNaY0ZiNzN5ZXVsN1ppOE55dGN3UlE3UENINkszVU4ya0RnMTRhYkdzbGduYkltN0dvMk51bXpDTDFGRGQ2XzZJMjV3TzhBVFJaMXlnMnB0c3hmVnNJZw?oc=5"
-    ],
-    [
-     "MondoBiancoNero.com",
-     "Calciomercato: PSG e Yildiz, offerta da cento milioni e concorrenza agguerrita",
-     "trattativa",
-     "2027-01-01T15:05+00:00",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVlleDFqZzRkaDB4eVBERHZBUFpVSVVxTDNfOWFVanU5Q2Z6cFVSdWhlRklMUnp1RElMRy1waGpqWlBNMXpYMmNNUzI0eUlsQVhBUHpVMjJQUjFoRkY4Rmt2WnY3QmJZTkJmazYtdnRmWmlqRjF4a3I3OG12cTJVSnh6MTVyTDF5TmlRQkpPQzFSRWNTSjBYc3hNcDloRXJkZnREaU1ITmI?oc=5"
-    ],
-    [
-     "Lottomatica.Sport",
-     "Calciomercato Juve, ancora nessun offerta per Yildiz: la strategia del PSG",
-     "trattativa",
-     "2027-01-01T18:50+00:00",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclBpM2gyYmNOalZ2LXBZaVlTaFZTSzlTQVBHbjBnSnNZYi00bFFERHNsR3hCWTVGSTlzdlZjYjdUYXVROW5icENuRUlZQUFQTzhlX2sxMW9YQ1RCMUhZb1hqU1VmRXAzOGtic2w4SW1ENmQ4azI4eHZlbHYwUElHVEJEUTlaV2s1eG4wME9abmJJdGRjal82c2g2dEhKLWtGZFV6d1RRZDJZaGxNSVczOE5icy1tTGlPRExWdi1WckpoZw?oc=5"
-    ],
-    [
-     "Calcio News 24",
-     "Assalto PSG a Yildiz, ora si fa sul serio: offerta in arrivo alla Juve, ecco cosa serve per strapparlo",
-     "trattativa",
-     "2027-01-01T20:15+00:00",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1owYXlTR1F6M3A0S2p4YnQtRGthMTRuZ3J3Y1hULWVyX0hkaXREWW80cTlwb1ppak9aR2dfb0ZQdUNYTmVKS1U5RDNaUHFJQWtNWTlWV29BWWFmWDVabjNpZk1ORTk3dFlvaUtEQ2pUNVVpX3dUYm9MSE1ONFlwSzl6MFU1RHhNTTVERnVFejZkRHlxaE9QVnJZVks?oc=5"
-    ]
-   ],
-   "auto": true
-  },
-  {
    "chi": "Artem Dovbyk",
    "club": "bologna",
    "verso": "roma",
@@ -7259,6 +7085,194 @@
      "sfumata",
      "2027-01-02T02:00+00:00",
      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTl8tMzFfeWtqd285anZuem1Yb2ZfZGtISWJMRHNaeUVpdjVDM1MxOWNPcHNxLXBYcU93RkpWZVBQamkzR2t3VldJQ0dOcHg3ZzFXUC1IbUpYTGE4TUpIa29RR0lvT2NWbUtyT0J0S1p1eGI3MjRJdHZEOTY4UjF3UkpiQ3BtQ1F1YjJSUk9rbTY3aFNHb2hPYktQWG1SazNVQkttRjFQVTNEbFRIa3c2REpQZEczeGZEVHdfcHZUWFZyODZvN2RXWm9lWWU5WUZubmNORnR3?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Kenan Yıldız",
+   "club": "juventus",
+   "verso": "PSG",
+   "stato": "trattativa",
+   "testo": "Rassegna stampa: La Stampa rivela l’offerta del Psg per Yildiz e la richiesta bianconera",
+   "fonte": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkQxOEpNV1I0RHdIa0FrN0YzVWhnWHp2cEdzZ0huQVc3LW5ENzFYSVMwXzFiWldXQ2lfV2o1S3RmZUZfWTFleElCd2ljejdQQjdEODZqcGxQMFVoTWdod0NCN2RyVDhfdlZORUdOcWxqZXZCOUVJcXIxczFub1hXcVh5Q3E5ZndqemdKUkEweFlpeEJBRGJsMUZtVTNCMFN3TDY1YS1pT2dhUXN2Zl9hNW5IbG9vQQ?oc=5",
+   "sito": "mondobianconero.com",
+   "data": "02/01",
+   "iso": "2027-01-02T06:20+00:00",
+   "fid": 10191712,
+   "nf": 4,
+   "f": [
+    [
+     "Tutto Juve",
+     "Yildiz, il PSG verso il sì ad un'offerta da 100 milioni di euro alla Juve",
+     "trattativa",
+     "2027-01-01T09:14+00:00",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLUNadnViT2VrVmNPUnZSZTNiMU8tb0x6RkxqQTBwbDhOdGdrejBLbDJybjEzM0paQTZ0c1A5VXhyOFNNVk9fMDUxamJkVmtMVGtDOFFCV2Vfa21pUUJsemlVLTlTRlhSV0UwWHRibkU1MFprVTQ0bEZUQzF2X014N3FSMi1wWXJzaEE?oc=5"
+    ],
+    [
+     "MondoBiancoNero.com",
+     "Calciomercato: PSG e Yildiz, offerte e nuovi scenari in casa Juve",
+     "trattativa",
+     "2027-01-01T10:05+00:00",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0oyR1AzSXFIV21lREJlX2VNZDM5eVN6REtaVnBwMXZWcnpIdnJkMFl0TUw2V1dQRThzUE83ZnlwbUFNSEpMczhNMkVYempZT2FudVBWTkJCUUR1WV9SVS1xaHFBVVpxeU9TY1J4MWZ6NFhHMjBKT3RUVDduUnpMX2dkM3BwWDhCX2s3YW1tRHM1TmUxZ1lr?oc=5"
+    ],
+    [
+     "Tutto Juve",
+     "Yildiz, il PSG prepara l'offerta alla Juve: qualcosa meno di 100 milioni?",
+     "trattativa",
+     "2027-01-01T10:14+00:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3VwY2NaUnIyZG9SaUxER2xzRGE4YkpkZ005dy1hYVJOVm1abGdYdDF0dVZWaFpXem8yT2hyV2dHTVctS1FBeU9jckJVRzRhT01hZl9kNVNyc09IaUhrZmZueUdFdzFJaWdRVVprOHdVN2JOQXFDejFsMXBXYnIxVTZsb3FjcWpZS1NmQmtuNVhndGow?oc=5"
+    ],
+    [
+     "MondoBiancoNero.com",
+     "Calciomercato: PSG avvia trattativa Yildiz, Juventus chiede oltre cento milioni",
+     "trattativa",
+     "2027-01-01T11:05+00:00",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWlJYXNkdlN4N1RtQ2tGVjZ3RjEtLU1CRnVna0U0cGhTX0x0c1drNFctUG8yVVI0dTczcmNudWZmcm5BTVFGUS12TlpFS0NCNWpkOHNaY0ZiNzN5ZXVsN1ppOE55dGN3UlE3UENINkszVU4ya0RnMTRhYkdzbGduYkltN0dvMk51bXpDTDFGRGQ2XzZJMjV3TzhBVFJaMXlnMnB0c3hmVnNJZw?oc=5"
+    ],
+    [
+     "MondoBiancoNero.com",
+     "Calciomercato: PSG e Yildiz, offerta da cento milioni e concorrenza agguerrita",
+     "trattativa",
+     "2027-01-01T15:05+00:00",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVlleDFqZzRkaDB4eVBERHZBUFpVSVVxTDNfOWFVanU5Q2Z6cFVSdWhlRklMUnp1RElMRy1waGpqWlBNMXpYMmNNUzI0eUlsQVhBUHpVMjJQUjFoRkY4Rmt2WnY3QmJZTkJmazYtdnRmWmlqRjF4a3I3OG12cTJVSnh6MTVyTDF5TmlRQkpPQzFSRWNTSjBYc3hNcDloRXJkZnREaU1ITmI?oc=5"
+    ],
+    [
+     "Lottomatica.Sport",
+     "Calciomercato Juve, ancora nessun offerta per Yildiz: la strategia del PSG",
+     "trattativa",
+     "2027-01-01T18:50+00:00",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclBpM2gyYmNOalZ2LXBZaVlTaFZTSzlTQVBHbjBnSnNZYi00bFFERHNsR3hCWTVGSTlzdlZjYjdUYXVROW5icENuRUlZQUFQTzhlX2sxMW9YQ1RCMUhZb1hqU1VmRXAzOGtic2w4SW1ENmQ4azI4eHZlbHYwUElHVEJEUTlaV2s1eG4wME9abmJJdGRjal82c2g2dEhKLWtGZFV6d1RRZDJZaGxNSVczOE5icy1tTGlPRExWdi1WckpoZw?oc=5"
+    ],
+    [
+     "Calcio News 24",
+     "Assalto PSG a Yildiz, ora si fa sul serio: offerta in arrivo alla Juve, ecco cosa serve per strapparlo",
+     "trattativa",
+     "2027-01-01T20:15+00:00",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1owYXlTR1F6M3A0S2p4YnQtRGthMTRuZ3J3Y1hULWVyX0hkaXREWW80cTlwb1ppak9aR2dfb0ZQdUNYTmVKS1U5RDNaUHFJQWtNWTlWV29BWWFmWDVabjNpZk1ORTk3dFlvaUtEQ2pUNVVpX3dUYm9MSE1ONFlwSzl6MFU1RHhNTTVERnVFejZkRHlxaE9QVnJZVks?oc=5"
+    ],
+    [
+     "mondobianconero.com",
+     "Rassegna stampa: La Stampa rivela l’offerta del Psg per Yildiz e la richiesta bianconera",
+     "trattativa",
+     "2027-01-02T06:20+00:00",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNkQxOEpNV1I0RHdIa0FrN0YzVWhnWHp2cEdzZ0huQVc3LW5ENzFYSVMwXzFiWldXQ2lfV2o1S3RmZUZfWTFleElCd2ljejdQQjdEODZqcGxQMFVoTWdod0NCN2RyVDhfdlZORUdOcWxqZXZCOUVJcXIxczFub1hXcVh5Q3E5ZndqemdKUkEweFlpeEJBRGJsMUZtVTNCMFN3TDY1YS1pT2dhUXN2Zl9hNW5IbG9vQQ?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Gustav Isaksen",
+   "club": "lazio",
+   "verso": "resta",
+   "stato": "sfumata",
+   "testo": "Calciomercato Lazio, Isaksen non si tocca: respinta un’offerta da 40 milioni dalla Premier League",
+   "fonte": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnkza04zVFBuVnppSHFvbllob0pFWVVHLTJvWFVjWm5PTkJ6c19IdUhEbXljc3FBUmhZeGd5d1k5c3c3YVh3RE9xWk5MWkwtUVZIOWZiOGMyLXh2WUg4b1ZYSFhHNkpjRnphWTlFYWZwMzNNSzI1QlNjUXJNVjdxcE5WRWdLQzVVaVItSXpEWWg3LW9Zck5HVHRFZlcyOWg5T0JFcTQ0VUFKa3hEUGN6TGZOcm5vR25wZHRrUTJWeVV5aDlqbHB6RXQzRGPSAdIBQVVfeXFMUFhQYTJQeXZZQnRSZERDaHRCbU8wTmt1U3FrX0FaejJwb2s0b2xDMFBieGp0Y19pV0VkQ1VHREFMRWc5eGVvR19VYTBjLWlSZGc3aDNjUEpMaFVSM2NkbzJaS1pzRThpcXhwQkpjUVhqVVlnWFJ2ejNtQmw4YnlKVEExUWtJeldiek5GQWVRNFFSeUJ1djRIbGxKX1BfMU1BNzlIeXlsVXVPM3hjc0VkVmpZQXZ6RnpVeHIxR0dyeW5sLU1qYzRYWmZZSFFreTFGZGlR?oc=5",
+   "sito": "Laziostory.it",
+   "data": "01/01",
+   "iso": "2027-01-01T19:40+00:00",
+   "fid": 10128007,
+   "nf": 5,
+   "f": [
+    [
+     "La Lazio Siamo Noi",
+     "Calciomercato Lazio | Isaksen è incedibile: rifiutata una super offerta",
+     "sfumata",
+     "2026-12-30T08:30+00:00",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQktPX2JFWE9JVVA5R2k1WFpiWjFxdHBuOUFtT0lhdDltZnQ4d0NZZUdaZFRpdU92SEFoX3Vxa3RMak03X05oNlZsZ0gyZTd4MHJiMEpIN1l0QS1DemM4MjRkTi1UVEpNb3lWVDQzVjZYY1YxeFJNb01KRlllQVgwRjlWYmExZ0xHajdhN0hRUDJZQkNoVkFQU01QcERYdWVDeU9VNHFyeTlHYl9vbUo1RThB?oc=5"
+    ],
+    [
+     "Since1900",
+     "Calciomercato Lazio, patto Fabiani-Gattuso: Isaksen incedibile, rifiutati 40 milioni dalla Premier League",
+     "sfumata",
+     "2026-12-30T10:30+00:00",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYXdrUldLYmNqSVZVMGpmQVQ0cEVBRVpCUXNRN2xKSWNvaEJqaDZLU2ozUGVYQTZoVnN1Y21MTFl2NjBYVVJYUVhpekcyTTcyZkE5dFR1R19jMkhzUDQtQVBpcU5GNHJ1WGVsWmlJbGZYY0V6dUhzWnFtT1FRRTdsVg?oc=5"
+    ],
+    [
+     "SpazioCalcio.it",
+     "Lazio, Lotito blinda Isaksen: respinta un’offerta importante dall’Inghilterra",
+     "sfumata",
+     "2026-12-31T12:07+00:00",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE5FOU1nSWJVOXRWSVFFdlVmb1RqVVFKYlNBTDFvd2NXd2FTaFJCRU5zYnloOXpLX1FlNHBWd1NjOVVuVjVWejhWNUJJMDZGYmVOcHB0d1FHZ2lCM2diU1o2dFN4T25jMlRDYk16b1pidEtnUHRTempZUFV6c3NoaF9WSjJMelh0cWRBYUthX2ZJbkNTaXlNZVhvY081QS0zUXFEeFhNUlZ3S1pqcEZoS0FzdmpRdndWOUttZjlxQUJxUGpW?oc=5"
+    ],
+    [
+     "Cittaceleste.it",
+     "Mercato Lazio, Isaksen non si tocca: rifiutata una maxi offerta dalla Premier, i dettagli",
+     "sfumata",
+     "2027-01-01T08:55+00:00",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcE9NeWZ6ck1telN2dklUTUlaZzZ0Qm5TS2p6N1RGdUo1bU00a19WY284ZHRJZEN3bkFOVENHaTdKV1g2Zm1NdGFqaFZUbWY2WDd1ZUJnOVJqeU5KSnY3UWhYUi1NckZVS1VIOEdDdjVVb0tfbzVkR09FVnZLb2RJSkJPdHYxUG4xN2dvWklMYl9DRkdYMmV4N0xfdjVmdUhyUnRfeE8ydEktNk0ybUxpcXZqRWVFa1c3eFc3UTBQbXVEYzlQT0x2U3VwN2d3QmRm0gHWAUFVX3lxTE4wMHVwNXJuRlc4bjNzUmtUQWE2MmRrZWVqSEhNZ0ZEMGpsbzJ6eV8wUER1UWV5QlF5VDE5cUM4Y1lPQ1hCUjZoOWd5Ry13V0l1aXo3SGZ3Mms4WjRoM2NlS0w2LWx1MDM4ZEpKdkVLb1Zyck51WEpweGhOd0UtR2hSa3h6NVJLWGI1LVcxeGN1aUV1cUZlUHU0N3A3STNENVN0V0hKMTRIeURXY3BOaXROdXJwZzZWV3Rqay1vTzVpTU5jenlPejJtZzFNUXJZT2s0b2wzNEE?oc=5"
+    ],
+    [
+     "Laziostory.it",
+     "Calciomercato Lazio, Isaksen non si tocca: respinta un’offerta da 40 milioni dalla Premier League",
+     "sfumata",
+     "2027-01-01T19:40+00:00",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnkza04zVFBuVnppSHFvbllob0pFWVVHLTJvWFVjWm5PTkJ6c19IdUhEbXljc3FBUmhZeGd5d1k5c3c3YVh3RE9xWk5MWkwtUVZIOWZiOGMyLXh2WUg4b1ZYSFhHNkpjRnphWTlFYWZwMzNNSzI1QlNjUXJNVjdxcE5WRWdLQzVVaVItSXpEWWg3LW9Zck5HVHRFZlcyOWg5T0JFcTQ0VUFKa3hEUGN6TGZOcm5vR25wZHRrUTJWeVV5aDlqbHB6RXQzRGPSAdIBQVVfeXFMUFhQYTJQeXZZQnRSZERDaHRCbU8wTmt1U3FrX0FaejJwb2s0b2xDMFBieGp0Y19pV0VkQ1VHREFMRWc5eGVvR19VYTBjLWlSZGc3aDNjUEpMaFVSM2NkbzJaS1pzRThpcXhwQkpjUVhqVVlnWFJ2ejNtQmw4YnlKVEExUWtJeldiek5GQWVRNFFSeUJ1djRIbGxKX1BfMU1BNzlIeXlsVXVPM3hjc0VkVmpZQXZ6RnpVeHIxR0dyeW5sLU1qYzRYWmZZSFFreTFGZGlR?oc=5"
+    ]
+   ],
+   "auto": true
+  },
+  {
+   "chi": "Gustavo Varela",
+   "club": "monza",
+   "verso": "juventus",
+   "stato": "dubbio",
+   "testo": "Juventus, Monza rifiuta 25 milioni per Varela",
+   "fonte": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT1dGMEszYXlDMXRCdk40UlVrU0tPLW9yYXdBSjNDcEJqOVk2RDlGRm5veDR5d1hUa0NGMTVLd1NjZk9MV2w0SzJBRGNzck5pbVFxZkdXVWdwendaRnFrc1hpc3E3M1BrbUFYek9DVUFzS1IwN2JZTGYyZWloSGxaeDRFUXU5QQ?oc=5",
+   "sito": "StadioSport.it",
+   "data": "30/12",
+   "iso": "2026-12-30T07:00+00:00",
+   "fid": 10252836,
+   "nf": 3,
+   "f": [
+    [
+     "FantaMaster",
+     "La Juventus fa sul serio per Varela: pronta l’offerta al Monza",
+     "trattativa",
+     "2026-12-28T09:33+00:00",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamU0Z04xVEJSX2R3b204ek1QNm1sR0dDbmtoQjY0QzUzdFJzRE1JUXVKMXFxWXpZLV9DSWFmNGZ2b3N3YlltaDVOTkZTYjNqM0NkNzdlU0hHNGJxVnZET3dEeXlFNldfYktJaW5FSUUxdl9uVF9Eb1YwNUNJU29CQWxxTFNLYzJnTndsR1pUQWw?oc=5"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, Varela è l'obiettivo. Contatti con il Monza",
+     "trattativa",
+     "2026-12-29T13:30+00:00",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
+    ],
+    [
+     "Tifo Juventus",
+     "Juventus, Varela è il grande obiettivo. Contatti con il Monza",
+     "trattativa",
+     "2026-12-29T13:30+00:00",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdzNzM3huY2RXNDNSMmhvaVJtYUd6M3hVYTR3LTBfVGJNdDA1NjFadzU5aGhuZUxPVlZuanNxa2pVcDVOLW82Ylg1Z0pzVWFhZHRSc2RILU01SzFjZUhIamVXY1ctZXpVdEJmd1ROVWF6Y3o3Vng3dENyRnQwQVhvYmpYSHNSVVI5eVNNQmVkYkd0eXM5OHlXRUxyZFRKRDlM?oc=5"
+    ],
+    [
+     "Juvenews.eu",
+     "Varela-Juventus, il Monza chiede 35 milioni: la proposta bianconera",
+     "trattativa",
+     "2026-12-29T18:08+00:00",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYk5sRXRjUHVxUGEzeExScFdsbXY3VE1rNmk0eHJ3X1ZFdmw0ZWNKZVVmR255NUVaVHktRm5oZ05Zc21GMGdiU3JVVGx2ZW9DVmJoT2phbkZwVDVqOV8wb09oRnBLeU1iODhXRXVGTFNGX1ZZWHJFakRkUmxIYTZXSGo3cjNWVk5PY2lBak5QWWp4Q0FLaEhXRnhmZFRKTEVTMVBXU2lxa9IBrAFBVV95cUxPbm5oWFdRUkVNZFBnQXRIajRZc3ByTjFIQkcybDJzQXZ2QjlUOGtnWnJnWnFSZUFRT3RKakQxcnUyaEQ0QzhKRjVBemJjRnBRYzVvTTBRWXNwTXExUGY3R0VhemlWWTFYNy1aZkdOeG9iLUNTR0dzLUdjdEQ4dndlVnJhWHhOVUFjekZUaVllb1FabWN5RjVVNUxNRVlibEdLMDJESWZXNklLaVZB?oc=5"
+    ],
+    [
+     "StadioSport.it",
+     "Juventus, Monza rifiuta 25 milioni per Varela",
+     "sfumata",
+     "2026-12-30T07:00+00:00",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT1dGMEszYXlDMXRCdk40UlVrU0tPLW9yYXdBSjNDcEJqOVk2RDlGRm5veDR5d1hUa0NGMTVLd1NjZk9MV2w0SzJBRGNzck5pbVFxZkdXVWdwendaRnFrc1hpc3E3M1BrbUFYek9DVUFzS1IwN2JZTGYyZWloSGxaeDRFUXU5QQ?oc=5"
+    ],
+    [
+     "懂球帝",
+     "Juventus su Gustavo Varela: il Monza chiede 35-40 milioni e vuole tenerlo fino a fine stagione",
+     "voce",
+     "2026-12-30T14:50+00:00",
+     "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sTV9Jb0tsTklaRWtrSkNHMEFTZ2k4U2lGZUowOHYzV1IxR1ZUZkZNdDhPUUE1V2RUOFpzUmd2NlF5SEVuenJ1TFhWeXRUd3M?oc=5"
+    ],
+    [
+     "SpazioCalcio.it",
+     "Mercato Juve, Varela del Monza nel mirino: servono 40 milioni",
+     "voce",
+     "2026-12-31T12:02+00:00",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNldoUlpzNmFxeGg0WVYzVjNMNUZlNTlxbXk4MGhjWWhYaTRDQjUyNG5NQmg5b0FTMnEwNFdBRGtQTDJ2QjNjU1pjT0xqOHQybVptbVBCOUxvODgzR3pxOV9OTWZ3TE0zQ3N6U2dBenRkeG9ER0NPdnRwdGtiQ3gzekMyUkp3a0taY0VUdzhYaFQ0OHJ5WUpodGlmd3pVRFdELUtDXy1aVkNscE5aRVhmVFF3?oc=5"
     ]
    ],
    "auto": true
@@ -8614,31 +8628,31 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "ANSA",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Ciociaria Oggi",
+     "Infortunio Oyono: problemi alla caviglia per l'esterno"
     ],
     [
-     "Blasting News",
-     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
+     "FrosinoneToday",
+     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
     ],
     [
-     "Eventi e News",
-     "Calcio: Frosinone, Oyono si ferma per infortunio"
+     "Pazzi di Fanta",
+     "Frosinone, infortunio per Oyono: l'esito degli esami"
     ],
     [
-     "FantaMaster",
-     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
+     "Napoli Magazine",
+     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
     ],
     [
-     "Zazoom Social News",
-     "Frosinone Oyono si ferma per infortunio"
+     "Alfredo Pedullà",
+     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
     ],
     [
-     "Zazoom Social News",
-     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
+     "SOS Fanta",
+     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
     ]
    ],
-   "nf": 4,
+   "nf": 5,
    "k0": "dub"
   },
   "perez|venezia": {
@@ -8728,28 +8742,28 @@
    "d": "2027-01-01T20:44+00:00",
    "f": [
     [
-     "Napoli Magazine",
-     "SKY - Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
-    ],
-    [
-     "Milan News 24",
-     "Rabiot lavora ancora a parte! Notizie negative da Milanello in vista della trasferta di Monza"
-    ],
-    [
-     "Gianluca Di Marzio",
-     "Milan, Rabiot ancora a parte: non ci sarà contro il Monza"
-    ],
-    [
-     "Radio Rossonera",
-     "Monza-Milan, Rabiot si allena ancora a parte: la decisione"
-    ],
-    [
      "Milan News",
      "Anche oggi Rabiot si allena a parte: sempre più probabile il forfait col Monza"
     ],
     [
      "Calciomercato.it",
      "Infortunio Rabiot, novità in casa Milan: c’è la data del rientro"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot in dubbio per il Monza: Cisse pronto sulla trequarti nel 3-4-2-1 di Amorim"
+    ],
+    [
+     "AllFootball",
+     "Sky Italia: Rabiot ancora in gruppo a parte, salterà il Monza"
+    ],
+    [
+     "Zazoom Social News",
+     "Infortunio Rabiot novità in casa Milan | c’è la data del rientro"
+    ],
+    [
+     "365Scores",
+     "Monza-Milan, Amorim perde Rabiot e Chukwueze: in dubbio Gabbia"
     ]
    ],
    "nf": 5,
@@ -10343,21 +10357,6 @@
    "t": 1798814547,
    "v": 2
   },
-  "f10128007": {
-   "nasc": "2001-04-19",
-   "pos": "Attaccante",
-   "naz": "Denmark",
-   "lf": 10128007,
-   "alt": 181,
-   "ruoli": [
-    "attaccante"
-   ],
-   "naz_wd": "Danimarca",
-   "wd": "Q70007561",
-   "t": 1798479317,
-   "naz_it": "Danimarca",
-   "v": 2
-  },
   "f10002329": {
    "nasc": "1994-08-06",
    "pos": "Centrocampista",
@@ -10371,6 +10370,21 @@
    "naz_wd": "Italia",
    "wd": "Q15951287",
    "t": 1798624622,
+   "v": 2
+  },
+  "f10128007": {
+   "nasc": "2001-04-19",
+   "pos": "Attaccante",
+   "naz": "Denmark",
+   "lf": 10128007,
+   "alt": 181,
+   "ruoli": [
+    "attaccante"
+   ],
+   "naz_wd": "Danimarca",
+   "wd": "Q70007561",
+   "t": 1798479317,
+   "naz_it": "Danimarca",
    "v": 2
   },
   "f10278014": {
