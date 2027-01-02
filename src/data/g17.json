@@ -1,6 +1,6 @@
 {
  "giornata": 17,
- "aggiornato": "2027-01-02T15:19:00+01:00",
+ "aggiornato": "2027-01-02T15:49:38+01:00",
  "partite": [
   {
    "id": "CAG-GEN",
@@ -7612,14 +7612,6 @@
    "d": "2027-01-02T09:02+00:00",
    "f": [
     [
-     "FC Inter 1908",
-     "Sky - Inter, Carlos Augusto oggi è tornato in gruppo verso il Sassuolo! Quando rientra Dimarco"
-    ],
-    [
-     "L'Interista",
-     "Inter, il punto sugli infortunati: riecco Carlos Augusto, Dimarco punta la Juventus"
-    ],
-    [
      "Spazio Inter",
      "Carlos Augusto torna in gruppo ad Appiano Gentile: sarà convocato con il Sassuolo"
     ],
@@ -7634,6 +7626,14 @@
     [
      "SOS Fanta",
      "BREAKING - Inter, Carlos Augusto è tornato in gruppo: cosa filtra verso il Sassuolo! Per Dimarco..."
+    ],
+    [
+     "FC Inter 1908",
+     "Inter, Carlos Augusto recuperato: la scelta col Sassuolo. Dimarco, c'è la data del rientro"
+    ],
+    [
+     "Passione Inter",
+     "Carlos Augusto torna ad allenarsi con l’Inter: la situazione verso il Sassuolo"
     ]
    ],
    "nf": 6,
@@ -7953,14 +7953,10 @@
   },
   "di lorenzo|napoli": {
    "k": "ok",
-   "t": "Parma-Napoli, si riparte dal Tardini: Di Lorenzo recupera, le probabili formazioni",
-   "s": "il Gazzettino vesuviano",
-   "d": "2027-01-01T23:56+00:00",
+   "t": "Parma-Napoli, verso le probabili formazioni: Di Lorenzo recuperato, ballottaggi a centrocampo e in attacco",
+   "s": "Mundo Napoli Sport 24",
+   "d": "2027-01-02T10:30+00:00",
    "f": [
-    [
-     "Tu Futbolero",
-     "Di Lorenzo recuperato per Parma-Napoli, Buongiorno è vicino"
-    ],
     [
      "Bottadiculo",
      "Napoli, Di Lorenzo recuperato per il Parma: Buongiorno verso il rientro in gruppo"
@@ -7980,6 +7976,10 @@
     [
      "il Gazzettino vesuviano",
      "Parma-Napoli, si riparte dal Tardini: Di Lorenzo recupera, le probabili formazioni"
+    ],
+    [
+     "Mundo Napoli Sport 24",
+     "Parma-Napoli, verso le probabili formazioni: Di Lorenzo recuperato, ballottaggi a centrocampo e in a"
     ]
    ],
    "nf": 6,
@@ -8067,40 +8067,6 @@
    "nf": 1,
    "k0": "ok"
   },
-  "ferguson|bologna": {
-   "k": "dub",
-   "t": "Bologna, Ferguson e Dovbyk in dubbio per la Juventus: differenziato per Alhassane",
-   "s": "Bottadiculo",
-   "d": "2026-12-31T14:28+00:00",
-   "f": [
-    [
-     "Bottadiculo",
-     "Bologna verso la Juventus: terapie per Ferguson, Orsolini e Dovbyk a parte"
-    ],
-    [
-     "Football Addict",
-     "Cataldi, il Bologna accelera dopo l'infortunio di Ferguson: Palladino lo vuole subito"
-    ],
-    [
-     "Lazionews.eu",
-     "Cataldi, il Bologna accelera dopo l’infortunio di Ferguson: Palladino lo vuole subito"
-    ],
-    [
-     "Tutto Juve",
-     "Qui Bologna - Terapie per Ferguson. Lavoro differenziato sul campo per Orsolini e Dovbyk. Altri 2 gi"
-    ],
-    [
-     "CalcioStyle",
-     "Bologna, Payero nel mirino dopo l'infortunio di Ferguson"
-    ],
-    [
-     "Bottadiculo",
-     "Bologna, Ferguson e Dovbyk in dubbio per la Juventus: differenziato per Alhassane"
-    ]
-   ],
-   "nf": 4,
-   "k0": "dub"
-  },
   "folorunsho|monza": {
    "k": "dub",
    "t": "Serie A: Colpani convocato per Monza-Milan; out Folorunsho e Ciurria",
@@ -8144,6 +8110,21 @@
    ],
    "nf": 1,
    "k0": "ok"
+  },
+  "frendrup|genoa": {
+   "k": "dub",
+   "t": "De Rossi analizza il ko del Genoa e il caso Frendrup",
+   "s": "Genoa Oggi",
+   "d": "2027-01-02T14:15+00:00",
+   "f": [
+    [
+     "Genoa Oggi",
+     "De Rossi analizza il ko del Genoa e il caso Frendrup"
+    ]
+   ],
+   "nf": 1,
+   "k0": "out",
+   "dc": 1
   },
   "gabbia|milan": {
    "k": "dub",
@@ -8449,25 +8430,32 @@
    "k0": "out"
   },
   "martinez|inter": {
-   "k": "dub",
-   "t": "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nerazzurri",
-   "s": "Goal.com",
-   "d": "2027-01-02T14:10+00:00",
+   "k": "out",
+   "t": "Inter, Josep Martinez salta il Sassuolo: Provedel pronto dal primo minuto",
+   "s": "DirettaFanta",
+   "d": "2027-01-02T14:27+00:00",
    "f": [
     [
      "Goal.com",
      "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nera"
+    ],
+    [
+     "L'Interista",
+     "Inter, doppia assenza col Sassuolo: Stones e Martinez non convocati"
+    ],
+    [
+     "DirettaFanta",
+     "Inter, Josep Martinez salta il Sassuolo: Provedel pronto dal primo minuto"
     ]
    ],
-   "nf": 1,
-   "k0": "out",
-   "dc": 1
+   "nf": 3,
+   "k0": "out"
   },
   "mastantuono|fiorentina": {
    "k": "out",
-   "t": "Fiorentina-Lazio, le probabili formazioni: Mastantuono ancora out. Gattuso con l'emergenza difesa",
-   "s": "Firenze Viola",
-   "d": "2027-01-01T15:30+00:00",
+   "t": "Mastantuono out, Romano: \"La posizione del Real Madrid dopo il ko di Endrick\"",
+   "s": "Viola News",
+   "d": "2027-01-02T13:09+00:00",
    "f": [
     [
      "Eurosport.it",
@@ -8476,9 +8464,13 @@
     [
      "Firenze Viola",
      "Fiorentina-Lazio, le probabili formazioni: Mastantuono ancora out. Gattuso con l'emergenza difesa"
+    ],
+    [
+     "Viola News",
+     "Mastantuono out, Romano: \"La posizione del Real Madrid dopo il ko di Endrick\""
     ]
    ],
-   "nf": 2,
+   "nf": 3,
    "k0": "out"
   },
   "mckennie|juventus": {
@@ -8668,28 +8660,28 @@
    "d": "2027-01-01T21:58+00:00",
    "f": [
     [
-     "FrosinoneToday",
-     "Frosinone Calcio, infortunio per Anthony Oyono: distorsione alla caviglia destra, possibile stop di "
+     "ANSA",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Pazzi di Fanta",
-     "Frosinone, infortunio per Oyono: l'esito degli esami"
+     "Blasting News",
+     "Frosinone, infortunio per Oyono: tegola alla caviglia e tempi incerti"
     ],
     [
-     "Napoli Magazine",
-     "FROSINONE - Infortunio in allenamento per Oyono: l'esito degli esami strumentali"
+     "Eventi e News",
+     "Calcio: Frosinone, Oyono si ferma per infortunio"
     ],
     [
-     "Alfredo Pedullà",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "FantaMaster",
+     "Frosinone, infortunio Oyono: quando torna e i tempi di recupero"
     ],
     [
-     "Football Addict",
-     "Frosinone, infortunio per Oyono: distorsione mediotarsica alla caviglia destra"
+     "Zazoom Social News",
+     "Frosinone Oyono si ferma per infortunio"
     ],
     [
-     "SOS Fanta",
-     "UFFICIALE - Frosinone, si ferma Oyono: l'esito degli esami strumentali e le indicazioni sui tempi di"
+     "Zazoom Social News",
+     "Infortunio Oyono | quanto sta fuori e cosa cambia per il Frosinone"
     ]
    ],
    "nf": 4,
@@ -8786,14 +8778,6 @@
    "d": "2027-01-02T09:48+00:00",
    "f": [
     [
-     "Howl.Link",
-     "Serie A, le probabili formazioni Monza-Milan: out Rabiot"
-    ],
-    [
-     "懂球帝",
-     "Milan, Gila ko per tutta la stagione: contro il Monza Tomori in difesa, Rabiot non convocato"
-    ],
-    [
      "Milan News",
      "Rabiot non ce la fa per Monza: convocato Estupinan"
     ],
@@ -8808,9 +8792,17 @@
     [
      "DirettaFanta",
      "Milan, Rabiot non convocato per il Monza: Estupinan recupera"
+    ],
+    [
+     "懂球帝",
+     "Milan, Rabiot out per Monza: ha lavorato a parte tutta la settimana, Estupinan convocato"
+    ],
+    [
+     "Tu Futbolero",
+     "Rabiot non ce la fa a Monza: convocato Estupinan per il Milan"
     ]
    ],
-   "nf": 6,
+   "nf": 5,
    "k0": "out"
   },
   "ravynel inao oulai|fiorentina": {
@@ -8908,16 +8900,20 @@
   },
   "stones|inter": {
    "k": "dub",
-   "t": "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nerazzurri",
-   "s": "Goal.com",
-   "d": "2027-01-02T14:10+00:00",
+   "t": "Chivu perde Josep Martínez e John Stones contro il Sassuolo",
+   "s": "Tu Futbolero",
+   "d": "2027-01-02T14:27+00:00",
    "f": [
     [
      "Goal.com",
      "Stones è di nuovo infortunato, Josep Martinez salta Inter-Sassuolo: le condizioni dei giocatori nera"
+    ],
+    [
+     "Tu Futbolero",
+     "Chivu perde Josep Martínez e John Stones contro il Sassuolo"
     ]
    ],
-   "nf": 1,
+   "nf": 2,
    "k0": "dub"
   },
   "sutalo|lazio": {
